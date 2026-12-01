@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01 02:54 UTC",
-  "generated_at_ist": "01 Dec 2026, 08:24 AM IST",
-  "story_count": 50,
+  "generated_at": "2026-12-01 03:54 UTC",
+  "generated_at_ist": "01 Dec 2026, 09:24 AM IST",
+  "story_count": 45,
   "method": "RSS (Google News) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -142,6 +142,11 @@
       ],
       "sources": [
         {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQk1hdS1OUXdJQS1qQThkX29wdHh0NXRSODd4X3p4MHc5Rl9zNUJLYURnbGVUV2xHUHVSNEQ3MEVFei1UQ2Rsam5IaDNrd0tNZEt4WFNMZk9uSWhRZjVPVFUzRjlEX21XMUVENEtWMmQ3MkN5UFZRYkwyWHpXZUxZa2h4eVNITVNFOGNpQnBqcHVrNG90TVRVMEwzOTlWdFlfUnVabGRKb2FfVjZDdnRJNlRMbUpFckNWVXhqelJDUnluMmpJSzlGU29PXzlVaDVzR0s1eHRXcUZpS3ZITm1YX0ZhOWp4NFN1?oc=5"
+        },
+        {
           "outlet": "The Hindu",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTl93RHQ3cDJDNlV4eHdLYXdLSnd1X2k3SHBqc3hqTFFlTFhWaEplQjN3SVpSX04xTGtVNjlsTGdUSG4tUE5FM1dBOHM1b2NjMVpOVFNVNXU4N29BR0drOWFZUllmNDBjcXlpTEhBZ0RubGlQQ0pBZ0xNSHFWLU5lX1JlQXlrQXRnS0NZN184QzhvNWFvQjhqaTMwaXF4Y0lFZzhuY0NtdjhLdVpQRFdiSFV0WEpXT0E5R3ZrNFBqLXhma3o3eldpd2JFX1RtNkRHYzBMV2s1cG5xamQyYWxTekZmYmtBWHNUWmNaQTVSc2N5VktTMzJEOHZJTFIwWF9q0gGHAkFVX3lxTE41S2FTaDRaWThFeXo3ZWhBQ21jdXNZZEpzcXFzMkdMRUMyWERJUnAzOVZUUFoyZlZPYzFrYmZhTVNEVGVxZmsxSWgwQjR3bkp5b1FuVUxuMTBHbnZqTnNGZnI1Zlk3czdtQXJKbjQxT0VvckJZTUpEWXZtcTgwLXhwLWF4Q2NPV08zR1FTTzhWUGVYOU9uaEdNMzBtb1pWWlZOLXBMbGVVWWdFa2pBOXJXdjZZLVJXTkdNMzNKNzhtd1ZKU2tMaWV4aDhZRnpOOUx4QkJDVFdOUmVObW16Um04X2toeHNIem52V2FpSDRJckVOMGlZUVgyT2Rsd3Q0NHF6RTVteXpj?oc=5"
@@ -152,26 +157,48 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3RkTnBRcS0zM01kcjJSWmZCeVRGaTR6SlhFRHZiRVBXOU1XRXQzSEdtak9UUFItTXNvRnczblRHNXAxSFZXMElaNmxCcHBqUHRSX1ZmZVk2NDY1TTJISkpqakVHSXFETkRJdXF1blJSRXJWYmtjYnlBT2lTM2g2OWdTaURaOXkzZ3BSNXFsZ2RHUF9hSUd2aWxCR0FVWTQ5RjBrMkFfMnlxZDhhX092SVlLcV9ZQWJKTXRRUVptN3PSAccBQVVfeXFMTjhLdGlSZmNlV2haOWhxYjNJQkM0MTZ1X0lBR0RjUE9kdlhVTUh5Q0pvVUt4Vk9XNEptQnYzVGpKQnRvZEtwd0FfTkV2aUNxbUtqMDFISERfUDlfc3FyOE1kN1R4a19Gb2pmdzRpOUJnTnhIOUpmZVoyUHM2ellHdHJEb2k5T3pqT29XVXBRNDBSOEthMUJkNjh1MUNfOWYtM3Z2Vy15bUl6ZU5WT1pqNVdsX1hmWU5aTE0zVWN6UHZzT3AtV1JLYw?oc=5"
         },
         {
-          "outlet": "Deccan Herald",
+          "outlet": "News18",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQk1hdS1OUXdJQS1qQThkX29wdHh0NXRSODd4X3p4MHc5Rl9zNUJLYURnbGVUV2xHUHVSNEQ3MEVFei1UQ2Rsam5IaDNrd0tNZEt4WFNMZk9uSWhRZjVPVFUzRjlEX21XMUVENEtWMmQ3MkN5UFZRYkwyWHpXZUxZa2h4eVNITVNFOGNpQnBqcHVrNG90TVRVMEwzOTlWdFlfUnVabGRKb2FfVjZDdnRJNlRMbUpFckNWVXhqelJDUnluMmpJSzlGU29PXzlVaDVzR0s1eHRXcUZpS3ZITm1YX0ZhOWp4NFN1?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONEV0T2ZyTHEtWWhGSzc0Ri1ZdTdVMXhQaGNIX1RYamNpODZXVW9yeW5yalF3U2FfRmhGQUVpUDl5dTNaNHRtUGZaSFU1ZEphUHZwQ19Yd19LZTRGTkZlN0hDX0RMMm00OEFlbzNLVTlKb3ZxVUZKTDQycEIwQkttUl9sQUV4TkpJcmxDTFZpTG9xNHF3Q2tCNFhaWEh4T0d6T2NfU1N3bVV3YlBFQm5GaU82U2k5Z3BhdmRBUnZ0Vmh1LWVsR1ltQUJiU2JpRGdOM3hOR05DdmdSN24yV2xNNjBfVmp3ZmV3SlFB0gHwAUFVX3lxTE5BUHpuRzQ5SzJkcV9Hb3R6cDNzWkF0SUVSVmtDbU1tQnVidTRyNU9PejRBZUFPYmY0T05CUkM4SGpvb1l1QmF3Zzc5ZUpTcFRGTzRuXzlzenE5Q0c2RXVjTVZLOTBIM1VlNnZQeEFHa1VETWpfekJXa242X3BWdmJOMXlOUTZobGNtYWZwWmlyd3k5MHBDSjZ6bkdOWHRxaGVMVE1ndmoxSTNhR1ZENFptcEFVbGoxSi1TME40b2VQX0d0SlRhVjh6NEZ6THpVSFlHSVhabmlNRWN5dFNNTTY4VThoMjBhSnJMdUhnRlZxaQ?oc=5"
         },
         {
           "outlet": "Moneycontrol.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdy15c2t4cnpUckctZnpvSEcxXzhFdktpYmVsT0NzdFo1bG96eE5WaUJHcTRFcl9GZE9BUHUxTXp5WThkQTZ4d2g5V2wxZ1hmTXFDY0J1SW5MbzBjWVI0WFBYWFZuQ2stNWNyZGo4a3VjM21xeTJiMHoza3hfQktwSWJtYmlpNGJ0Y0k4MzNKQVFmc3d1QzY0a1hSWlN6Rm41VmZjSjlwMm5JMG9FazU4dWZ6RGJzZXd2Z0lqX3VZSEJ6VmFGYW1uaDZnRUxzb1BVR2ttOUwtRklJaW5CcHE2eE15SGU4UnZ5Q1ZVd2ZVWGhOaERZNmxQUmZobk1XbWFNMHBmMUZYTdIBjAJBVV95cUxPWjhSU3FsM050YUhHYkVQa2UyWjFXcDdmLXhQeHJGX3JDQjJIZjI4X0VLcjU0bTRjeENLdlVnTUk5a3ktaEJTWUp5THAtakhZRkRMOHZvQXd4dnZiY0MyZjhRVFJBRTYyS0JTWEduakREZVJOdzJXbmJpRkt5NVAzSjNscUFWM0pwRzV5NlVmckNqNGNQWDFWYm9VODE4eWRyNmZQNjlQQXoyeEpRS3BmU3dVOXE5Mk1QOURTMFdkbnBNYUdUZndDVUFLLXZ4V3p6cUNadlJNOGhSRG1nREd1aFI3Yl9iNW84MG5XZ3ZTWmJ4UW5XUWdIT3BQSnBMOWNIckdJQjBOMVAyQUZY?oc=5"
-        },
-        {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONEV0T2ZyTHEtWWhGSzc0Ri1ZdTdVMXhQaGNIX1RYamNpODZXVW9yeW5yalF3U2FfRmhGQUVpUDl5dTNaNHRtUGZaSFU1ZEphUHZwQ19Yd19LZTRGTkZlN0hDX0RMMm00OEFlbzNLVTlKb3ZxVUZKTDQycEIwQkttUl9sQUV4TkpJcmxDTFZpTG9xNHF3Q2tCNFhaWEh4T0d6T2NfU1N3bVV3YlBFQm5GaU82U2k5Z3BhdmRBUnZ0Vmh1LWVsR1ltQUJiU2JpRGdOM3hOR05DdmdSN24yV2xNNjBfVmp3ZmV3SlFB0gHwAUFVX3lxTE5BUHpuRzQ5SzJkcV9Hb3R6cDNzWkF0SUVSVmtDbU1tQnVidTRyNU9PejRBZUFPYmY0T05CUkM4SGpvb1l1QmF3Zzc5ZUpTcFRGTzRuXzlzenE5Q0c2RXVjTVZLOTBIM1VlNnZQeEFHa1VETWpfekJXa242X3BWdmJOMXlOUTZobGNtYWZwWmlyd3k5MHBDSjZ6bkdOWHRxaGVMVE1ndmoxSTNhR1ZENFptcEFVbGoxSi1TME40b2VQX0d0SlRhVjh6NEZ6THpVSFlHSVhabmlNRWN5dFNNTTY4VThoMjBhSnJMdUhnRlZxaQ?oc=5"
         }
       ],
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "brief": "Delimitation Bill will reduce value of Bihar voters' votes compared to Tamil Nadu, Keralam: Prashant Kishor. Covered by 5 outlets, including The Hindu and The Indian Express.",
+      "brief": "Delimitation Bill will reduce value of Bihar voters' votes compared to Tamil Nadu, Keralam: Prashant Kishor. Covered by 5 outlets, including Deccan Herald and The Hindu.",
       "image": "images/delimitation-bill-will-reduce-value-of-bihar-voters-votes-co.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-engineering-students-to-get-paid-internship-in-governm",
+      "headline": "Bihar engineering students to get paid internship in government projects with Rs 10,000 stipend: Eligibility, who can apply and more - Education Times",
+      "summary": "",
+      "date": "2026-11-30",
+      "topics": [
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran Josh",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUDUtVEtVYUtyUVI3cjhCb0VTaEYtVDlBUlhnZjZURkZWS1FWY3hpQ2Q1d3J5dDRLNUVfeF91bk95Q3ZDYjNXZ29QcDJSTVE3ZjNqX25pc2szWE9NZ1hfOW1rd3hRck5QMW5uNDFrcmJycVQ4b1FnMlJhUUgwNk5xTWZHcVRadlVMQ2VyOEtYZFNLUDVUYzM4T205MHBNMnRKZkl6R0poa2duRkNyc0FYV2R1cmMzS1d4QTJ5TkhhRjg4ODktUDh1VEJxU3RpUlpSc183U9IB2wFBVV95cUxQWUxzVWRMUldhM21sSHJKSGhQTjBXV24zRHB4QjJ5UEFHV01yenhVZWZ0ME1ZUUYtaUE3ZkNfWlcwcEd5NGhsSW13UC1NeE81bV9kMW5odXR5UU5vNEJvUi1uWm54ckpfOHA1akx6TFB5aDFvWTM2S25RRkNOMlZuRnMyWUwtejlYazR3V0o3YkhxUjl2ZHBaSDhIcGxSbGU2Vk1TVm5DclRQQVhYT2FEYndMR3hjVGNqUEhMWFljLVpOcnktNi02alU2YWFEWmZYNzVrQTFNNF9vMHM?oc=5"
+        },
+        {
+          "outlet": "Education Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZUp6S0NNVjNlVjFPNXJLWU5TOGVLVHBlZUt4d3BQOXlwSl9EWURvaEN6ZzR2RmRpdk16QnBNSGdPaGl6Z3d2dE9NNW44ZW45R192RU1IU2dIUnFac2xRNDRZUkV5YmpNUjYyQ0s1TWNzR01rSm1xSzBfZFdKMGtIbUdkMDR6NnU3RHhHZ2lhUVlnbUxFNEhaY01LM2RrWVJMQ0RiNXFRNkdtRHRvTzkxWE1zZjBySGg1OXpoVDNpYk9RZUV1MU9teFp1cThMLXZDVE1EcUFfOFRTajJJYUVtNllUbk10WHBWcUE3ZW8xa0VOT012ai1lWGQwZXRmRnNoM2RSX0ppNG5QRHVNNmxweFlrVXNhdmJnamtN?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "Bihar engineering students to get paid internship in government projects with Rs 10,000 stipend: Eligibility, who can apply and more. An education-related story. Covered by Jagran Josh and Education Times.",
+      "image": "images/bihar-engineering-students-to-get-paid-internship-in-governm.jpg",
       "image_kind": "photo"
     },
     {
@@ -207,157 +234,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bhaskarhindi-com",
-      "headline": "बिहार विधानसभा में सम्राट चौधरी और तेजस्वी यादव ने मिलाया हाथ, विजय चौधरी बोले-पटना से दिल्ली तक छपेगी तस्वीर | ????? ???????? ??? ?????? ????? ?? ??????? ???? ?? ?????? ???, ???? ????? ????-???? ?? ? - bhaskarhindi.com",
-      "summary": "",
-      "date": "2026-11-30",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUEdRcmlEYzNHU0l6aEJYWDAwQlBaQzQxQkdxd1Bib1AzNVdzUnREUzQyVEhjTEljNzBJOTgzQVVXLVM1VlBmNzB3eUVWSDFQaWh1MUZ3aEFUTUM2WU9rZlhrN2h1MkhOT0d4c2tlRUw5Z1c0RDdCSXRSbkphNUIwR3JwcjdoSzFoRk41V3F3OHhXZlJ6VjB0akZTNnoxUWxWU2FmdGhLak5rZjZyaGItaUJVdnBnY1V1RXJZTDl2ZWNMQ05COXh4OFBiazh4RlRYVUE?oc=5"
-        },
-        {
-          "outlet": "bhaskarhindi.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQME42MHktTDBuczN5bEFQZEJ3a1ljNzRfWmJWY0E2TXh4SGpYQ2psQmFmN3BmdEtLa2dHTmRReDlYQmFBLW9CT3Fpdk1MYW85STBFUzRWb0ZMOEhqeXBmeHliMVJqUlVIUnZlSmV2LUlRMW15aE40eS1ab1BPaWotRGQ1T3dfQWZ3ZDlkTWIwMjB6ZnRvZFdoSGJvemRkaFRhSDUxblY5LVRHLXd3Q25aZHpfY0VqTVM3cFkxcW12cjRXbEJZRFU4dWVuWFBiTUxEYXoyZF9xaHE4OXg2UzREdFdOVGl1WUtkckgxa2lTWlVhcy1yR0dCR3h1Y0g0dGNKT0ltVA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "brief": "बिहार विधानसभा में सम्राट चौधरी और तेजस्वी यादव ने मिलाया हाथ, विजय चौधरी बोले-पटना से दिल्ली तक छपेगी तस्वीर। इसे Jagran और bhaskarhindi.com ने रिपोर्ट किया है।",
-      "image": "images/bhaskarhindi-com.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "india-tv-hindi",
-      "headline": "रामविलास पासवान की पहली पत्नी राजकुमारी देवी का निधन, पटना पहुंचेंगे केंद्रीय मंत्री चिराग पासवान - India TV Hindi",
-      "summary": "",
-      "date": "2026-11-30",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "India TV Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0pYUEdQQ3NRRHhGNGVtNXotdXZ6N3JnbF8yRlNQRDR4a21DOUczdV82Sl9iZ3lhYjNCaUV5dkpQamc1N2VDcUF5U3pCOHVxSW5sUi1ibjhvbU1nSFZqckMtTDExeEhuSExwYVBQazVIb1dZY0xhaWl1VXg1UlJYMXJOU1g4WUpvUF9BMWxHcFhnZmt6Mk1BZS1KREZvUkxMLU0weDg5TEhCbzFQNWFlOE5qaXJrbTBuNFVRb3FiOUPSAcYBQVVfeXFMUENTX2tEWlVKdEV6cGhCUU9DczFvUWx6Q2swN0Q3bkxqeU8tWS1TaWUxTVVORXI2QjBGa0EwQ1VxUFROM2dqZi13ZUozZ2NlNnhmLWVvUFJmT2lsMGlVcHdkLUxyZVdZeXc0LUtvMnpuY3ZwN0syczVqR3Z4cUJIRnc2V1Q4X3BmNXpjaThmOUpfS1ljTXlhZnE1emU1eUVmTEhHZnU1TWloUEp4MS16dVdvUS1OSkdEUG12M3B3WXl0WnR1U3Vn?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2dwVlIxbGdKbkw3SVc3R0FkYTZmQmg1NmtwN2N1YVNtWVVhUjVua0VpREVaZGtLX2dwazRfZlFwVXNPRHU2b1VubjhKalRRdkFLZFhDeG5td3V2NmZiWE1yQ3RpaXdJUGttSEc0Y0kxdXRNQ0Q3bjdzem9pNmE3Z1ZObVlvLXc4alFHVlZBU2ZyU05sdjhFdTBZMy1pdE4yQk9RdEhQdTBHOF9XamfSAbMBQVVfeXFMUG5xRDRTSENSZFJDbGZsZl9tRzZfQnpuWWZwZEZEQUctM19ieTd6Uk5FOHZWNDlvMm40SE9XQnlFbU5DTnREeEttSFNpMUlGNmFVclpLczZJSmhDMUQ1aVpPQk5ja0xNeWlNRWg2ZEt2dkc3YWE1Z3VxV3F0bm1qRnJJTVF5emNBS016MzhkUnFEVTc0eVVZWEdfUGdFWVkxdXFaNWgwVndHRjZmTU1KS1N4V1E?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "brief": "रामविलास पासवान की पहली पत्नी राजकुमारी देवी का निधन, पटना पहुंचेंगे केंद्रीय मंत्री चिराग पासवान। इसे India TV Hindi और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/india-tv-hindi.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "jharkhand-road-accident-13-bihar-devotees-killed-as-scorpio-",
-      "headline": "Jharkhand Road Accident: 13 Bihar Devotees Killed As Scorpio Crashes In Ramgarh On Way To Rajrappa - Republic World",
-      "summary": "",
-      "date": "2026-11-29",
-      "topics": [
-        "civic"
-      ],
-      "sources": [
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTjU5WF9UbWJRRkFCYzVpSTdwYlNEUnRDN2NJZlhZQUtWWFNiSlJ5VGhERmJQenlaeFVfbWh6U2FoR1ByNGR6Sl9acWhjakFOcFMxTzlFV2tJY2dVV01rbUM1MC02NkRRbXBqYmt3b1Q3b1lDR2l1WEdmZ0txMjB3Rjl5c2hzcThkaF9VQnlpNDBabWtpUDBRdnVZdmZLdlRDREczZFVwMkRmZFp6UFczanlicmlEUUJYejlBQzltZUtycWVTNjFsMy1ZMnBheUpQMEZmb3NtMHl3eDNpQklUc2xoVjcxSknSAewBQVVfeXFMT2Q4YUhfWHFRc1h3NVdEVkEyVGo2eUlUYlRxdlc4RmZaWU1zQURvcWtmRzNQVHk0aG1HWEprNktlWEQyckJ1NEdaU0dZMVpteHRKbkk2c0ZDSi0zemdxZlhrWFhCaEYxNTR2N2EyaHlJNDN2SHBpb3lKTVdzbG1JZkNaaFNNNW5GMkdIRFo5U2hXMXdDQ281MVktYnhsNnBfQlRMQnlmYk5RZXhoLWpTNzJlbzdfejdvSWRmb0NxcVd6aTlmeUxKWTlmWFNVMy1TaHVKTVd2QWVmSENlbFlrblBfSUNnSUpsYnk3QWg?oc=5"
-        },
-        {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZzM2eWt4clZDLTEyb0NSai0yYVZVOFVkNFZ1bGdpQS04eV95UHNGZG10N2VlTzhKRWJfbGstNGtQeWsyTzZvM1RLY3pEbVhVV3lMX2tlYWJUTW96UDBHN192S2Y0Y0J0N1g4M3QxSEFybHI1OFBxbUN3X3VGcEZNQXRZaG54NWtFZ1lkYUpEcEhEQ1BBaFRVdEx1U3FZR1NMWmFpNDFpZzc2Q01nNEFfUU5WWG5Hc1Vlc2Jkb0sxNlpPcUk4dmsw0gHMAUFVX3lxTFA0eU5mQWkxbVluaVczajQwcExXMnQ3LVJRR0pTNnVDcTZRa0NHY3RaMGYyNm5OaUhSWWZGc0ZKOVZmSkZFVmdGQlVRVmdsQ2dzTGgwTWM2LUVwSjlnblVrNXJ6cmpjbkQzSjJQS19PUjczaE1Ud0ZUbXprTUM1VktzS2lLeW1BWUh4WlI4c1lkUngwU3pIMjdBOC1IX3U2aXFzZEJ2R2ZwQkNCaU8wQUpkTkkwVExvM0ZkclVDcWdRSFYtR2JGSGtidWQ3Tg?oc=5"
-        },
-        {
-          "outlet": "Republic World",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcEFzaHhKTDQyQURNN1hXc2tYX2NFNmpnajE3WWt5OW5oNUFiQ21Tak1saVZFRU9CRnFRaUhzUE1wVm9yZ1Z4T3dFcE9qN1Zqalp6aFBCc2NmOF96aHVYbjhDRm16SF9QLXpmdHpfd3l3bVp4TGItcFdPdlVyUUtzM0xIUXA0QTNfWEZzVnZYVVZwLUJBS2xQb2NZeGh4b3A4Sm41MEJPWlJzUm05ZmtyMWRBX2UteHZmODh3blQ4VjNBbm8wTDNldXRYbHNBZjVyRVB6MVJZTTlUeFc0M2fSAeMBQVVfeXFMT3dmenM2OTFkQ2pLWlE2Rks1bFRkUzhNb19tS0FlVklYTkxUWDNIeG1LbUo2V3BNUFlZWndQYnpoSFJULWZoQVJzZ0ZxbkdyTElzWVBSRXkwNmJNc0I3T0hBU0tlMzEtOFlvNlZlaUxpV0g5Y21VdUp3SG0xUmk0aDl5M0d5VmlMel9sdU5wM0lpV0U0M1AtWXh6YWNnTnBYVHZ0Z3pzXzZDd3FuZ3drMFBabm5zejFObHhVeEQyTXdjeXpNVy1hVi0wMWNRUVhCenF4a214YkgyOU9mSXByWW9TS0E?oc=5"
-        },
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQzRzeU9WUUN4ZE0zQ1YwaWR3WUVrd3VrTUVDZm5SMHQwZ0wwakd0ZVBRWENxQUxPUUVZMWwxUFhTMjV2a050dHJOZk04Q2w3alRfN1lBeVFMbzVQZlNHNF9oRWJ2cG5YYkZIQzJMSXFNa1doNU1MbFliaUZSUkgyOXB0SW5yczhIVlhQUDhmNFI1Rzd3MW1aWXZlWERfQVg4SWhDYnFuazFZdmVOM1lpekFUVV96dFBzUlVlSGZB0gHAAUFVX3lxTFBlYl9BNzkyMlIySjhPS3NEY2pGaW9mVXlNeDRmYm9Ub1BtQU1zVlN0RTVUc2F6TFZ4ZzdtZV8tbjJoNFRudWtHVWRna2RvWTQ5MzhwV2NQUkxUd1lpeFRNR3A0Vzd3REFlcWNmeEIzdWFMRldnTU9CQzQ3eXRWbHBCNHFscUE2VjNodjlRb0JMbk5WbmlsOGw1eXdNOWJjelFDSC1XOTZ3UGhfenBlZ2ZpbThuUzhLaU5MUkZLMDFkUg?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "brief": "Jharkhand Road Accident: 13 Bihar Devotees Killed As Scorpio Crashes In Ramgarh On Way To Rajrappa. A civic-infrastructure story. Covered by 4 outlets, including India Today and News18.",
-      "image": "images/jharkhand-road-accident-13-bihar-devotees-killed-as-scorpio-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-cm-asks-officials-to-ensure-time-bound-disposal-of-pub",
-      "headline": "Bihar CM asks officials to ensure time-bound disposal of public grievances | Hindustan Times - Hindustan Times",
-      "summary": "",
-      "date": "2026-11-29",
-      "topics": [
-        "politics"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUN3dGJabWhYa0pQLTF5SWhNdzhzU1dGWTdETjlHQkd4eC1FZ3EzeHdEMWF2LVBqX2RkRlpnOU9GUGc4bGhVUXN5d3hiWmE4NEdSX1BRaHZPaXIyYVBwN1FxeDVIVFc3QVlXOXM1dUlWYXVnUDdaZVBULUM5R0pjSEl6S3h0OHJlTVc3UkV3MDdvS1RMVFJTV0ZjS2dxZUppREV5QnJxal9VY05KT20yVTRzTGtWVGVIUC1ZeUJB0gHDAUFVX3lxTE5SOTBWUXVpZm9xcDYwX3BBZXpzb1dlTllGbWFxb0trXy0ycGRPVk5nYldvd1dUcW5NSlZ3X0ZIWWJabW02eUxKSGhMMFM1czZyMno2bDhRRU5UdWNnR0ZDejFBVXAtZnk5VUNuYU9ibmJ5TFRPeHlKZlk1QjFCZ0doRHB2WU5nRUx1T3BQZUJqaDgtTmJtelB0QjV0VnphNzhYNjR0SHNNeUF5Rm9tVVg3aVo2UVU2M29jMWtKX1NEVmlUMA?oc=5"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVVXc3JyZkxsSHRiWC1Rak5WNXJ6WmtRVUxJdU5QbllGc3c2MUpwRkdtenVnbF9CWWlFLXdtYWdSWHFuajB6S3Bmci1WeDlRNERzZTFXd3JfemVfZTFHOFJZbzZqN3FmNVhIbjJTdXFvNjdWdEl2aXhmQ3lkX0JnUW81eFQwU1NsdUxmeXRNLXJlbm96RW9DZHdGaW1iOHk5M0ZqdmUyclRlRlUtTWJWVDdqY1BudW5ydkZZU3JmS0RvZkxoOGcxVWJ1dTkyNWpkZ2xPdjlITk5qNXdx0gHiAUFVX3lxTE9LS0xzVWVxeEFjaGVQSnBDQ1lldU5VQktjSUVqZVFKZlBNOUZVVHA3M0VQZkZtdGNsRDI2dEdmUm8zWUNOUG0zSU14MlQ1azdQSHVRbEk5RFRHSTNtTHp0Zm91a1lQdC1ITndZZDlQZDhfOXRLQVNxcFRvT1AzTFV0WnAxclMwdXFjRXh5enh6OC03NXNfdFh3QmJqaG5ldklFSWRBVGRiLVZUMGhuV2Y3blB3LWFidlBMVVZSQVJ2dllUeTF0bElGLTR6Ym9aYnFoV3pnLUJQUWZSX1RtNC1ucWc?oc=5"
-        },
-        {
-          "outlet": "Daily Excelsior",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0s5bFpYeV9Obkd3b290NjNCb20wSUdkTVFITTdac2VKaEZMVjdNYXhGSnhrRWFidk1iMncycU1vNG45V3lzWkkyUTE2ZElocnJFaXVGQzlCOTJOZUk3cGk1cDZldjVjVTlQanlKd1RJRDdEUW92Q2dNNnlRSXRwaE1QTnNGb2tyQjMtN1lVcDhIYmhBbjc3a3Y1SHNFZHNSM1VQc2NrQnBLQdIBrgFBVV95cUxNTXJoNS1RTkVlaTJwU2tZdGJ0eEhRWjQzODVyWmlmSy1hTWpSZjVkdzRCN1FBdmlvb2ZpeXNzM2YxMGplcEZ6S3VpN1NtRjZxTlpZR0doZXlNdDNNOWtab2hWQ1A3YXRsNGlFTHNqcmRNUldYN0hkZ1JkdG00Yk1hNkFiSUYwRmh0QkJyYl96dDZhZlN3X0lGSThzWHlpaTVFaU1uelIzTzRfbHY4WGc?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "brief": "Bihar CM asks officials to ensure time-bound disposal of public grievances. A politics-related story. Covered by 3 outlets, including The Times of India and Hindustan Times.",
-      "image": "images/bihar-cm-asks-officials-to-ensure-time-bound-disposal-of-pub.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "criminal-carrying-rs-1-lakh-bounty-held-after-gunfight-with-",
-      "headline": "Criminal carrying Rs 1 lakh bounty held after gunfight with police - The Times of India",
-      "summary": "",
-      "date": "2026-11-29",
-      "topics": [
-        "crime",
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdUFiSFlLQUl5VnUyVnhXVnB4X3FTVWRtUjRNd0JhQ2pVd2JWRkFJUFpKOEFwZzBfRjVXZmJkMzM0MzlCdDQzSW5SRVNoaFR1ajRxSE1MWUhEX0hYcXhnUVBLZXRrVTFnLU40SjZiZUthdmFydlZuMGM5dEJna1pHVGJHUWtIRnR6S2RzdVFzYkVhRkJTV0t5ckYwcnZYQkE0b0VfQXZDRXUzZTY5VzBwVVNnQ3NZeUpnSXVtUHg2SlBtUzVQV1hYWkRmQUJ3dl9VUEhRSlR30gHbAUFVX3lxTE10bnpWcXJlc1owQXgzcHFPV1ZjNWYzamRHcVowYjNjbm1UanlsVWwydDd4N1RhT0dIU3VsNk4zYUlZMVp6aUhMQlFRUjhIVXhkRWlVQ1NwQnZrRkp0X19RcnE3Y3B3NHZqTU51dEF6U2w2SnJ3eFJGV1BMbGZQZE04UWplREs3dGJjRHlZUnBvNmo5ZS1CTVFGUmJaTDRVcExoLUdoSHA2TEFCQ0pvUmVLRGgwUjBxZUx1THh4RjJsRkt4R0JtQnc1dEhnZzV2SlNXYWNpV2hJdDhsaw?oc=5"
-        },
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQejltLWVtYi1ZZ2tSWlR6VnV4YkhfLTVqNGJxcVlBZUZSbkE4a3pfV0xVVDZRbGVZVThvN3FnbXFOaWw3UFlMYUJoNmxZTHZ2MmZ0RUxwUVJWMHpGbTJibEt5eERveDFaZUhqNlFfUW1VUmpFaDVCUG5iaGN2Umk3cmV3TEhHMFdlSy1kMmkwX3FxdUFLRXF1dGdkR0ZGbl9NRWwtZ3o4eGlpOGlZel9KMnM1bEMxWXAzX0ctU05wZlpTZTg5WXhia0ZJWmZ1elYwT2w5Qno0NEdaZmh2NEVTV283SE04M3ptcHfSAewBQVVfeXFMUEw4Sm1MNDB4YTdtWjV4R1czUnc3X3E1YS1PRWswZVpWb2hOMU5zWlpHRDZ6T0JpLVBRbmE3cU1JblNaZnNCekV0S1MydUd5cGdpM25tdm50SFc5Q0szWmFCZ1lHQWNwdXF0NlMtSU1INTF2dWZuUGN1d1ducGpld21razBya0ZBMG94SUktWlFDaEhpaUR5TDFaNWNmS1RHbUEwNzBRdkdnaGVweGU0NlJsNmlnZ1JSdVdvbDlTbjBraTg4MXRJVGNVLXpYeEpGRjdFWmhhaUp1enZKdDZ4ZDE0ZkZXOEtlUTk0MTI?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "brief": "Criminal carrying Rs 1 lakh bounty held after gunfight with police. A crime-related story. Covered by The Times of India and Rediff.com.",
-      "image": "images/criminal-carrying-rs-1-lakh-bounty-held-after-gunfight-with-.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "bihar-woman-found-dead-in-paddy-field-husband-s-suspicion-po",
       "headline": "Bihar woman found dead in paddy field, husband's suspicion points to alleged affair - India Today",
       "summary": "",
@@ -385,6 +261,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "bihar-two-madrasa-students-found-dead-in-pond-after-alleged-",
+      "headline": "Bihar: Two Madrasa Students Found Dead in Pond After Alleged Assault Over Sugarcane Plucking; Relative Alleges Communal Targeting - The Observer Post",
+      "summary": "",
+      "date": "2026-11-29",
+      "topics": [
+        "crime",
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "Maktoob",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa1ZaNll6WUJGdWVBMVFDSUluckVQb2IydEMyN1IzVkVvajNsVDdNcURaV3NRSlFzbTgwOVo3WjJJQXFPalllQ2xmcndkXzZMaWIzeUhwYlJRWUVGOGRxLUpvVGp0ZFV2aVpzazlWN2dtMzJyNDdUelZfSmVqeWlYejlBTzhFN3ktQXA2Q0lzcDd0THJkajhsay0wcnR0bTF1cUdLS3FQQ3BIMkg5MjZlT0gyVmQ1T2RFXzIxV2NVS3pqVzZRZ09HR1hXQ3JvLW9UWDZOemktNVpTN1g5WlBUUEFabDJqV0UxSkpaUE95ZnJVS0M4Si1wUkxn?oc=5"
+        },
+        {
+          "outlet": "The Observer Post",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcXNhcTl2WWxEOTh2RUF5cW5wcXhwRzljTGxzMkticExpaHdmYkMyRlc5clVnd2RBYndxMGJBVmFVMHNkSjlubldnV3dsaDVCN1FtcXFHNnhlbkVqRG1ra3RwT0JmRUdmdUxPYnNXcXNkS1pzN2dlenFwdmFVbG1RcmlzaGw1aXRWa0lfQnM1Q21wWmtDYmIxUEp5c2k4Z0ptUjlhd0c3LWhid1NOUy1xREVrc1B0enYwR25jeElScW9nM2tjTGthZzE5UnRrc3hPc0dxeWZsaWJFRUNrNW10VGtVdXFZbDl2YWFjMw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "Bihar: Two Madrasa Students Found Dead in Pond After Alleged Assault Over Sugarcane Plucking; Relative Alleges Communal Targeting. A crime-related story. Covered by Maktoob and The Observer Post.",
+      "image": "images/bihar-two-madrasa-students-found-dead-in-pond-after-alleged-.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "news18-hindi",
       "headline": "यूट्यूबर आर्यन केल्विन का कार्यक्रम रद्द, भड़की भीड़ ने पटना के मिलर ग्राउंड और बीजेपी ऑफिस में की पत्थरबाज... - News18 Hindi",
       "summary": "",
@@ -394,30 +298,30 @@
       ],
       "sources": [
         {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNa1hMUXJ2bkhkal9QamgxZVRQckxlelZyN1FDZjgzcUxJVGpDSFZ0VVVMMmIybVhicU1VYmdDdmlPVXU1b2ktQkNzWDIxcWYwcFZRR0NaSXl4M0ZqTDZpdHhHRmg3QkltNHdSdkc2ZUwzQnNJaXloTU9NYXMyWFVST3p4REtkSE9LNmZ3LW5hUk5jWXVwWWlFRll4STJLOGpTc2tfUzJqRTFuVDJSb1FNMjdMbE9FbjhTclRscjZsb2VIZVFwOEJ5ckNXUnlRU2FDaUxsNEpUSVpOTFJKdk1DWkVFVXlZN3ozZzhHZXVPa3IzdU14anB6NVZ1QUYtXzZKMkHSAYcCQVVfeXFMTk5HM29kWVVORl81c09rYW13a0lhcmhZZkNZOF8taDkxM0tmTHN0UGl4R3RORlM2TGRQNXFSRnBMWmhoSV9ZMzdzVVM0TDFFR1YybWtDbFpBSC1FcjEzZE10RUlJdFhlc19YTWQ3VFV1cmdKRXFQVXZMS29XQ1hlMmg1SHpLbTFVOTdZa3FZcTlHaGxJZXlCNFJGSndiM3dsZnp6RTVKMDN5UUdXLXZDOVpKeXVlR2JWVU5OUU16N3BsYkdJWHFFZURLbTJBWVNfdzBCXzJDcWxlNGQycVBSN29JUUFfcmVrSzFjYkg0bFFKc01BNHh5WFdtVXpEc0NaN1RROVp1WW8?oc=5"
-        },
-        {
           "outlet": "News18 Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaXlEVDNxZkt6WTl5R3RXZF9qb3IyYzZ3bWVvdXgxdDdqM0tUSVFjVFFESUFQSjAzUlVxWHVLV2Rxc3lwS21PcXlOUkFfY3ROV0JEN2UzeWQtb1RnckY2Zlh1TkhiUmVqX0V1SzBhbFA5THo2aFJEWDlsWjdZamF5TXRxcEtyOXYyNm5YQUhhVU5NMXhTbl9SazBnbHNxOU5YcUtKdGNmVUZGWTk4TGhlZlFyZzZaeVFyajVQd3BNZHBBNjNfMGc4NTZyVGxNcnNJVXpRa1MwS1NNd1pHZGVoV2xzbGRUbmJCRVRDRjlPZzJyOXN5NXfSAfsBQVVfeXFMTTAyNDlrbmFGOWRUZkZ4VkMwakdnZWp4eGE0TGRsazZYRFpyQng4dExXLWNLeExhYVZHQ1pDR1dQQVJ0NFpoZWE1Ynd6ZmN0Q1BYVFlJVnNpOVlEbXJSWEk3RGM0VDMzejFDOHVBMTR3SkxtR3kxRERzaDFlNjBySHlxSndYMmd5X21uZU5zd1dRRnpzbUZ3LUxvY2Zld1dEeUNMdDBObC0tRzAwb3pRMzhDLWtxb2F0eHhkX3NSRDZuX1lmd1Y5eVVyLUMzZlMzXzZPbTd4d0lKZmVTS1NEeVZhYjdBX2VjdDcyOVljVTlfS1N5TnhjQk02cFU?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNa1hMUXJ2bkhkal9QamgxZVRQckxlelZyN1FDZjgzcUxJVGpDSFZ0VVVMMmIybVhicU1VYmdDdmlPVXU1b2ktQkNzWDIxcWYwcFZRR0NaSXl4M0ZqTDZpdHhHRmg3QkltNHdSdkc2ZUwzQnNJaXloTU9NYXMyWFVST3p4REtkSE9LNmZ3LW5hUk5jWXVwWWlFRll4STJLOGpTc2tfUzJqRTFuVDJSb1FNMjdMbE9FbjhTclRscjZsb2VIZVFwOEJ5ckNXUnlRU2FDaUxsNEpUSVpOTFJKdk1DWkVFVXlZN3ozZzhHZXVPa3IzdU14anB6NVZ1QUYtXzZKMkHSAYcCQVVfeXFMTk5HM29kWVVORl81c09rYW13a0lhcmhZZkNZOF8taDkxM0tmTHN0UGl4R3RORlM2TGRQNXFSRnBMWmhoSV9ZMzdzVVM0TDFFR1YybWtDbFpBSC1FcjEzZE10RUlJdFhlc19YTWQ3VFV1cmdKRXFQVXZMS29XQ1hlMmg1SHpLbTFVOTdZa3FZcTlHaGxJZXlCNFJGSndiM3dsZnp6RTVKMDN5UUdXLXZDOVpKeXVlR2JWVU5OUU16N3BsYkdJWHFFZURLbTJBWVNfdzBCXzJDcWxlNGQycVBSN29JUUFfcmVrSzFjYkg0bFFKc01BNHh5WFdtVXpEc0NaN1RROVp1WW8?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "brief": "यूट्यूबर आर्यन केल्विन का कार्यक्रम रद्द, भड़की भीड़ ने पटना के मिलर ग्राउंड और बीजेपी ऑफिस में की पत्थरबाज... - News18 Hindi। इसे ABP News और News18 Hindi ने रिपोर्ट किया है।",
+      "brief": "यूट्यूबर आर्यन केल्विन का कार्यक्रम रद्द, भड़की भीड़ ने पटना के मिलर ग्राउंड और बीजेपी ऑफिस में की पत्थरबाज... - News18 Hindi। इसे News18 Hindi और ABP News ने रिपोर्ट किया है।",
       "image": "images/news18-hindi.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "how-sc-nixing-ex-mp-anand-mohan-s-premature-release-could-im",
-      "headline": "How SC nixing ex-MP Anand Mohan's premature release could impact Bihar remission rules - India Today",
+      "id": "bihar-move-illegal-says-supreme-court-quashes-premature-rele",
+      "headline": "Bihar move illegal, says Supreme Court, quashes premature release of former MP Anand Mohan - The Times of India",
       "summary": "",
       "date": "2026-11-28",
       "topics": [
-        "general"
+        "health"
       ],
       "sources": [
         {
@@ -434,40 +338,18 @@
           "outlet": "India Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzlDNFZCRmRtcENFRS1kVTlZSTU1RHYxQUwtRmtfSGkyWmhWNnYweVcwNUFRcWhZQTFINFI3aG9WY0xCMnE4MDE2dEN6RFQ2dFZteTJkbXpTVnVFcTZXN1ZFbV9xdGNrZkZBZG9sS1Z3REViRzl3bDBkRDFfMEpORmlEYkVlT3FxZzJiODJNU1M5UDhWZE1NQjRRM01FYnlNOWtkdXFBMjZKTUFYX1VrQ01rdV9Pd0VHQnpqT1p6NWhzc3lTN0NIbElOV3JVbjdmWlV0U2ZERWdKN1Y1eG83UTI4Z3JieGlXTFQxRtIB8gFBVV95cUxNenRDMU9NM1NrZVpnLTNNS0NLcUp5ZzNRUmF0VU5CaGdMQS0xWjJxSkYtSTRoYUJPR1k4WW81WHRhUlNKZUpvX0pzdy1kcEtidjFSNlYzcDRzc0xDSGd6RzQ5ZVA1OHRPR1U4SmVBaU1KcjF3X0pVVUUwdzBUZFF3MzFhdEJGX2FYRVNzV1poVW9IQzg2Z2ItSFpfQVdRNTZMNXQ5MjZoZ1V1TWdJR0pMeUdpSVBLUnRNYUF3QjZFeUdJdks1d1ctclNzMFRVMUJpajFDTEx2TF96dnMtbHFkS2Nidnp5SF85dGpOVzlBVDhyUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "brief": "How SC nixing ex-MP Anand Mohan's premature release could impact Bihar remission rules. Covered by The Times of India and India Today.",
-      "image": "images/how-sc-nixing-ex-mp-anand-mohan-s-premature-release-could-im.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "ppu-to-decide-on-minister-ashok-choudhary-s-resignation-as-a",
-      "headline": "PPU to decide on minister Ashok Choudhary's resignation as assistant professor today - The New Indian Express",
-      "summary": "",
-      "date": "2026-11-28",
-      "topics": [
-        "politics"
-      ],
-      "sources": [
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUlJdnlOeTczQllHQWNnR3ZWMGtHSm9wbUxaQVNHZ0RlNjZzNmdDQzVyR1cxWXJDTWlKWm9WaTdvd3ZvSThNbE9NOVNDZWtZbkRHRmN4bElYa25raW43dDVHNS01OE5MYnVJdS1EV2s5eXE1T3EzWkd2WHpCSDQwWVR0V2ZmX3NyU0dYaXN5bmYzV2U3eEk1MFdYenRlLUt0Ykh1cVlNWWJVaHo4RWhTOWlDSHZ0VzJMYXNNZHUwcjNuWXNtalBJLWJZMDBkV1HSAdwBQVVfeXFMT3JNeGdjM2o4UDdMTVN6UzlILTJWT1ZOM3ZTRC1vRGtxRjZhWEJKdjc3VGU3TVU3ZDBiX2JXYVdaOUN2RTk0UDZ4N04tRG44cndmLTNkOTdTVWw5SFhVMDZYTzY3ZDVtZ05FMlRXbm56dGl6Ql9uQTVoVXdqNi0yZU0xeHlDZkdfaTl0Sll0SEVONjh0RUNyZWRQcVVEaDJKQmRycFdaeUtUR0xITHFHNUxsUHRzajNvZ2RMQmRKQ2J5WU1ONWZsVHE4NHotY1Fac0hjeWdKSXJpdXc2Zg?oc=5"
         },
         {
-          "outlet": "Deccan Herald",
+          "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdU4tVFdValBoOUJUVDJCWmtjdGJuWTBxTTNwVTVVSnJXN2lXTVVIOFdQdzl3a29BcG5keXRtcXl6RTBDLW5WcGxYQ1VrVVJXUnI2bm1Ia2M4UnVhbXk4Qm9NMWlGYTBucEJQZ25LRXRkZzRKQjJMblZCWW0yMVA5ZGtVU2pmdjZSajNXY0NUaE1BblF5NFB2bVd1WmVpanlnMWxYZThwZkktZmdiRlZ0d25xZm1DMmJfM2tsUTV3Yk83SkVyZkdDcWotejBKQnowdnRJbVRhSQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNENBMlpaUENvLW5JendrSFhuTmFxNk4yR2NoWE1zNmtiOGxycG5rXzJGVmtSWFNadEg0NW1xMV8wU2F4V2dwLWg4U2VtVS1ULUstYTE3WEtOaEo1NkFLTWphZUMxanBuVzF0bGtrYW94X3NyRmNFblRsTTZOVzQ1SEdkQTU5OUw5OHdHYzZlSEVVUERQSE1GRFdTbjFMcGNDbTJhTG9TcVEtckkxSTM5V1FfWnJCbEpzMGhFcVpsNUp0MGdrYmxYbWt4MFJqcjVpT1REZnJxU2swajRBVXljd2FZT19JczItSlpBRNIB8gFBVV95cUxNS1hfeU5JbVF2WGNLRlBFZUFnX0IwdWlzYmVhOGVYYkFROUdMTEg1TU5nUXI1ekpCY0ItdDdHamNWSzBQV2NBYlhGbXVKUWROVkw5ajlENUhnWGVXTE9VZldFY0Y0Y3NSMzNHQlZGSlpaZHQxRmZSSEpoYjFxUDhYMUVITFdBRUxZSnNMTWszWWdtdGwwYUFfQ25KX2lwV0hkUnJIQ2VIRkZ6MjVKcldMR2NES0hrUF8xcFpCZGkxcVBwS3JvRmhmRnlpcHZYcjg4MHZ1UWZ4WEJrbjc4LUt6djh3YXJBTkVYejhyMGlmbWF5UQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "brief": "PPU to decide on minister Ashok Choudhary's resignation as assistant professor today. A politics-related story. Covered by The New Indian Express and Deccan Herald.",
-      "image": "images/ppu-to-decide-on-minister-ashok-choudhary-s-resignation-as-a.jpg",
+      "brief": "Bihar move illegal, says Supreme Court, quashes premature release of former MP Anand Mohan. A health-related story. Covered by The Times of India and India Today.",
+      "image": "images/bihar-move-illegal-says-supreme-court-quashes-premature-rele.jpg",
       "image_kind": "photo"
     },
     {
@@ -488,54 +370,32 @@
           "outlet": "India Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYWtWOXlza25iUEZXX0ZMakdXU0NnSmF2T0lfUWFzTFFWN3NnczJ0eEx4OW9CVmRwNGJZUVFkLTF6NFRwVk5Ta1BZY2t1Z0lKcWQwblQ4aWNoX0dOMGUwMGV3U2pST1pUenRVck0wNngzaUhvMGFvYm9KR1haWUdocDZNVTBXYmI0ekJteUhJcEx5aTEzYWF2SE1pRFI3UEZnc2pxVFNVb1JnWFZmLVpqUXdTdi04UlVxMnkwcdIBwgFBVV95cUxPSnlfSG5TV05hcjhJQ1VTSFVCYW4ta243bU5WMXlxcDhDa3ZhMXdTY1JkVlo5eE1tbTNMMDBEa1F1bWhMUkg0cEJuU0Rub1k5TVRpWFNoM1YyS0hILUdLdDFmS0RmNGVCbTZ5Y1cteTg3SGc1Ym5KOVpjQ1ZDSXdJYlFydkdmV25QYzk1aUtTUlFxS0htd0pGLXJ2RlViZFFYb0NFLU1hLWhaaS12dGdSWjBkc1VzR2JFdmNNTEtFNmdyQQ?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb0ZXaHVaaW9ldkNyUUNjNm1UOGZVTm9NZTdWV29BTWFRdjA0eVJIN01uRl9pdE1SV2pWcTRoT0laNHlwUm5tRm9keXl6TU9XTVBpb25WYTNkM2xleUxULU9RUXN2VjNzNG1EZ3NoaXlGY3RfcUYzX05JZDBIbi04Y0k4Z1JHR1FqMjZyVDBRa1lRSzJTWkwzaFdTUjIzWkdjNjNmTW5MUGpXLTBWUGEzenJXSmNsLVJ1R2gtdDEtbFJVbFlEbk1IVFpBX1pFUdIB0wFBVV95cUxPbzVjWkc4WnJlMEhjcURac252NTluRmU3aVlydjhVZmpNbW1JR04tZ25mZ0VDWk01TWNBZnd4M1pOb05sZXVLUTdTeDBYU19fQWhGZTlNUTZLU2Q0XzI0ZlVXVDBoNUZrZldRekFJeHhqNVVmYTdOUGVsRnJKcTBJeXpvZDFJSXJhY194Ti1Lb3FwUzlZTHltSEpENVI4RXI0ZS1UazhEVGZDV3ZqV2toclJQbTdldk81a3Y4VkR2YnZpelN5Y0VPVENEZmVhZlNyV1JV?oc=5"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSlFFNmM4WFZhdTdqbDVlcnNWTjJSa3kxODJ6bUVpck15TkNHM1pvSHNjdUhoVUdhZm5vTS12Rmx5SzZFM3gtUWlXaER6QTBmRWo0SXFQNEk2Nzg4RXdMaU1rUm5RT2pGWFFGQzZKY2lqRFdwRVVUajdqWDU5c1J5VmFpcFM3bnFzNFpLWks4QVl0S2lkRV96cE5ZX2JIcjZRSXNIaGlFaUVJOWRxSjdWWDEzTzVBR2ZweWhaMF91ONIBxgFBVV95cUxQdS1RdnlVTkh5b0s4eXZZdVZsMFg3ZDA2RVpMQXB0dFZuemdSRUZQcDIydWpja3hXMXpTNG5hZm9VTDVsRG9vZzRaVXFLbjI0NmYyeVNFdmdfMDRjek01ckRGQV9KNGFySU1XVVFjcTRzcWp2aGNjU1ZHWV9IZDE3RmNKN0NJS1RLR0ZGc3Bhd2Rzdk9laFgwRDQ5TXBXZkZLZVltNkpLOE50VlB2aHRXQ3JqMTlQSktnR2lyaFdCQVVLS3AyOWc?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "brief": "Delhi–Bihar buses launched on 18 routes, fares start at around Rs 1,500. Covered by The Times of India and India Today.",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "brief": "Delhi–Bihar buses launched on 18 routes, fares start at around Rs 1,500. Covered by 3 outlets, including The Times of India and India Today.",
       "image": "images/delhi-bihar-buses-launched-on-18-routes-fares-start-at-aroun.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "after-patna-delhi-police-files-fir-over-comedian-s-objection",
-      "headline": "After Patna, Delhi Police files FIR over comedian’s ‘objectionable’ remarks on Bihari women, Chhath Puja - ThePrint",
+      "id": "homeguard-leaves-traffic-duty-to-serve-food-at-anant-singh-s",
+      "headline": "Homeguard leaves traffic duty to serve food at Anant Singh’s daughter’s wedding, removed - The Times of India",
       "summary": "",
       "date": "2026-11-26",
       "topics": [
-        "crime"
-      ],
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTBwczhNRHQxTkI1T3dQWmkxMjdJeTZodk5ieDI1c2tocm9yTWVwdFp1Mm1RYklkelBWWXZDTTdoYm1tVV92eDBWUFNxc0JkYTlHdlN2S2tSUlpqa0R0dUtyUFJuYnJmTC1Dd2taUW1MUzdOanNPOUN2X0t4dXkwVmk2bkZ4T3Q3UU1sM29xa2N6RmkxT1pHdUZLa09nd0NzREtOV2lUSVBtdHhjVkMwVW5zc1JJZHd4RUZsMzZkV0FvOENxYWpyOEViV1E4Q1FTT2twMHEtN0FfWGZB0gHjAUFVX3lxTE9fRC1VaVFndk1yYVJrakVxaWw3Y1o2UlE1cTA0S0U3a295c1hObEZMZG1xcTJnZXg5QzhhT2pKNGxncnhGbzllS0xyQ2RsWkJKeVRnV3J4cTlMVDF2ZVJXTldfanRqZWZmNl9lNmhWdTRqYVhUOGxfenVRRjNfTjVHTmp4RHBobEN4MGo2Qnk2VEg2SDZHb2VoZEpoTUllLWEwaFVsQW5xdFFXTm1peG9oTnZEMHNpNmpCZUlrVDZkTWdPNkxkSllNeWZoNVllWndLT0xqREtyQ1N3QjFVRjNLOVhv?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1ZYLTQ3cDBTN2NzUEN4Z3RVekU4U3J3cVRDb2tSR1p0TU1uTFpBSHFuTUVWREZRTjZWVGRadkpLaHJuTVBtcmNVaDZvUmk3ZmtZSkVpWGExcWR3MVlFSGgtUHAtc2RIaElZMi1kUzFGMzRYZlNXU1lyeHdYMTR0bFRGV1l4di0zcWtJbmE3RWVnREwxdDIxQnh0LXZwYXR0SkE1SG5BcS1uS2tiWlVGeDlIMk45VTlTeHFVLVE3X0NlM0dDa3lXZ3ZrRk1mWGU0YXhkdEV2OE11R1RfLUQzRXBnaTVfYXdxcGpXN2FVMNIB9gFBVV95cUxPcUstZWlRdTdfcmZTNG5FcFRVdWFpYlphdmlkb3NGWEdjcnRiOUQxcnhxZG9PNmtQcFl1eC1nT0p3MFBSLWROcFRlbzJ4Ni1WOThtNDVqRVVacVpfWXljRUw0NjNEOXNhVmVLNllsa3AxQ2J4TmdvenVIQkNrSFY5WW81cW1ubE5HNzhLM0k4b2ZOVGt4endmcWpNai1UWmFlZFk3WURXMFJFR0toZUFiUTNOeUw3TWNTd3FJOFJBMkJvbTdWeVJzU0stdzEzOTJ4X3dlVjYtZE1KOVFtdmE4bGFNa3BhYUo3WUI0S2RIZDFLTlMwZVE?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObS1FWGFwYUowWURYMGhVSVhCSWs1YWdZUkVqMjVzaHdvaFUyVUtBNF92QzcyNm93S184eXhhdldKVkNDRU56ei1xM19DODB0aWcwckxrREtNYzAwRzlhZDRmV1hfeXdsd0FSbTNnUGlLbmo2b1UtaWRJMkxRSzN4VEU2cEwzNEp5Wnd6bzVBUDI4R3d6cnhub0JVbXpaemVfZTdYeFhsbllWTGhvRDRaME1SY09XWk8xc3FQTVdZdC1SVjNzQ05UWGZtN3ZobmvSAdQBQVVfeXFMUGRrZW00S1NXRDRrOHNXMWFpOFNrcFozQUpyR1FlN3VhZmdicEFaOHVWQ3BNei1iWV9kNTRRcjl5OVFDUmxuTTNmdGs2Z29xMXg0azNsTG51RjI5OFZCQm5Ba0JVTkpsYm54c0ZXUzRjZFhOZ2hjb0swZTJtWERyQVhXaTRoZk55UjRXaE13aXNwSm55ZXRicUFwMGlNVloxek9nSXdZc3BoOEtkd0YtcFpwQ3UyR2FNM0l1bndwVVBST0dfZm5jbmpCdEtfd0ZIU0JxUGk?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "brief": "After Patna, Delhi Police files FIR over comedian’s ‘objectionable’ remarks on Bihari women, Chhath Puja. A crime-related story. Covered by The Hindu and ThePrint.",
-      "image": "images/after-patna-delhi-police-files-fir-over-comedian-s-objection.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "from-horse-race-to-ganga-aarti-bihar-mla-anant-singh-s-daugh",
-      "headline": "From horse race to Ganga aarti: Bihar MLA Anant Singh's daughter's wedding turns spectacle - videos - The Times of India",
-      "summary": "",
-      "date": "2026-11-26",
-      "topics": [
-        "politics"
+        "general"
       ],
       "sources": [
         {
@@ -547,18 +407,13 @@
           "outlet": "The Times of India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXpKaFdrVV9aamhrVHd6MXdoemN6YzAxMWl0SWdfb3k2RGVHaTNZako4THJEQWh2MzFKTHhfd1JDaG1JMS05UzNZUVdPOTNnajZFclF4MTJhQXBVSm8tQ3hBVTZMbXk1eG9YS1ljS2dTc2R1T1BXN29aN0M4ZmlXcTJ4Z2FlNXZvYTZ4WHVnN3hHbGVtWUpodHlTN1J5QkxrWnFvdWlkM2c3VE5vQzVTLWU5OXFSOTZzYnJIdXBlalZYU0Rlamo3TGpnOHTSAdIBQVVfeXFMTnBQa1A0WWJBaFU4blRkM3ZtUWJXc2FDMHZSZkhlNGVVVFowenlsbzVqNnVaVkpROXRKRE9SeXdIV0YybVFOVG5yaF93QjdSTEVXT3p6Yno1UlBNUWRoY1NZVWgwdVJtR0d2MzloUlZ5VWdvUkhQcG5WYVQtVnFBWE8zTUo5T0c1X2otaC1VMmRNb2dKU0h6eUFUVWNZX2dacmpWX3QtRktoN3BxdGt6ZXVmY2JaZmRFczAza2JxMEc1MDNuZWptQ0g5V0RzdUxvZERn?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb1NOQmoxTEpsX2RURVRDTGdSUElBaEVYVmFIQ1VmeFZwOEpJdnN2MUI2dktJZEJvcEdSMG1fMFQ0V2hKSGdhTFpEb1pjSm1pbDhob1NZNG42U0VBVjYtamNLVFFydllVMXFzUDNGZnlPVTN5TmNQRFAzZGlyV05pMmhFTlNxVkwtTkZhYmpEbWZjYm1wWmp5OFYyOTNyblV6WHYwa1dvb3VGVi0xYm9CZThmb1dHQjBzcmRxeTNBSzFOSVVteHZJWlBPVGFLNktNRk10VGlsYUZkOTR3RUV0aUh1cWd5Y2Jyb2JUWlBEMHpIand40gH6AUFVX3lxTE9ueVlzWjhSZksyZFZzbG5LWjZYdG9zWlkxSW5DLWtwMkszVTdISk5VZ3JtVFlOWHJVVkZCV2tyY3VMY3JZd3FqbnE0YU0zTm5SNDJRNW5DRzl1c0ZzdDJkNHpBdEhuQ3hybkpSSHJFWE5nQUZNcVhvdjNBTWlRUkFOSWpUdDRfTHAzODVFS0dueVY2TUV3eTFxVEpJUTloTDd0dmtFMHRfdllMS2JMS2toOWlXb0hpRUxfaGU4aW5LbTBOWU9DZUktaVVXeEJ5X3hHRFY4MC1wTkUzT2dhVVVla2tsNmg3dEZEUTVjdmVLTzBRNjFXZEZQeUE?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "brief": "From horse race to Ganga aarti: Bihar MLA Anant Singh's daughter's wedding turns spectacle - videos. A politics-related story. Covered by India Today and The Times of India.",
-      "image": "images/from-horse-race-to-ganga-aarti-bihar-mla-anant-singh-s-daugh.jpg",
+      "brief": "Homeguard leaves traffic duty to serve food at Anant Singh’s daughter’s wedding, removed. Covered by India Today and The Times of India.",
+      "image": "images/homeguard-leaves-traffic-duty-to-serve-food-at-anant-singh-s.jpg",
       "image_kind": "photo"
     },
     {
