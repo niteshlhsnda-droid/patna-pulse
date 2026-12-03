@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03 08:54 UTC",
-  "generated_at_ist": "03 Dec 2026, 02:24 PM IST",
-  "story_count": 44,
+  "generated_at": "2026-12-03 09:35 UTC",
+  "generated_at_ist": "03 Dec 2026, 03:05 PM IST",
+  "story_count": 46,
   "method": "RSS (Google News) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -48,12 +48,13 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-assembly-passes-bill-to-tighten-anti-cheating-law-mand",
-      "headline": "Bihar Assembly passes bill to tighten anti-cheating law, mandates time-bound trials in paper leak cases - Education Times",
+      "id": "bihar-assembly-passes-anti-cheating-bill-upto-10-years-in-ja",
+      "headline": "Bihar Assembly passes anti-cheating bill: Upto 10 years in jail, ₹10 crore fines, and fast-track courts - Education Times",
       "summary": "",
       "date": "2026-12-03",
       "topics": [
-        "politics"
+        "politics",
+        "economy"
       ],
       "sources": [
         {
@@ -79,6 +80,11 @@
         {
           "outlet": "Education Times",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcE5lRTBRV2ZPQ2pRSnhHU1JMNXJQd0F4WUY0d0pqSUJMZV9nbmFpRTlUejkyenpjMjJib1A3aVdwU0VXRHMxejh1R25oNkRYRmRSN1Y3eTFvWWpWLXBOT0pmVVhTTU9xcjQwQWVOd2dpVnpwZUk3dEE1eEF6S1JlejhtRzhON2p3bjNWb3VLZlUyZFNrTnJiR29jcGNwakY5QXZSWkhnalFTNVRldFNwVXNYZ252R3RBWHJtLXVkR2czMVRZMmZQNkdpczBlSXZhV3FnaEp4ODMwTnd4aXN1YWZQMTlxUU5hc2x2aFpmdzhINDA?oc=5"
+        },
+        {
+          "outlet": "Education Times",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZlk1UlZhcGVqWXRBcUEzTUo3U0RqM1NPcUZoSDZiQm1lZ0NiZDlFQlBrVG1yTFdzUFZKQTlPQ0pFVk8tNW4wejJRVjB4cGNzR0hIazNlUnI3YzBpODdwdG84ZTRva1g4cVYwZndiY0VGVmtJWmpndmRDZ2hiVVljY3MtcS1rdVJtRVlMYU1zNDZFM2R1YWpnbkVrNkR3Mkk2Zy0tRWdYS0xkTEJhLWtpYjBNeWIzM3hqeTVSM0lEbE0wcHNITERpS19UTlJiQVczLXg3OWptR0N6QUFQM3c3SG80OEFna1FrR1VReEZVY3BSSUZpY1Fv?oc=5"
         },
         {
@@ -95,9 +101,9 @@
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "brief": "Bihar Assembly passes bill to tighten anti-cheating law, mandates time-bound trials in paper leak cases. A politics-related story. Covered by 5 outlets, including The Times of India and India Today.",
-      "image": "images/bihar-assembly-passes-bill-to-tighten-anti-cheating-law-mand.jpg",
-      "image_kind": "photo"
+      "brief": "Bihar Assembly passes anti-cheating bill: Upto 10 years in jail, ₹10 crore fines, and fast-track courts. A politics-related story. Covered by 5 outlets, including The Times of India and India Today.",
+      "image": "images/bihar-assembly-passes-anti-cheating-bill-upto-10-years-in-ja.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "samrat-inaugurates-first-bihar-state-games-2026-in-patna",
@@ -213,7 +219,7 @@
       "genuineness_label": "Verified",
       "brief": "RJD should join NDA, Congress will ‘dig its own grave’ if aligned with party: Prashant Kishor. A politics-related story. Covered by 4 outlets, including The Hindu and ThePrint.",
       "image": "images/rjd-should-join-nda-congress-will-dig-its-own-grave-if-align.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "deal-was-between-tejashwi-and-amit-shah-prashant-kishor-on-r",
@@ -417,6 +423,60 @@
       "genuineness_label": "Verified",
       "brief": "Bihar DElEd 2027 registration begins on December 1; check eligibility, age limit and application steps. An education-related story. Covered by 3 outlets, including Telegraph India and India Today.",
       "image": "images/bihar-deled-2027-registration-begins-on-december-1-check-eli.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "inside-bihar-assembly-prashant-kishor-ends-up-being-tutored-",
+      "headline": "Inside Bihar assembly, Prashant Kishor ends up being tutored about House rules - Deccan Herald",
+      "summary": "",
+      "date": "2026-12-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTQ4VDBRX1RBeUljMWpTYXc5UjMyakMzTkc0bV9qeV9UNkZRNE9rZExYTnpoa3ozV2J1UE1oQUVHNTRjSFpJb1hPaW56bHptMUJveHMzZzBBNy1IZmFJcXQ0N1NHUmRxbXoyNXJ5NkNoLUowMldLWjl2RUd5NS1pLW9vNnkyYS1MVkdoaWF3cFBaak5TSnlndUdnUDZoMXRWMlZ2dGhB0gGrAUFVX3lxTFBsU1ExOFZvUWluUnZubmJIQWJGemFuUFUwZXFxajd5dVBXMzRCN19vVk44RHU5SlotUkk4V1V2ajdzcHE4Smx2VTJfQ3RRUzZITlBvQ2t1UVhmWWFPVzV4SkpoSUVrNExtVmVZa3J3c1Rvd1FNa2F4SlBmUVhKSjVUbHJ5UXdsalFXUmxzZDhNV2R3c0w5MmdhSE12WlNsTXo0Sm9JQ2hJY1E2RQ?oc=5"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1JwbHV0TTBiNldZMDluSVAwNjB6MDEwM29XNlA5UG40YmpfNnBaX0VfREFtSUN4eWxkdkR4cVFKSkJvbzJUTW0wVzIzUVhOX3RKRFJyZlV6aExYaGdsdm9zRnNRNXViY3BlRWxkVlNVVmd1NmhEajBBeklkRjdIaW5LVFgtQ3ZXeFN4dTFERXFGUnUyb2pWQmZWeTdzX0JHQVZkYW1OQlZGSFd6Z2xwbjVxQi15OUNr?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "Inside Bihar assembly, Prashant Kishor ends up being tutored about House rules. Covered by ThePrint and Deccan Herald.",
+      "image": "images/inside-bihar-assembly-prashant-kishor-ends-up-being-tutored-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "delimitation-bill-will-reduce-value-of-bihar-voters-votes-co",
+      "headline": "Delimitation Bill will reduce value of Bihar voters' votes compared to Tamil Nadu, Keralam: Prashant Kishor - Deccan Herald",
+      "summary": "",
+      "date": "2026-11-30",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTl93RHQ3cDJDNlV4eHdLYXdLSnd1X2k3SHBqc3hqTFFlTFhWaEplQjN3SVpSX04xTGtVNjlsTGdUSG4tUE5FM1dBOHM1b2NjMVpOVFNVNXU4N29BR0drOWFZUllmNDBjcXlpTEhBZ0RubGlQQ0pBZ0xNSHFWLU5lX1JlQXlrQXRnS0NZN184QzhvNWFvQjhqaTMwaXF4Y0lFZzhuY0NtdjhLdVpQRFdiSFV0WEpXT0E5R3ZrNFBqLXhma3o3eldpd2JFX1RtNkRHYzBMV2s1cG5xamQyYWxTekZmYmtBWHNUWmNaQTVSc2N5VktTMzJEOHZJTFIwWF9q0gGHAkFVX3lxTE41S2FTaDRaWThFeXo3ZWhBQ21jdXNZZEpzcXFzMkdMRUMyWERJUnAzOVZUUFoyZlZPYzFrYmZhTVNEVGVxZmsxSWgwQjR3bkp5b1FuVUxuMTBHbnZqTnNGZnI1Zlk3czdtQXJKbjQxT0VvckJZTUpEWXZtcTgwLXhwLWF4Q2NPV08zR1FTTzhWUGVYOU9uaEdNMzBtb1pWWlZOLXBMbGVVWWdFa2pBOXJXdjZZLVJXTkdNMzNKNzhtd1ZKU2tMaWV4aDhZRnpOOUx4QkJDVFdOUmVObW16Um04X2toeHNIem52V2FpSDRJckVOMGlZUVgyT2Rsd3Q0NHF6RTVteXpj?oc=5"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQk1hdS1OUXdJQS1qQThkX29wdHh0NXRSODd4X3p4MHc5Rl9zNUJLYURnbGVUV2xHUHVSNEQ3MEVFei1UQ2Rsam5IaDNrd0tNZEt4WFNMZk9uSWhRZjVPVFUzRjlEX21XMUVENEtWMmQ3MkN5UFZRYkwyWHpXZUxZa2h4eVNITVNFOGNpQnBqcHVrNG90TVRVMEwzOTlWdFlfUnVabGRKb2FfVjZDdnRJNlRMbUpFckNWVXhqelJDUnluMmpJSzlGU29PXzlVaDVzR0s1eHRXcUZpS3ZITm1YX0ZhOWp4NFN1?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "Delimitation Bill will reduce value of Bihar voters' votes compared to Tamil Nadu, Keralam: Prashant Kishor. Covered by The Hindu and Deccan Herald.",
+      "image": "images/delimitation-bill-will-reduce-value-of-bihar-voters-votes-co.jpg",
       "image_kind": "photo"
     },
     {
