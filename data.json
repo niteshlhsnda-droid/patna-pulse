@@ -1,55 +1,178 @@
 {
-  "generated_at": "2026-12-13 03:54 UTC",
-  "generated_at_ist": "13 Dec 2026, 09:24 AM IST",
-  "story_count": 50,
+  "generated_at": "2026-12-13 04:54 UTC",
+  "generated_at_ist": "13 Dec 2026, 10:24 AM IST",
+  "story_count": 53,
   "method": "RSS (Google News) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
-      "id": "32-4-2-5-patna-news-dainik-bhaskar",
-      "headline": "बिहार के 32 जिलों में कोहरे का यलो अलर्ट: पटना समेत 4 जिलों में बारिश के आसार; 2 दिन बाद 5 डिग्री तक गिरेगा पारा - Patna News - Dainik Bhaskar",
+      "id": "amit-shah-slams-congress-over-jinnah-comment-during-bihar-vi",
+      "headline": "Amit Shah slams Congress over Jinnah comment during Bihar visit; says people won’t forgive partition | India News - Hindustan Times",
       "summary": "",
       "date": "2026-12-13",
       "topics": [
-        "weather"
+        "politics",
+        "civic",
+        "economy"
       ],
       "sources": [
         {
-          "outlet": "Dainik Bhaskar",
+          "outlet": "ANI News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1J1c2RzM284ci1wMW9SQTZIeGlkb1pCaDBVTXFQUjVNaE91ZWZGTGRNOFV5NFM5cC05dHFzc0g1eUE2UUQzX2w1VFlmRFdKV3dqa3ViWFY2cGpoOVpmbkt2blpIZ2ZYMTd6Qkl5eVRXbm9Pek9iNFVfNHpVWko2a1hUUTM5RTZ2V1BFdFAtaUJvX1l3MVR4eHIwRjR1Vk9LR3FMdlN0bEotbl9rcHlqeHFEUnBSUdIBuwFBVV95cUxPa1N0bHBjN3l3dlN4RDNUeEVkRmlzMFpoU3dCcnZtV2txTnhWaFpULUJld3pLNEZBc01LbnNnZWNMVV9LampKc3Y5S3cwbUJBV3FlRG0za29FcWFEMTZUVE9zZEFscFFfYjRYM3o4enJIQVZqcE9OcmVpay1FQkVXYWR4akZXbjJ1cVNHTXI4cDJ3YTNua1lNMXJFX1pNMTNtVFdTY2g4ZFRWRU9qNmQ1Z0xwSjR1eTUyZ1lv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1ByM3lvU2tGcGYyc1gxZVo5Ml91QkpVdFMyeGdOdDN5VUVaa1VCU1MtY0djaUxZU09jZmJVYXlyeS1mNlBFMnZqZHViRHpZZU40OHV4a1BkdWFDb283WWVwaldweTNLSm44cnNwcElvNktvamRWSkFaTnVfaXBWcnVoX2tvblJsaEhPNVAtU2ZnUGpnTWdZaWJtemJfeXJvNEpKYzY5SEZ0c1pNWnpvQTVjam5EdGFRLUFUN3pyd2VUTTZFNVdscDViRXBrMHNMSUVwRlhYVndkTF9GTG55QVp0WGJtbDMxdlFjaTBuT2RocjRrNlln?oc=5"
         },
         {
-          "outlet": "Dainik Bhaskar",
+          "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ1BOUVZQOTh2YXRlRE5TTERBYXRjRnFIU0E1Vko3blV0aVViWWU0VThPa2VWUGFMTlFVYW1ITVVHU3hTT3hhNmY5NmV1MEtkSnlDTmIzX2tOSGVNMml6VUhZbldIQm1oekFnUGczWEpfQ09FYWFUY1FSSEJoVS13dTh2LTVRV0pFVFNsaDR2NWROdDhMSlRxVDVwOVJJTURtbmw3M2ZsemJxSEhlM0VPaV9PXzdvNGRJTGE4MjlR0gHDAUFVX3lxTE5maEdJZHotdkZnbXNORTFaaWxRNGFOWWNNRG95Y3JWelRoWFhIX29hbng4dm5fYlRGLTVBVWk3WWRrbjg3TFN6dkIxWExxaHowTXRqR05CRnhoNkw1cWlxbmI0TlFpM2t6cWlyYmliSnNkcmNoeEZoaU5qbTFpMTF1ZUU3M1VmWUtLbEZsRk0xTTduM1ZYQXBtLUNwMVJLOW1DRktzUDl1S2VPanZrNWtIU3ZQc205SHVKUWtWN3RBTzRzaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmVqZHZUTDdTVzFBUlhyMG9XdURLNVFBa2E2dFNxMENhdWdrSk5CWXJOZkVMRzlIdmpLREFFLW1CSEFqODl4djJBUTJLOVBhVV9hMkNlQ3JsblIxNXVWNGY1OFJPd0pqN2R6MHpQNld6WkJZUjhGcm52Sm9oYV80THR3bzNMZ1ZOY0dVRGM0UTlQcWRyUlZMTzNubG9RTFBUQV95VElZSU1GVE1zaTJsMDJHRno4Ul9XWGljMHNkRnhBaEkydjl0Y3hXOTlRb2RUWG9XMjhHZXhvcjNOanc5amFwMmJKQmY4cnfSAe8BQVVfeXFMTTZOUWl5UkVWc1dteXp4RTgxcTlIYUxScC00NXVNMGhWb2V2QmFGNFY4LWNsbTgyQ2JOcW8xLWdCREpldjRHQ181UTd0al9xWjZ1Q0RUQmUySDQ5eWFWRDc1c3hfZWZqemVnalFUc29WVS16cHgzdXZLcWp3REJZVXZxZUcwUU9ZRkVGVWVHNkhEZExXRGdEWi1qODNtOXFDdGs5ZERCYjhyR19DWnRfY3FwSm9rS0U4MEJvZ19yckxSTElBV1c5aXNPVk9HeGtrcmNobmZCZnEzZWI0d0I2NW9WT1p1TTJHZFlwTU9ZdGM?oc=5"
         },
         {
-          "outlet": "Dainik Bhaskar",
+          "outlet": "DD News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTm1zNWV6bUFsZ3FjNi1VMFdzRl9rVVdlOHdkRmJfTlViU1dSOEktNmhTajdVemNkRFVTWnJRQXpwWXpDQlhJc00wcmpuMHNUZTEza2pDX05HWmN2VTZwSjAxOUJGbmN1V0ZrVXMxZmpmU3hzVDVMMjEwZS1LWGR0V2lMQTVnT1RtYTJBZUtwTDlzNEFENVp6RlhvUjRQcUh6UnlSeW1jSHNCX09LM085eC0tQlRRc1ZuMTJiRmV3QWhNR3RYZzkzMWl4b1lndw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3BtX05xYm1fNExpdDd2SDFkSWd3aE1NY2NDVHhrN001M0lJUGdLUXRUV2xMNzVvX29RV1FMQ0NORU1lZVk1M3VQbnZ2UDl3RHVOek95OFZVOW9uRkY1LWNuNWFIWE16T2JPNHFYelc2bm9rZDcxQ3FPeXVaYmRDTGxOQnpjZjBqdjFFNmtVZjdBNUkzNUVJVFNJbmZtOERvYjdlMlRhaE5Na0V3V1YxNU1IWllKWXhza3FsTTRtVQ?oc=5"
         },
         {
-          "outlet": "Jagran",
+          "outlet": "Greater Kashmir",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdWRxT0NKR3k5Q2FlRzFYOXduUlk1RVFWeEZSUWdkUVlLTkJralJwVnBmREtxVjlNQWJPWG9EUHFZdUZhZmtKNXNwYzh4aURmZ2hOQ2kyWG4xc2xIdVd2UHJhZElkWklxekVvUTdRVWc5V1F3T3pNUGU0SmdBdXh4TjFGOGU4VlgxZng5QUdwZF9oOXpHSjFkOF84V2FEaHVqYW93R0sxa2pqTVBoU0dCZFBwd1F1cWpYa2ZKZXhNTElxQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmV5OGR0RHgta2J2RGlVLUlBU08yWmZTUGJmN0k0Snh4LWZOYmpwNmMxSnFWQmxHM3BFbFpfTEZDR0FGYmw3TXF1U2FtY3pOb3ZOeU5yYkkyZVJrdGlqZUJZdGVrSU90QXhxcDZFQnFtS0FELWlfTDBDMWtIVk1idl9EN2lyaExtdlZSMlRGNjRTM193c3lSdi1sZDNoU24wNElkUzRYYjZ2MlNyLVJSdzZZbjVSa18tNElQNmJiRdIBxAFBVV95cUxQM1NIZ3owd2JIVHA4UEcxZWt2QWZyeWp2ekdoUy00VHBQckQwZW9TNnZ4NFlGM3ZmeHRMc0RyRXBubE14bUlJMV9uWk5aeFRSczBPNVpCYnhYSEIxQ3ZYNENhQVRLdElQejZCZEpyOExTeWM5Ym5rSGlsN2hfRF9SZ0lSS1F6MzdrYXNscHA4c21aSlk3VGlTR1NKTno5M2NNQkgtN0FjWUhUQjloMXUwdXBMbk5WeEtUVkJHc28zMVNzRF83?oc=5"
         },
         {
-          "outlet": "Jagran",
+          "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnM2dHQtRDJlazNSU3BFMm9Yd2x4QTBGcURjZThXSjRhU3Y4dlRxNWFoc0Q4M1dQaGF3LWpzQS1waXJmZm83N1J4RHJBQ1A2eDgtVXppSTc2aTNKMHNCVWNIYWRTcmlMdFZ4NDVUNl9wRWxsdVFiYW02NWtZcWNES05DRUY1YU12ek13ZkJUTnZfbWhmVjBrQ20tUWJPUlU3WVBZUHFFUU1adWthQW1WQW1HQ21QeGNn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWWo0aGtESnBLVFZIMkkxQk5HT2dvOVc3WG5aaXl1OTl1YUFwRi1SY1RvWXJLekxFNngtRElydU1oUlVtLTBHUmtJWERMV0hIOHFoN2xUWVZMLUdfTi04VVFKOHA4alFiWmRWZFJadEJ5QVVPQ0liMld0REJ3MVFyT0J3MWtMb09XeTFua1VFZlJuMm50bUQ4US1vMDNXaHhhNE85Zi1HcUh2Y0doVG1vcHA0ckNrQmlma0MzbFk5UG92aHcyNkwtdHVvOW5faWszWGJSTlNn0gHbAUFVX3lxTFAzTTc5cURoZ0k4M1gwVmhlZ1VwVVRQMzlPSzJ0NU43d3QzTnV1MjlpaEwzRXA5MWdhbWtvMC1MajQ2RmlHLWh0WHFRTW9pTUtjTjZlcnFjdENvZHYxSlhPamdRejQtOExGRy1iakg5eGdFZWI0VkRrNmtVd3BPTk5RVXRLQS1fOWlMRTdOdjlkMnFLaXREeVBhU0tmcWhqVUVhcWhwVDVCTEVucjNXRXlYbUhFYml6UkdtRDZodWg2WXV3eE9KbnRWT25xNTIwX3pMN2R4a0JIYTNzWQ?oc=5"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVGN1NmlWNVFEdHVudi1BYTU0WTNPeHpMX2dSOUVUaUFaT3ZuOTdZNFRqZlpwenZQa3RoZE1TTF9hS2g5ZnJYMUZseFFfZ2lwY1JWbHlNLUZ5S2tGcW9XRHVzTzJxSHFyakxrM2toVEtlM2I2TmprdnNzMjNTMlE4NDJwLUMtbTNwNWxDc1h1djkzTkZ5c1lmYVJsMFRqOHB3R01QOWF0MEVCZG84REV2YzljTWVMWjB6RW10dzl1MExjNFJ1alhJRjhKa0loSjJ0X2prWnNiMGc2NjJXNnNCN3c4S0taWkNYaVdUSDUyZEhzVFFp0gH6AUFVX3lxTE5uYWdrVmpveGZJS1ViNkQ1Q0djam1OOUY0ek96ZTFjY0ZsZTg2QzFaMUtGM1hrbTV0TmdUcXJzaUpGZG9saUtLNnFjblc4TENqMjR1OExXWlEyci1sZDVHa0ZKcHkxVzVxMEpnVVVxNmo5UWJJdVB2Z2ozNVBoazNJcGY4c20tTV9nWEQxbHhRSG9VcXpyS1M5ay1WU3pWRldtZ1EzTFBlVE9uNHBFdUVWdmRvQTJGRVNWTzJlbDdRX2wxQmZuSV9QaGpVSEw4RGRjcTZ4NzVEOWdWcE9jX1cxMU1lU1pWYUhQX18zSDhmYlVHblBzTVFJZWc?oc=5"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSkVzT2w5MGluQjFGVndlaTFMUlR2ZzhJMzBlUUYxMDRpTy1XdmtXc0xnSnR1a1c0X2wwV1NwdllUM3kxb1ZxWUZCaF9NbmxLay1FZlByaFA5dEJ2UjlYNWNJVm1IVkdHYS1vQWFNeWNWVVRfNVRkQ294cGYtSEhiRkZNcWxhNnVZWHpPdXpoZXlqYmE1UXFQb2tHbkNsbUZQbUdNeGNIcV9BZkF0aTM5UG5OQ0ZXV2xPR1NhNU9QNWJIVGcyWXdVcGFobWFOZw?oc=5"
+        },
+        {
+          "outlet": "Business Standard",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWUlJQ28zZWRCcFJCTjFJRWpHdlI4WGNTSmlqMEhrSEdUbzhUY1N3TjhXYmlsb3loNWRBbktBMWMtMkpCVERDRE5IcTB4YWRyODZXTTVWdlRYYTJMMjBzV0lIR1J6eG5weEl6VUxzWjRFSExBYnQyeHFEQThXa2lENUZqX3pLLWt3OU9hQTZuNDJ0WU5fTFN4Q1l4STVUNGEydm1sOG54d3FPS2ZsdHlBUW8zY3BZUEJJNGxfNnByYnJael9TVXBsUnMzYVpiY0dFRU5Z0gHYAUFVX3lxTE80bFlxOWJ2QkVxSENxbmdzT1ZzYXdOZ0V2c1ZreEpQTWR1THNxem1RSlVPalBtQ240OHNDRV9XNnVpY3pXTVc4cUJ3YkV0NkpqNXoyNWdqVFltZTVqNkVBYXpxQzNubExRTUROMXNsdjlmdTVmT3ZLdXM5dk44S1k5X1JlVjVOMEUwb0hXQVpQTWk1Mk14Qm1vWXFCSC1YSjNhcnU2ZG5rdlBIendQMXVuWHhtQzN4amdoRHV0Z2lQM1JTbGRwVVZDc2E0SHZybHJoQ3pCRGdPeQ?oc=5"
+        },
+        {
+          "outlet": "Swarajya",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXJ1VnY2ZUFtTE94YnpDcGYtWURQMVE2TUFEaHlhVm9RRjZBaHd1bFB6VlZqNTJOSldwVG9ibDVRaUtmdmxLd3llb04tSEZUSHN0ekc3SjhobjhUd096SFJVZUtjZXR3bjZBVUxQWHVGczJwbUx5N1JVSnRXcjlIRG42UXo0LUV1RmRLNnZCVk9Mc2ZlcGRnLWdpNldLWFdUZDJSSVJ2QkkwOHlyaklBRHUyekRyeE02VnhvUGlQQ0VCTjJOS0dDNkN3bGVodXViVTJrRnRpTXJxZlNGOGdJaVRtakFNWXPSAfcBQVVfeXFMTU5wcXlnamxxcFFjeWFrbF82ajR3aHpBQ3ZDdlRSbW5LVUE4QkpTWC0ybnhNYTRwRmg1VXQwMXJ5MVdwRHp3OVcyVnpjTV82UUI4X1RwQTM4ZjRkd0Y4SW43bGxtVkxsT00wclI2aFNkbk55UTdZM21HZHhJSW9iZnRZMUdfSnlQMUxCVGlOcUR2RUxDSzFwZWxQSFhXR0VSMEUzUmlvTjd0R0pENVVVamFwMGFIelZ4WHBzSFhwYzdwajFiYmhyVENwNGpoSHgyUTNtRklyYUlKeDYxRElXQXItM0RUMFhkVFVRdzNUUC1HaFFoUUg0RQ?oc=5"
+        }
+      ],
+      "source_count": 8,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "brief": "Amit Shah slams Congress over Jinnah comment during Bihar visit; says people won’t forgive partition. A politics-related story. Covered by 8 outlets, including ANI News and Hindustan Times.",
+      "image": "images/amit-shah-slams-congress-over-jinnah-comment-during-bihar-vi.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "account-hacked-anant-singh-after-daughter-s-cheated-on-insta",
+      "headline": "'Account hacked': Anant Singh after daughter's 'cheated on' Instagram post 17 days after wedding - The Times of India",
+      "summary": "",
+      "date": "2026-12-13",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWkpvUmM0Rl9zbVBiOFgzYnlQQjRIcndEQW9aV1ZlcDRRNmprSkE4RnFSTWROampBSnAySjhhMlpBUHFqNUwzbTJKZ05MM2RYM0FXRHYzdl9VWFJQenZZYk9ZT3M0OVdZUXZza3FmNEs2bDdRXzVid2tPbUFXT0ZYMVlOTFE3Njctc3ZjWWdqOVotUzJvRFI4dVhlRGc2YVZBbkRZci1jd213MHdjZEdPdUVSeWotbW83a1pjXzJJRFg3R0UzMGxKTEhFRS1XZ20yQURqX05uaUladWo0YVdkVXFKNDNNcXdYQ2pxMFgzRVlBODUxaVHSAfsBQVVfeXFMUENLUy1xMmhrM0VpOGl0dTJNdHJNWC1xTmxCcVBTWHRiSGwxYTVyeE9SdTRPTGFlNktZUmJ1bUdVQTFwa1k5d0xPWHBoUm9GTU5PUFRkeWZEanVJQU0zSURoMVlCNEFVMmNkSDV4clVJX29heHdZVVdvRTRTSzZEb1FfWGRlck9yalhaeGJHNFMwbERBVUprcGR2X2xoelpFLUVhWWdHNjBuM1lNMUhFNUVRWVY2WU4xSVlHaUdsbDNNNUJETlBUMkRENm95MGFWQTVBU3RiMVAtNmZldmhkbXMzSGtjTkthR0pESzVBY3pHM09uWkJqX1B6YVU?oc=5"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVg3SXVrYVk1eXR0TnhndDVLZ2dWMm9OdWp1a1F1LTFkVkdhcUJqSmRDdW9yemREQ3d2VXRHLUFrVk50blBpcWJQN3g5MzFnWkdvVm16OTBpYjNfbS1NSzBZdW1DU1dDSWo4azdybDQ2WjV0eXFIazFLMGVBdzlLZ3VIRlZiSG5MaGpDWGRQalJsWUZST1hXNTMxSVNjellQYXZPallHZ1ZoV0dVeHJZdUE0cHJsRU5KNGNRS1ZRR09ZaDluQllDQVFMalNFVGF4YVhZVlB30gHeAUFVX3lxTE5ucU9nR2dqYXZMVXotbXZxa3VleVVYVWg4V2dQSE1Eb2lPbFhjMG1xTTRBMnNHSXB0endieW9Id3BfR2toV0NVZGE0M21RU0lpempQNmd2T2tNaldmSFAwU2pwQnFuRTZmVGhlNDJpSlJuTjRzb3hLZS12YTlQMi15bVdwMWdoTG0zQnc2Q2wzSE9zUEd0SFVwNWtOU0hVWUswR1NtSHFJV2ZucndkclhPcGxzU19rZXR6WEQyOUxzclF6cGlVVjFldnFENlJ1RkJ6NmVOTzYxSGFkUV9Odw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "'Account hacked': Anant Singh after daughter's 'cheated on' Instagram post 17 days after wedding. A politics-related story. Covered by The Times of India and NDTV.",
+      "image": "images/account-hacked-anant-singh-after-daughter-s-cheated-on-insta.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "story",
+      "headline": "बिहार के कई जिलों में बारिश के आसार, पटना में भी हो सकती है बूंदाबांदी - दैनिक भास्कर हिन्दी",
+      "summary": "",
+      "date": "2026-12-13",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLWZkSFp4TkFIVXUxTHVXRGVEd2pwdlNxX04yQVdfZG9hV0pfRHpSMVFNRmZueWxKa2JfRlJLdkRBbnFSeWJFRVlPb0FacE9jYXZ4ejVnMm0xUk1TZ2FZZVFCVF94cmFuWm01THB5M2E0M0E0TnBseXZuMGlScExQWDZfbEJtWW9KUVgyM0szUjEwZ1lkZkwteHVtMVZPLWI4Rkl1NXBlb2hLdS15VnpMdDZIM3FkUdIBuwFBVV95cUxQSU5kai1qWW1neGI0ZVF0cmxqQmVQM3UydnlORjlEd0FCeG8wZHhBVzFHQWY1bHNHYUxWS1dkTV9XLXd2dTdHU050eFFyRS1kbFdGTTlFRmdFZHhTaGhRazlBQUNSRWZyM1RRMTJDRGEtNUtjVTRad21QbWhRRmZMT3ZzdF9XSEFMRWotRS1sUHNoSFgzSXJmYXpYYlhkcThfMkFaSkMxZWE5OXNhVEpSbW44OVBfNVlsNXZR?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUI2TXowenRWeUgxVE1icjA3Y0RSUldzWDVKcEdNZ3hyRWlUYmE1NVNJeV9lTHVYZllYWHVVSmVuT2N6TmJqeWdvWEdRU0xWUHNDYkNCTWM2QldsZXNibDV2V05xLVNuUE5pZHYwSHNyVTJBVTYxTDRFaTV1SlNmRUhzY0ltT3BRcUJDcnp3WGFhZ2RYR2fSAZsBQVVfeXFMTjY1MlAzRkdxSU1raVdCSEFNSTEzYlh1RkhiT29DSVVGTUtVUXUzVXRLOW03N2tTaFlvNDRoaEVwa1RNWjlfZmcwYjA3QUhXUVhxSXF6M1YwSDNUWHI3RVVBWnhZNFNCTm1KUTAwanFTWkt4V0hKSmUtVW9HVkhWRGlqTHYxUEIzYVNVclhhUTJ2SFFqbzBmejBhbWc?oc=5"
+        },
+        {
+          "outlet": "दैनिक भास्कर हिन्दी",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTWg4TldiNXlOYlpVbjBMTkhKWVIzZlM5QmJXalplRGprOUN1RUhuNDJ1QmQ1UWtoNHpBbnNMQzFIbnZJRUowSzdrNUVjT2tiU015R3hlc0lJLTVDOFdQc245TUg5NlR4S2YySFF6OG9JX2ZMQjlCbVJwVVFmOXFERnMyMWdxZ2k4Q0VOeG8yMmxxa2VWLVBDaUZJcVBId3lPWVBZdXY5WjBYZ1hJMGM3OEJLOS1leGtxVUlvUmZTUFF2MnpSMHYyVWJMYjhPVjF2NEI2ejRsY1MxcmQyeHhNTS1FajBTQWt3MWNMYkJzaTZTSVVTQWc?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaXlUemJkUXhxYzVyODdZNGhCUWxYSlNFOU5vLWdVUWkxOXNsSVlRMXNYUnBRYkVnRVNkR0xGMVVfdnY4YzRUZUpES29yNTN3YUIzQl85b25hdFREQ1VHaUVSWWt0Q3RfNHgxUW9vYThUcXVmWXBrUUZCT3ZSbHB3clE1R21NOVNHQzJpM0NDNNIBlAFBVV95cUxPaEJId1ZFZWd5TXY3TWIxNHlFd2luZ0JRV1BrNUl6S3NmaUdmeHJWc3RNNHBGeFBwaThiLVFHY0RXcnlEMTFmMmZ3X2ZQLTRJQXF2dE9ic25veXEtRENHTHhObnJtRXRfb1JFUzgzWkhUa0Jqckx2QWE4bmdTVU0zSWd2ZmZDQ1o5a0p4NGp2X1hkc0I3?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVhOMWMyeVBGZUxFVkJLYTloQlkxXzd3ckxjOHJZOU5saVZfWkZqc2M2WjVLWjFDUFVIc29menpVNFpsMW5QN3lsSWlCd1FNb040N05sZk93ZkNTZ3NnMXFPWk4zUUdWUjhEQUxLdWtuWW1EWjByWVByM25ydHp3ZjFfX1ZpREFOeEtOQ2VaREtLWGJtSm1NeEdVTmgxNFRYMmFncHFjMGhKSk80aFpNTk9YOUcxYjI3eEtQRF9id1FQWDdQOS0zZWFVMNIB0AFBVV95cUxQdERqTkIzN2ZDMm5KeHhzLTRRYm5oaDZxRF9ZSFQxUG9yN0dFb3dLMG1MVmJpdDlxbVZRTEhBZXRPWTY2R3ZXanRpaV9WV3RPOE1sa0ltMDFRaFltRHlFaU9aZkhpSkVhOS13Z3A1QU1XbnNyeWhZdW0ycFBoQTB3Ymk2VEt0MnJlNFAzc0JUNS1FRW51MHAyZ2FudEgyRUJ1TUNBWWxwSG45Y2p2NGVGcHQ5ekpvVlJoLVAyQWo5X1ZSSWZGejl1bmR4bFROdXp1?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOW93ZTBpeUFVRTFvWWJRMUpqRFpNdVRieHdlb1JrTFQxVlFUZFUxS0F0N3VyNWpYY2lIeEZmb2xLSEs2SFVETTVITHVrWUp0TnhNMjNWWklKT0s0blJvUVlLemJvZ2swNTUtUjlUT3QtczNuMDRrdWNiY2NBX3ZjT25jZk1GQXV1MGR2SkFsQmNTLVFON3BzUmNrZzZmc0FqQ2J3VUNRbEhfdUp60gGyAUFVX3lxTE1wRFVTbm9RMG16RzNab29GcjlQN2MyNjlqWm9mMFJRT1FQR1ltUmFldXZXV2dibll6QzQ2cnRxUjlWbEVwQWk5TWM1SEt1cnZEdUh5cmtfamplR1dfekhUTllGQkNqb21acEdVR011Tlg0ejhqSFdjYzJjUG43ckY3THl3WXZick5UM0JQblYxRW9ubE8wZFRuOXhOY0NwVzRCY2tpeVZ2Vk5XcVFzQWI5U0E?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0JjXzU5bktmYWZLMkJ1SFRMY2FVNDJXdmhsQ0N6WExfSG13UGhsZmY1X0R0WEJpdzlqWXlFUEZYUEZLRS1HckpvTEYzUG92TkNOV0FuUnk4N1hNT2hZSDEydGV5b0dKbEFGSFlzSFFPVl9WbktYWjdBYUJEdDRvdEtSRUxlTGPSAYwBQVVfeXFMUE15c1dzc3Q2UWlXc2Q0OTA5aDJjU044QmxpNDItWkdMNVBoMVNHNW1aWnZWa3dfOXdVQktyQlJYTVcyNDdxRVVtQ0tPTDFaODg0bzhka1pyM29uSVFvUk43MXlZMjBWd29HdnNlTmRCMFlHVW9JX1FVMFlaUVpuUmVJeEJKWmhFZUZmT1E?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "बिहार के कई जिलों में बारिश के आसार, पटना में भी हो सकती है बूंदाबांदी - दैनिक भास्कर हिन्दी। इसे Prabhat Khabar और दैनिक भास्कर हिन्दी ने रिपोर्ट किया है।",
+      "image": "images/story.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "nitish-kumar-sanjay-jha-jdu-meeting-today-live-updates-navbh",
+      "headline": "Nitish Kumar Sanjay Jha JDU Meeting Today Live Updates: पटना में आज जेडीयू राष्ट्रीय कार्यकारिणी की बैठक, संजय झा को जिम्मेदारी सौंप सकते हैं नीतीश, निशांत पर क्या होगी बात? - Navbharat Times",
+      "summary": "",
+      "date": "2026-12-13",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX2w1Ukttd3hXX21iSk9VUlNZS3pHV2FPYmRIVWlhVFh1Tm5LdUNjekJYbVdFVGJ0dlh6SFdQeFFDRnVWcDJBUVlNcFZUNjFrTEZOY19fU0xGTk1JMnBkMmJ3NUtPeGRHS1Y3WDg5bXIydjF1NEw5UjE5aDRKOXpxX3NZWi1IYjI1cjdvYnJjNEhZVkVCVnJUTDdRUnJBT2xBVXJkTVNnMjlKYThzRHFDMXQ4TTBOT3RFcWltNzlFT0kzMGN4RU51U0xFUzR1eS1rd0x1MHNCSEJPNU9va3doMmlCcGE?oc=5"
         },
         {
           "outlet": "News18 Hindi",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdjVyUi1hQ0VDalRiUDZDcEhxLWFtbF9OQmxwUldsNloxTklweHBRcFh0QW9OUzA1ZllFb3JxSVBCVnc2OHF2dHNIUVdPZU1heDlWY2hwbEtHU3JYZHpIT2pFczNzTWRxLXpleXFyeldrbUFYc05ES2ZQX0NnQlg4Zi15c2NGbV9UdXloQWxOc3F4UHlLVHI0c1JMLTQtdDF0N3FkWTRObml6M0RBUU9Td05RQ2hZM3Vwa193UUJGbXYyNlR0X1cyNlJuakZ3NDJFQWQ4YWNhWG9KZEoxYzNiNXNQUVVSWU5SOXdMTVh1Rzk3eFJPenZIUzBreXozdWh6QXVR0gGIAkFVX3lxTFA3UnVTZFZpSVdZc1lCZ0FiQ2I4RnEzLUdtNlBEWHRYMnhGUy1HeE5fRnI1SDFOLUlYdTB4X3k4eThHb1BjUTVPWDlKN2ppYVlRR3Fjd3lLSy1sWnlKcW5xR09uU3BXUWwzYjItY3pZVkNmbWZ4NWVnd2ZDMXRsRjBZQ3VXZmdhMklRZzU5OG44a3NlYllwVXdhQl95LXVtWlNXZDBFLWJWQ3g4cmtUcW5ER25RR0hNOGVFZ0FJeXJjYnZ2X3J4aDhtb3Qxa3Ric3VybXg1eS1zTmhQVWhkZUFOZGFXTGMyYklmeFd0ZmtuMGxpVDNJX2NiYmlOcTRWUXdJTzJQUURQLQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNalNXbkpKYlRBNjJ3c0x4TXFlWXJDdXVOMzBwdzVSbjc5Zms5V3ZnVEd5b2ZQRlJTLXE1UVhISnp4b054WmpPVG1PQkpiRXJOSXpuSXU0Q0t6bGxIY1JrYUFJY19QcEpvQlBreXA3RTU4U2QzQ2p6eUpjdWV5cHV1X3pMcHhSbjk3dHl6Ulp4VEI2THBSdXhEYlhGZV9WakNvZWVKbXNDWFJiZWpsRlVtblF1a2dPbVFKUzhRVjJ0eGI0c3dsUFNibDVnd0pBZ2xlbkVEOHh1U3pJc0ZJX1czcnVEWnkwTFNpNXNBaNIB7AFBVV95cUxNalNXbkpKYlRBNjJ3c0x4TXFlWXJDdXVOMzBwdzVSbjc5Zms5V3ZnVEd5b2ZQRlJTLXE1UVhISnp4b054WmpPVG1PQkpiRXJOSXpuSXU0Q0t6bGxIY1JrYUFJY19QcEpvQlBreXA3RTU4U2QzQ2p6eUpjdWV5cHV1X3pMcHhSbjk3dHl6Ulp4VEI2THBSdXhEYlhGZV9WakNvZWVKbXNDWFJiZWpsRlVtblF1a2dPbVFKUzhRVjJ0eGI0c3dsUFNibDVnd0pBZ2xlbkVEOHh1U3pJc0ZJX1czcnVEWnkwTFNpNXNBaA?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "brief": "बिहार के 32 जिलों में कोहरे का यलो अलर्ट: पटना समेत 4 जिलों में बारिश के आसार; 2 दिन बाद 5 डिग्री तक गिरेगा पारा - Patna News। मौसम से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और Jagran शामिल हैं।",
-      "image": "images/32-4-2-5-patna-news-dainik-bhaskar.jpg",
-      "image_kind": "placeholder"
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "Nitish Kumar Sanjay Jha JDU Meeting Today Live Updates: पटना में आज जेडीयू राष्ट्रीय कार्यकारिणी की बैठक, संजय झा को जिम्मेदारी सौंप सकते हैं नीतीश, निशांत पर क्या होगी बात? इसे Navbharat Times और News18 Hindi ने रिपोर्ट किया है।",
+      "image": "images/nitish-kumar-sanjay-jha-jdu-meeting-today-live-updates-navbh.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "360-dainik-bhaskar",
@@ -60,6 +183,11 @@
         "general"
       ],
       "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHI1RGNGRWRoSzQwcElwQjF4c1FtNkFBeGlYemxocjRQYS1acUNLWXluanYyamF2UEIzZG1MWmdWNk5VUkJzajlWLW5rVmpUVU1IQU12MjIwWG9YOGMzekdOaXlyWGZiTllhNzVDc0dCcUVFVGdLTHZYMEk5VkF5M291b2xQcHhFSWk2U0cyY3B2cng0d243ZDZwZTVVbmhkc29DazdYZVY2MmVhbUJSbWZ5emxnbk9kTDQydHBxTGZhT2ZYQkdnYlQzT3NpR1NuTmpKUHp5cm1tVFhvbU9v0gHkAUFVX3lxTFBlUUpScDlLQUVOLTRqdXZBOGxvTnZtUUo0VXJ2QktYa2todEVTNk83bUw4TVlNelZBNkd0c1FNaTk2RmlheDkweE5JT2RxTUVMeWNadjQzY1piNWhUZEdnX3M3VnItT0JzMlhzNERFZHpMS0NnaXprMEdBZnVBY0dUdGo0TmVJSC1JM3dHakltNDBZWS1zcDVSV3FiX2ZjVExuaVd0bzNYN3lGUnZLbk1tSHdpU2NzZVdkWVNTdWFEQWNqLUhabmR6eTl1X1RqZ0hsR2xYVldNWURPbEViVGZ5Z0dZbw?oc=5"
+        },
         {
           "outlet": "Jagran",
           "type": "news",
@@ -78,18 +206,13 @@
         {
           "outlet": "Dainik Bhaskar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHI1RGNGRWRoSzQwcElwQjF4c1FtNkFBeGlYemxocjRQYS1acUNLWXluanYyamF2UEIzZG1MWmdWNk5VUkJzajlWLW5rVmpUVU1IQU12MjIwWG9YOGMzekdOaXlyWGZiTllhNzVDc0dCcUVFVGdLTHZYMEk5VkF5M291b2xQcHhFSWk2U0cyY3B2cng0d243ZDZwZTVVbmhkc29DazdYZVY2MmVhbUJSbWZ5emxnbk9kTDQydHBxTGZhT2ZYQkdnYlQzT3NpR1NuTmpKUHp5cm1tVFhvbU9v0gHkAUFVX3lxTFBlUUpScDlLQUVOLTRqdXZBOGxvTnZtUUo0VXJ2QktYa2todEVTNk83bUw4TVlNelZBNkd0c1FNaTk2RmlheDkweE5JT2RxTUVMeWNadjQzY1piNWhUZEdnX3M3VnItT0JzMlhzNERFZHpMS0NnaXprMEdBZnVBY0dUdGo0TmVJSC1JM3dHakltNDBZWS1zcDVSV3FiX2ZjVExuaVd0bzNYN3lGUnZLbk1tSHdpU2NzZVdkWVNTdWFEQWNqLUhabmR6eTl1X1RqZ0hsR2xYVldNWURPbEViVGZ5Z0dZbw?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS0dSajMzaEx6amh1Z05JTlY5cklNdGdReU4yYkpWRE5OXy1ub0tqT0NUQUx1QnQ1N2hiZGtYWDM1SUhhbWYyQmxXYTRhcVdQalFrRlJiTHFrQXBPeHN6dHZKQ3dCNW9nMVpkOGpmdHdEakM1QzFZVUwtbURxX1Zvb25wUzJISGVDckNUM2ZsOXRJWTl4YjBldHQ5V1lZQzhZSF9XUXVLU2tXdjFWaVBKM1FzZkxxR21Eby1VdW0waTRsSG5GcHM3ZGkzQUdoS2_SAdQBQVVfeXFMT0Y0eEw0NmNPdjNtc1BZUVN1NE92S09mTTdDS19oaHF6cTZ3V2ZxekZFaWZvNTBGa0NoYkplZ2YwUnRmeno4Sm4zMmhUbTdoVGxaVkt0ZkthbE5XNEV0Z0ZKWEJJT3g4WnlabzYwa1pfN2Raa2VFY3FJQWRNak5OT1FtbkVsQ3p3WEJWeTFYd3R2Qlk3Snd5bVhxWmthN1g2WmthQTBhMVc5ejk1TlVMWGF2YUJZd1ozcnRvY3FWazJwSnBudGNIZG42bUkwZDM4OHc1VEM?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "brief": "पटना साहिब में दिखेंगे किलारायपुर के पारंपरिक खेल: श्री गुरु गोबिंद सिंह जी के 360वें प्रकाश पर्व पर पंजाब ... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और News18 Hindi शामिल हैं।",
+      "brief": "पटना साहिब में दिखेंगे किलारायपुर के पारंपरिक खेल: श्री गुरु गोबिंद सिंह जी के 360वें प्रकाश पर्व पर पंजाब ... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और Jagran शामिल हैं।",
       "image": "images/360-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
@@ -128,65 +251,6 @@
       "genuineness_label": "Corroborated",
       "brief": "Congress deputes Surjewala to Bihar as ties with RJD come under strain. A politics-related story. Covered by The Times of India and Hindustan Times.",
       "image": "images/congress-deputes-surjewala-to-bihar-as-ties-with-rjd-come-un.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "amit-shah-slams-congress-over-jinnah-comment-during-bihar-vi",
-      "headline": "Amit Shah slams Congress over Jinnah comment during Bihar visit; says people won’t forgive partition | India News - Hindustan Times",
-      "summary": "",
-      "date": "2026-12-12",
-      "topics": [
-        "politics",
-        "civic",
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1ByM3lvU2tGcGYyc1gxZVo5Ml91QkpVdFMyeGdOdDN5VUVaa1VCU1MtY0djaUxZU09jZmJVYXlyeS1mNlBFMnZqZHViRHpZZU40OHV4a1BkdWFDb283WWVwaldweTNLSm44cnNwcElvNktvamRWSkFaTnVfaXBWcnVoX2tvblJsaEhPNVAtU2ZnUGpnTWdZaWJtemJfeXJvNEpKYzY5SEZ0c1pNWnpvQTVjam5EdGFRLUFUN3pyd2VUTTZFNVdscDViRXBrMHNMSUVwRlhYVndkTF9GTG55QVp0WGJtbDMxdlFjaTBuT2RocjRrNlln?oc=5"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmVqZHZUTDdTVzFBUlhyMG9XdURLNVFBa2E2dFNxMENhdWdrSk5CWXJOZkVMRzlIdmpLREFFLW1CSEFqODl4djJBUTJLOVBhVV9hMkNlQ3JsblIxNXVWNGY1OFJPd0pqN2R6MHpQNld6WkJZUjhGcm52Sm9oYV80THR3bzNMZ1ZOY0dVRGM0UTlQcWRyUlZMTzNubG9RTFBUQV95VElZSU1GVE1zaTJsMDJHRno4Ul9XWGljMHNkRnhBaEkydjl0Y3hXOTlRb2RUWG9XMjhHZXhvcjNOanc5amFwMmJKQmY4cnfSAe8BQVVfeXFMTTZOUWl5UkVWc1dteXp4RTgxcTlIYUxScC00NXVNMGhWb2V2QmFGNFY4LWNsbTgyQ2JOcW8xLWdCREpldjRHQ181UTd0al9xWjZ1Q0RUQmUySDQ5eWFWRDc1c3hfZWZqemVnalFUc29WVS16cHgzdXZLcWp3REJZVXZxZUcwUU9ZRkVGVWVHNkhEZExXRGdEWi1qODNtOXFDdGs5ZERCYjhyR19DWnRfY3FwSm9rS0U4MEJvZ19yckxSTElBV1c5aXNPVk9HeGtrcmNobmZCZnEzZWI0d0I2NW9WT1p1TTJHZFlwTU9ZdGM?oc=5"
-        },
-        {
-          "outlet": "DD News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3BtX05xYm1fNExpdDd2SDFkSWd3aE1NY2NDVHhrN001M0lJUGdLUXRUV2xMNzVvX29RV1FMQ0NORU1lZVk1M3VQbnZ2UDl3RHVOek95OFZVOW9uRkY1LWNuNWFIWE16T2JPNHFYelc2bm9rZDcxQ3FPeXVaYmRDTGxOQnpjZjBqdjFFNmtVZjdBNUkzNUVJVFNJbmZtOERvYjdlMlRhaE5Na0V3V1YxNU1IWllKWXhza3FsTTRtVQ?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWWo0aGtESnBLVFZIMkkxQk5HT2dvOVc3WG5aaXl1OTl1YUFwRi1SY1RvWXJLekxFNngtRElydU1oUlVtLTBHUmtJWERMV0hIOHFoN2xUWVZMLUdfTi04VVFKOHA4alFiWmRWZFJadEJ5QVVPQ0liMld0REJ3MVFyT0J3MWtMb09XeTFua1VFZlJuMm50bUQ4US1vMDNXaHhhNE85Zi1HcUh2Y0doVG1vcHA0ckNrQmlma0MzbFk5UG92aHcyNkwtdHVvOW5faWszWGJSTlNn0gHbAUFVX3lxTFAzTTc5cURoZ0k4M1gwVmhlZ1VwVVRQMzlPSzJ0NU43d3QzTnV1MjlpaEwzRXA5MWdhbWtvMC1MajQ2RmlHLWh0WHFRTW9pTUtjTjZlcnFjdENvZHYxSlhPamdRejQtOExGRy1iakg5eGdFZWI0VkRrNmtVd3BPTk5RVXRLQS1fOWlMRTdOdjlkMnFLaXREeVBhU0tmcWhqVUVhcWhwVDVCTEVucjNXRXlYbUhFYml6UkdtRDZodWg2WXV3eE9KbnRWT25xNTIwX3pMN2R4a0JIYTNzWQ?oc=5"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVGN1NmlWNVFEdHVudi1BYTU0WTNPeHpMX2dSOUVUaUFaT3ZuOTdZNFRqZlpwenZQa3RoZE1TTF9hS2g5ZnJYMUZseFFfZ2lwY1JWbHlNLUZ5S2tGcW9XRHVzTzJxSHFyakxrM2toVEtlM2I2TmprdnNzMjNTMlE4NDJwLUMtbTNwNWxDc1h1djkzTkZ5c1lmYVJsMFRqOHB3R01QOWF0MEVCZG84REV2YzljTWVMWjB6RW10dzl1MExjNFJ1alhJRjhKa0loSjJ0X2prWnNiMGc2NjJXNnNCN3c4S0taWkNYaVdUSDUyZEhzVFFp0gH6AUFVX3lxTE5uYWdrVmpveGZJS1ViNkQ1Q0djam1OOUY0ek96ZTFjY0ZsZTg2QzFaMUtGM1hrbTV0TmdUcXJzaUpGZG9saUtLNnFjblc4TENqMjR1OExXWlEyci1sZDVHa0ZKcHkxVzVxMEpnVVVxNmo5UWJJdVB2Z2ozNVBoazNJcGY4c20tTV9nWEQxbHhRSG9VcXpyS1M5ay1WU3pWRldtZ1EzTFBlVE9uNHBFdUVWdmRvQTJGRVNWTzJlbDdRX2wxQmZuSV9QaGpVSEw4RGRjcTZ4NzVEOWdWcE9jX1cxMU1lU1pWYUhQX18zSDhmYlVHblBzTVFJZWc?oc=5"
-        },
-        {
-          "outlet": "Deccan Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSkVzT2w5MGluQjFGVndlaTFMUlR2ZzhJMzBlUUYxMDRpTy1XdmtXc0xnSnR1a1c0X2wwV1NwdllUM3kxb1ZxWUZCaF9NbmxLay1FZlByaFA5dEJ2UjlYNWNJVm1IVkdHYS1vQWFNeWNWVVRfNVRkQ294cGYtSEhiRkZNcWxhNnVZWHpPdXpoZXlqYmE1UXFQb2tHbkNsbUZQbUdNeGNIcV9BZkF0aTM5UG5OQ0ZXV2xPR1NhNU9QNWJIVGcyWXdVcGFobWFOZw?oc=5"
-        },
-        {
-          "outlet": "Swarajya",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXJ1VnY2ZUFtTE94YnpDcGYtWURQMVE2TUFEaHlhVm9RRjZBaHd1bFB6VlZqNTJOSldwVG9ibDVRaUtmdmxLd3llb04tSEZUSHN0ekc3SjhobjhUd096SFJVZUtjZXR3bjZBVUxQWHVGczJwbUx5N1JVSnRXcjlIRG42UXo0LUV1RmRLNnZCVk9Mc2ZlcGRnLWdpNldLWFdUZDJSSVJ2QkkwOHlyaklBRHUyekRyeE02VnhvUGlQQ0VCTjJOS0dDNkN3bGVodXViVTJrRnRpTXJxZlNGOGdJaVRtakFNWXPSAfcBQVVfeXFMTU5wcXlnamxxcFFjeWFrbF82ajR3aHpBQ3ZDdlRSbW5LVUE4QkpTWC0ybnhNYTRwRmg1VXQwMXJ5MVdwRHp3OVcyVnpjTV82UUI4X1RwQTM4ZjRkd0Y4SW43bGxtVkxsT00wclI2aFNkbk55UTdZM21HZHhJSW9iZnRZMUdfSnlQMUxCVGlOcUR2RUxDSzFwZWxQSFhXR0VSMEUzUmlvTjd0R0pENVVVamFwMGFIelZ4WHBzSFhwYzdwajFiYmhyVENwNGpoSHgyUTNtRklyYUlKeDYxRElXQXItM0RUMFhkVFVRdzNUUC1HaFFoUUg0RQ?oc=5"
-        },
-        {
-          "outlet": "Business Standard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWUlJQ28zZWRCcFJCTjFJRWpHdlI4WGNTSmlqMEhrSEdUbzhUY1N3TjhXYmlsb3loNWRBbktBMWMtMkpCVERDRE5IcTB4YWRyODZXTTVWdlRYYTJMMjBzV0lIR1J6eG5weEl6VUxzWjRFSExBYnQyeHFEQThXa2lENUZqX3pLLWt3OU9hQTZuNDJ0WU5fTFN4Q1l4STVUNGEydm1sOG54d3FPS2ZsdHlBUW8zY3BZUEJJNGxfNnByYnJael9TVXBsUnMzYVpiY0dFRU5Z0gHYAUFVX3lxTE80bFlxOWJ2QkVxSENxbmdzT1ZzYXdOZ0V2c1ZreEpQTWR1THNxem1RSlVPalBtQ240OHNDRV9XNnVpY3pXTVc4cUJ3YkV0NkpqNXoyNWdqVFltZTVqNkVBYXpxQzNubExRTUROMXNsdjlmdTVmT3ZLdXM5dk44S1k5X1JlVjVOMEUwb0hXQVpQTWk1Mk14Qm1vWXFCSC1YSjNhcnU2ZG5rdlBIendQMXVuWHhtQzN4amdoRHV0Z2lQM1JTbGRwVVZDc2E0SHZybHJoQ3pCRGdPeQ?oc=5"
-        }
-      ],
-      "source_count": 7,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "brief": "Amit Shah slams Congress over Jinnah comment during Bihar visit; says people won’t forgive partition. A politics-related story. Covered by 7 outlets, including ANI News and Hindustan Times.",
-      "image": "images/amit-shah-slams-congress-over-jinnah-comment-during-bihar-vi.jpg",
       "image_kind": "photo"
     },
     {
@@ -297,6 +361,11 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1BSazRPeDk1UENvOUpvblpESndIYVBaZ29fTl9ZNE93NC1VMGVwVVRsTlNWREdjXzNLckdxRTFLdFFYcEF3dDNwamwzRXJZVE5yN0Q3R09MYnl4dnphUl9RSTNSMEhTby0yU1RlNkZ2UGZwNzFJdUh0QUhuaDlHQVlNR3duOE9rTjUyemU4SGdkZ0JmbTNtNzRmNVhCNzhtRWtkaQ?oc=5"
         },
         {
+          "outlet": "The News Mill",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmdCMGhKeXB4XzcxOVFKWVpWOXJMODQ4QkFqSmJKT0RsN0EwX2ZKT0ZULXBWQkt0Z2lkOVNlUGEyWFZJZ0lfblYxOXpXNTZoZlU2ekRsU3gxaDh6aU9UZncxWUZRQTV1dEZIbnY0T1RYRlVVMV9rcUhrYzlDdjNqT2NPY3I4NUQza3FGQmdkMG5rOFNxRTN3?oc=5"
+        },
+        {
           "outlet": "The Hindu",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVFoyOV8xNGVqdUh2NURIREd4UVVsOUZWMWZrZG1KV3Y5OXN3LUJ5b2VBakoyZDRrWTMtai0tdEpQNGNtT1Z1SWNFbTF3eWVaMVRfQ21YLTctYWlDREVVM0JvTkFqeVU2RW9PbkJrMm11SmNLTF9uS0pRMlRkbHNYSXY3cVo0SU5tVGpEZ0ZnNF9sdENYMGZnaFl3dVA5bDJwZ2Rxc1ZKY0JrYTlWYl9ycHgwdUNBUm900gG_AUFVX3lxTE0yajRLamZHQ2VpMjRnRF83VnJqSmNuZnRSUFk0UnZaazhmOHhuY3ZSenNnR3dXNHNRNm5XVjA0cUhZSHVNUDRnOVJBYzc4QlJvM1F1NDNqeUhzSFJ1Y3YyUl92MUM4UmdfZlozV01BY016LThlZHYtUTA4V0pfQjlZaWFEUnNMQmhqbUFwbkxCWmI3UWhGeHJLZDBUeUdTNThqUVNybVFjdENJdGljLXVhQzNDcUp0YnN2b0dnUnBJ?oc=5"
@@ -312,10 +381,10 @@
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYmJlVGxDb1VDcHN2QUdvQ1NYbE1scHFucWQwYzV6U2hLeXR6cW5tYkxHd2lTdWNFV19hRVFWcUFyR1BadThUR292VTZ3anJzamtKRGNoTU9XQWR4eDBLTFJqd0pwdGo0TmM2WWtQVmRuUkRsNVhhOTBNY3h4cnJQdzNyempmbmlmSEpIWDlkYmI2R1ZGcEgtQWE0a2JuTUVuSU4zeU0yMUJXQ2dMc0JSZUFaZXBOM2ZDTnpmRjdiYVBWUnNZaXpMb0FBeno?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "brief": "Amit Shah presents President’s Colour to Bihar Police, hails decline in crime and security improvements. A politics-related story. Covered by 4 outlets, including News On AIR and The Hindu.",
+      "brief": "Amit Shah presents President’s Colour to Bihar Police, hails decline in crime and security improvements. A politics-related story. Covered by 5 outlets, including News On AIR and The News Mill.",
       "image": "images/amit-shah-presents-president-s-colour-to-bihar-police-hails-.jpg",
       "image_kind": "photo"
     },
@@ -406,7 +475,7 @@
       "image_kind": "photo"
     },
     {
-      "id": "jagran",
+      "id": "jagran-7bd8db",
       "headline": "बिहार पुलिस को मिला देश का सर्वोच्च सम्मान, अमित शाह ने दिया राष्ट्रपति कलर अवार्ड; वर्दी पर सजेगा खास बैज - Jagran",
       "summary": "",
       "date": "2026-12-12",
@@ -434,12 +503,12 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "brief": "बिहार पुलिस को मिला देश का सर्वोच्च सम्मान, अमित शाह ने दिया राष्ट्रपति कलर अवार्ड; वर्दी पर सजेगा खास बैज। इसे Navbharat Live और Jagran ने रिपोर्ट किया है।",
-      "image": "images/jagran.jpg",
+      "image": "images/jagran-7bd8db.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "story",
-      "headline": "बिहार के कई जिलों में बारिश के आसार, पटना में भी हो सकती है बूंदाबांदी - दैनिक भास्कर हिन्दी",
+      "id": "news-on-air",
+      "headline": "गृह मंत्री अमित शाह का बिहार दौरा, पटना और दरभंगा में कई कार्यक्रमों में लेंगे हिस्सा - News On AIR",
       "summary": "",
       "date": "2026-12-12",
       "topics": [
@@ -449,29 +518,78 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLWZkSFp4TkFIVXUxTHVXRGVEd2pwdlNxX04yQVdfZG9hV0pfRHpSMVFNRmZueWxKa2JfRlJLdkRBbnFSeWJFRVlPb0FacE9jYXZ4ejVnMm0xUk1TZ2FZZVFCVF94cmFuWm01THB5M2E0M0E0TnBseXZuMGlScExQWDZfbEJtWW9KUVgyM0szUjEwZ1lkZkwteHVtMVZPLWI4Rkl1NXBlb2hLdS15VnpMdDZIM3FkUdIBuwFBVV95cUxQSU5kai1qWW1neGI0ZVF0cmxqQmVQM3UydnlORjlEd0FCeG8wZHhBVzFHQWY1bHNHYUxWS1dkTV9XLXd2dTdHU050eFFyRS1kbFdGTTlFRmdFZHhTaGhRazlBQUNSRWZyM1RRMTJDRGEtNUtjVTRad21QbWhRRmZMT3ZzdF9XSEFMRWotRS1sUHNoSFgzSXJmYXpYYlhkcThfMkFaSkMxZWE5OXNhVEpSbW44OVBfNVlsNXZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3d0UDhXWkZKX2I3YWNRbk9kZmprWGpONnJBOVdtVTRsdTVfRGFsQ2g4UWp1ZWdWRUwzMlh6czczcUNLNW9PZEZ2ZlB2RDNSdC1wMWw0ZS13cVJOZkVjY19sazhuZ3dsMmJaY1ZJUnpKV1BUbmI2RUhtQ1FVanhFS1I0NFRsNEUzY3FUZ1hjMXpOSThpUVExYTBickRnczVlRm5MNUljbFFUM2stX25VQnJaTmlXVjE0SWJ3WdIBwgFBVV95cUxPTHFtaTlfdXg2cUU3N3dCYUNFS1ZTaks4OUtUQ1JYZzRCQXRmSHV1bUJGbmZUYy1Qdm5KMTg0V2RSMmhueVBERVFGUXB0Z0FuVWVVYTJLRTRjRHR1eWFrWlI2cVpIdTB3XzRmZWgzcV9tbS1MM2o2aTJKT3RxakFDQzRGcndpU1hhZ0RTRVo3YVkxS1JFSlJSMDF6cGQxbEZmc3gwLVhvYjctdklOb0U5RVNsT2wxVGtRSlNzNllMaG1QZw?oc=5"
         },
         {
-          "outlet": "Prabhat Khabar",
+          "outlet": "News On AIR",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUI2TXowenRWeUgxVE1icjA3Y0RSUldzWDVKcEdNZ3hyRWlUYmE1NVNJeV9lTHVYZllYWHVVSmVuT2N6TmJqeWdvWEdRU0xWUHNDYkNCTWM2QldsZXNibDV2V05xLVNuUE5pZHYwSHNyVTJBVTYxTDRFaTV1SlNmRUhzY0ltT3BRcUJDcnp3WGFhZ2RYR2fSAZsBQVVfeXFMTjY1MlAzRkdxSU1raVdCSEFNSTEzYlh1RkhiT29DSVVGTUtVUXUzVXRLOW03N2tTaFlvNDRoaEVwa1RNWjlfZmcwYjA3QUhXUVhxSXF6M1YwSDNUWHI3RVVBWnhZNFNCTm1KUTAwanFTWkt4V0hKSmUtVW9HVkhWRGlqTHYxUEIzYVNVclhhUTJ2SFFqbzBmejBhbWc?oc=5"
-        },
-        {
-          "outlet": "दैनिक भास्कर हिन्दी",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTWg4TldiNXlOYlpVbjBMTkhKWVIzZlM5QmJXalplRGprOUN1RUhuNDJ1QmQ1UWtoNHpBbnNMQzFIbnZJRUowSzdrNUVjT2tiU015R3hlc0lJLTVDOFdQc245TUg5NlR4S2YySFF6OG9JX2ZMQjlCbVJwVVFmOXFERnMyMWdxZ2k4Q0VOeG8yMmxxa2VWLVBDaUZJcVBId3lPWVBZdXY5WjBYZ1hJMGM3OEJLOS1leGtxVUlvUmZTUFF2MnpSMHYyVWJMYjhPVjF2NEI2ejRsY1MxcmQyeHhNTS1FajBTQWt3MWNMYkJzaTZTSVVTQWc?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0JjXzU5bktmYWZLMkJ1SFRMY2FVNDJXdmhsQ0N6WExfSG13UGhsZmY1X0R0WEJpdzlqWXlFUEZYUEZLRS1HckpvTEYzUG92TkNOV0FuUnk4N1hNT2hZSDEydGV5b0dKbEFGSFlzSFFPVl9WbktYWjdBYUJEdDRvdEtSRUxlTGPSAYwBQVVfeXFMUE15c1dzc3Q2UWlXc2Q0OTA5aDJjU044QmxpNDItWkdMNVBoMVNHNW1aWnZWa3dfOXdVQktyQlJYTVcyNDdxRVVtQ0tPTDFaODg0bzhka1pyM29uSVFvUk43MXlZMjBWd29HdnNlTmRCMFlHVW9JX1FVMFlaUVpuUmVJeEJKWmhFZUZmT1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVdUazVCRFl5cEJPckw5UWcyQm4xcExMYWs3YjlmcmNRLVlXZW1YMXpQZ3UyaGp1MzE4cWtPRVlMZENHRThEaldMblFkNWRCelI0cDZWUlktdEhNcW5uaGVXQWc0OEtIelRtc3B6bjcyWFJBcmY5a1pna0I5bUplWUU4UVdLZWtGczhMLVBIbnJtUlh2X2FVWkt0WmhCaC13cXM2XzJvX2lNMnN6aVdQYTRtd2VHY1J4Y3BSSTVjT2g0Z3N6RlE?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "brief": "बिहार के कई जिलों में बारिश के आसार, पटना में भी हो सकती है बूंदाबांदी - दैनिक भास्कर हिन्दी। इसे Prabhat Khabar और दैनिक भास्कर हिन्दी ने रिपोर्ट किया है।",
-      "image": "images/story.jpg",
+      "brief": "गृह मंत्री अमित शाह का बिहार दौरा, पटना और दरभंगा में कई कार्यक्रमों में लेंगे हिस्सा। इसे Prabhat Khabar और News On AIR ने रिपोर्ट किया है।",
+      "image": "images/news-on-air.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "32-dainik-bhaskar",
+      "headline": "बिहार के 32 जिलों में कोहरे का यलो अलर्ट: पटना में बादल छाने के साथ हो सकती है बारिश, अधिकतम तापमान में आएग... - Dainik Bhaskar",
+      "summary": "",
+      "date": "2026-12-12",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1J1c2RzM284ci1wMW9SQTZIeGlkb1pCaDBVTXFQUjVNaE91ZWZGTGRNOFV5NFM5cC05dHFzc0g1eUE2UUQzX2w1VFlmRFdKV3dqa3ViWFY2cGpoOVpmbkt2blpIZ2ZYMTd6Qkl5eVRXbm9Pek9iNFVfNHpVWko2a1hUUTM5RTZ2V1BFdFAtaUJvX1l3MVR4eHIwRjR1Vk9LR3FMdlN0bEotbl9rcHlqeHFEUnBSUdIBuwFBVV95cUxPa1N0bHBjN3l3dlN4RDNUeEVkRmlzMFpoU3dCcnZtV2txTnhWaFpULUJld3pLNEZBc01LbnNnZWNMVV9LampKc3Y5S3cwbUJBV3FlRG0za29FcWFEMTZUVE9zZEFscFFfYjRYM3o4enJIQVZqcE9OcmVpay1FQkVXYWR4akZXbjJ1cVNHTXI4cDJ3YTNua1lNMXJFX1pNMTNtVFdTY2g4ZFRWRU9qNmQ1Z0xwSjR1eTUyZ1lv?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ1BOUVZQOTh2YXRlRE5TTERBYXRjRnFIU0E1Vko3blV0aVViWWU0VThPa2VWUGFMTlFVYW1ITVVHU3hTT3hhNmY5NmV1MEtkSnlDTmIzX2tOSGVNMml6VUhZbldIQm1oekFnUGczWEpfQ09FYWFUY1FSSEJoVS13dTh2LTVRV0pFVFNsaDR2NWROdDhMSlRxVDVwOVJJTURtbmw3M2ZsemJxSEhlM0VPaV9PXzdvNGRJTGE4MjlR0gHDAUFVX3lxTE5maEdJZHotdkZnbXNORTFaaWxRNGFOWWNNRG95Y3JWelRoWFhIX29hbng4dm5fYlRGLTVBVWk3WWRrbjg3TFN6dkIxWExxaHowTXRqR05CRnhoNkw1cWlxbmI0TlFpM2t6cWlyYmliSnNkcmNoeEZoaU5qbTFpMTF1ZUU3M1VmWUtLbEZsRk0xTTduM1ZYQXBtLUNwMVJLOW1DRktzUDl1S2VPanZrNWtIU3ZQc205SHVKUWtWN3RBTzRzaw?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnM2dHQtRDJlazNSU3BFMm9Yd2x4QTBGcURjZThXSjRhU3Y4dlRxNWFoc0Q4M1dQaGF3LWpzQS1waXJmZm83N1J4RHJBQ1A2eDgtVXppSTc2aTNKMHNCVWNIYWRTcmlMdFZ4NDVUNl9wRWxsdVFiYW02NWtZcWNES05DRUY1YU12ek13ZkJUTnZfbWhmVjBrQ20tUWJPUlU3WVBZUHFFUU1adWthQW1WQW1HQ21QeGNn?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "बिहार के 32 जिलों में कोहरे का यलो अलर्ट: पटना में बादल छाने के साथ हो सकती है बारिश, अधिकतम तापमान में आएग... इसे Dainik Bhaskar और Jagran ने रिपोर्ट किया है।",
+      "image": "images/32-dainik-bhaskar.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "jagran",
+      "headline": "बिना सबूत पत्नी के चरित्र पर आरोप लगाना वैवाहिक क्रूरता, पटना हाईकोर्ट का फैसला; तलाक की अर्जी खारिज - Jagran",
+      "summary": "",
+      "date": "2026-12-12",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemFWdFpITDNGU2Z1eUU4NkloVGk1RVVFRXJHV1BUX19sZExScS1Id29maGh5Q3p4bFZ1UVRSX2tXd0lnbUx3N0tkb0JRTnRQdzYwT2dsTUJOR0pRalh6azhSaUJRSGpra2NiS1AzY3QteHpmNHk5NWh0WWFsVTZoTmhFYUtPMWxDYV9KUTZKVnNwUnduNXZ6ZmxBbDZZcVRuNEF2T2lFNVFEcXJVck9NRHE2VG55UHlrT0J4NFZ3?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMU5sdThXc2FQa3o4b3ZDVGp0MHZ4ak1KMkRBX281TW5md2RwQUJTYmxuSUEzWEJ6X1ZGOWMzVjNSSURnRG1NZE9mSXdJOG14bFJfS1B2bFZ3YVR6SVlGQjdfVDREa2pMTFRzMHc5TnNJUFVpazFoZ3VkS3MzZFpPRzFNYWRQVnktQlFSNnUtUW5mOU04NDYzejlZSDZGd2ZWZV91SXR2VjI1N1BTRWJPUEozR1hDanl1Q05DN014RlhBcWtwZnFJM3prSdIB0AFBVV95cUxNMm9ITDhnMHdtYTY4YkF4SXI0VTZuZF8wbEZJMTN4Q3BBQzQ4b1BhQXduMEZFT2JRVWZkRXhra3h1VDdDVDA2eDgwaDRpUnBySWFxT21kb2lDQUFENWJiaGc1dFFoWHl4NE9CWmNieWRlN3ItUGxPd1VfNjZ0TWFLM1ZRbDlJbG8yUFlVdk44V2dqSTF3TU5hek40dVBRWUFSOGFLUnF6SFdzd214NEV0SklIVFhBOUMyOVA3ekV2QjQ4QTFFbXhkNmZPakZQVGRr?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "brief": "बिना सबूत पत्नी के चरित्र पर आरोप लगाना वैवाहिक क्रूरता, पटना हाईकोर्ट का फैसला; तलाक की अर्जी खारिज। इसे Jagran और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/jagran.jpg",
       "image_kind": "photo"
     },
     {
@@ -502,41 +620,16 @@
       "image_kind": "photo"
     },
     {
-      "id": "doors-open-for-tie-up-with-cong-in-bihar-if-it-snaps-ties-wi",
-      "headline": "Doors open for tie-up with Cong in Bihar if it snaps ties with RJD: Prashant Kishor - The New Indian Express",
-      "summary": "",
-      "date": "2026-12-11",
-      "topics": [
-        "politics"
-      ],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEF1TFMwVHJJdHk1TjNydk5xcWVPcENLVDV0MkgtdkFqZGJvaGlXM0loUzh6NEhjWE45Q3B4ZF9PZVlEQVZZVUt2eFVfQzU0elNjS2h6bmJWUkU1N1dZZUppNjQ2SUdPdVM1NlE3ZE9HcHotdjBBZ1dVR3F2a2hUYnd2a3pjUVB4b09jYkNURTBtSlRaeEtOeFFfUGpWMHFqRWdfem5kMGNLLTFmeXd2WGd3Ty1lM3ZSek1wbGE3bTJFamEya3AwSTFJa9IB0gFBVV95cUxQYkZocE5ITzB0WGo1SGJKZENqZ2hURG5ZMUxQSTh2a29HWEFGeEltREJWV2tiQVJQNnhIVnpMYkJBdTZfRnhyVzBSYVRydjBDNHZYdjlIT1hwalM4UU1uMU9Sd3AzNlNuSjFEdVNzN19fM0g3NThHRi0tZkNWWHdXX0lTX2FZbklMTUtqYWdGTjVsY3JUSFVFdHZlVWg0eUljQ2pha1dfOGt4ZVVLdHgwVGxWRE5vVm9JWWZlS2pDTUZXRm1HeDA1MG9KcnhMVk9mRlE?oc=5"
-        },
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY09PNXJ0b1c5NGZHWHo4cTVQZU9lLTQ3cDFlYnJxelNvM0NtRnRqV0owU2V6Nk9CRTUwX2pSSGpBZUVqOTJ2RzVqZFhqTnhaMGkta1prbkNxZnRSbVFkM1hEZHprbk1waFBqblQ2TGNjbVdKLVc5QzhQUGM4bmxVT0R1R29lOXpWekZVanBUZ0pEUXBvdDIySnQzV204b3AwUlpqUktzM18tc3BmSkNmYWoyUjlUNHgwQ0ozSktmNkppYzR3T1dOeUN4cXd4V2dUWGUzbVp4LWEzZ9IB5wFBVV95cUxQYVNmRmdNMDJnSjFreVo1ekpFUVY5NVRsb3NsSTZGQlIwbTcxc09BaDZod2Rtanl1UkRSZE5xVVJOY0J3UEVzdllHRjI3Q1hrUFFNZlZQYnRGSVNoeU5HbXZIbDNUTUhKV1hRSlJ3aUtkeGY2Yk03UGV5c1JnWEgwYjRYbDFMNDM5dmlfcUpzdE5ZUlo2dnh6cGNWT0RialJJZVBUeERyQ25TT1Y2RFkzNjBkallBNFNFaDJWUnJYVEFsNk5VWGt2Z1NqZGN1czVJRW94WlFTckV1cU9uRm5MWUhmZG1wbEE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "brief": "Doors open for tie-up with Cong in Bihar if it snaps ties with RJD: Prashant Kishor. A politics-related story. Covered by The Indian Express and The New Indian Express.",
-      "image": "images/doors-open-for-tie-up-with-cong-in-bihar-if-it-snaps-ties-wi.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "khan-sir-injured-after-car-meets-with-accident-in-patna-day-",
-      "headline": "Khan Sir Injured After Car Meets With Accident In Patna Day After He Sought Police Protection From Court - News18",
+      "id": "youtuber-and-teacher-khan-sir-seriously-injured-in-patna-bih",
+      "headline": "पटना के बिहटा के पास खान सर सड़क हादसे में गंभीर रूप से घायल, एयर एंबुलेंस से दिल्ली लाने की तैयारी - youtuber and teacher khan sir seriously injured in patna bihta road accident airlifted to delhi - Jagran",
       "summary": "",
       "date": "2026-12-10",
       "topics": [
         "crime",
         "civic",
-        "health"
+        "education",
+        "health",
+        "economy"
       ],
       "sources": [
         {
@@ -555,21 +648,36 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckdxZGthTWljbXQ5MERDYUo5T29OR3cyMWJMTlQzZVRZd1B5NmVTanZzd3lCOFpONDdQaU9FV0Q5YmFQZU5OOTdNZVZwNVdGQWR4T3M4MnRkSnA1VnktNE9VNmZnQUhkMnB0TjBsTkNCcTZrY0RiZk5qRFA1SFdkNDlnbEQtRDFPQ09uMlN0dTdmcjhvVlRTdi1yR25aTTdMVWwzRUJQSDZwdzdRMXRxaG81bHRHcm52eDdIOVZn?oc=5"
         },
         {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWVliQzZGU29rRHlYUDk4bjR0YUlWSkJpdjRTMldUdUpmaG1tcDFFZ3VWVml2TlNlRnFCSERmV2ZjMkZSZUhWWmh5QzN1djBNREY5YldUaGNTTzRWMG5fVUtfRi1IVFlKLUx2M0hkZFdKUXpkOW5fV3RsN2ZYclJDbV9sYUtuanNyYjhyb3VncXpLa2pqc0VZcXB3Sm1kSmJVdXpCLU5INVNEMUM3dzdkOV9mSTM3bkV5Y0trS3pMeGZsNTJTUWt3NEFzeDVHWUZPN3JNajBKZVVmTFJ4amfSAeMBQVVfeXFMTV90aTAyTl9mQ3hSRDNiU01yeGM3a1p4czYxRmdCQjBEVVd6dDgtZ0h2NURKQ2VLelIyay1NTHFGcmYxMVlwWEloMEFlaThLQk5JRGFTVFJmdmJzSzZJcXF4TDZjdGhKa1QzeEl3UERhMnBMTlpRd2loOThUTXpxallTaHYtTVV6YUpSN0JhdndGRnhONGRxeFRWZ01IcUtkYkxUUjFtNmRDQjFERWNhTG1vSGdNNTRyelpqSXJ4MV9zTTJ5OTloU28yYm1HWTRPenpEblY5ZUhXb3dWUjdVdlFRMmM?oc=5"
+        },
+        {
           "outlet": "Brut",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ1NmWGYzdW5sTVc1ZUJxdFZ6alMtNWlOeWpjbFc0bWlhTUtvYjdhYmt4X2poUEtBeG5sT3d2UWljMTdnTzB3TDNNYkNKdHdnRFZidEZicUJCeG92elZLeXQzTXdOcXVOdnZoakVsLTB5MDJDcERvNzdWaU9aNE5xME54MzY2Z05Sb09PWGIzWTk3ejdpZ09RQWx4Z2NvZkNUZXdSMXdOTkZxd1E1QzktcVhfMkc3VFo3bzlXbnNZQ2E4UnNEQmh2d1hpb2ozdVkxSVRHT0xR?oc=5"
         },
         {
+          "outlet": "The Statesman",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTFJNlU3NDlaWDRwOXdyc2VmQVFYelRROTJlcUlITnBxX2M1ZXppVmFYSkdQS2hCNkhKUTBseGhKc2pXYWJwTVRFWGtfNnA2ZzhXYjNraVhBTmdNdnZaOTQ2MkZXbHBOVHVmNGkycHc2UGtMSHdneURZajhsdWUzel9KVTdJMWdjcktQRm1xY0JtSFdUNGJKYkhlcERrTkhFMXlENkJKTERQY2psX0JjZTctVGZLMmJZdktjRy1FdjY0bUJvY18wWNIBzgFBVV95cUxNQ2xQblU2U3NkaTM0RENFX3d0dUhEMUdQd2FnbXhkSFptUW1iTzhvcjBkU1pEeDROS2llV0RFRS0zRkxhZF9WUnpZN1FTcjY4TjdWU2xMSG1vMWJ4MFVRc0hMYkh6ZGFYSzFJOUs0cWpObXBPTnFpcEh1S2N4c0dKNU9odExmVm9JZm81M3VVRlFqN3NxUUh0c0ZkUTM3RHpVVmtNel9DREdvYklnRGJKQTlDRkhPR3hSZkVUd01leXFpT3plQkpTM0FYSldmZw?oc=5"
+        },
+        {
           "outlet": "News18",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjdSQUJjZUd5eGY2azViT3h4NV83NFRtc041VjRPRTBMS2JVbkNfVnI4d0VKdkFjUVRaQjJGeWxJVmY1bC1ZamhrMV82LU9yV1I3SVRtTEc0bWk3eWRBcjdObXllTnc4ek54MjYxaXl2Nk41aXJBeXJfM1Q3cm9RVlBaSVNsSy01b1cxREdVZ3A1MEROSWJCaXpLaFVjaXNwakFXN2huX0ozaFhSOHNlZVJlb1JZSzdCdnJ5NmhDZzFGQ2xsRXdSRURVM1jSAdIBQVVfeXFMT3F0dUlJT0toTzJuSFdMLWlSZ3FqU3Ria3pkYjlvM3JYN0VhZFJqd3VJdy1EdjhmRmwtbkNOQmdONFFqbnZtX0xwd2xabnBPUVRCY0dkdmpzbF9jdVVQOHowcS1hbzJLNWxXOGd3dGV1cTY5bmMwdG50YVB5elZHSEpvM080Tmxyb3gyVHJKLTBTN3FKYzFDLWRVck9sWG9HM0xkZGEzbUMyQmMzVUZ6ZzF0VUNiRFZLdEJJQURFQ2xvZzZ5OThERXktNkdNSnQ5STF3?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQajc5VHNYNmJ0cEgtbW55b1FjdGRrdnhUMUo0d3V1aFVDYXlnTnY1MFJ1SUhaNkw5TnRZTkJZTzlka1R4bks4YU5help3MEllYk5TbTA0dHNNcW5fWXM4LW1Ld0ZVQ2dHWWUxX1dxendMS2ZZRHo3WTQ5SVdJSTJxblZ1MUk1OERCNGdVcnJIVXhkdENmd3VwU185MFJ4eDR5UzVUQmp5bHNMVWZNdmpNUWNadFM2LW5iR3AwNjNRQUhsSVBac0h0N2V6M2IxMWh1cTVpbXJpMmlVWEFmUzNnd2trTHJLRWhN?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "brief": "Khan Sir Injured After Car Meets With Accident In Patna Day After He Sought Police Protection From Court - News18. A crime-related story. Covered by 4 outlets, including ThePrint and The Times of India.",
-      "image": "images/khan-sir-injured-after-car-meets-with-accident-in-patna-day-.jpg",
+      "brief": "पटना के बिहटा के पास खान सर सड़क हादसे में गंभीर रूप से घायल, एयर एंबुलेंस से दिल्ली लाने की तैयारी - youtuber and teacher khan sir seriously injured in patna bihta road accident airlifted to delhi। इसे 6 मीडिया संस्थानों ने कवर किया है, जिनमें ThePrint और The Times of India शामिल हैं।",
+      "image": "images/youtuber-and-teacher-khan-sir-seriously-injured-in-patna-bih.jpg",
       "image_kind": "photo"
     },
     {
@@ -609,20 +717,20 @@
       ],
       "sources": [
         {
-          "outlet": "The Avenue Mail",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTVZVk10a2ptUzhESjFqMERCMUNDTkZESVJhX0ZqQW5Ua19uMWk2eWQ5V0xOVG95YTdmNm00QkRSdEFMNFc2dk5fWWVUM0R4WjJobTVwUDhpSHhuVHpndkVfeG5wekR5QWMxVnk0ZjB2X0wzU1ZKOHVUWmZfVnhhV2U4Zw?oc=5"
-        },
-        {
           "outlet": "ThePrint",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUFXSkxSUjRCM1FGSmFjTnNZclppVDZmSUNFZWlGVmRHNTBFNnFhX1dNcUZlZWZvVHZGV3RRdjZGWUJTd2l4dGQ2YmNmZFMxdmtTU2hWVTkyd2hLY29vZ2p1NkpKY21rSk5NNndveWdXZklESzROX3MzUUU1SzQ1TEVOSzM5WGhWdUwxMVI5Zkd3X3A0LXFEUV9qZnRNa2QzdEY40gGoAUFVX3lxTE8zaFpYdlMwbEx1X2x4WGVHU0QtUE54aEJEbDg5ZG9IYjNrN0pkM3l6UnFhSW1ZdmlGb0xfY2hUZGJlN0MtOGhWb2w0UUVrbUZtaXlWV3FwdmVITFBETFVjeHR0U1VTWUNyN2RPei1HV1VqZWRjLWdmWjd1THE0LVZ0TlRYVlhINlFZQ3dFTkNxeVBsVk1OalVyT0pESFptRTFScGRkenlFWg?oc=5"
+        },
+        {
+          "outlet": "The Avenue Mail",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTVZVk10a2ptUzhESjFqMERCMUNDTkZESVJhX0ZqQW5Ua19uMWk2eWQ5V0xOVG95YTdmNm00QkRSdEFMNFc2dk5fWWVUM0R4WjJobTVwUDhpSHhuVHpndkVfeG5wekR5QWMxVnk0ZjB2X0wzU1ZKOHVUWmZfVnhhV2U4Zw?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "brief": "Khan Sir moves Patna HC seeking security over social media ‘threats’. Covered by The Avenue Mail and ThePrint.",
+      "brief": "Khan Sir moves Patna HC seeking security over social media ‘threats’. Covered by ThePrint and The Avenue Mail.",
       "image": "images/khan-sir-moves-patna-hc-seeking-security-over-social-media-t.jpg",
       "image_kind": "photo"
     },
