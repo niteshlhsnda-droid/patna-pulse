@@ -7,7 +7,7 @@ No build step, no API keys, no backend — just Python (standard library only) +
 
 ## What it shows
 
-- Newest stories first, covering the last 7 days of Patna/Bihar news.
+- Newest stories first: the last 7 days up top, older hand-verified stories under an Archive heading with their original dates.
 - Every story card shows its headline, date, topic tags, and every source link found.
 - A **genuineness badge** on each story, based purely on how many *independent outlets*
   reported the same story:
@@ -25,8 +25,10 @@ Always open the source links and judge for yourself. This disclaimer is also sho
 python3 generate.py   # collects RSS + merges curated.json -> data.json
 ```
 
-1. **RSS collection** — `generate.py` fetches Google News RSS feeds for Patna/Bihar
-   queries (English + Hindi), keeps items from the last 7 days, and clusters
+1. **RSS collection** — `generate.py` fetches 9 feeds: Google News RSS (Patna, Bihar,
+   Patna Hindi, Bihar Hindi, BPSC/BSSC exams, IMD Patna weather) plus direct outlet
+   feeds (Amar Ujala Bihar, ABP Live Bihar, Prabhat Khabar). Keeps items from the last
+   7 days (curated.json hand-verified items are always shown, even when older), and clusters
    near-duplicate headlines by keyword overlap.
 2. **Hand-verified items** — `curated.json` holds stories collected via web/social
    search, each with real source URLs (news sites, Facebook, Instagram, YouTube).
