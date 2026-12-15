@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 07:24 UTC",
-  "generated_at_ist": "15 Dec 2026, 12:54 PM IST",
-  "story_count": 69,
+  "generated_at": "2026-12-15 07:54 UTC",
+  "generated_at_ist": "15 Dec 2026, 01:24 PM IST",
+  "story_count": 68,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
       "id": "story",
-      "headline": "महागठबंधन का क्या होगा: कांग्रेस-राजद ने बुलाई बैठक, राजेश राम बोले- हमलोग गठबंधन खत्म करने के पक्ष में हैं",
+      "headline": "महागठबंधन का क्या होगा?: कांग्रेस-राजद ने बुलाई बैठक, राजेश राम बोले- हमलोग गठबंधन खत्म करने के पक्ष में",
       "summary": "",
       "date": "2026-12-15",
       "topics": [
@@ -27,9 +27,43 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-15 12:46 IST",
-      "brief": "महागठबंधन का क्या होगा: कांग्रेस-राजद ने बुलाई बैठक, राजेश राम बोले- हमलोग गठबंधन खत्म करने के पक्ष में हैं। इसे Navbharat Times और Amar Ujala ने रिपोर्ट किया है।",
+      "latest_published_ist": "2026-12-15 12:59 IST",
+      "brief": "महागठबंधन का क्या होगा?: कांग्रेस-राजद ने बुलाई बैठक, राजेश राम बोले- हमलोग गठबंधन खत्म करने के पक्ष में। इसे Navbharat Times और Amar Ujala ने रिपोर्ट किया है।",
       "image": "images/story.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "two-arrested-from-bihar-for-hacking-bjp-mp-sambit-patra-s-wh",
+      "headline": "Two arrested from Bihar for hacking BJP MP Sambit Patra’s WhatsApp - The New Indian Express",
+      "summary": "",
+      "date": "2026-12-15",
+      "topics": [
+        "politics",
+        "crime"
+      ],
+      "sources": [
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckxVT2lmWWJwYWVkdnRSQlRMczZJdFRFdWV2TXhxUmlxOUstY2FPOWVhbEVrTFNhYTNNUDM0M0ZyN3gwdlZCMGZRV3FET1E1MU1xOWxDSXpublhXTzdqLXFmXzE2a002YnZiMGg3S2stbGV4SEZ2a0JYVmJfUmlxNFlSTnhhbUZmN1JYRmJ1OTg4eFJkRHh5SHM5QjBxNnpTeVdSYVZaYXVUQTl5RXRSeGZnUHh0Zk8waGQxV2NjUktjZ9IBzwFBVV95cUxNdFRyRDlZbzdKZHMxclBFNFA1dS01SkJhRHRQemlMT3A2dTVDWWxrLXFSR0h0WEtlTE9CR0tBZThnTVdTNTE0UWNzdVRYNU9rVHdjdjBSdjhEcTlNYkdVNTF3MjBabE1qeDY4NzhYSklleThSVUtvd0xIWnhJdTRGa3gtNFk0RVBmcjJ3dTNvOE9lSkJiVGM2MnVLNWExdUQ1VFpDUUZRVmRDTFRIN1A5TEFMa21ud2RFQ1M0aXdqNHlFS1hqNHRQdUcxVFF1ZTA?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN3FKMzRBbnRTbWtvbV9XN0t5UzVpNldqeEhqUnJ3V29za0J6bVl6VkNBU0dLU2xVQXFobmlWd1dZUGhrMXAybDdyWXVzWDJTdGFvOURLdUVCdEpqdm9PbThad2VoNHVEcEQ1a0NiUEpNcHpUak5FckppMTZwMzNnQVVURkYyMDBTYkk4ak9BdVpWUWNSYzI0dlFyakdLWWlqWS1GVUtNazh5dWvSAa4BQVVfeXFMUE5xODNNZ1Y4N2JyNDVWWG1sVlpGR1hWbDE2ZVZyOTRYdlJvWFE2LUo2TDV3RERFazd3VkRJa1MydGlXVkpDT2JROGpEeF9Fb2dRNXJidm9vZGdJU2J3Um1ILWVTQW9mMmRpMjNkaXNWNGVRMkJTN1BWUTVNZFktd1JPZ2V3Yk9nVF8yRXBlYXVlVjdSaE9rdzU0TE05YlcwakR2TW00U3hEWENoUnR3?oc=5"
+        },
+        {
+          "outlet": "Deccan Chronicle",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWlZXdXVzcHg2cUR0NDBjOG1zcDNjZzBpNVc4Uk9Yc2E4UlVuQjk1Qm9pcjhZMEhIUWRQTDJYYlM1Y3JhMXZzdnE4cFJ6VnVhQjRUVEllc2VwV1VhZ1FpN0NhUWhCRHBNTV9oc09mODZVYVRlWDBhMWxNNGRETkFGWGpMdXZGREhNSExQLWlZWE52ZUFsZ05EYkxvQ25wbzlnSjdqcnU2MUVwTG1RX3EwU0N30gG3AUFVX3lxTFAwWm5MbFdvamxUdXdWZ0JiRTJ2Ql91RUhmdnZOWlV2Y3ZJa2g2UzlRVGR0OFFBbElEQV8zVEt2TUVjUmVJaEJ3TXhlTWxMQzBjOW5EOFJqUGJFUEVrdTNWbWw4TlZLNkU3QzFRZENqRGxOZTAwcHJ6SFVIWllRRDdacHktTmVBRloyVHpSWTROVlZqbWNRaVRNU2NCYmMtWVhPZGxZMkFZXzVnRmxIOFNUamxuZWxqaw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-15 12:56 IST",
+      "brief": "Two arrested from Bihar for hacking BJP MP Sambit Patra’s WhatsApp. A politics-related story. Covered by 3 outlets, including The New Indian Express and Rediff.com.",
+      "image": "images/two-arrested-from-bihar-for-hacking-bjp-mp-sambit-patra-s-wh.jpg",
       "image_kind": "photo"
     },
     {
@@ -199,7 +233,7 @@
         {
           "outlet": "ABP News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWxrMk1EQlBMSTVYT09DLVI2MUx2YllYaVFHbVcwYzRiUEJ1S3E0cWtwYjFrVWRMQkREWHNHcG5UYU5WWmlEVFoxSVpyQmI1Vjg0MkZsMjl2bTJxX2xFbHl3SGxkZEQweEFETVFoWGphdkpZODE2OEg5SWNFWllMb294VzlSTmUzZklkTWJtc3BWMGZuT1h3N0R4MTFzeDdPNmNYT0dQd1BiSXNoN3VxQmpBUUxCTHk2bHhqNzRaVEpfOEFtVTVidWlXVTBraU1pSkVEcVZiWENsczdqOGFB0gHkAUFVX3lxTE5FRU5rTTloNnRieTdNaDhOYWFRajNOY2hRNU94Tlo5R19oU0QtNndGN3FRb1Q4WkFRQjE4dDh1OFpOZ29lQWVfblFJSTE0S1gtbWpkUjFWRnByMDllSmFmSFBBb3diMWdqVEQ1ZUxyS2dSSjQzSUlaQ2ZJOC05OE5Dd2diaTUtMmFLc1NmcU93ZWtKV21VdlZGNW11aWlCTFRTRVQ2aklhOTRDS0FPbFRFLXY3WkZrazRZc2hBVlFsMnRSeFM3VFV1enZnekgtNTJxNEZyaWc4MDZCS0pUZzhMVFR1Yw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORUVOa005aDZ0Ynk3TWg4TmFhUWozTmNoUTVPeE5aOUdfaFNELTZ3RjdxUW9UOFpBUUIxOHQ4dThaTmdvZUFlX25RSUkxNEtYLW1qZFIxVkZwcjA5ZUphZkhQQW93YjFnalRENWVMcktnUko0M0lJWkNmSTgtOThOQ3dnYmk1LTJhS3NTZnFPd2VrSldtVXZWRjVtdWlpQkxUU0VUNmpJYTk0Q0tBT2xURS12N1pGa2s0WXNoQVZRbDJ0UnhTN1RVdXp2Z3pILTUycTRGcmlnODA2QktKVGc4TFRUdWPSAeQBQVVfeXFMTkVFTmtNOWg2dGJ5N01oOE5hYVFqM05jaFE1T3hOWjlHX2hTRC02d0Y3cVFvVDhaQVFCMTh0OHU4Wk5nb2VBZV9uUUlJMTRLWC1tamRSMVZGcHIwOWVKYWZIUEFvd2IxZ2pURDVlTHJLZ1JKNDNJSVpDZkk4LTk4TkN3Z2JpNS0yYUtzU2ZxT3dla0pXbVV2VkY1bXVpaUJMVFNFVDZqSWE5NENLQU9sVEUtdjdaRmtrNFlzaEFWUWwydFJ4UzdUVXV6dmd6SC01MnE0RnJpZzgwNkJLSlRnOExUVHVj?oc=5"
         },
         {
           "outlet": "India TV Hindi",
@@ -218,34 +252,6 @@
       "latest_published_ist": "2026-12-15 09:52 IST",
       "brief": "बिहार बनाम तमिलनाडु मैच में बने 840 रन, लगे 37 छक्के, VHT में वैभव सूर्यवंशी की टीम को मिली 4 रनों से हार। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें ABP News और India TV Hindi शामिल हैं।",
       "image": "images/840-37-vht-4-india-tv-hindi.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "jagran",
-      "headline": "बिहार सरकार ने आर्थिक सलाहकार परिषद का किया गठन, डॉ. प्राची मिश्रा को मिली अध्यक्ष की जिम्मेदारी - Jagran",
-      "summary": "",
-      "date": "2026-12-15",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWpWUlJCWF8zbTlJaTRCQTB5dWFzX0U5U3dhWkpTTUJXZU1acnVxbVRHRFVoNzI0bmlGQTNFcGp1Y19BbkRUZWxsNVFUcmtWcW02dmE2OXNST0dDWWQ3OU5kSUxnaEk4THR2VHJ4UXlaVXB4X1haSzg3aGh6dnFkYW00WUpZaGVYYmZDNG53T2hlT0hZQXVUSWFBcHQ3aWtXUzhmOFlqV0RROW90VTZEdlowanJwZWc?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUzd0YlVYbHU5Ulh4M1NTUmNDazR2VGY2WTRWTkZQdXJOOE5Ib3Y1WmQ3ZE04aFZNdWNWS0JnbV9uNEpGOHdXT0RCN3ZoTTE0eG5jRHZ2X3c3Um01M2N5bWtvZzRwMlRKRTJvVk52eG5XRTZzTy15dzNTS3JESTNsc2plSlRabllodGNLSEdzRl9DaGxjRzg5S0ctSzJMa1VsSTNQeGc5amJBUnJORHhwVkxJSnFGakk5aTBpSmtwVWh4VGwydFMyeGQyR0l1dERtSFFjb9IB2gFBVV95cUxNVFdkNEFBS3l4dTktZXV1ZXdHWThqUUtJNjJFanZkNHQ3d25nczNRc2FXMzlWdko3TWVtU25EbzhLemlWX0wyR25GZXBieDBwYWd1dXBRdkdDZmUzRFcycmh4ekxzckx4ZGhfY3lQbFU3MTNodVZnc0R0RjV3azlpQlRydlVzaU1wTkZMblR4dHNKNU5JejkweUQtR1RZVkZ3QWRGZ2dMU2ZwZWpMREs5QllHQ2lXd3BKblNIOFJlU0dYOEpFdjRHa2dIWU1mZlp5Q2drT1JQd3BrZw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-15 08:47 IST",
-      "brief": "बिहार सरकार ने आर्थिक सलाहकार परिषद का किया गठन, डॉ. प्राची मिश्रा को मिली अध्यक्ष की जिम्मेदारी। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/jagran.jpg",
       "image_kind": "photo"
     },
     {
@@ -297,18 +303,23 @@
       "image_kind": "photo"
     },
     {
-      "id": "8-4-dainik-bhaskar",
-      "headline": "रेलवे ने 8 स्पेशल ट्रेनें चलाने का किया ऐलान: दिल्ली-पटना, दिल्ली-मुंबई समेत 4 रूटों पर मिलेगी सुविधा; कन्फ... - Dainik Bhaskar",
+      "id": "special-trains-indigo-6-dna-india",
+      "headline": "Special Trains: Indigo संकट के बीच रेलवे ने शुरू की 6 स्पेशल ट्रेनें, दिल्ली से पटना, मुंबई-दिल्ली और...जानिये पूरा शेड्यूल - DNA India",
       "summary": "",
       "date": "2026-12-15",
       "topics": [
-        "general"
+        "civic"
       ],
       "sources": [
         {
           "outlet": "India TV Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSWh2MVRZUzRNNkpDbjZ5ZTc4cjFGYnlScDZsZmxodHU2VEJaTEc1c0tjUWg3U2xoMFNFY1h4N0I1TlpoWE4wOEp3cnhlUzA4RUJyWjdmdUpjLU5Ic1VYS0lQaFp6UUpxTWFsMFFSSDg3Ui1uQWFYNTVBc1dGUWp6cC1VNkpRd2F6WFZFX3VZZ2szLVdxOHRWbEpnYUprNzhXRFdaUmoxVEdnT2NEdXNrVkJCOGZVSjNhd3ctLTFDTVBSYjlHVHYyZUFzdnk0V1NITjVLZWdzNGp4dUXSAeABQVVfeXFMUEU1cmE4XzlYRDRrUVVscEtrM2RVVW1TTWRRdC0xZE1YMDNsLWxmdjFRRy1PcXZKWXloNlJkLXJJRTB5Vjc1MnM4eVNaVldJMFR5ekNmUEhNQzlnM2xIUGdreEV1V2RlY3FKdFJ6V2JHbnJtLWZEMHIzckVSVGFrYU00dUkxcXU1R2taeUVzMWUwbzdEVEo2WUE1UV9uTHVNOTV0bHc1T2otLWpKemkwTnhMbTN0bHZCVHNFRnFlWlBqZjVETUl5UjRfcEg5cUFaUmZZNExiVkpYYXlNc2pjc2w?oc=5"
+        },
+        {
+          "outlet": "DNA India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORmZyTFF2ZmJaZ3JndGctZ2Z4MnJwYTZNQ1I5dFozNXFJS1VnT21sN1pfM1hTRkhwZG5NMnlsazFpZU9xMFh3VFVoMVkxRWZ5R1pmQk1GNVhnX1Z4cHB6Ym9kMTI4dHFlb3loQkxrcS10UnZ3Uy1rMGpadEdQbEVhdHBUYnZBOGRVUE5sTGtJUnpwRTVQZTZHTV9waDlUVUxmMlhlRVVCZnp0MG0tQjREdzh5UXB0N2x3Z25BNEVxYlZrNkdSRFVaSWxvRXpNcnlzTmdFUy1tM1NlQmJKdDJSa3FxNERvbk8zSDJKWTZZcjFIbGVzYkdR?oc=5"
         },
         {
           "outlet": "Jansatta",
@@ -331,12 +342,12 @@
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeW9NMHlQb2VvLXZ3R1U0YzdXcXZHaVpLRmpxaHdURmszSEFzeU13X05jcG5JWnVCWjRGNWdSd083QjJISmNGOXR1UE5wSlQzQllqeFBZZFNWcm9FeVRTSW1KLVg4S2hlUU9BdTNKdDE0Vm9JWDVxSzhmd1dlVGFHVXdNLVVVVFlhYzVtWXVCRWlydjU0U1dfOXB3ZFdsWGNRQmotRzhrZmszOV9UR2pnUkFEcnFMS2g4UGlvV0d5cy0zLWtaX0JVZThOb2xZeF9nb25RYU5maDh3dHPSAeABQVVfeXFMUE5YT2VILUFsZi02dzZSTjdVVDN5NkVrYldUMW9nM2E2VWdxTkRVT1FpMjJzalA3OVJmb3MtYzhKeHpSYmdBV1EzdWl4VUtoYS1KQ0xKX29pZlZIQkliT0RJX2ltN3pPYlFyaVhzb1hZQkJFdVpSZy0ySklNVy1HUDBFUTFXV3dvbzEwR0lmV1Y0QmdlS1pyRzRFc0ExdTVYLWJ3NHpFNDdlbTNoZ0Y5ZTAwcnBMdV9pekpCbk42WUFKLWxpQXJfZGJnSkFTamdzeXBGeUVCM29LS3QxOWdUMko?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-15 07:53 IST",
-      "brief": "रेलवे ने 8 स्पेशल ट्रेनें चलाने का किया ऐलान: दिल्ली-पटना, दिल्ली-मुंबई समेत 4 रूटों पर मिलेगी सुविधा; कन्फ... इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और Jansatta शामिल हैं।",
-      "image": "images/8-4-dainik-bhaskar.jpg",
+      "brief": "Special Trains: Indigo संकट के बीच रेलवे ने शुरू की 6 स्पेशल ट्रेनें, दिल्ली से पटना, मुंबई-दिल्ली और...जानिये पूरा शेड्यूल। नागरिक सुविधाओं से जुड़ी ख़बर। इसे 6 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और DNA India शामिल हैं।",
+      "image": "images/special-trains-indigo-6-dna-india.jpg",
       "image_kind": "photo"
     },
     {
@@ -354,6 +365,11 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnRDVlM5UlV3emhUaTZiRm9Ma29vLTZyRTF4Y3JUd3JTb3pkNElBaFFXeE4yTFUzVTJTRjBzTXp1cGljZEtsNXhaQ0VlbnlabURybGtCOFl4cm5UUkN6Vkp1NzVNTkhpdjE0aHdfSUduemt6LUpwTDY1QTZSLUFNTThPNHl4UkxFMU5YTU1PTHBMdmpCeHMyZ19HUlJwSElyME1pbVlEa1VpYnPSAbABQVVfeXFMT1NVMkItN1Y1S294Tl9yeEpyUnhvOHNSVFFFckE0MGkteFA0UlZiTzF0NnFFUXVWeVpWTkJzblk4Y0loNGFNb0RPcEI2OUxLSXZza3hKZ0JDRzFTNS1KVWF5YVE3RXIzckx3ZDMzTC14dHVldE00VXgwWDBZbEViaGI1WDh4bzI5T3ZsWnQzYkU1aVlxREVTcEZrZzFzd0JsdUFaX1oxQkNLWlBoQ2xoTW8?oc=5"
         },
         {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSEt2c0ZkcWtySklLczVBblFDR2JOMzFiaks2QU1zdV9kUUpoWEJ1UkNvMWM1SUpheWtMTldBeEhFR2pBRFNlQmxRV2J1Rk90VjIwQ0FIVXJTNndhZDcxUGV4VlN2RXZMWmc0NWZLbDlFZHVOS0xsZGxET0FLTG5aUnFsWkhYR2FVdjVDQS03ZXhDa1o3dENOZGhzaU5EVW12MmRDT2ZFYjkxaVloT0JEaGRyMDIweWZ4YW1DOVQ4MDZXWHp4NzJJWWpUMG9ULWfSAdQBQVVfeXFMUHlZeG42ZmI3bEExSkhRUG9EYzhlRzV3Q1JGVjFBN18wSnR0VEN1UXJLZmJQa19nU0p1d1NPbzYxd3dvMXNaLS1FWkI0MW90bWlXZHNuTzNCVzJ0WE5UcmtScFNSSURseVVjNTItUkd5NE0xV0dBcjRXU1laNG0tX0FteTc3NmdlbThRblJrdmlkUlRUVEtuazAxSy10bVkyaHN5N3NYN1R3TlZtaDk2Rmk1eGlzdnVvbW14c2t4eWxnbFpTT1ZxY3ZTM3lnZ1IyYUdERnE?oc=5"
+        },
+        {
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOVczVi1mUGJYM25GOGRHNTNfNUdya1JmdWVaMlZmNlJMZ1MxZDNFWW90eElYazhkVEJwNTM5TndUbmIzSS00VW1YUDNZOGpSQWd0MGRna3VlZHRfSUxpbVlyZmpzQmJ3MVp6NmJ5UTNOVUU5N2NRMWZqQm9Ub1NSN3Zfc3V5WDZ0YS1SdWVSaWU5eG1ITmQ3cE93UnJzLUZiYm1RbHlyRDk1eUpfU1B0MWs5V1o2bEFJeFlRYlVRR0VCU0dDeTZaeFBzWQ?oc=5"
@@ -362,9 +378,37 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-15 07:48 IST",
+      "latest_published_ist": "2026-12-15 07:52 IST",
       "brief": "Kal Ka Mausam 15 December: पश्चिमी विक्षोभ के असर से उत्तर बिहार में बढ़ेगी कनकनी, 3 से 5 डिग्री गिरेगा पारा। इसे Prabhat Khabar और Jagran ने रिपोर्ट किया है।",
       "image": "images/kal-ka-mausam-15-december-3-5-jagran.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "35-hindustan",
+      "headline": "बिहार में एक कंपनी ने 35 स्टाफ को गिफ्ट किया कार, कारोबार चमकने पर कर्मचारियों को मेहनत का इनाम - Hindustan",
+      "summary": "",
+      "date": "2026-12-15",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2ZfMnZJNTZBX20wNUZ4RlZuUjM1a20yd3NQWHNEdVBLVXZySnZHRmM4LTVwNVpKemFFS05JRm1VVFFJUVkxVXRMZHVhZHZpeURWQTFZbjN0cGVQRU5RRUo2dzFjZE9rUHFOYUxZcVBPRWRpUXB5cHBrTWxiSnQ4SjFiOWhNRlNTSGxHRTA1MkZOSXFkRDhKN2pkbkdwV21NSEJ2R0lvVmN1ckV3SVFoNTVSazlhU1dzVkJVRmZ4aGJCZlRSZXE0cS15VHUwZkFt0gHWAUFVX3lxTE81bDNTYkQta1hjelNwSXVvdG15QWhwTXhFUzFadjBIWXYtYkltMDBJOGZLMXdXdlFsbzNkR2w0cEJvbFMtbEg5ZXhKSTlTRFQ3MmNJRjdRUEZWd2tvazVxeXJHQXlDY0x1dEZ2Z2pMS0lvd1NUaWR1M0RON2dFcUUyTXBGZnh1ZUZOS3A3ZmI4ZlNjTGdoZHZidjVjZHk2SGhJUmF6bzU4ZXVsSUlXbGRSU0NoelBDU2tXRkZyMkxUYXJ1MWFoZG91QndNVTY5NDhXcXp5Wmc?oc=5"
+        },
+        {
+          "outlet": "Hindustan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVE54RHlCRXhheG5Sc1U3VldNdTctWXJBeERzR3cwcFdsNF9tbDkxQmRmRmtNTm5EWmo2S09Fc2JCQXJGQjk3cUpUSHlfS3hEVTJzaFRTREFTcy13UW11VVpvNW1pX2ROTnpXOGtpVzV4MEtRNXJLT25Vcmc3dDR6Z2hJRGxRRll3ZUdFckNRTzZLYmhJYjhweGZuQTJKalZESi1sQ1hqNjVOVzlEYWdUbHhDNjdIbkp0V0R4Rkl0Mm9xQdIBxwFBVV95cUxQWkhHbmdHSDBQRmU4Ri1RbnBLNkF2S28tNmJjZk5YLXVjTTBBbmNocWNEcnRxV2UyUFRVZkF4Z3hTalJlWURQX204MU9UY1hrcDdnMU1aUzRBdHRNdXJFcGNJVVhrOXhTQlRFODJWTG04ZjRNR094SzdQUW01am03WmtLcnQ4cmwxZ3A1VlI3RmNIdEZTYUxHX3ItRndaVTh0dVpmTXJrSWt5Wm9GT2g1RGpZUjB0eDQzRUlyNkMzaHRWdnRDWUd3?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-15 06:43 IST",
+      "brief": "बिहार में एक कंपनी ने 35 स्टाफ को गिफ्ट किया कार, कारोबार चमकने पर कर्मचारियों को मेहनत का इनाम। इसे Navbharat Times और Hindustan ने रिपोर्ट किया है।",
+      "image": "images/35-hindustan.jpg",
       "image_kind": "photo"
     },
     {
@@ -396,32 +440,31 @@
       "image_kind": "photo"
     },
     {
-      "id": "two-arrested-from-bihar-for-hacking-bjp-mp-sambit-patra-s-wh",
-      "headline": "Two arrested from Bihar for hacking BJP MP Sambit Patra’s WhatsApp - The New Indian Express",
+      "id": "13-3-jagran",
+      "headline": "बिहार भाजपा किसान मोर्चा को मिली नई टीम, 13 प्रदेश उपाध्यक्ष और 3 महामंत्री नियुक्त - Jagran",
       "summary": "",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "topics": [
-        "politics",
-        "crime"
+        "general"
       ],
       "sources": [
         {
-          "outlet": "The New Indian Express",
+          "outlet": "Dainik Bhaskar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckxVT2lmWWJwYWVkdnRSQlRMczZJdFRFdWV2TXhxUmlxOUstY2FPOWVhbEVrTFNhYTNNUDM0M0ZyN3gwdlZCMGZRV3FET1E1MU1xOWxDSXpublhXTzdqLXFmXzE2a002YnZiMGg3S2stbGV4SEZ2a0JYVmJfUmlxNFlSTnhhbUZmN1JYRmJ1OTg4eFJkRHh5SHM5QjBxNnpTeVdSYVZaYXVUQTl5RXRSeGZnUHh0Zk8waGQxV2NjUktjZ9IBzwFBVV95cUxNdFRyRDlZbzdKZHMxclBFNFA1dS01SkJhRHRQemlMT3A2dTVDWWxrLXFSR0h0WEtlTE9CR0tBZThnTVdTNTE0UWNzdVRYNU9rVHdjdjBSdjhEcTlNYkdVNTF3MjBabE1qeDY4NzhYSklleThSVUtvd0xIWnhJdTRGa3gtNFk0RVBmcjJ3dTNvOE9lSkJiVGM2MnVLNWExdUQ1VFpDUUZRVmRDTFRIN1A5TEFMa21ud2RFQ1M0aXdqNHlFS1hqNHRQdUcxVFF1ZTA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVFhiZnZnR2c5Q2gybXZBYzNIbjRaOE9ocXBnZ1pucDR4WVR0TG5FaXZlMU0xclVyQkxHQVQwRGZlVHhFOEI4OUxaQUFfTmhQOGtDOFgxMlNMUEdLVU5adE85Ql9nbEZYazhTT1cySjFrdTNqMk5HZ1dRM1J3SWpGTWNwRzA1bmJmY05FQlFxLTF2MEFFMWh1X3R2ck9VOW9ua0JjeGhJYzBFME5naXRnOFpqN0xUT1VvVlo2dE5RM3VFTE1hSFVzZjJrU01pZw?oc=5"
         },
         {
-          "outlet": "Rediff.com",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN3FKMzRBbnRTbWtvbV9XN0t5UzVpNldqeEhqUnJ3V29za0J6bVl6VkNBU0dLU2xVQXFobmlWd1dZUGhrMXAybDdyWXVzWDJTdGFvOURLdUVCdEpqdm9PbThad2VoNHVEcEQ1a0NiUEpNcHpUak5FckppMTZwMzNnQVVURkYyMDBTYkk4ak9BdVpWUWNSYzI0dlFyakdLWWlqWS1GVUtNazh5dWvSAa4BQVVfeXFMUE5xODNNZ1Y4N2JyNDVWWG1sVlpGR1hWbDE2ZVZyOTRYdlJvWFE2LUo2TDV3RERFazd3VkRJa1MydGlXVkpDT2JROGpEeF9Fb2dRNXJidm9vZGdJU2J3Um1ILWVTQW9mMmRpMjNkaXNWNGVRMkJTN1BWUTVNZFktd1JPZ2V3Yk9nVF8yRXBlYXVlVjdSaE9rdzU0TE05YlcwakR2TW00U3hEWENoUnR3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUh0aTBuNlVzWW4tZHRQcF9DQV9SRXJ2YzFaWDZjS090d3hFV0xWRHZKYmtqQUs2N1k2MXFYckU4bkI3M3VnT0ZmSXVfRFp1QzVSd05xdF8wREVIc0p6MWR3SldpY2RGNUM3MjVaeFJqT05hMFI1NkpUN3UyUTk2YTNEOS1tQ081MVE0Z0ltcXQ5WmJIWjF2czNCcnp3N1lJSGNhdzc0Z3ktcE9ONXVYZlM3UnQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-14 23:10 IST",
-      "brief": "Two arrested from Bihar for hacking BJP MP Sambit Patra’s WhatsApp. A politics-related story. Covered by The New Indian Express and Rediff.com.",
-      "image": "images/two-arrested-from-bihar-for-hacking-bjp-mp-sambit-patra-s-wh.jpg",
+      "latest_published_ist": "2026-12-15 05:30 IST",
+      "brief": "बिहार भाजपा किसान मोर्चा को मिली नई टीम, 13 प्रदेश उपाध्यक्ष और 3 महामंत्री नियुक्त। इसे Dainik Bhaskar और Jagran ने रिपोर्ट किया है।",
+      "image": "images/13-3-jagran.jpg",
       "image_kind": "photo"
     },
     {
@@ -696,36 +739,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "151-14-48-jagran",
-      "headline": "बिहार प्रशासनिक सेवा के 151 अधिकारियों को प्रमोशन, 14 बने अपर सचिव; 48 को संयुक्त सचिव की जिम्मेदारी - Jagran",
-      "summary": "",
-      "date": "2026-12-14",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGpiRWFKcGJFUGtBaE5VMGF3ZEQ5MzFRaUVsSmJmZk94VEhudEIwdXBEUS1GYWxuMGx6VVJlbk5zVnF3TGNHN0M2QktKajR2RDZ3MFJzbl84aGhOb0tWY3ZUUEp1bVc0Mm5jNTNnSERCLXE4ZDJERGVha0RmZmNJRlpmcFFOYUV2RF93a0ZSaUNaVDFlVzNtVzBXZy1GNmd4aWJQZFJ6RQ?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSzVoNE1YRlJ0VFBlOEpfLUp5b1NKSll1N2Z0WHQzSkwzYl9ES1RsdnpNR3Q0U2FHR0NIaWpyX3JtMlZ4OWFLZnRrQ3VZcllXQ2xlQkdvRnRBVVFrWURQeml6N1lPc3dfSjVGQ1RBRFFxbkdTcXRQNVplZkUxYzFnMkg2cDY5dlFETDVCaVZCUGNIOUVtbVJIN1NFZDAwdGNRMnNn0gGoAUFVX3lxTE5zbnVlOVhadFBFS19WekN0SEViR09nQzlnNWhXdV9rOVpRTEFCdW5Ja043R0ctT0RRaGRQcHJtNFFUTGh4TjdRSjhUVmwyOFprZEREU21QcXMyaEs5SGxFUDRiSmlRZXBWa3AtT2Q4SWhFZUpyaTlEMmZvSHdScTVNZ2l3WFpVQnVBN09yajFZRWM4aGtfRlhUOUtHakNTSmRoZHR1a1hzSA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-14 18:32 IST",
-      "brief": "बिहार प्रशासनिक सेवा के 151 अधिकारियों को प्रमोशन, 14 बने अपर सचिव; 48 को संयुक्त सचिव की जिम्मेदारी। इसे Jagran और ETV Bharat ने रिपोर्ट किया है।",
-      "image": "images/151-14-48-jagran.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "union-home-minister-amit-shah-presents-president-s-colour-to",
-      "headline": "Union Home Minister Amit Shah presents President’s Colour to Bihar Police - News On AIR",
+      "id": "amit-shah-presents-president-s-colour-to-bihar-police-hails-",
+      "headline": "Amit Shah presents President’s Colour to Bihar Police, hails decline in crime and security improvements - DD News",
       "summary": "",
       "date": "2026-12-14",
       "topics": [
@@ -739,27 +754,32 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1BSazRPeDk1UENvOUpvblpESndIYVBaZ29fTl9ZNE93NC1VMGVwVVRsTlNWREdjXzNLckdxRTFLdFFYcEF3dDNwamwzRXJZVE5yN0Q3R09MYnl4dnphUl9RSTNSMEhTby0yU1RlNkZ2UGZwNzFJdUh0QUhuaDlHQVlNR3duOE9rTjUyemU4SGdkZ0JmbTNtNzRmNVhCNzhtRWtkaQ?oc=5"
         },
         {
-          "outlet": "The News Mill",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmdCMGhKeXB4XzcxOVFKWVpWOXJMODQ4QkFqSmJKT0RsN0EwX2ZKT0ZULXBWQkt0Z2lkOVNlUGEyWFZJZ0lfblYxOXpXNTZoZlU2ekRsU3gxaDh6aU9UZncxWUZRQTV1dEZIbnY0T1RYRlVVMV9rcUhrYzlDdjNqT2NPY3I4NUQza3FGQmdkMG5rOFNxRTN3?oc=5"
-        },
-        {
           "outlet": "NYOOOZ",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGFZRFlETk1hTmxsU0tWckg2cXV4UXV4VEg3dW51YVF5QmpDQjE4WjFaT1R0VE1lcFRvOVY3cVFPM2EzZkZKeUtwbkgzNjUyWmt1MHBiUGRybEQzZGRWaFpUUU5lWnZUN2JtVm9EeG0xT1hNanRaS1ZNWFVQZUpPSGdGWFFwWEdBWHFqVkQ0Z3VHUl9LZVh4alB2WFI2cGs?oc=5"
         },
         {
+          "outlet": "The News Mill",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmdCMGhKeXB4XzcxOVFKWVpWOXJMODQ4QkFqSmJKT0RsN0EwX2ZKT0ZULXBWQkt0Z2lkOVNlUGEyWFZJZ0lfblYxOXpXNTZoZlU2ekRsU3gxaDh6aU9UZncxWUZRQTV1dEZIbnY0T1RYRlVVMV9rcUhrYzlDdjNqT2NPY3I4NUQza3FGQmdkMG5rOFNxRTN3?oc=5"
+        },
+        {
           "outlet": "Manorama Yearbook",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNnR3THBHM1NsTV9PSzVVUGRPbkVaME1la3Q0UTFrZmFVSFlDbWtFbUlCYW40YlQtbDRHM0hLVVpYNU4zeE90Z3dJUFhaNG9TNHQwU0xEZGh0Z1NaNHZlV0NCR2NUWXM1cENpWDZ0NXg5MEFBMXZ4YWg5Vjlwc0VMVElMdWszbTFyemdOc2ZhVnloaS1FLVpwRkdGSG9DYV9QY3RlcGVGVQ?oc=5"
+        },
+        {
+          "outlet": "DD News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTnYtYTR3UE1KYW1GTEw3YW9sQVVLdVIyeEpmaXNIYXBqYTdBQUJ1YVU4UG5LNkpfSkw1QnNHb3hSVFp1NS1UbHhrbV9oQ0hDUEgwalM0Q01TM01QMng3X3g3Tk4weUxLd0Iwdk5qNFpjRFJ5QjgzT2dwRmY2QV9jbVhrb2dyUFB5ZlJ6Y05QcTBIVGhacXdZU0VhT0pZZzRaVVpmNkxkcHZhS3lfd3N4Zkk3RU11eURlVmJCZ3RnQ2k0V3kzdEE?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-14 17:29 IST",
-      "brief": "Union Home Minister Amit Shah presents President’s Colour to Bihar Police. A politics-related story. Covered by 4 outlets, including News On AIR and The News Mill.",
-      "image": "images/union-home-minister-amit-shah-presents-president-s-colour-to.jpg",
+      "brief": "Amit Shah presents President’s Colour to Bihar Police, hails decline in crime and security improvements. A politics-related story. Covered by 5 outlets, including News On AIR and NYOOOZ.",
+      "image": "images/amit-shah-presents-president-s-colour-to-bihar-police-hails-.jpg",
       "image_kind": "photo"
     },
     {
@@ -925,42 +945,19 @@
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT2h5WjAzbWkwSHNXZkQ4aDYxdkMyb1c0djRwQlFNeUx6ZE5MMVRYLUlmVXlDdWljQWVXb05WeGZ1bjgtT1NYMXdiSWtXSzhqdGlZcFllenM1QkhCZi1xanFHN2k5bUwzb3RDalg0LWpESTZ4TmNIYXlKMG5INGdQaFdpdEQ5alZhR1g4SUQ2dzlFdXNBSjI1VFREb3BtSjJ6Mk9Hd01xUkhtUDZuTkJzcDlhQzk4ZUlJcEhKd20zem1TRHBxNC1hbXhYWkhxRngwZXlmWXhXd3puUzh1a2FPN1RwWFRzWTN6VnM1Rzl1c9IB9AFBVV95cUxQTU43X21oMWRBN1dhUFNOQ2ZEM3gxcmlhYXREbHg2Q0Y1ZGtUek11cGtJem9WUV94OUdyelFzNG8zWkRjUjlISF8wNV9tSERodlgxY3NCYnRJOG1JamdCTXA4MWM0d0NuT3dYVlhRVm54bG1VdldYTjFGV3luRGgyNmFzMzdESmFWYTZMdkd5am16bVUtTmQ2TVpWVzFNVGJMZGFqR3JRTTlhS3ZuWndod09yN1BpOUFBU3Q3Qk1ydUIzSkNRYUZiUmtVX25rcXp2Vm5vVkVFdFdTaUF3YXNTdFFqaVUyZ29Jalh4SGdEcVFpNVlu?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-14 13:36 IST",
-      "brief": "Newlywed arrested in Bihar for allegedly biting husband’s tongue off, claims was forced to marry. A crime-related story. Covered by The New Indian Express and Hindustan Times.",
-      "image": "images/newlywed-arrested-in-bihar-for-allegedly-biting-husband-s-to.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "navbharat-times",
-      "headline": "माइक्रोसॉफ्ट सर्वर गड़बड़ी से बिगड़ा इंडिगो का शेड्यूल, पटना एयरपोर्ट पर कई फ्लाइट कैंसिल तो कई लेट - Navbharat Times",
-      "summary": "",
-      "date": "2026-12-14",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1JILUNBaFlBSUttSmxEclh6ejFTUWxjVjIyelM2eTNXenVob2FZbW0zaVdEeW1FX2l0QXR5NmZFTnY2OGhnZ0tvQS0tN1RQSUQ4c213RkVRQnViX0YyMy1xa1dGcVItdUdsZDJnczJHWlBuZnlzbDZLQ3drNnVldFBFZ1BaTGw3N3I3V0dWS1FaTTVSMnE4azlMY2hNV085S2pycmZQRU9sbExUR0tjcnRBR2FZclVP?oc=5"
         },
         {
-          "outlet": "Navbharat Times",
+          "outlet": "India Today",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV3lJYVdrTUg5emdkZDZDZWNkb29zZHJoZHRXUEhySHh5cDZ0VmFJVHRKekUxQWJxZjF0RVJWOC0yQ0taQjZRU2hpeGo5eWZMbjZINXpsMGVmYm1kN2RicjZQRnpfUnI4Z2ZyNVBOY3BxRFQyUkZyeXVRQ3NJQ0VRcGptR3N4eXd0QUpMZTV1U3JSN1dZSHAzdzFqajRwc1Bkd25yTC1kODduQWN3WURZZUNobVFqb19NNzRTeVA2cnd5Z292bUZjZHpvbVdGVWY3SmRsRGhGVGxVV25VN1J3VzB6bU9XRHVNbjR2aktBcVc0eUI4OWFJd3RJY0lsUXJQNWxR0gGIAkFVX3lxTE1jUnZJS2daU3NpMEM1ejhSMFhkTnB1RE9MNW1yY0syenJpcFVCaUFhZXg1MjRxaTdkLThRZ01FalN2WlNZS3pGVm1lUjZIYzZQY1VmekhZQV9vM21MQ1R4amg3QzBkVG1DNVNTUzZSM2pVak81TG1XblhIQ0lfXzRrb2M5NU9COWk2Y2NIMmRNT2N5VEg2S2cwZFZldEFtc2g1LThzeFlKQUpqOVZneWJVWnNkaEVaZXAtdnF2U28wekJFemVMWjJucVVWU3h5RW1IQ2RlYWluR2dlQzhRcWpOdzd5VTRESnA5RlZ4MDlvTG96TXVkb082RV9zcHFETXdrZDVmUFNnRw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWUp5WHhaN05MRHNnMk1HQzc5amdJSGRKMWtJSVItODVGbmhlSTFGSzlJWFhTTkhITlNuNUh3eXd5SG1WZGstUm9lbHRVbllRZXZYN3V4UjlRTlgwVEg1cnNOV0xFTEsxV216UFV0cV80RzBaNDJPY0w4UzRCNExoQWFEajhGbW5IQXdjd0k1SU45dFU0bG92SVZ2bjZSNzN1Q1IzSTlrV0o3MW5kTWRJc2pJZkdLc0c2aHFRcU1MamUyMU9jaUFhV1MwOFRYSThEcHNaLXZHOWrSAd4BQVVfeXFMTUQ1VDVTX3pzNjNlQXpjdXcyVXFsYXpYbDF5Y3VYcDB0TWJKY21CS0k2S1dOdVVQTUJzZEJ5djZFc05BWGtna1NmbGJael9VeVJoMWRveUFGelliNnZQem5iQ04tS3lzTW9GeVN3bldRTEhLZzFqLW5GUkdYeXJ6WkNJWGsxSlJDTDl5VDBkZzFIX1JLRkpCRlVKMnpCTzRudUE5UlEwX3d1ay1BYlc2YUVxaWRpUEc5alVaZWdvcnA0cl8xcHFacDk4VEQySUJoR0pUcURSR2FKTk12Unl3?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-14 12:39 IST",
-      "brief": "माइक्रोसॉफ्ट सर्वर गड़बड़ी से बिगड़ा इंडिगो का शेड्यूल, पटना एयरपोर्ट पर कई फ्लाइट कैंसिल तो कई लेट। इसे Jagran और Navbharat Times ने रिपोर्ट किया है।",
-      "image": "images/navbharat-times.jpg",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-14 13:36 IST",
+      "brief": "Newlywed arrested in Bihar for allegedly biting husband’s tongue off, claims was forced to marry. A crime-related story. Covered by 3 outlets, including The New Indian Express and Hindustan Times.",
+      "image": "images/newlywed-arrested-in-bihar-for-allegedly-biting-husband-s-to.jpg",
       "image_kind": "photo"
     },
     {
