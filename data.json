@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 10:54 UTC",
-  "generated_at_ist": "16 Dec 2026, 04:24 PM IST",
+  "generated_at": "2026-12-16 11:24 UTC",
+  "generated_at_ist": "16 Dec 2026, 04:54 PM IST",
   "story_count": 60,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
@@ -65,7 +65,7 @@
       "latest_published_ist": "2026-12-16 16:13 IST",
       "brief": "पटना के सरकारी स्कूल में परीक्षा के दौरान आग लगने से हड़कंप, एक शिक्षिका बेहोश | Tap to know more। इसे 7 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और Howl.Link शामिल हैं।",
       "image": "images/tap-to-know-more-inshorts-inshorts.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "news18-hindi",
@@ -93,6 +93,40 @@
       "latest_published_ist": "2026-12-16 16:11 IST",
       "brief": "बिहार कांग्रेस में बड़े बदलाव की तैयारी, राजेश राम की हो सकती है विदाई; किसको मिलेगी प्रदेश अध्यक्ष पद की क... - News18 Hindi। इसे News18 Hindi और ABP News ने रिपोर्ट किया है।",
       "image": "images/news18-hindi.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-to-get-first-aerospace-defence-park-in-bhagalpur-with-",
+      "headline": "Bihar to get first aerospace, defence park in Bhagalpur with Rs 500-crore investment - The New Indian Express",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "crime",
+        "economy"
+      ],
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ2lqSHRpQWwxWmMtWDFwR0djZG5Gc09mVWoxRkg3LU9wZDBEdjNTcnRHcFp3Yk1aZE0wa0dIWXh1YV9QTmoyZlFHVFJMLTY0eUN2bkM2NmNOa1B5cWx6MDQ4M082UHBDWUdLMEFJcTA5alVVdmh1RWVKeXRDRHd6QTN1eFBqczQ5c3JNT09lZ1g0bnFKbzE3QTktMmtuVHhQTUowbXBaZGlNMlhpWjdjVmpzYWU4M0ZVRFhNcVJ5QS1rbFU4SGo1VmxvNjktQzhJbThkMGN3UzZGcDVyR1NOVnBDdElwcW5kS0lsXzNLRHNFQlRZZHpmaWR1alRTLW1YUUZYUzNRcERpTknSAcABQVVfeXFMTzZPZkdpeFY1c1dVTUM1MWdLbUhVcGUxdVpoa0MwTGRBQVpRZTZBTmtrYXUxenN6cHM1Z29mRHVVeEZSQ3hTcUtBMjBvSzZjQ1ZTek13eWJYMmFqSVRuc2t2MFl1azkyQjdOLTlyYXFZM1kyVjlIeDEzUFNEQWZFdGc5SGt0Zm1UV1RrbkFNa3pwaXZFazU1dmE4djkwS0REQThtakFnV09JUXlYbm5KQ0RhU0NlVWpRR0pIRmVOWUI5?oc=5"
+        },
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXV1NzdzUF9ZcFJvQXdwLUxWSThlSU1ZQUV2LTJsVGtrZW94RkhBNHB4NlNPb0dIdTJoZ1NEMFB5bUpEN3lwclZ2S2FBN0FrYXFSZXc3Ul9sYnBUOGVFcUJBMGUyQ2dmbUViLV9nUUhEU0pBRk5rSVkzRlcyWlhxVjBKOVFzZ1BQWkNhR3F0M1YtUXpqdVZYUkpmTXNRMzZHeWFZN0t0ckp2OFdzYmtFZXVVLW95dUQtQ2xhTlhrLXREdUFRN3NZaGt3SEJ1THR3cHF5SGJnLVrSAeYBQVVfeXFMTWY1dmJacG1oUUtGd1llMDhTbGUya2RSWF9zWFZUODh5dlYxTlpqdE5nWFJ2M19ORm1LZXl4V2U1a3pjamRzRFh4VFZLb19Wa0ZzRlR2X0VqZnVvemUxbVlSU1FFV0tGbGFlRDBEdDJiLW1GcHlqcXF5LWlYT2YwVDVOUkVMR1VDVTktLW9uWjNEX2xOT1pSQ0o3RGhvaktDd2dGdDFOWG9KQXBnTDRoVTFXa1VpQllDZXdoREdVaVF3TkVaenhEYTJOUFItY0FvVVlsZnlHQzN0V3MwbENLNG42eUJHR1E?oc=5"
+        },
+        {
+          "outlet": "Swarajya",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkFIZHc4SzhQb2xXenNTcmN5cXJMS2pDVUt5dmpNRV9VZm00VHhPYndUMXRLNGFqN0NQVU9MMDZlcjlXT1F3NER6ckRObVRWbXJJSWVWX2FXaFdEZUhoMzhhaDlfRHJGMWpGa3VKV3p4ZnZvaHNOT0puRXBpUm1IazN4NzlUSGVBYUxGTEN4SWZpTWdxUDEyaEEtZGc1WlROaTYyMnZjeEhiblJBeEZ1Z251VnNlbDFNMVEzWVZB0gHOAUFVX3lxTE9VRGMwcHp1OC1ZeVBQN1dVTFNOOHowbExEaTVBOEppUkJQc1Y4RndYaVdfSG41alkxMnRPX1pDUXl5MHpXQnhkRFF0MTB3WDVtNDR0aXJPQkNjS0hPNmcwUVdxdEY2b1VvWm9DSWhPUXlaVzh3RzdDVmpXVG5QVFBId05kU3JsOFcxRmhBallVS0owbkZuNGY4dFZ4WlYyNlhFbXJNc3hzZTZySWp0RXA2X1lkUjljRDctZXB0b09FNnJ1cjc1NW95a1ZkZHVR?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-16 15:32 IST",
+      "brief": "Bihar to get first aerospace, defence park in Bhagalpur with Rs 500-crore investment. A crime-related story. Covered by 3 outlets, including The Times of India and The New Indian Express.",
+      "image": "images/bihar-to-get-first-aerospace-defence-park-in-bhagalpur-with-.jpg",
       "image_kind": "photo"
     },
     {
@@ -203,8 +237,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "brc-55-dainik-bhaskar",
-      "headline": "दानापुर BRC में 55वां विजय दिवस मनाया गया: बिहार राज्यपाल ने शहीदों को याद किया, कहा- उनका बलिदान आने वाली ... - Dainik Bhaskar",
+      "id": "bhaskarhindi-com",
+      "headline": "बिहार गठबंधन टूटने की आशंका के बीच अजीत शर्मा से मिले प्रशांत किशोर, कांग्रेस विधायक ने साथ आने का दिया निमंत्रण | ????? : ?????? ????? ?? ????? ?? ??? ???? ????? ?? ???? ??????? ?????, ???????? ????? - bhaskarhindi.com",
       "summary": "",
       "date": "2026-12-16",
       "topics": [
@@ -212,55 +246,32 @@
       ],
       "sources": [
         {
-          "outlet": "Dainik Bhaskar",
+          "outlet": "India TV Hindi",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX1FDY3pabGtfLUtPdUJKc09oQmJyc01Hc2RSM21hc01mbnU0QzhHZVFFVkhleUVqamtJNjVKUDktaEx1SGRJLVBrcHQ1UC1MZVpWcDA3SzA4NmhZbUItejllVkg0bEdIdGd5WFVaUVBXSXYxR0FjVWtVYlBwYTNaNXJTQTBDcDY0dzNFVnluLW16WmZIQjc4U2pTU0tLVmJDQXNSSXJBZFJ0ZVBvcTJBUDU5c0pCR1B4NlZlUzlHZjdqR0hZci0xR3ptRjNWazNvaFgw0gHYAUFVX3lxTE42OE9uWUVhYy1CaUg0VEZPVUJrMHpWU21TU2k4ZjAxU2lubk40OVZWcHExQmQ1WUM2MzFmeDVsRXBobjc3bGVBR0N4LXhEeXlndlNYZDQ3ZFMwWFBjMmVsd0hlcUZoa1otay1VMmVodC0tSTMxekEzOGpSRzREeDA1YTgyeFlROEZVeWZzbHBKcnQxMkxpVVJ3MmkyaWRzZmJuVU5ydUdyMzd3X045UHo2aHRyc3hudnFpckNMbmRHSWQzYlpZM2RwN1Fad3VwX1VMWWtzTGRTSA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2ctdUpieUpxellaQmVuRmk2a1BpMFZGZnBDZGNaUl9TV1QyNk91aEp6Q3JzRXlaSVZmOUJqTXlMVVpfRmliZFZNcHI4cHYwYmxmVzR3UlV6djBXZ2Y1aHB4by1QNzQ5U2dOaFRVbEUweTJoZ1BsZzk5d2RPOWVQSUpiWDJsTWxLM09qVEw1eHZkVExvQVJFZWZGaFV5ODR4VExwd01QakhmcFVzcEZ3T1E4M0bSAboBQVVfeXFMTkhMbmpOWkhEZEdRQ1lLQXRIaVMzSi1KTjFsRWdidWI1SENEMXBQUWF3Y01jZWdfbkhaVTJWU2lNV0kzMGZwaFhyTmtIR0EyUzM0ajllVzdERzZVVmpfcmhmVzU5YUozdFRpc2liMXVBUVJ6dTY3ejIxOG01MVZHSWZWYWlHckIwNkdYcmlMaHUyaFZpemxCbGNhSUl1RHJ2aUtUTWNhWmt1WTBtUERfU2QzZHZXUnBPcjZn?oc=5"
         },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajlZeU1IX0MtMHZfRDMzallwcGk5ZE1Ic2lKTkF3eFVkVEF6YWtoQ3lNcXFJMlpsQlVvWmJZM0x5YWNHQ1E0SVp0MzBoWkJabnM0NTdKUlFsTTBBUXh1ZFlIV2NQcVFFT05RMlZKVUc2b1RVZVdrMXF3WW1Ga3JKSVhsQ2hOYTdXaG44M3padW9BeWdiMU5rUUhMLV9qel9Da09EWEpJNjM4dnZqS3o3Szl3emxCTkpCb2ZLdF9pVdIBxAFBVV95cUxNb0JDVElEWC03eWJHR0lRbjBKVUdvRnloU0ZwcjNYSXJKWmZvUkNtV25OZjBzbjg1T2ZmUm9NN1dCMkJEMVhjSFFzalVNUWNkN1d3bW1nMVB4dGpmUjcycjcwV2FiTmRxYm9JaGlRS0Jzd01PZFM1NFJDRjNuSlJXUTJ5MTdyenpwNm05WjV2X2hmcVNhM1VsdTFKMnM3NkNHMmpfRldHd1NJbV93RHFIWmVnVEtMbkFLMVJISWV0LWtQY0tj?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-16 15:20 IST",
-      "brief": "दानापुर BRC में 55वां विजय दिवस मनाया गया: बिहार राज्यपाल ने शहीदों को याद किया, कहा- उनका बलिदान आने वाली ... इसे Dainik Bhaskar और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/brc-55-dainik-bhaskar.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "india-tv-hindi",
-      "headline": "'दल नहीं, बिहार के हितों से हो गठबंधन', बोले प्रशांत किशोर; कांग्रेस विधायक अजीत शर्मा से मुलाकात के बाद सि - India TV Hindi",
-      "summary": "",
-      "date": "2026-12-16",
-      "topics": [
-        "general"
-      ],
-      "sources": [
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2ZLUm51ZWs0bU45WHYtd19YdEh4Qi1WTUJGOGZPVUN2cUVBeFV4QnktT0s4cGF1UUFpMkFJdUM1MG1PZ3dDUFVYVmJJeXVURjRPQVJGc0FINUotX3FwNEJCNnFrQWxNWG9xWUlTQ1Vjb0RYTGt2dHpQM0lkR3hpeGh4MzhNTzJZSTFGdXNuaEY4dUNhOGJjQ2NOT2phc0tNeXfSAacBQVVfeXFMUFpYeVYtMExqUElpT1dLYW1majJ3bS15RDItS19NLS1nczBGbDRybkwwUDIwVGd2QWsxWkVQZ3RMWkYxX3ZlN1V5eHpXalRqY1BRM0FmejZVTHk0WjFFdGRCck1ROXIweE9vam8wTTUxVVdSLXo2S1RBYmh5N3NhMVZjQUt5NXFoU3RVbXpYTlZvU3A3cHI0aU81T25nLWtyNFFEMEUtUDA?oc=5"
         },
         {
-          "outlet": "India TV Hindi",
+          "outlet": "bhaskarhindi.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2ctdUpieUpxellaQmVuRmk2a1BpMFZGZnBDZGNaUl9TV1QyNk91aEp6Q3JzRXlaSVZmOUJqTXlMVVpfRmliZFZNcHI4cHYwYmxmVzR3UlV6djBXZ2Y1aHB4by1QNzQ5U2dOaFRVbEUweTJoZ1BsZzk5d2RPOWVQSUpiWDJsTWxLM09qVEw1eHZkVExvQVJFZWZGaFV5ODR4VExwd01QakhmcFVzcEZ3T1E4M0bSAboBQVVfeXFMTkhMbmpOWkhEZEdRQ1lLQXRIaVMzSi1KTjFsRWdidWI1SENEMXBQUWF3Y01jZWdfbkhaVTJWU2lNV0kzMGZwaFhyTmtIR0EyUzM0ajllVzdERzZVVmpfcmhmVzU5YUozdFRpc2liMXVBUVJ6dTY3ejIxOG01MVZHSWZWYWlHckIwNkdYcmlMaHUyaFZpemxCbGNhSUl1RHJ2aUtUTWNhWmt1WTBtUERfU2QzZHZXUnBPcjZn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeVZGalF1VVVtbUcxOUhrQXUxWWhiZDNmRzNCbktiQ0ZTanFKWnQ3ZHprbVJRLVg2ektOb2JHRnZiTjEzS3F1VjhMR2Z1eWhDNUo2RXNUT3VGelItVlE5ZUdob0NKTUEwT1VMQW1tcC01aWpIMUNpXy1NOWozWWNQSENoX3ZxbTRlSmhYM0FRSVlYMXlrTy1RX0EweE1GcDZOZHZqMFpEOGd1emVuNWg4WnJoM3c0LXFYdFVqbS1XYUxOQWMwNU9vUDhwdXRvWGhOTnctTGlVSkc5N2dIRC1ncFBET01qcldsbXBOdmlnbkpCV0FMNzNGSVNxOHZ4d1lpMnNR?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-16 14:55 IST",
-      "brief": "'दल नहीं, बिहार के हितों से हो गठबंधन', बोले प्रशांत किशोर; कांग्रेस विधायक अजीत शर्मा से मुलाकात के बाद सि। इसे Prabhat Khabar और India TV Hindi ने रिपोर्ट किया है।",
-      "image": "images/india-tv-hindi.jpg",
+      "brief": "बिहार गठबंधन टूटने की आशंका के बीच अजीत शर्मा से मिले प्रशांत किशोर, कांग्रेस विधायक ने साथ आने का दिया निमंत्रण। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और Prabhat Khabar शामिल हैं।",
+      "image": "images/bhaskarhindi-com.jpg",
       "image_kind": "photo"
     },
     {
       "id": "cm-dainik-bhaskar",
-      "headline": "खरमास बाद निशांत बन सकते हैं बिहार के डिप्टी CM: सम्राट कैबिनेट में फेरबदल की चर्चा तेज, श्याम रजक की भी मं... - Dainik Bhaskar",
+      "headline": "निशांत कुमार बन सकते हैं बिहार के डिप्टी CM: खरमास के बाद हो सकता है मंत्रिमंडल विस्तार; सम्राट कैबिनेट में... - Dainik Bhaskar",
       "summary": "",
       "date": "2026-12-16",
       "topics": [
@@ -282,7 +293,7 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-16 14:51 IST",
-      "brief": "खरमास बाद निशांत बन सकते हैं बिहार के डिप्टी CM: सम्राट कैबिनेट में फेरबदल की चर्चा तेज, श्याम रजक की भी मं... इसे Dainik Bhaskar और News18 Hindi ने रिपोर्ट किया है।",
+      "brief": "निशांत कुमार बन सकते हैं बिहार के डिप्टी CM: खरमास के बाद हो सकता है मंत्रिमंडल विस्तार; सम्राट कैबिनेट में... इसे Dainik Bhaskar और News18 Hindi ने रिपोर्ट किया है।",
       "image": "images/cm-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
@@ -356,22 +367,22 @@
         {
           "outlet": "Kotak Neo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xaVF1LWp5Tl9BWHh3VWJabU03dGZpd00wYndKN3hERHozTVZfVGM2NEtjcGI4OFBvaEYzMzZHaEFkamtIakdlMDNJcURvMWhwWXI1VEx3Mkp3T181aHRMU1A4SXRjV1BUUU1uXzFHQmhfbTg?oc=5"
-        },
-        {
-          "outlet": "Kotak Neo",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1MlBCSmdMTTFlY2tvaFZjQWtKWlRFdzNRc1EtYkZKYU5RVDFFcnNrZjRvOTVNZlZ5c0Y0dXpZQkhyeXpmamcwb3hsWEl6R0U5Q21DUXhhbE9EVWkwU09EVFpfeWF2ZEhKLWQtQURB?oc=5"
-        },
-        {
-          "outlet": "Kotak Neo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJaHJUNmhjSzF1TG02LVY4UUtaN01ibWhWNWtaS2lNaDFMT3pYeEtYTG9IQXlsSHExbDYwX2JRWlpvYXZxVHRCQmtRTjR2TmJKZ3Q1Y1RhMWpEQWVZOFdIdDhOZkU2TkZKaXdqZlNB?oc=5"
         },
         {
           "outlet": "NDTV Profit",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcFNhbFNYanZ1YkpLajA4ckcxdEd4Vm1ZbkZnRGxoTGhSbXZoanhkN09NNWRReFJmS01qY1pDbkRyQmp4SEk3eE9pd0NBeUJnM3dpRHY1LVY3QkZmRllTZGUtOVpmTll1VDAteldMOVRBbFV6NVc2djdmaUg2bWFOTng5Yl9XaXYxRW1kckxCOUd4NE5taEFtTEZ1SUg2TGV2d0xMdlZOM2xXVG5qNlNPdk1wMEhPakxDZnYteHFtMDJVU1o0Q2cxN1pB0gHSAUFVX3lxTE9xb2lURERnMmNjTEExc25wdUVNaklOVU5tUXNIbzRaUlpjLXFFRGdmWnNuN25jd3ptM09mSHNoUVBrY0xPdE5QVHJPdEE1SkV2a3dnVHBIX24yRDRMVERVWElUUFNTbWxUaXIwZG5nVzBuRFR5WjR0ekpKeTh1a3ZZTmViTWRFQ0U3dS1YbWNPZk1MRVR6S1RtQXg0d3ZlM2szU2FxZ25maFRVb21ZVVhtVWE5dFItRlU1QWJFeTh4dXFRNGViS3ZUb25uZE13SW9ZZw?oc=5"
+        },
+        {
+          "outlet": "Kotak Neo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xaVF1LWp5Tl9BWHh3VWJabU03dGZpd00wYndKN3hERHozTVZfVGM2NEtjcGI4OFBvaEYzMzZHaEFkamtIakdlMDNJcURvMWhwWXI1VEx3Mkp3T181aHRMU1A4SXRjV1BUUU1uXzFHQmhfbTg?oc=5"
+        },
+        {
+          "outlet": "Kotak Neo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJaHJUNmhjSzF1TG02LVY4UUtaN01ibWhWNWtaS2lNaDFMT3pYeEtYTG9IQXlsSHExbDYwX2JRWlpvYXZxVHRCQmtRTjR2TmJKZ3Q1Y1RhMWpEQWVZOFdIdDhOZkU2TkZKaXdqZlNB?oc=5"
         }
       ],
       "source_count": 2,
@@ -441,6 +452,39 @@
       "latest_published_ist": "2026-12-16 12:58 IST",
       "brief": "बिहार के बाद अब झारखंड कांग्रेस में भी हलचल तेज, बदले जाएंगे प्रदेश अध्यक्ष; रेस में ये 4 नाम - News18 Hindi। इसे Jansatta और News18 Hindi ने रिपोर्ट किया है।",
       "image": "images/4-news18-hindi.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "500-navbharat-times",
+      "headline": "बिहार में बनेंगे ट्रेनर विमान से लेकर ड्रोन तक, भागलपुर में 500 करोड़ से बनेगा सूबे का पहला 'एयरोस्पेस पार्क' - Navbharat Times",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDNUTkhSOHMxeTRwUWM5NUlqdXBoYjItOFlKT3Z2OVJ6UFZsdzl2dHhVcDJTWkNUUVd2b3gxZ2drWGY5T0VmeXZibUpsVUVyV1RsWjVVNWc1Mzc4OFFZT1I2NVJ2a2MxNEV4R25JOTlkX192ZHZOMnBsNEpfRVRxN0lTRk14bDczNW5RM013b0swUmpxeTVBTEdIaDg4UXVoVzlvRFNNUW9ac3NyajA1WGF0X1RVcnhKRVNr?oc=5"
+        },
+        {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxObUN0aXVjbWlkcEpER0RBNUtjOC15RnB0S25PU05zQXhrSmJMWW9GZDFxMzNQVWdBR2VudXpuYzAzYlBrNWlWNUdWS2NSRkpoSWgyNlFoeDN4YmR2WkUxV2VOalZURTRldFFhQ1NVa3VFZ3h2eDUxa0hfaU0xVUNvenpMT1JJc21fSGU5cHpIZUZqdEtmTkJfbHNzWDhqdEpyVktaOXRHNVFPb2w2YjZrM1hnUTJZcWVtYVBBZllBZ2lvc2x0aXVRSmRYRW16TkotcG5yNWl3ZkFEbW1jaklTMFIwMlQ4VUxKcDdwdTI1RjZsQzBiZ0l5UFdVSnZ6NkxPQzNoV2VfQmo3d2t6UE4tTi0xWFF2M0VuUnfSAZ8CQVVfeXFMT1l5ci01WjcyUkF6M0ZZWnF3SVdHbEkzdl93VDhocTVvRkx6VUxkM1hQQVI3WFlySVJvYldCS1lCaks0Z3VQZWkyd0lGSXdOYlJIZnhxa1QyY0JHdzVPVFJHRWI5ZVRBcWVKM0NxSXp4N016U09veTdNZUdaY2lPRDFXVUo1TVJpTXZMMVVCcGVFMmFFMFRZVVBRYlUwNG5ubGpzRndLX3AtUlZVWEJUUXhpSGhhVW94OGdVd3hWRTY0Mk1hZXl2SXBhMmlTdHg0NmYtT1dtTDl6Y1FRSm82YlBzODJuY0hUS3NaakJwMTNfY0p5eVowU3dTY2pvR0dldTh3ZFo5RTFkdHZ4UXVXdm1adTZkQlVuaWlvS1JoVzQ?oc=5"
+        },
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPc3VfQ1JZc19BMHJSR2dYVmRYR05JWE43R3ZDX0FQM2tFWno2QVhEdmt0aXhwbUwwMjk4RmQ1bDFSb2Rkb0pTTk1uM3JGQ2lCMG1ROENvWEQ2UWZ3MHdmZFdfWVZTTGZiZnN3OU1TNHdMTGpEbjRiSDZrYTBrRXd2NHZmZ2UtYVZEbmFJUWRtYXJqdnJNTURVcWtKQy1JSFBHYlVTUVhwcUJDQW4yOU9SQ0N3d1NIZU1hZlpELURRQjR4U1oxaE1WQ0RjdjhfQ29jU1dnYTZMdk80TzlaSGMzZUU4TjdzZ9IB6wFBVV95cUxPWXEzMVdjTnJueVNOdFNWcmwwYjNtQkgxS01XVUhpMmVReHpHUTVCODZyd1lUc20yRndSV2F1cFF2NVludGRBdlc3bDJPNzdBdkM3NE1XWVNSUXB5UU5sZUZoTDg2Y0J1LTROeHp1VDhKck9EZlVWTFZoR3Z5YnJ6X21pWHZDdmhDMVZVNUlnZ0NSOVE4eW1FVnlpa1ZfZGNzWGZYWmxDVG9GQWhaMmhiQ2dySzNvUVEzb0FMckNqd19jQUxqd3doQTVxdG5zMXVjSVBkeFowOFdKSUt0WHVkbXZSeTM0T29KQVVZ?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-16 12:46 IST",
+      "brief": "बिहार में बनेंगे ट्रेनर विमान से लेकर ड्रोन तक, भागलपुर में 500 करोड़ से बनेगा सूबे का पहला 'एयरोस्पेस पार्क'। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Navbharat Times शामिल हैं।",
+      "image": "images/500-navbharat-times.jpg",
       "image_kind": "photo"
     },
     {
@@ -537,83 +581,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-to-get-first-aerospace-defence-park-in-bhagalpur-with-",
-      "headline": "Bihar to get first aerospace, defence park in Bhagalpur with Rs 500-crore investment - The New Indian Express",
-      "summary": "",
-      "date": "2026-12-16",
-      "topics": [
-        "crime",
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ2lqSHRpQWwxWmMtWDFwR0djZG5Gc09mVWoxRkg3LU9wZDBEdjNTcnRHcFp3Yk1aZE0wa0dIWXh1YV9QTmoyZlFHVFJMLTY0eUN2bkM2NmNOa1B5cWx6MDQ4M082UHBDWUdLMEFJcTA5alVVdmh1RWVKeXRDRHd6QTN1eFBqczQ5c3JNT09lZ1g0bnFKbzE3QTktMmtuVHhQTUowbXBaZGlNMlhpWjdjVmpzYWU4M0ZVRFhNcVJ5QS1rbFU4SGo1VmxvNjktQzhJbThkMGN3UzZGcDVyR1NOVnBDdElwcW5kS0lsXzNLRHNFQlRZZHpmaWR1alRTLW1YUUZYUzNRcERpTknSAcABQVVfeXFMTzZPZkdpeFY1c1dVTUM1MWdLbUhVcGUxdVpoa0MwTGRBQVpRZTZBTmtrYXUxenN6cHM1Z29mRHVVeEZSQ3hTcUtBMjBvSzZjQ1ZTek13eWJYMmFqSVRuc2t2MFl1azkyQjdOLTlyYXFZM1kyVjlIeDEzUFNEQWZFdGc5SGt0Zm1UV1RrbkFNa3pwaXZFazU1dmE4djkwS0REQThtakFnV09JUXlYbm5KQ0RhU0NlVWpRR0pIRmVOWUI5?oc=5"
-        },
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXV1NzdzUF9ZcFJvQXdwLUxWSThlSU1ZQUV2LTJsVGtrZW94RkhBNHB4NlNPb0dIdTJoZ1NEMFB5bUpEN3lwclZ2S2FBN0FrYXFSZXc3Ul9sYnBUOGVFcUJBMGUyQ2dmbUViLV9nUUhEU0pBRk5rSVkzRlcyWlhxVjBKOVFzZ1BQWkNhR3F0M1YtUXpqdVZYUkpmTXNRMzZHeWFZN0t0ckp2OFdzYmtFZXVVLW95dUQtQ2xhTlhrLXREdUFRN3NZaGt3SEJ1THR3cHF5SGJnLVrSAeYBQVVfeXFMTWY1dmJacG1oUUtGd1llMDhTbGUya2RSWF9zWFZUODh5dlYxTlpqdE5nWFJ2M19ORm1LZXl4V2U1a3pjamRzRFh4VFZLb19Wa0ZzRlR2X0VqZnVvemUxbVlSU1FFV0tGbGFlRDBEdDJiLW1GcHlqcXF5LWlYT2YwVDVOUkVMR1VDVTktLW9uWjNEX2xOT1pSQ0o3RGhvaktDd2dGdDFOWG9KQXBnTDRoVTFXa1VpQllDZXdoREdVaVF3TkVaenhEYTJOUFItY0FvVVlsZnlHQzN0V3MwbENLNG42eUJHR1E?oc=5"
-        },
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPblRoOXJaTlNvYWtMT1hRUy1tanVuOWJNTkpaajF4a1ZJcXR2NndJV0NONHkyeHZyY2l6VDZ1SEtydTN5b21NbkxfTTE5bDl0eU5vXzlGdEllZTVKQkVuM2xqRXJqMG5QUHVTMmVCNWVFT01NeGpQRUFESjNHZmlNNFlPTHk5a1E2QTlOaE9nUU1vZlZ4N1otakFYZC1fN053dEFtT0tGdlZBVThlQ2pKY2ROaW11S1lNNGdwS015T0xnX3BZdFNJLUVZdGhlRVVNUzRxWDBxOHdZVi1hZzV2bTlINW12SWZ1SEtaeWF2ZGUxX0hLRG9XVnNpQ1d5cURvdmczQVdPMk5Wa0I4eGVzb0ZSWXNmUdIB5gFBVV95cUxNZjV2YlpwbWhRS0Z3WWUwOFNsZTJrZFJYX3NYVlQ4OHl2VjFOWmp0TmdYUnYzX05GbUtleXhXZTVremNqZHNEWHhUVktvX1ZrRnNGVHZfRWpmdW96ZTFtWVJTUUVXS0ZsYWVEMER0MmItbUZweWpxcXktaVhPZjBUNU5SRUxHVUNVOS0tb25aM0RfbE5PWlJDSjdEaG9qS0N3Z0Z0MU5Yb0pBcGdMNGhVMVdrVWlCWUNld2hER1VpUXdORVp6eERhMk5QUi1jQW9VWWxmeUdDM3RXczBsQ0s0bjZ5QkdHUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-16 12:01 IST",
-      "brief": "Bihar to get first aerospace, defence park in Bhagalpur with Rs 500-crore investment. A crime-related story. Covered by The Times of India and The New Indian Express.",
-      "image": "images/bihar-to-get-first-aerospace-defence-park-in-bhagalpur-with-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "7-5-c-jagran",
-      "headline": "बिहार में पछुआ से बढ़ेगी कनकनी, डेहरी 7.5°C पर सबसे ठंडा; बारिश-कोहरे के बीच और सताएगी ठंड - Jagran",
-      "summary": "",
-      "date": "2026-12-16",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFR4b2VIY1I4WDNWY29wQlI2QUo0VHpNcFF2eVl2Z2JZUzRmanpCNEtzVDM5bzZYY0dtclJEek9Gc1cxTWV6SjI1Q2VidWdRYlFYRUhHTUtQLVdrZUh6MnM5cmZ2Y0ZsYnhnVHg5NFRWY3ZCV2tNbWNBUWlEQmxlSXVFNXFZNXN2VVREbHV6Q2EydS1wNEluUTNTVUfSAaIBQVVfeXFMTzRzRWEtYXVFSFRBLVB1SG85NzVWb0lWT2VxdHVzNE0tOEZSODVFOU55UDduVV9PVm4yV0V4WnI0VW5FUjBLS0xUWENpYUtSdHFWQV9JdG5Jd0hvSWNCX2F0dzMwR1JpTmNFejEtTllUQ0tLS1g5NzNlNVN6QVM4Uk52NkVmcENPWHkwWDRfTF85OEw2eVJwRTNLcXE1MkZjbVh3?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnBwcjlXTTk1cTF4N0xkRXAtMFBPZ2hZeXlYc2xYTjdaMFlBaXNSc24ybHZnS2k5TlBoMTBHb05vTTVGR083OE9zSlpFemZHcWpRSFpzLXotSVppOU5uTVZnSFZIX3RoZEp2Zm5haXAxWk5fZnROVEwtV2gwLWdrZGxoTWgxQ2hHMG5yUzJKN2IyWGFfd2d2Rzl1UWpfYUNHemlEMk5XemczYm9FR1drOVNOWUd4QUpDc3d1QzZkWENiUTVFRGJqanUyeGhWcHEy0gHWAUFVX3lxTE4xVWYzUXN1Wk1MbG1YRERJZkFzVkVwUDJCM3ZxdXlPdGQ1XzgtYV9JNTZOa3lEUW00cUE2dlJNRktKOEpxWTNrY1BpbVRsV1NiaXJQLWRkTWJ6Y0kxbGg2cE94UVN2MG5reUR5enBFNng3TzJUai1zS1lvOHdKZUF2czhwRTlxU01iYkFTNEJOOG4zMmNJLWF0MkMyYWdjVFIzdDBVTVk2Rkp5dlFvMkJuTUlCakF0WW1yOEZ1NmxJbGdBT2Q2a0lfTWwyNEJPamYwdGphYkE?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFBxR0kybUFwa3RqWVY0M0k2aWVGeDNpN0w4SmwzRmxLSXJWcnlmbkp4dm5scnZqa1kzdW4zbmoyZktfVUh5Zkh1OXFaclRDZzk4YzRjWGx4X0t6eDFNbGpBci15bDFUU0dEVnlwN01kVDdiOUpkb1VQQTdXNTNfTUl4VVZBRWJ1WVpVR2NFSElOX3VKRWNJYi1Qb0Njd09YNGd2SGdrM0hjcEJHbGFN?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXF0WUx4SEd6a2NLc0NhUWtQRjBybFFERVA3bDlsOThhSE1BVk9RQVdjbDBKODJKLU1iaTl5QlgzSWdLdHdkRkdvcTNTVW5pQThCekd0b0RTTTBUVnU5WXotNFl5UHVoWWtkZWRPRXlQNTdtZkZhTDBONkFBUllvQ1liR1pEelRqdUQ5S2czYWloeVBITW9SVUFmNndWejZPaHBvM2pPWko5MzdiTjNjNlZYa3h4ZWVIX0hr0gHAAUFVX3lxTE5XZEV5MHdwbm9veUJlMzYyT3VsRzh0aWlmaklueWFGWVg4X3M1eUhPZnlTeUk1c29RcU54NndTTkhFZUxpaFJZRGxlZ0dub243MHFvNzhIelRqdFFWMVJ2U3pxUXNjXzRQOW1DZWROWTdtTC16c0Njak9PMkVkOFVOa1lXMnFqbVhXeVZIRGtQSTZmcHJVUGlvaXJySWFad0h4RUVjN0h5YkFkZUFCSkxXVTduVWEtV1M5MVdfZ1pGTQ?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU204YzZNS0JObmRVX0w0NVp2bkJiOUJTXzlsSmNCVjlickY1N2drRlUzbVAxZ0RNTkZxMUcta21mcUE4dU00RXhOcDAxWXVRU0lBQTRxNG0wQXB4dFlNaU9RSVZUSGk3bjk5WmpFWmh4YXExOURkWldrYTR6Ni1QTHhpNzViTGJKNE5NWDBGVGdJU2JJelJfNDU3bzNLZDNncTE0eG1LV0w0ZjNIazRnQ3lNUXk?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-16 11:12 IST",
-      "brief": "बिहार में पछुआ से बढ़ेगी कनकनी, डेहरी 7.5°C पर सबसे ठंडा; बारिश-कोहरे के बीच और सताएगी ठंड। इसे Prabhat Khabar और Jagran ने रिपोर्ट किया है।",
-      "image": "images/7-5-c-jagran.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "30-10-11-dainik-bhaskar",
       "headline": "प्रकाश पर्व के लिए 30 स्पेशल ट्रेनें चलाने की तैयारी: पटना साहिब के लिए प्रस्ताव; सरकार ने 10 जगहों से 11 ट... - Dainik Bhaskar",
       "summary": "",
@@ -652,8 +619,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "rjd-news18-hindi",
-      "headline": "बिहार कांग्रेस ने RJD से गठबंधन तोड़ने का किया ऐलान, अब आलाकमान लेगा अंतिम फैसला - News18 Hindi",
+      "id": "rjd-abp-news",
+      "headline": "बिहार में न वोट है, न जनाधार, कांग्रेस के गठबंधन तोड़ने पर RJD का पलटवार - ABP News",
       "summary": "",
       "date": "2026-12-16",
       "topics": [
@@ -674,19 +641,14 @@
           "outlet": "ABP Live",
           "type": "news",
           "url": "https://www.abplive.com/states/bihar/bihar-congress-president-rajesh-ram-announces-decision-to-break-alliance-with-rjd-3227610"
-        },
-        {
-          "outlet": "News18 Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHd3UlBmb05DaERRX0JVOXgyWGo1cWJVMUtROXpmc2Q5emtXNmhTcEx4RG81anh0S2VQdm1GSEFqOExSSE4yUnlBUEp3ZXZIUlNURmN3Ri1GeFF0WHVKYmVpODdMS0tTUVNOVG4wQVU1Tm5wbkw3ZkdfaFcwVC1jQjhEeDJMTDlCSjhMR3NZY2FVUGE5U3BHUmp6cmpxS0NWX1huWldMR2sxR09NTkJlT2FPLWVrNjV4SU85MG80cGFIdkdjM1NZejBXbFpoZi11YjA1UHNlaXpfd9IB3wFBVV95cUxQQlYwY1o5ekdkUzdQRURpX01vR0lPWWJSNlJBRnNvLVZxZWtjVGh6Q1pubUkwbjVqR2hvOTZHOG81TU1YTkhPWkxWOGRtYTNLQmV3c3l3VG84QndqcklsT29hdDVZLU9GX3FCb1l4cTg3cTdfXzJxYkJIdHlkaUZwUGpNWnl0NWs0ZW1KYVJNMzhfRVE2R3JVX2h2TW5mY1czYUJ4bWt3bmtZbTdBR3RUSUpKZW9pSTQweXplOWlOd0g2WmxfOXlsLTNrU2RLa0pVOUJNR2ZhZ19IUjRfRzdF?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-16 10:19 IST",
-      "brief": "बिहार कांग्रेस ने RJD से गठबंधन तोड़ने का किया ऐलान, अब आलाकमान लेगा अंतिम फैसला - News18 Hindi। राजनीति से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें ABP News और ABP Live शामिल हैं।",
-      "image": "images/rjd-news18-hindi.jpg",
+      "brief": "बिहार में न वोट है, न जनाधार, कांग्रेस के गठबंधन तोड़ने पर RJD का पलटवार। राजनीति से जुड़ी ख़बर। इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/rjd-abp-news.jpg",
       "image_kind": "photo"
     },
     {
@@ -813,6 +775,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "rjd-hindustan",
+      "headline": "बिहार कांग्रेस ने RJD से अलग होने पर लगाई मुहर, अब राहुल गांधी और खरगे के पाले में गेंद - Hindustan",
+      "summary": "",
+      "date": "2026-12-15",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaVhrbjFGb0J6Z05PcnppN2xPZ2l5VnhIT1NYMEJjSGpNcGwyVFRKaHdQYVZuenVscG96ZFFUN0JLelZxMXpvVEFoZ2RpNXJZLXhpcFhsNmZ2N2lMY3d4dXFaQzJ0a3ZlTlhKN1lCdW1tZ3ltWF93dlZIM2hvdGZNa3VLaUFzVVVBUENMTmtJeHlkVTZ5YnNIcElENXlwb0xBY0pFRzJYaGtZQQ?oc=5"
+        },
+        {
+          "outlet": "Hindustan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONU5IUk9FeUdCdkNTN05Mc25uZC1GR0pKRzJKQXpVUE1SOG9FTkZ3WVl4ODVDSlM5Um1PclM4Y28yb3pDYTRhZHdYV2dBX3R6aXZaNTh6RFpzQ3VsVHRkRE1TRUJjNnZZWFZxS0ZwbFRFWmlYT2hNZElrWEFqRnd3aFQ3YlE1b2xHV0JLLWJ0MFhjQzBuMFZaanVoOVBabFhjUWZMNHdvb3IzTWdreHp3VW56b1dTYmVnOE1jT2RjSFQ2NGtmN3JfM0U3blNDS3pFWWFseUdRVzNoSWtX0gHiAUFVX3lxTE9wVGxBYmpmcXdIZjVjWHVjY2JqZGVqUmZMb1RtYVRGRkwxQ3RFSlVHNHR3RjVCWkRvekhLZG50SkJDaVBwMWNULTBsSXVZX1R6aHpmU25ZS2U3VjE0YlAtX0pOMDViZlJWS19qUEJRZkJKN3lkZ3o4UFRvcG1OLUp1Vm9hdFhOdkt5TjloT25uQXlPU0dhZ1l1UTB2NWtCcUdqTDlMcWZ1V21MNVBUT3l0Y2tmek9ab1lKdGJhb1ZPaTkyT01uYVZBMWdENVZqakFGY19kbG1wVWU4MWoxYTdpWFE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-15 21:09 IST",
+      "brief": "बिहार कांग्रेस ने RJD से अलग होने पर लगाई मुहर, अब राहुल गांधी और खरगे के पाले में गेंद। राजनीति से जुड़ी ख़बर। इसे Jagran और Hindustan ने रिपोर्ट किया है।",
+      "image": "images/rjd-hindustan.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "bihar-woman-alleges-right-kidney-missing-after-surgery-at-ca",
       "headline": "Bihar: Woman alleges right kidney missing after surgery at cancer hospital; probe ordered - Deccan Herald",
       "summary": "",
@@ -843,34 +833,6 @@
       "latest_published_ist": "2026-12-15 21:00 IST",
       "brief": "Bihar: Woman alleges right kidney missing after surgery at cancer hospital; probe ordered. A health-related story. Covered by 3 outlets, including ThePrint and Rediff.com.",
       "image": "images/bihar-woman-alleges-right-kidney-missing-after-surgery-at-ca.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "12-15-abp-news",
-      "headline": "बिहार के मुंगेर में लगी भीषण आग, दमकल की 12 से 15 गाड़ियां पहुंचीं - ABP News",
-      "summary": "",
-      "date": "2026-12-15",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk1vRnh3eTgwQzBZaHVNTzVSTmUtZ2tScFA1Rm9mUkFNei1HQTUwN0xCZXdkTmNUbmNLQTNUQkQxaTRkT2ZpN1hDUDFSVW9kQ3JwUVprb3dEUWFaa05qWjUwOXNjNGd0RGo5b2drMmNiOEdLR2ZXYUQzY19HODlzZVhjSmZoYVBaa2lGSjBHRGhhT18tUDFmdtIBngFBVV95cUxNcDRLU00zQ01kZ0VJOXZRYXVBbF9CZ1NyQk9UcGR5RW5CWGE0ajlwaGxlbzFoWm5PT0JmQy1GVXlTNGFWVDdtUG12MV9HZmRkcjZ1UXh3SHdpQVY1ZEhKNGx5OFdHdnkwX0ZvOUYya3NIaFRjcXhDLWNYVlptUGdHZjQ1cm1jODZzamYycTlkX2pvYkxRMnJDb21vc3NYZw?oc=5"
-        },
-        {
-          "outlet": "ABP Live",
-          "type": "news",
-          "url": "https://www.abplive.com/states/bihar/bihar-news-massive-fire-breaks-out-in-munger-ann-3227515"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-15 16:16 IST",
-      "brief": "बिहार के मुंगेर में लगी भीषण आग, दमकल की 12 से 15 गाड़ियां पहुंचीं। इसे ABP News और ABP Live ने रिपोर्ट किया है।",
-      "image": "images/12-15-abp-news.jpg",
       "image_kind": "photo"
     },
     {
@@ -911,9 +873,9 @@
       ],
       "sources": [
         {
-          "outlet": "Moneycontrol.com",
+          "outlet": "The Pioneer",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEs1R25TMmpOdVYxZUFad0FPZjhwclNTQVY3dXlZWHB0cWEwbVhZTXVLV2VUUTgyQkluNjdvUUFwVnltdEN0TllsUGtGMmZUQnBmN2dTR3Eya2RwX3BWajM2bG03eGVsdUV0d1VwRGMzOUVvdmJKRDRKWk9ubWFFSmdsckpnWGQ0NWppUG1yTHJhcFJaM1lrOUJWVWk4MmU2RE4xckVXVmRrT2ZISG5Na2lLMllkUEE3QTBGekNmams0TktHTl8xaFFYMTIzajlaMGfSAdcBQVVfeXFMUDRoOUFJR251c2QyV1UtQ1lBUTc5a2cyQkhQMWtwSGd4T3hvNVhTb2RyWnU4d0dXS2JwV2toSDM1bDh0ZHQ1S2psZmtjVW9pT3RrWHduQ2E5Z0lfa1haTU1ybTJCWWY2bkxhSU1vd1dqdWJRUlhEOUpEelNIT0kxWWZIVFR4b2pidjh5b1Y2aF9ScXVidVZzaXBrSFN2bmtMb3dXZGFXRlZHbW84TVpvZ1I3RnpHRk9Nd1VfWGhZNmZnS242aXA1ZHhNUkZuTFMtR21OSk5rRWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOanhjV3BkWWZ4X3M0RzZ1US1EZ241VGtZZGxfczVLaFN6alRzZmljS1k4cThLbmwzTUpwYlNvelhLdjJ2cFp3RVBaNTAzXzZ1VjM3WXZjaHdkZS12TnZZeHlxOXhzM3ZjekZEeWZRcXRPRm45X0l4MDBRcHpmd0tHdXBSN0pXN2F0ZFdkbXZKOExsd9IBnwFBVV95cUxQZmRLbnZBdUVZclhseVY1WUlXbFlHbEJmbmxQS1dZd3haMmhZdXEzdHJPdHROcC1KU0Rkby1hdnN6UGhBaDNSMS0tU3lrVEpkOUxPLTJlUzd4TER0ZG5Uc2VITlRFZENSd0txWTZCREU2Rmo0b0hLellJbW5qVkpjQmhHeHJ3ci1pSkVRdFlKdDE1eUZkdkw3a1JZakxJcmM?oc=5"
         },
         {
           "outlet": "ET Infra",
@@ -921,16 +883,16 @@
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYkJINWk4TWg1VFRpU0k4TnJrQzVnWVd3d0JGcnloTERVRF9hSTF2eWtKS3lhdUVfNHBQd2Y2bTBkNXZFNWJEMGhnbW9SZExTM21BR2RsWmFpd3REWEkwdkNSREdnQmdtVnlZSy1rOWZrVWFvYk9nOTc1R05ENjlNRzVDbEVCREFJWms0WVY2MEVmYTFSTXJBSnQ1cDRZMkc3djZRa2pIZS1leEI0Q0dkZF9TUmQzaE9YcEw1Qkg0Z2R4c0t6RVRNSVpMRkYwME80U3AxbDNfZWkxWkZRdm5EMkdvWnVEcV9vVXI3MlV6bk3SAfYBQVVfeXFMTjIwTUlCeER0RE5vMTNLSzR3T0xMWFpWN25adEt2SVFSbXp6TlEwYzIxdGRkQVYxbkFUOTFEM1lZRlJFcE5xX0RxMnJFRDA3LUFqeXozeUhTekxzMzhpbDVscWdRWmo5dWIyOWZCZkFNRnpENjloaWFyV3d1UE5INnpkRVl1c1RFblV5Q1kxMlZjVVJ1ZzhpS25JcFFoR2xhN3JQYnZULXd0VVB5RkNKTFNubFU5d1Q1bTFqUmxxdnl3d0syRlpicnI2QW1xbHVfdGN2QzkxbGczaFBVQjM4eFA0eEl6ODE2YjVYZ2w1MHpZcGd4UTJ3?oc=5"
         },
         {
-          "outlet": "The Pioneer",
+          "outlet": "Moneycontrol.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOanhjV3BkWWZ4X3M0RzZ1US1EZ241VGtZZGxfczVLaFN6alRzZmljS1k4cThLbmwzTUpwYlNvelhLdjJ2cFp3RVBaNTAzXzZ1VjM3WXZjaHdkZS12TnZZeHlxOXhzM3ZjekZEeWZRcXRPRm45X0l4MDBRcHpmd0tHdXBSN0pXN2F0ZFdkbXZKOExsd9IBnwFBVV95cUxQZmRLbnZBdUVZclhseVY1WUlXbFlHbEJmbmxQS1dZd3haMmhZdXEzdHJPdHROcC1KU0Rkby1hdnN6UGhBaDNSMS0tU3lrVEpkOUxPLTJlUzd4TER0ZG5Uc2VITlRFZENSd0txWTZCREU2Rmo0b0hLellJbW5qVkpjQmhHeHJ3ci1pSkVRdFlKdDE1eUZkdkw3a1JZakxJcmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEs1R25TMmpOdVYxZUFad0FPZjhwclNTQVY3dXlZWHB0cWEwbVhZTXVLV2VUUTgyQkluNjdvUUFwVnltdEN0TllsUGtGMmZUQnBmN2dTR3Eya2RwX3BWajM2bG03eGVsdUV0d1VwRGMzOUVvdmJKRDRKWk9ubWFFSmdsckpnWGQ0NWppUG1yTHJhcFJaM1lrOUJWVWk4MmU2RE4xckVXVmRrT2ZISG5Na2lLMllkUEE3QTBGekNmams0TktHTl8xaFFYMTIzajlaMGfSAdcBQVVfeXFMUDRoOUFJR251c2QyV1UtQ1lBUTc5a2cyQkhQMWtwSGd4T3hvNVhTb2RyWnU4d0dXS2JwV2toSDM1bDh0ZHQ1S2psZmtjVW9pT3RrWHduQ2E5Z0lfa1haTU1ybTJCWWY2bkxhSU1vd1dqdWJRUlhEOUpEelNIT0kxWWZIVFR4b2pidjh5b1Y2aF9ScXVidVZzaXBrSFN2bmtMb3dXZGFXRlZHbW84TVpvZ1I3RnpHRk9Nd1VfWGhZNmZnS242aXA1ZHhNUkZuTFMtR21OSk5rRWs?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-14 20:17 IST",
-      "brief": "Railways to run special trains between Mumbai, Delhi and Patna amid IndiGo flight disruptions. A civic-infrastructure story. Covered by 3 outlets, including Moneycontrol.com and ET Infra.",
+      "brief": "Railways to run special trains between Mumbai, Delhi and Patna amid IndiGo flight disruptions. A civic-infrastructure story. Covered by 3 outlets, including The Pioneer and ET Infra.",
       "image": "images/railways-to-run-special-trains-between-mumbai-delhi-and-patn.jpg",
       "image_kind": "photo"
     },
@@ -966,6 +928,34 @@
       "latest_published_ist": "2026-12-14 17:29 IST",
       "brief": "Union Home Minister Amit Shah presents President’s Colour to Bihar Police. A politics-related story. Covered by 3 outlets, including The News Mill and News On AIR.",
       "image": "images/union-home-minister-amit-shah-presents-president-s-colour-to.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bssc-stenographer-answer-key-2026-out-at-bssc-bihar-gov-in-r",
+      "headline": "BSSC Stenographer Answer Key 2026 Out at bssc.bihar.gov.in: Raise Objection till 18 December, Response Sheet Link Here - Jagran Josh",
+      "summary": "",
+      "date": "2026-12-14",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Adda247",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jVTU0TElLU1dNOUpMVVFJX3pYTV9tOHcteVZlbi1TVWN0ZFpQdlVQWlFpcFpfeUEtbHNLZ0FVRFI1S0s3cW1HMVdRdmpmek5XVVhQeWVjQjd1emYzZ2YxeFN1MnZ1NVBhdEFGM1ZqaFp0bXFVNXZKbWNn?oc=5"
+        },
+        {
+          "outlet": "Jagran Josh",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeGIwamMwdHFNYTVMLXl3UGtuSkhSZWNYRzRrU0VEZVlyaWpJUkVQWjR3bFpWNUF5dWhCVVFucmI3Z3NVWm5PWjh6WXJlM1U4c05NRjFfLUtueEtJeV9qSlVDYVdmaFhScmNkR2ZnenFGcDBOaGhVLXd1RkxNLXVXZjhkVGptbGI4MDgzenZpdEJyaFQ2WTY5N1hjbzJiR0FQYVZGaXlqcUNLTDA1MlFpWWNzaHRBSGcxbXk5OURzeGJLTDcwVllCUkwySl9yc3VXeEtOc2VFMzg3Y05FdDI5V3M1QVF1MEdSc0VRVkg5MEpvd2tp0gH7AUFVX3lxTE1jY0JVNzRmX0JCV1lnZUF4R1hLQ2xRTEVyQ1lUcEZRZDBwcEI1NmJ6OVFsNnVaUWFRdDNkenR5WVVBc1NoUV9FUlBkWkV0V2RaRDRfeVhEOW5XdmRsYzVmTGpNOHI3S0lrc3FqQ3paQWQ3aVdQRE9ZY1lUMDdwTVkxWDJyZGZQaXl4SzZlNFl6S2E4Rk1NLUhmc19YdVBETHduTHdvMDZvZWllbVRVMGNoUXVvVGVkWWx4dk1EZVBmTmN0U1JSdDlUdmhRRDY4UlFIcWc5UU1GTGR2WkRVTzhHRURBc3B6bDFPX2RPWXlZeGxHM0Q3WThsRVRr?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-14 17:13 IST",
+      "brief": "BSSC Stenographer Answer Key 2026 Out at bssc.bihar.gov.in: Raise Objection till 18 December, Response Sheet Link Here. Covered by Adda247 and Jagran Josh.",
+      "image": "images/bssc-stenographer-answer-key-2026-out-at-bssc-bihar-gov-in-r.jpg",
       "image_kind": "photo"
     },
     {
