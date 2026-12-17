@@ -1,47 +1,9 @@
 {
-  "generated_at": "2026-12-17 00:54 UTC",
-  "generated_at_ist": "17 Dec 2026, 06:24 AM IST",
-  "story_count": 54,
+  "generated_at": "2026-12-17 01:24 UTC",
+  "generated_at_ist": "17 Dec 2026, 06:54 AM IST",
+  "story_count": 57,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
-    {
-      "id": "bihar-urban-sector-has-potential-to-attract-rs-50-lakh-crore",
-      "headline": "Bihar urban sector has potential to attract Rs 50 lakh crore investment in four years: CM Samrat Choudhary - The Tribune",
-      "summary": "",
-      "date": "2026-12-16",
-      "topics": [
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "Zee Business",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZkVSay0wRUpCQXBqSVpoV1JfRUlmRUJISXhaLUcwY2otbG5FS3d0eVJRcmw5ZGZPNGZZYmdsUDdqOEFZb1d1NmhNTlpCeEIwbUc2Y0pPQkRIQWdvYU9QOFRGdGJ6Q3VvM3M5TTJLWFlqMHZ1ekhNZEw4a1JjdEtKVGx6X3l6S1kzcDM3VUoxMGRwZWdjRHZPVF9lbjdEbGstYUx3czNhcy0wbW1TWklrR01aZ3lpak5HTG5FVlpSWmotRU5XejRnbzdPM3pMZW1BVWc?oc=5"
-        },
-        {
-          "outlet": "Asianet Newsable",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFB1dDlrSXNUWU1ZSGcwZGVQa0FFRDJnQkRwa2RQMmFBVmRMZGRlQ1ZxVGlPeTR2ZnVSYUdTUENxSDFmS1ItSi0yTERoblVaWlRTeTRWV2Z3eHowblphdjV0TW1VVlZUYTg5N3dCN2trNEVDbWhmRnN2c19Jdjc4NXJnRjMwdmFjcFk1V2I2Z0FCRkotNlVEZndjZnV4OGZXczVjeWUxNWE4bzhLUU1CU3NqM3U2WlNKNjBUUXl6UG15RVJfeUpnaVduUdIB0AFBVV95cUxPMDYzTmRHXzFJUzZ0SXJoQVZ1cEVOd1hCbE5GSEk4ZWYzTkM4WTV6cjdMVlBfdUZDdldsYU1TdFpNV3ZqT1ZZU1VLVlEwMTJpUUtpcjVKdXZCMmcxQ1RVbGJEaDhOTjdCZUVEbmNRMjZoWE5NMzhwZS1BTHhlXzRhbVVVQVp2NkFacm5xS0VfNkkwcUQtcmVfSEE5Wi1wOEU0SGRNU1h2bkV0OVV6dlFXUEQ0UlNtMVJHZjZ5X1laTS1qWTVCM3M3WGhJZTNHbGdh?oc=5"
-        },
-        {
-          "outlet": "The Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOHNDeW4xNEZyVUZCcnYwVVE1VFFnT25OWDZMdnk5MEk2N0VHekJNVGY5V2JLM0pkTmNhMkpidjNJWUtjc2dva0RtNFNGQmY3bWxPZkF0WHFuT2tJbGtFbGlrZC10TVdFdEFyWlV4Q0s1bk5vZFdBUnR3ZHZwVDFxaERnbHk4RTZMN1VKejlUa3VuQ0RBLTY4Smh0UmtQdWJsdmd3NjVWZDJYUndJd0hoZlhzWWVoOTAzSlRobWJlX2dJZmNOeGhGZVJBTklQcWZRMktvSlBWQnZLOWZxeEdpdkdNONIB5wFBVV95cUxQUDlHYk5xelQzLWVFWWRvdHpscmdtdF9zVlFfbFoxV3VRODdhdHEtRjBCV1VrclVoU1V2SmpZRVExWG8xTEZCUWpzVmdsUkZXMmFOb3BTNXNSempLMm1XbmxwM2ZDZGo3MTkwYXVCOGpfdUlNUUhSSk1OaERmOFdhcTh1QTJSNDBQeWFnczVFT3VRRzFZLTdIRUxtYTQzckRrejJUWklIeHJvLUltYy1Fc1l5eXQzVzJkOHZtdUhkaFlPSTE3OGpTSHpKUzZOaGs2NUxWRkxtY3BUT09TMDA5WEx1SDc1ejA?oc=5"
-        },
-        {
-          "outlet": "Magzter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc3JUaHhZQ0tKZUZNREI5MUYtRHVReDlvQTVZVjBaU0lzWHladkU1RUtZTjlDcDYzVy1fZG9nZk9INlN4UGx1eVhBYWlBbVJiWVI0aFJIWWl6aVBDNkpURUVlUy1SLVR1Z2l3MTRmeUpleDI5bzJmREw5N2VDeHhTWEFCcUdLNjExOWVyZUd3VFV2UjYwcng2ZVRsR2N2aXRXWUw2eU11S240N0lPMXp4Rkk3cDBobGEtbkhCX0QyQ2ZPYzc3LUtoQkhEekJhelZoZjV4d0NvT3k0Q0Z3Nkhpa2hPU0xsaUg1dHdORjNjUTlEZmI2N3ZUWDdOZUNFdw?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-17 04:04 IST",
-      "brief": "Bihar urban sector has potential to attract Rs 50 lakh crore investment in four years: CM Samrat Choudhary. An economy-related story. Covered by 4 outlets, including Zee Business and Asianet Newsable.",
-      "image": "images/bihar-urban-sector-has-potential-to-attract-rs-50-lakh-crore.jpg",
-      "image_kind": "photo"
-    },
     {
       "id": "tap-to-know-more-inshorts-inshorts",
       "headline": "पटना के सरकारी स्कूल में परीक्षा के दौरान आग लगने से हड़कंप, एक शिक्षिका बेहोश | Tap to know more | Inshorts - Inshorts",
@@ -146,8 +108,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "cm-dainik-bhaskar",
-      "headline": "निशांत कुमार बन सकते हैं बिहार के डिप्टी CM: खरमास के बाद मंत्रिमंडल विस्तार संभव; सम्राट कैबिनेट में श्याम... - Dainik Bhaskar",
+      "id": "patrika-news",
+      "headline": "‘हमसे बेहतर मिले तो किस्मत पर नाज करना’, बिहार कांग्रेस अध्यक्ष बदलने की अटकलें तेज, राजेश राम की पोस्ट चर्चा में - Patrika News",
       "summary": "",
       "date": "2026-12-16",
       "topics": [
@@ -155,32 +117,50 @@
       ],
       "sources": [
         {
-          "outlet": "ABP News",
+          "outlet": "Patrika News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkNrMlVESDVCaVJ0X0JsNGFZcWlOOVFFWTRFMXZ4MUtaUWxreWNLS29VZ2pDemExb2ZCVlcxc0VWM3huWjI4amgydTN5X0lhYWFTY0tBeW12ZTBIdlI5Z2dURVJtZGFvUER2WnU1SFFzNlk4ZUszRmdOeXdGSHcxcDhVQ3lxcG5wMWp3SjhOZnlDMkVPcG4ycHlUVGVuVmlVUTJCMDYzVVFBbDTSAbABQVVfeXFMUGgyRDVSeVZjUHFxaHFRRWlXXzBWR0lYUTRLTnZkdkFqM1ItbjktM0RFdC1NWmZkQWZ5ckxGUl96Nkc5V20tZEhhN0ZyNUVnZ2FpMW9vTTloM2wxUlg3UlQ1UlRmQUYtOS1KeFJUWHQybFNhdlE2V1FILThTWHRkTTdZMl9kVkhwN25WcWZEbWp3N0p5Zk1tWHRzaTBXNDJ4bW5BRUUwOG1RdVNRN0NmclA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZm9Tc0RGbTduRTVOTHRoTnk4R3RSOVBhclR5LXFOWWd0UUpYVFlQVjQtYWNZQ2VmZUoxUnYtRHFSdzg0ZTlONy0wNHd5emFvTERtMzVaRGxCV2lOOFR1UXg5NnJDc2FkTkVGSll3WXpSWXVZUWNLVG1xVXNfWHpXX0l1ckF1UXY5cm5SVVZGbkpCOEhWeWVkVnNqUExKRFJhY1llZ21tWHhZM0laM0duMHlR0gG3AUFVX3lxTE5wVlZWTGxqNmI5VjgtbUlJcnFuNlIzUlF4RG1vbHpJVEZjWDg0UkpKR3ZvOFdvMjRuLVNESzBWeTc1LTlsSkVOcER4VEdUM2RUdk1XbUZ4eVpUMGJabzliWXNnV2dkQ1FSR0lVLVlYVGNUMWRNQ2N6TGZkdFBxMmpxUy1Uc0l3cWFOem9aLXhMM2k3bWFabDZHVzMwYkw1bFZBbS0zejUxUUZVcDVJWGFibEtqZlowSQ?oc=5"
         },
         {
-          "outlet": "News18 Hindi",
+          "outlet": "Hindustan",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMXV2Z0RJQmZGOFpaY3d0bGpnVjYtbzNyeXhhVjZ1S2p5MkVFSkRiX29vSHRPc1FLd3JmV3FPZHl4MEdacWZfREl5YnNfTDJMLWVVVHlTNk1aWmVQTWNadWtJMm9tbVllM3otVUp2SjBwN016S29kcXRJOFhLLTNVYk16MURBMUFDWGZvdEdmVFp6N3pJOHp5aHMxU0NLMU5QLTJNTG1ia1ZHaElLeGhqeG9QUmVLSTlPZl9xZktYV1ZHN20wbXcxTmt4NjhPXzYxZ0RsdEhud2k1Z3Fq0gHiAUFVX3lxTE96ZzUxOFI0UWF2WW9SYWk3ekNwUHJ3dEZaOVZrVnJzZC15VlNlS3BBYWtUUkM0c0Y0aWkyd2xzb0xxV295N3NNcDFaYzJIZGxzVmhPTU5fOGpoUUk3S29KdHJHTzNjd3cwZzJRQ2xhQUZBY3UwVlRWODFpczM3VmM2TDJIandqM1EzZTFJZUhUNGJqdENPMlY4cjBjZmdEd01MSFBfRmpvdzNzamY0TXhjR1RVMUdNaGloSlRPTTZyQUQ4dEJ0alROUUFiaFBQVVV4RmdMT1VrSFpCeTFmdm1wQ0E?oc=5"
-        },
-        {
-          "outlet": "Inshorts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOUE9TUndNbU1xQmhKNGpSUkNwd3ZlZ1NOUTFGbnV1WXhCTFBWei1lNjl5QTUzX1Z4OXlaOEJydTFsYzBnWTM4WFdmUDRnV1pVbzZoYXNmYXJ0UjNsV2tnQVFQNXhwSHVwZVdCb3JWSXZpZWhlMjZQMGNRTDZMMEp3cXEtUUphOTBDc1pUUGFIQy1QMWNOM1FWYVhNUHllcERUZ2xLZWZRQ1RZUC1SeWh1R1RkaERoSUd6cURNMmNDc3BvRDNEX0ZuaThLTVd5X2tNS1kzY3JiUTBkTGt6NUM5ZmJsYlBoRDdrY19YcUszaFlPUi1WckdjNGVmYzR4R19kaWlWaXlfZENyWWtYWFRISXAxUDN5RFFLRXprRllSOEZSR09FRUs3em1IUFRWdXVIdERNdWhGajdhaUJtcGRiTE5rdFBIdW5PdW8xRUxoM2IwbDFtZndwNkxkQV95cG8xUW9ydXB6WjFaTXpMNVYyYzhMcUhuY0dKUG1xU0VqQWllZ2ZFd3pXTUpYRklYUmVOaVdYMm91RdIBnANBVV95cUxQbEtQR29lYjdtQ1Y5NXY3NGZwTXhqQXctMWtOYXJ3ODBQR0toclhwRk0zcUVibDdWaU9IdUdvcVp3V0Rha2MxR2ZMcHh3TDVvVFhkdTNzajBqNV9UNVNEbFc4TmNRRDgzTjRaYkw5SUVVVjJidk1TWDZkY19NX0tHblNWbGJ4cjBBQjJGVi0tcFd2NFc5SmpKMzRTU21DOG9XWUhNVExUM3FpTWUxUHlVeFJ0ZmZETmlpY21fWlFDT0d4eWlZZkV3cmtjcmlmZ3czSzhyMkFHM2dRN0VzUnRkVTIyYnpRVWJtc2N5VGgydjhfSVphZ3BuVUlqSmxHS3BPMk9rRnQ1dEIxTEw4ZDJuNmJWWmtFbzR1NjlTRkZEWHFjRUFKVWJLRURpRDBrZWxCQTlGQWR2T05RZ1pVcHp6RkY2dmFEaUFub2JwU3JFeHYwZVJoOGJTb0pSQW54c1ZUZG5RZFJyOVhodGcwMlNKZng2T2lDcXBoMUtXQTR0NjhEU01Hak9CRzdXMDFTR0wtZzROVzhXLU9YNzc1?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVnhiZGlRZ1RFcS1NcFJUTjNTTzRfODlseC12MDYxUVNxaGw0UjZMUDYtMllDY0FuWHZzVXNTcHdPaVpIRERndFFfM1VpNV9nVEdiWElfUlF3cER1d0N5NnJObjFHa1k1SkJmUDBJb2pEUlRFNVYwUE5wX1NZVEF0ZkJnWFZZQUJ4MW9xSmgyZVdqRlBTVzhkLXFJYXoyT2JQMWQ0cFplbFRWakw0bWZyWXVHTHZMUnlKYVREdU9SVmtCdTFDZnBz0gHMAUFVX3lxTE9nV1ByN2xmRy1mR0pxLUNEX1FfZFZ4d1llZ0xscWRzd3c3RzBUc3hmcDQ0V2pHTWNMS21wNUFHWl9iX3k1ZHhzbHJJSzd3RjRYVi1Xb2wxOXQ4UGZjSjhoUk5CTWo1bE9lTHBnLXNQd01QVHpUb2ljbW40T3RtQWx5LS1xbGduWXZQMVdtR2NyZ2ZRY3ByNjFtY1pxVDZnemxvMU9rZUNYb191VFdYdDFkUzRXNVgybXFGOEJXQkNpTXZFNXUzRzhkRWZicg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVXJVeTZOcGw5LVdvT1BSdzJfUWpuWTNtcGtXb2c1QzdNZWlMek91eWVyNmhsbTRFOFBjUTcxTU9ZZWZ3bG1lM0JXdmVrY3ZzREREMm0zYno3NlZINXdTaWtIdlo0MGtIcHVoYlk5VHdLWmN6eTdkUEZJaHd0eVhwbUh6ejFid1BkZkhPSE5NMkhMZTY5S0R6eEEwdHVqbHZXNVBuMTB1SGxkV3dpLS1ySnV4d3BMem50RXVFVUxlSnE0SjA2VkJqd3hqRkNpblcxYTQ4N21icnBrUmt1SUM0bnRVaU1VYlhIQ3ZtYVV6UmhqZEk5c0RVVDhWUE1PSUnSAYQCQVVfeXFMTnA4SWd3TmpGNm16LUF3Z200UG5XdGl6U3VyVHlNWUpYcW5MUVBfcWNMa3Z6X0Q0MldoQV9sRjFrQndIdHFXOE1EZW11QUVfN18wY0tkOEZWc1V0WkptdEZqMV8xQ0VHT1YxZmttQjNQSWdyNlpwQUV1bm1IbnlHSzJITzhJY3AzTTNCLXRVbGxNXzktWnpMOUxXaE1qbDVKOFh0M1FVOElUektVNDRfeHhtLXlvMjBPZHRkZy1iSFVsMy10RnNFY2IwQ0dWaDlwOWxQQkgzZDhZVmp6QTduWHhPQUtYckQ5NTZLSTdnc2lvM2hJd3AtY0phSW0zRmlxT2RjRE0?oc=5"
         }
       ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-16 21:53 IST",
-      "brief": "निशांत कुमार बन सकते हैं बिहार के डिप्टी CM: खरमास के बाद मंत्रिमंडल विस्तार संभव; सम्राट कैबिनेट में श्याम... इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें ABP News और News18 Hindi शामिल हैं।",
-      "image": "images/cm-dainik-bhaskar.jpg",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-16 22:11 IST",
+      "brief": "‘हमसे बेहतर मिले तो किस्मत पर नाज करना’, बिहार कांग्रेस अध्यक्ष बदलने की अटकलें तेज, राजेश राम की पोस्ट चर्चा में। इसे Patrika News और Hindustan ने रिपोर्ट किया है।",
+      "image": "images/patrika-news.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-deputy-chief-minister-nishant-kumar-elevation-likely-s",
+      "headline": "Bihar Deputy Chief Minister Nishant Kumar? Elevation Likely Soon, Say Sources - NDTV",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVm5yVWQ2VHlRenB3dGx2clVUaEtpeWdXdUN5OU9ILThPai1XOVpsZzhtQ1dLV3NLSmwwTWE0VHA2VFZvRUtlcjVINTN1RXV4WWphVi04aExPQzFBOF9zMXgzUW5FMUlmWDFhYmh4RW1BOUFyYXd6T1QwenZvaVlCRkRPX1dVYmQ3SjR3Z3FyZmlyaTc1ekFISHExRmNFZ0tVOUZfUXlIaUt4bjE3NmNQUmU4TjcwRWPSAb8BQVVfeXFMTXE4aXdwMUpGQUpiZGtJU2FORUNyaTNDckJ1a0pNVk9MbHNHc0xHWEgzZkRNUGxEOEh2bHp0dFNoa3FUTU5Hck5VTEFlaFoxd1c3WWdCNTcwbzYwaVpZaDc5MGM5RERrQXpYeHc3eWFNYmJJeTN4c25HbVZUOC1FZ0ZzdnpGelRpdGNKdHE3cGNYdmhDdDNBcHdUdWpBMmh5R2twLW10WFgyeVRTUXphRXlHVm9nOE9kNHQyYXhCN0k?oc=5"
+        },
+        {
+          "outlet": "Howl.Link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHUEJEVjR1bHZid0lNTEVWV2RUbWN5a09DZ2Fsc3pYbmJqcGhwTnFUcHhhdmdpeEtkSU8w?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-16 21:36 IST",
+      "brief": "Bihar Deputy Chief Minister Nishant Kumar? Elevation Likely Soon, Say Sources. A politics-related story. Covered by NDTV and Howl.Link.",
+      "image": "images/bihar-deputy-chief-minister-nishant-kumar-elevation-likely-s.jpg",
       "image_kind": "photo"
     },
     {
@@ -217,8 +197,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "baroda-vs-bihar-vijay-hazare-trophy-highlights-baroda-beat-b",
-      "headline": "Baroda vs Bihar, Vijay Hazare Trophy highlights: Baroda beat Bihar by 6 wickets - The Times of India",
+      "id": "sooryavanshi-s-ton-in-vain-as-bihar-fall-four-runs-short-in-",
+      "headline": "Sooryavanshi’s ton in vain as Bihar fall four runs short in Vijay Hazare Trophy - The Indian Express",
       "summary": "",
       "date": "2026-12-16",
       "topics": [
@@ -226,9 +206,9 @@
       ],
       "sources": [
         {
-          "outlet": "The Times of India",
+          "outlet": "Cricinfo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWmxJdFlkNkc1UDQxWUdtdmlkOHp3RVpRTVpHUlRFQ3kxdVVVbG9FUzRNYXctUUV2WkpCN0YtTnlaTXlkOGVmbXFQRW5CdmJrYllYMTFzejNLWVVZdGZaVnZYWUUwMjhoUk9Nd05iZ19tUnRmNGF3ZnRiaTUzdUY5WlJ6Z0pUVUMxdWdJM3l0RDN0bk9lT0Raam1WLVk5NG5Ld3FmR0pQQmRyTElWWHREaGItQ3Z0YVhlM01keWJRajFrcnplTGYySm9aV0M1UjBjRFFGNHlacjZ6NllmUTJVZ28yOER0NmNzeU9fOVI1Rktud9IB9wFBVV95cUxNVlNwMDNwOHdfalE5a2VzaW9vc3RvNHF6ZUM2QmhxYTVFdnI3a2E2MzU2MEhxeENaS3RhR3VCSTFfbllCbTlzTktmMktxSm9NYkZneFRYTjBtcjhJSHd3VkFNcTVKN0dqdmUzMzlQVFZSeEI5eEkteUw0Q2dwOGpESVdEU21FTGpFbk9FbTdzQ2Z6RmVIeDZxZzJvc2J5a3BXY0Y5U1ZDaHZZR3duaktDZFhDRG4tenJFVHU1YXBrSG16VDZoa25hb1dsVlppOHNyQ1dMZkYtMnlQU3RzV0FLMDJkRElLSHZURE5xQnpCTjJZbVplLXNr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnJxQ2tBbUdQV083SThIS1NLZE15c01jQ09lTkk4RXk4eEpGTnNmNnNVYW9ILUh2blhBTGlya0JTOVR6SDZReXNnZ2xCTXpiZ0F3eF9QYjdMNF9vRlR4R1BwclVqdmp4Z0Myb0xvbU1IaU1FS3pJZ015VVFIWGdoUWxicG1MekphWDU2V2prRjVMLW5FY3hQRjhaeGtmeGpiTEkxb0JtbUFISTTSAbwBQVVfeXFMT1F0QXY0NXhqbnl5U3pPTWs4bzdmblRaNGJpWl9DeGNhY21OWmVTenNUU3NPZTRVaU5xbE41QTZ0UW0yeEZpaEw2a0daelZiWmk4aHE1TWxGODNfcUYyaGdDODE0LU1PVDJrcDRFR3RsbFVvVVQzN3N0QmVfOHljRWxQSnNFWl9rREJnbVZ3b3lRNzlJcThBZEJVRGlIazNoV01uamJlWE03QnczUDB3emlrbG5mbTZyaGszRkg?oc=5"
         },
         {
           "outlet": "NDTV Sports",
@@ -236,18 +216,23 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUFMLUUzUnhpQVZxbV9FcjhlSTR2QWJqN0pzUXJmbVRCNHU1MlpvWXRaMzdQWXQ3SzFGS3VvZmZLcUZYZXNYOWM4bVJMMEI4Y1dQUnRoRzhtNW9jckJPaTlzd3hRanFiR0V3bk41MGlIdEExRlloY0JKaktqenF1N29QU0ljemZMbzJ3R1F0ZEFCeWwtUzNsMFR3VUJNQkZGaXdPS04tNlgtQ0ZBaWRGNjZ2M1hsOEJqd0hQR0FSRWJHdw?oc=5"
         },
         {
-          "outlet": "Cricinfo",
+          "outlet": "The Indian Express",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnJxQ2tBbUdQV083SThIS1NLZE15c01jQ09lTkk4RXk4eEpGTnNmNnNVYW9ILUh2blhBTGlya0JTOVR6SDZReXNnZ2xCTXpiZ0F3eF9QYjdMNF9vRlR4R1BwclVqdmp4Z0Myb0xvbU1IaU1FS3pJZ015VVFIWGdoUWxicG1MekphWDU2V2prRjVMLW5FY3hQRjhaeGtmeGpiTEkxb0JtbUFISTTSAbwBQVVfeXFMT1F0QXY0NXhqbnl5U3pPTWs4bzdmblRaNGJpWl9DeGNhY21OWmVTenNUU3NPZTRVaU5xbE41QTZ0UW0yeEZpaEw2a0daelZiWmk4aHE1TWxGODNfcUYyaGdDODE0LU1PVDJrcDRFR3RsbFVvVVQzN3N0QmVfOHljRWxQSnNFWl9rREJnbVZ3b3lRNzlJcThBZEJVRGlIazNoV01uamJlWE03QnczUDB3emlrbG5mbTZyaGszRkg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWozQXJXenI4cDB6cU10V0pieXZyenF1NXhJUmFiVndCV01qTW0tTkdHYlROcTJKWDhINTVtWXN6V0llTGJvYUYtTXF1YnBKcmticzVvZXQtQjd4bWVuQVB3eDRnTlFjSUhiWmdZOFVlSzNQQzFRNTBPZkZYQkpBaGI0QzdGQ3U4ZjdNMzZXZ3p4N2syb2xIR3BEZVJ5YXhoTHpLUGRqRW5uNHZtR1Jn0gG2AUFVX3lxTE8yb0hxUFlrRkMtM3FUQVZXcnNGcDJMV0xKaFFMWUo4empHX1ZXUzhPZ0RSZks2Z1VnWVhmTkxuMm5mY2taWVd2RTZVY25uUGY5Q2NDMnJhb0ViOEhOMFdfV3BOQXBIS3NKelVVb0M4T19BdGIxbk5zWDQ0eC1HMkVuLVh4eFNKV2g0ZjI3MU5Kc1J0MWRLVG00TmloRkRUWTBIVzl5dGV6NHBUX1lXSmtLakNHcW1n?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWmxJdFlkNkc1UDQxWUdtdmlkOHp3RVpRTVpHUlRFQ3kxdVVVbG9FUzRNYXctUUV2WkpCN0YtTnlaTXlkOGVmbXFQRW5CdmJrYllYMTFzejNLWVVZdGZaVnZYWUUwMjhoUk9Nd05iZ19tUnRmNGF3ZnRiaTUzdUY5WlJ6Z0pUVUMxdWdJM3l0RDN0bk9lT0Raam1WLVk5NG5Ld3FmR0pQQmRyTElWWHREaGItQ3Z0YVhlM01keWJRajFrcnplTGYySm9aV0M1UjBjRFFGNHlacjZ6NllmUTJVZ28yOER0NmNzeU9fOVI1Rktud9IB9wFBVV95cUxNVlNwMDNwOHdfalE5a2VzaW9vc3RvNHF6ZUM2QmhxYTVFdnI3a2E2MzU2MEhxeENaS3RhR3VCSTFfbllCbTlzTktmMktxSm9NYkZneFRYTjBtcjhJSHd3VkFNcTVKN0dqdmUzMzlQVFZSeEI5eEkteUw0Q2dwOGpESVdEU21FTGpFbk9FbTdzQ2Z6RmVIeDZxZzJvc2J5a3BXY0Y5U1ZDaHZZR3duaktDZFhDRG4tenJFVHU1YXBrSG16VDZoa25hb1dsVlppOHNyQ1dMZkYtMnlQU3RzV0FLMDJkRElLSHZURE5xQnpCTjJZbVplLXNr?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-16 21:09 IST",
-      "brief": "Baroda vs Bihar, Vijay Hazare Trophy highlights: Baroda beat Bihar by 6 wickets. Covered by 3 outlets, including The Times of India and NDTV Sports.",
-      "image": "images/baroda-vs-bihar-vijay-hazare-trophy-highlights-baroda-beat-b.jpg",
-      "image_kind": "photo"
+      "brief": "Sooryavanshi’s ton in vain as Bihar fall four runs short in Vijay Hazare Trophy. Covered by 4 outlets, including Cricinfo and NDTV Sports.",
+      "image": "images/sooryavanshi-s-ton-in-vain-as-bihar-fall-four-runs-short-in-.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "360-30-etv-bharat",
@@ -264,7 +249,7 @@
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXA3RzhXYllrU01UM2Q0bEJmMnZvS2xvdF9YancwTzRENHVBRmh0aHp2R1h4alBsWjBVazVzLUZKbHlTTktRMDlQUGU5c2ZVVFlCZDZpOGdnbUVqYXBDNk5QMkN0ZFpmVFRPMi1vYVg4N3N2aGVQd1pVdkNNWEUwTUl3V1N0NUxVTWRsZ2JQMkQ1Y2J1TTI5WThhR0YwMlMwTDlvSFA2YW41dExFR0xxTVVQbFNwbTd4Q0N2eFN6amFqZnRNTnfSAcsBQVVfeXFMUHo0TjFQZWhMT0s0QjBNMlJKZlZhLS1fbElKYW11ci1wQ29UYXVnWm93WEloR3lkOWRhZTFnQlptZ09OMkFDbGppRnYtUHBPWk1XSjBZbU1faGNaTUdpOFFQQWVqY2pZU0d1aTUyZExDcHhSQTNIRm0xZGFoczV2eVN5TzA5MWZlMmtFQm5PajhYemJ6TFRWYjhmenhSZG9xX3E4SWlYdk1jUWF5ZEFhYzhaYkROT3R1c1B0QTZfc1BPWmN1dW9lNzhjSGM?oc=5"
         },
         {
-          "outlet": "inextlive",
+          "outlet": "Inext Live",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTRwSmMzQy04LW85SExWSXkwRmFjRzJEb3BQVFZJd2J2V09hcTllUU5wSTlIZTMwaGE0eVJVa2YwTGg5bEh3c2JsQ3hLbnVfVFhabXF2VURUNVpTTExFdzFSMnVGZlZCdkVEdENRSm5TX2Z1V29ONzhXOVhzVi14YVBCTHU2VXdJTnd3QU5uaVd3bFl5TGdQSEpkTXVlc19vNlNZblBlQUxLTmc5WTJrS1hTUzVXM0F0UUVJYklR?oc=5"
         },
@@ -288,8 +273,36 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-16 20:55 IST",
-      "brief": "360वें प्रकाश पर्व पर पटना साहिब के लिए 30 से ज्यादा स्पेशल ट्रेनें चलाएगा रेलवे, पंजाब व दिल्ली समेत कई शहरों से मिलेगी सुविधा। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Amar Ujala और inextlive शामिल हैं।",
+      "brief": "360वें प्रकाश पर्व पर पटना साहिब के लिए 30 से ज्यादा स्पेशल ट्रेनें चलाएगा रेलवे, पंजाब व दिल्ली समेत कई शहरों से मिलेगी सुविधा। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Amar Ujala और Inext Live शामिल हैं।",
       "image": "images/360-30-etv-bharat.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "abp-news-f248c6",
+      "headline": "बिहार के शिक्षक ध्यान दें! ट्रांसफर को लेकर शिक्षा मंत्री ने लिया बड़ा फैसला - ABP News",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR2Y4ZnF2OWMzT0ZGNzVTR3JkNEJsb05jSHAwTHB5Zm5ITFlKaTlnLWItTFVpNTNrV3dGZ3RqYXVVZVU0VTFzS1NlQUN1OEhYZ0ZnWDZUUmVOcHJHNnRmRV9sY3pXbjhXY0w1YUZJdWhpaUV4WUxzTDV2SXFJci1GSFVuWGdmTEdHckszb0RjZlVkTV8wb2s1Q3dzTy12MWRWR3Vlb2k4V0ZKWTJxVG5RYTZVenlHUjNwb1hMWm01ZzQ0M19ISE5PTFczVXPSAdIBQVVfeXFMT2ZCNUk1N1FaN2RHVW1FSmhHVDFoSm1kaTBDaVNLeVBFd0ZlQWUwbXU1eEJvMWs5eDdncTBLcTV3eDFnMmJOUVRYcE5jOXNKMjdrTWJDZHd0LTNSM3VCOUo5RmhqX0JNN2NIeS10UXdWMF9OT0RlZ2NDdUNMbFA5cDN3RGR6MVB4bFlEamlHZWRzeXQ5ZDVjRnhfOUEtZWlWUV93M2lLWVhZeDZsUmNIOUdpMEh4WUdUMlEtRVhnNlpFUEcwMWdoTHlITWZsdFVGT1BB?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/bihar-teacher-news-applications-for-transfers-can-now-be-submitted-till-7th-january-ann-3228081"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-16 20:27 IST",
+      "brief": "बिहार के शिक्षक ध्यान दें! ट्रांसफर को लेकर शिक्षा मंत्री ने लिया बड़ा फैसला। इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/abp-news-f248c6.jpg",
       "image_kind": "photo"
     },
     {
@@ -328,39 +341,6 @@
       "latest_published_ist": "2026-12-16 19:59 IST",
       "brief": "Gold Rate Today In Patna, December 16: Check 24K, 22K And 18K Gold Prices In Bihar Cities. Covered by Kotak Neo and NDTV Profit.",
       "image": "images/gold-rate-today-in-patna-december-16-check-24k-22k-and-18k-g.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "7-dainik-bhaskar",
-      "headline": "बिहार में शिक्षकों के सामान्य ट्रांसफर आवेदन की तारीख बढ़ी: अब 7 जनवरी तक मिलेगा मौका; तीन चरणों में पूरी ह... - Dainik Bhaskar",
-      "summary": "",
-      "date": "2026-12-16",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU1lrV1gwV0ltZGlyel95TWZFZnlBcjNWWW1iY3Qza1NNLVFwOF81dm4wQWN2QmhxYzQzQllySHRfQ0tSNk5PVXNwbzdXT0hJZUEtbzdPQ3hJeWUxa3VuNkFzeWJmam9zYlNFcnZLQUo4QzdQR19sOUU5NzhhMXBlMWhSZFVtQkJnUUFraE9NbEZteDFQTEtUMTVxM21wVEFRWnZlTUsxZGlOZm9OajlvWWVvck02dw?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMG9vWTlZZm44bmJxQ0Y4WGVwYUs1VUM2RUZ4VTFPUGZjMHRqODJOZDY1MGJtZmtBX1FFTmo4WERoN0RjX3AxZU9YUTFIZ01CNmhTRHdpSEwzNl9MbXV1anRCQkJIdjMwYlpIU19qbjRzaGFMYk9reHpZZ3UyTzIyLTRhMUl3U2NTaG9HTGpFRWR3QjU0clY0bG1BaDVSbVdTTmhCcFFrQnBDd1RqSDE0b3ByQ05GZFN4QnBSbldMU1NTQm1uOWt30gHMAUFVX3lxTE5RYmszWnVFT095aEtOMi00WFphZ29SMVBKbTNOcmFQZW42XzJhM2R0SjlHR3ktSnRnSWkzV1JWbEp4aVE4UUIxMm1lSGZmQzZGRUhFd0xRcWp5ZDFRbDUyaklTM2NFWm9lVHRZTHMtUk4zNWJyeHVuWldObEowazBpOUhpdGRsRUlHbGN0bkY2S2FQQy1TMElWdUtjdWw5a0t0bzRuaS1Sc1Bjd2owRTNvbjdHLWFBSU1GTzg5UXBYbnoycVppZjF4Y3dKbA?oc=5"
-        },
-        {
-          "outlet": "News18 Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmlReV9hcnBFcTUyTXZ3MUlXTW5hdEhPdVBNU2dWSjJaTjV6c2RPV3JLektPeXlsdUpYTUprcmwzMHFUZERnSlpabk50Wk1XWnVxbjA5Ymh2UE91MGxGejl2RE4zODI4aUU3TTBUZFNDU09nMGRaVGtDTmFaQ2QwT2ljbTRuUEtXUWZFTE11QndtMG1VeERid3ZWNjhUcGNnRGpyTWpUcnlGSzJIdUllZWNUZ05RZ3p2UTVQM2gxU3JpZHJRcnNQdXlYMDBpaDjSAdQBQVVfeXFMTjJPLV9Bd2JPZjJmVVFXcERIdWM3TGt5bEx4dUZJbHBUa2tjcVFKYlZSbmwxeXlyZHo4WkdzUXVUb29yXzFPdUVyWmRkYXlKMkhXNmlQcHlDLTYxaDNBNURPbk9pUHVfdDFWQ0dvYmd6TjNZdTdHT2xtV1UydzVGZWY2Vk5STHhWNjRoUUxidHo1MzhOSU1uMjVaQWlWbENxX3ExS3dHVnQzSHdLYmtpUmtPU19va3Y4QWFRRGFpYlJCR2tuREM4TDUwLVE2NEFOQTIxZ2o?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-16 19:33 IST",
-      "brief": "बिहार में शिक्षकों के सामान्य ट्रांसफर आवेदन की तारीख बढ़ी: अब 7 जनवरी तक मिलेगा मौका; तीन चरणों में पूरी ह... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Dainik Bhaskar शामिल हैं।",
-      "image": "images/7-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
     {
@@ -403,14 +383,14 @@
       ],
       "sources": [
         {
-          "outlet": "YourStory.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1psUFdBeTl1dEFpaWNocnZ5VmIzZU05bUMyYk5FcW9SdmMySHMxb1ZtMnNNM0E0YlZLbVh5TTN3OTc3MHBfbHRWakJOVGY1RkVLZXhKZFdfcm9zMzZicFJMUmZYalUwSHVOUTl0Qy1sZklfQU5zYnlycVZDbEUxcXA4YnVLRnVINTZicW5QMlhkc3Vnd05oZlBzdmZnZTQ?oc=5"
-        },
-        {
           "outlet": "The New Indian Express",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXV1NzdzUF9ZcFJvQXdwLUxWSThlSU1ZQUV2LTJsVGtrZW94RkhBNHB4NlNPb0dIdTJoZ1NEMFB5bUpEN3lwclZ2S2FBN0FrYXFSZXc3Ul9sYnBUOGVFcUJBMGUyQ2dmbUViLV9nUUhEU0pBRk5rSVkzRlcyWlhxVjBKOVFzZ1BQWkNhR3F0M1YtUXpqdVZYUkpmTXNRMzZHeWFZN0t0ckp2OFdzYmtFZXVVLW95dUQtQ2xhTlhrLXREdUFRN3NZaGt3SEJ1THR3cHF5SGJnLVrSAeYBQVVfeXFMTWY1dmJacG1oUUtGd1llMDhTbGUya2RSWF9zWFZUODh5dlYxTlpqdE5nWFJ2M19ORm1LZXl4V2U1a3pjamRzRFh4VFZLb19Wa0ZzRlR2X0VqZnVvemUxbVlSU1FFV0tGbGFlRDBEdDJiLW1GcHlqcXF5LWlYT2YwVDVOUkVMR1VDVTktLW9uWjNEX2xOT1pSQ0o3RGhvaktDd2dGdDFOWG9KQXBnTDRoVTFXa1VpQllDZXdoREdVaVF3TkVaenhEYTJOUFItY0FvVVlsZnlHQzN0V3MwbENLNG42eUJHR1E?oc=5"
+        },
+        {
+          "outlet": "YourStory.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1psUFdBeTl1dEFpaWNocnZ5VmIzZU05bUMyYk5FcW9SdmMySHMxb1ZtMnNNM0E0YlZLbVh5TTN3OTc3MHBfbHRWakJOVGY1RkVLZXhKZFdfcm9zMzZicFJMUmZYalUwSHVOUTl0Qy1sZklfQU5zYnlycVZDbEUxcXA4YnVLRnVINTZicW5QMlhkc3Vnd05oZlBzdmZnZTQ?oc=5"
         },
         {
           "outlet": "Swarajya",
@@ -422,8 +402,125 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-16 18:53 IST",
-      "brief": "Bihar to get first aerospace, defence park in Bhagalpur with Rs 500-crore investment. A crime-related story. Covered by 3 outlets, including YourStory.com and The New Indian Express.",
+      "brief": "Bihar to get first aerospace, defence park in Bhagalpur with Rs 500-crore investment. A crime-related story. Covered by 3 outlets, including The New Indian Express and YourStory.com.",
       "image": "images/bihar-to-get-first-aerospace-defence-park-in-bhagalpur-with-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "story",
+      "headline": "लालू परिवार: राजद-कांग्रेस के रिश्तों में आई दरार के बीच तेज प्रताप आए तेजस्वी के साथ, सलाह देते हुए क्या कहा?",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/tej-pratap-advises-tejashwi-to-resolve-differences-as-congress-rjd-alliance-faces-uncertainty-2026-12-16"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/lalu-yadav-family-reactions-after-rjd-mps-cross-voting-rohini-misa-tej-pratap-tejashwi-ann-3228016"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-16 18:23 IST",
+      "brief": "लालू परिवार: राजद-कांग्रेस के रिश्तों में आई दरार के बीच तेज प्रताप आए तेजस्वी के साथ, सलाह देते हुए क्या कहा? इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/story.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "cm-dainik-bhaskar",
+      "headline": "निशांत कुमार बन सकते हैं बिहार के डिप्टी CM: खरमास के बाद मंत्रिमंडल विस्तार संभव; सम्राट कैबिनेट में श्याम... - Dainik Bhaskar",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVnhiZGlRZ1RFcS1NcFJUTjNTTzRfODlseC12MDYxUVNxaGw0UjZMUDYtMllDY0FuWHZzVXNTcHdPaVpIRERndFFfM1VpNV9nVEdiWElfUlF3cER1d0N5NnJObjFHa1k1SkJmUDBJb2pEUlRFNVYwUE5wX1NZVEF0ZkJnWFZZQUJ4MW9xSmgyZVdqRlBTVzhkLXFJYXoyT2JQMWQ0cFplbFRWakw0bWZyWXVHTHZMUnlKYVREdU9SVmtCdTFDZnBz0gHMAUFVX3lxTE9nV1ByN2xmRy1mR0pxLUNEX1FfZFZ4d1llZ0xscWRzd3c3RzBUc3hmcDQ0V2pHTWNMS21wNUFHWl9iX3k1ZHhzbHJJSzd3RjRYVi1Xb2wxOXQ4UGZjSjhoUk5CTWo1bE9lTHBnLXNQd01QVHpUb2ljbW40T3RtQWx5LS1xbGduWXZQMVdtR2NyZ2ZRY3ByNjFtY1pxVDZnemxvMU9rZUNYb191VFdYdDFkUzRXNVgybXFGOEJXQkNpTXZFNXUzRzhkRWZicg?oc=5"
+        },
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMXV2Z0RJQmZGOFpaY3d0bGpnVjYtbzNyeXhhVjZ1S2p5MkVFSkRiX29vSHRPc1FLd3JmV3FPZHl4MEdacWZfREl5YnNfTDJMLWVVVHlTNk1aWmVQTWNadWtJMm9tbVllM3otVUp2SjBwN016S29kcXRJOFhLLTNVYk16MURBMUFDWGZvdEdmVFp6N3pJOHp5aHMxU0NLMU5QLTJNTG1ia1ZHaElLeGhqeG9QUmVLSTlPZl9xZktYV1ZHN20wbXcxTmt4NjhPXzYxZ0RsdEhud2k1Z3Fq0gHiAUFVX3lxTE96ZzUxOFI0UWF2WW9SYWk3ekNwUHJ3dEZaOVZrVnJzZC15VlNlS3BBYWtUUkM0c0Y0aWkyd2xzb0xxV295N3NNcDFaYzJIZGxzVmhPTU5fOGpoUUk3S29KdHJHTzNjd3cwZzJRQ2xhQUZBY3UwVlRWODFpczM3VmM2TDJIandqM1EzZTFJZUhUNGJqdENPMlY4cjBjZmdEd01MSFBfRmpvdzNzamY0TXhjR1RVMUdNaGloSlRPTTZyQUQ4dEJ0alROUUFiaFBQVVV4RmdMT1VrSFpCeTFmdm1wQ0E?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/nitish-kumar-son-nishant-kumar-could-become-deputy-cm-of-bihar-3227996"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-16 16:51 IST",
+      "brief": "निशांत कुमार बन सकते हैं बिहार के डिप्टी CM: खरमास के बाद मंत्रिमंडल विस्तार संभव; सम्राट कैबिनेट में श्याम... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और News18 Hindi शामिल हैं।",
+      "image": "images/cm-dainik-bhaskar.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "theprint-hindi",
+      "headline": "गठबंधन का आधार राजनीतिक दलों की मजबूरियां नहीं, बल्कि बिहार की जनता का हित होना चाहिए: प्रशांत किशोर - ThePrint Hindi",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ThePrint Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcWVzRWtxeF8wTlcwODFhRXhocjNfckpkRjdSY0kzcXMtcGFhdEJsUGp0Q3MyeDVidkZ4X1o0S1BJMC10ZjZ3c3RPUGFnU3VfN24tUEUzZmdfQ2lweGNGQWItRE92N3J4RWpnc3BfNXBadGNlZ09JRG1XdWJVTE16SjRLc3JocjVSZmdaWDlUTkxDSEVoaGxWNlZHN0EzZG9UZl9KekI3OE5FYW9sOHZtcndGSE5Vc0RlUkV6b0NpSTZ6N2EtYnN3OUtlYnJPQjJvamZMdVViTEdrS3NweHRxcVd6RmRsNHZmNEV4QkMxb0kwazVSeTUxZ09CaHBIQ3ZBVE52VNIBigJBVV95cUxOeml6bGJYMkVmcTZtdDFDbW9kd0U1TzZuWmNjOWZoQmZtOUh2Z2RMSS14SEpObUdQYVNZS1hieEpBSVpNelVrZm5EQXhrMVVpVTZ2UF9LUUliNnRFUXZoQTlpVXU0c05jMDdjdGZ2cHpNMHRCUGw1djJwYjFNUFQ4WDVYaTNucTVTZjQ4Mnk3QnFNTlZ0VG9HSjZjeUpONEFWREV2dlZ5aHFJVGZuN3ctQmMwSGM0UEhnckdoQnUtMV9Ob0RYT3JQY3d1ZGVDVU80SmQ2QU9ETGVRbS1HZnlhSld3R0ttNHBDbF8xRDlHMVNJZUJCRTY5WVVBR1Bmd01UREpCbEEwbWdKZw?oc=5"
+        },
+        {
+          "outlet": "दैनिक भास्कर हिन्दी",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMk1PNDBGX2x1MS1FM0J4cHRTQjljbnVBTk8xclhlNmJ2blJ0SXFoZzNROThnYkhaQ2pLV0xRXzBrUnFyaWw4a2Jyb3VYdERybjVhZHBCOWsxSXEwZDFuWERZajlfd1NuWU95bVl5TkhoQnJjdHduUjRvaG1JQ3NGMU94T0w2d2pvMksxWXJpSVR5S3ZtSEEzTThNT0dIT08tOGZzUmV6cDVXYXdxWWVRNXlGdHhISnlCMkR6STNFd0xIV3BjcUF5aElwdGxkbGM2N3NNd2VKLWNhUzNyMWluNkdxaGxXSTg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-16 16:47 IST",
+      "brief": "गठबंधन का आधार राजनीतिक दलों की मजबूरियां नहीं, बल्कि बिहार की जनता का हित होना चाहिए: प्रशांत किशोर। इसे ThePrint Hindi और दैनिक भास्कर हिन्दी ने रिपोर्ट किया है।",
+      "image": "images/theprint-hindi.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "abp-news",
+      "headline": "बिहार कांग्रेस में बड़े बदलाव के संकेत! बदलेंगे प्रदेश अध्यक्ष और प्रभारी? - ABP News",
+      "summary": "",
+      "date": "2026-12-16",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWtBeERpV182aVFqTXhjdzl5cE9LR3pZeC0ycHRDMWxGRnNWM1ZVSG1BTFA0VnRMSEFkcUpUYUFxcjh2M0tlaXZ6YWpOQ0UxNHRERm13bW1sMHFNbWx0SVpzREdFbmZMREQ4b2J5c2Z1S0FjZWZEaDkyWFpkYVQ4V1c0UXlWNVpieDJKUldYTnFsc1JwWThzU0cxU3g1VHo2dkQ3dWNXVE1IcmpLcTRnaEYxR0N4NnJvTFNMSnVUdGN3cXltYkdIctIBzgFBVV95cUxNQ1hFMHphUF9QMWZ3emFvLTBFN1M0S0Y4OEh1OUdqQ1pScTRtcGxDeUhHT1dtckJvY1QwMHI1S0lfOV9FNGRia0RmWEhKMTU0Sy1PZVBtdkdQUHBCTXJTLWVSNG5zQnl3bHRhczlZWkFaalF6QkZ5MURxTU00eVFXUThXLVA1STRTVUpUR1FSNko3WDZpQ2hSTURqancyT1p6czhERFZYcWhvbHEyeUhuMVcwVU9ScE5hLVUtRlR5QklPaHRDMXJSMndLNlI5Zw?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/bihar-congress-president-and-in-charge-may-be-change-discussion-started-on-new-names-3227969"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-16 16:11 IST",
+      "brief": "बिहार कांग्रेस में बड़े बदलाव के संकेत! बदलेंगे प्रदेश अध्यक्ष और प्रभारी? इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/abp-news.jpg",
       "image_kind": "photo"
     },
     {
@@ -442,6 +539,11 @@
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMnZJcWU2RGY0NEo2aDVhSzVBSkhSVEFCU2NDMXdPcnpLOUpQbHpmaVRFbV85YURCODdyRk5OelhLaFE0YnhrY2J0aFBOc2RVTlg3cTE5ZUR0VS1xbk5MWHJERlktODViOUIxZkdIRjVsR3NKbkdVZFZJMTFkM3lnTUNaNjRyVjZ0REVzeExYWlMxZk9hVUZVSEFwbm9ZMHd3Z3JObHZJQ1c1QVhFeXBuNkN4WFA4N1F5a2Exc0ttcnVFOWh6YS1pbUpVX3pPd9IB1gFBVV95cUxOUWl6X1hITU1wdjNZY0kwQ19INVhsd3RXbUcxWXVKZkktSXJjTTQtdVExZXplT2h6Mnd0SFpXTEVWMUUyUUZ2X0d0QlgwT05NU3AtakJwS044bXE4emhNd1ZWTHUyeHdCdTQ0SEdDQW9KSW5hemVBMmt4MVFnb1hpTmowdVY0SHRiaGtuUGkwTV9ibFdDVEMyd2owNW5KZjZPOS1McTZ1X1ZnWFluYWFXLWlmR0dDMkkxNnFnNkpScF8wZFhraExrbnVfX2o2UDJpY3ZuY2h3?oc=5"
         },
         {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPNEVuRTJNcDhORlZGekxVRTI2Wk43eE1SQndjaFFULV81Q25KY2lzbFYtRWRRdTVKZXVta2ttcjQ4V0k0cnFtckJuWnZDaF9MSEMtVEhqeDVNbG4xWTVycmpjYTRxTS1Bbk9iS0l2dldkdWFwTTYtOF9xR0t6MFJ6S3VtVXdxVUJxQkI2SXZIUXBwSm9JV2ZrQmhYWWdKMXZlQ0N6emhpTW1JQ25ybWkxZW5jRENHeEZfRG5IRzlVczdqUU9hZmNkb0JKbVRWcFoyaG9JVHhqUHVmTS15YmJFRm0yeUZHU2VwZEdtUmRING5qeWVyUnROWUgwU0hBbU51SEhKVE9xOGtWeWZudnRzcXJfb3h0ZnFzNzRNVURmUlZ1ZWpOV01EZnhzT3RtcHpNTnZjaFBYQ1gtUWgzQ3dUb0RLU3RibGVjU0NxblYwMXVWTV94OVh6dGlR0gHfAkFVX3lxTE81OWtKdmRNLXd4WjU3Uk1obzZFTFBvbEZDTGp3d0sxSk9Ec2pwM05ZYXdlQnlQU2lIVDJ6dWhoOGx1X010RkZaWFdfWXJPVkJFUjhELS1VM0VEcTRoNnhzbDFFNi02MVROSWtQeXRzLWk4cVNiXzNRNmpsdTJxN1Vnc3BETzRSbTlUQXVERE1vZ0NRX2xvdWhfV2N3SjZXXzJGdW85UHByNWx2eExrRFQ2MTA5VUpyRmw2bUNjRGxUZTRMLU5PUGRQTjlBMG5waUVva1RpajlTWWw2NzFBN244NU5jNE5rallSa1BQT3c1YUdYc0JDOGtSTkNfQ1FnZ1N6eFB0LUtiMWJQLVpTTHUtbHQyeXV1bkZvWmlRVFdkaU1haXZMR2NZMWtkQjhjVTdORkxQVkZydGx6Vml4bFVuWTRIOEU2YjNjOXc5UGlVQm9rOENTWnNZczlsWl83OA?oc=5"
+        },
+        {
           "outlet": "NDTV Profit",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVS1MSHBoenMxdVdCZ0pydnl4OHdMSEdBT1J0T190TmUzNF9wVWRyTzRfWTd4cGhtY2pHLTFoOGp4Sm5YSFc5QVhLYndrUlNnSHlBekc4RjdIYjFVSnhiT2lUNmN6aGxmbEk5MDVfQnVzdFcxV0E2dmtqWWFTSFRCdXprOVpnZC1tb1JVUWRvSnlDVDlkdXItOXBGb3RPc2VLUUYwSVFnRGloNE9TYU8wWVlUMlcyZDM0eG1hYy1hMFRkZFZFa04xWTN3?oc=5"
@@ -457,24 +559,9 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFQ1d0pTenJWVVhHZ1hDLXpIZ2FfcUt2dndzd3dEdmZVbFpjZXFKY2FWMTVvaDQxSTBaSXZ6T0N0UUEyUTdXN3I1UDI0N3FONlRaNTVMaVBhUUphdDBxREduRnUxLWV5S0ZCanV4NTNDWnFkX3FsUXozeGJRckxTblBULTVhdENLZGtCVklBeUsyZ1ZQRjhnYjJJT3hZWGdTakFtcncxb1UtRjY3NTQwNWJ2czFQQVloT3BPLVU4TQ?oc=5"
         },
         {
-          "outlet": "Gujarat Samachar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOXzNCaHZfS2NmMjdPV1pxYzdYQTJKYmdCa1lOTVB6WU1vYlNJYnVXOG81Z0dRZVRncHpFUWd5NmliN3liMUhmcUxSM1FoSE5VU2Z6QnBmSWZ4cGRCMDFZcHg4bzdaM0kwUUk3MElQRklHM3NKTmIxajVKeVYwbE5saXQ2ZzgxbkJsekM1aDZtOXZLYVFLYl9famtKRnFNQ0k0Sy12cEhEN2JYdGhoTjZUX2tWSVVLV2lkbjVxVzJuQk9Ua2NKdnVjdWhkWWJVdmU1dlI0TVRiaUc1R2hnQ1F3MWhsUDRVczdpZXEtXzlFOEE3YklvZ2JXV2ZCRE1BVzc1TDZOV0lR?oc=5"
-        },
-        {
-          "outlet": "CNBC TV18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUctYjBNU1dmOWhZZm52NHlVcGdjWEdWZ05wbjd1bkF2ZEdzSFB1OXg2WEtISER0anJKVGJCYVJ4RTFCcEtBSjJBYnNlNEZGUUwtQVNlYTRzSl9hVjRNaG0xaHFkMzEtRnFiaGZ3d1A5ek42VzFQdV9TZktFUFhBQkI0QTNXbFBZd2p6Mk9uZjBPWC1ydUppQUxKRGpteFdfR1NnMXhYV3NDaUdGWGtRdFpEdTFtcHRFakNVNFhkWDRQeFnSAcgBQVVfeXFMTTk4Ny01ZVpLYnpydkcwQlAwUF9fbUQxaXhreHJwOWV1NExCbnI1amRmTjNaWm5wSlVJa3BoMWxEaVdzbkFNVGwtdTZ5TXNZRWN5NXkyYnBvVEg4Mm9MQ25MYkdqTzU5UHBUazdWeURzUGhmblpDUjViYVVfWGNnQWd0cFdkSUZwQWFrdkxXQ3BqY1dKbk1POHRMT1BNM3FORFlGdURYc3UxMGZ1WHZURFZDR0FZTmtoYnZ4dFBZY3dfc1h2Z1N4ZWw?oc=5"
-        },
-        {
           "outlet": "News18",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZ19lbUZZcHFTSmtiQ1JUTDFYbm1FYVloeWotTFp3SVcyaXp1Rzdwd2xaVkhLXzFJR1p6cmxlejI4TnJQblJaOFU0X1JtVTlCMjRmUVppQkRYWDVSTVMtVXNLTjlBcUdnTmp3YmxTTlFhcmtsQkhOeWc5Ti14cDUtazJXWWxzOWM5QWN1Y3l2eFU1LW8zU1ZhYkkwR19pVmNuU3dveFl3UVlocDJaQlBsU1M4Y2dZSjNiN1VVOXZ5ZF9LSlE0WkNoZVU4ajBabmJlalpFZHpLRGZRaXA3cE14NmNiVDJJWUQ1d09mWE5GelBUeHfSAfgBQVVfeXFMTlJMYXVhandXVFRQOXZUOU9mellnM2tydmZfNXdGUkstUzBIQUQ3VnZHY2VsblRuM3J3WUFYS01NU2ZmakYteVp3UTJITnRiUlVLT0dkaEppNC1KVTlfZERIZk9sSTVvUzB5QW5fMnJOaU9yYkZNamhpY1B5bkhkd1NTdFpwT3hoN2VqNTFUU1RWalU1V0swZGxpeDN4MG5JM2FLMElMWGN3ZHkyMDJ5SDgwT0k2YWgzaFZleHgyeTNKeDlmdnFkcEVTX3RLRnNYZHNEblJtbjlpaTJsQjF4OUJCbWNmOEFVMldPYkVLXzhOY0tFa3Zwbjc?oc=5"
-        },
-        {
-          "outlet": "Moneycontrol.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdHRzN01vQlcwamFvVzhwZkticGdWMUJqcXJrY2FNTGNyRzZyMHpLU2JyQ3M4MjRTSDZQbXlLSWtUbTgydE1sRDVyWTBrTGF1M3R3cUR0dmVjNzU2d2FERkpxSlBGSGRLUVNaUUlhZV9sejNoUkVaSzM2cDFxajZJQXpPTjFncjRkR3N2bWpoaVBCbW9keFAya1NnREJudVRpenpybURFb1ZNdkxUZV84RzdqYWM1MkpBaElIRmp4YlFlWVJPTGJPaW5oQk5wVzBINldmZmdfNTlTYlFzTUU2ZXNlcDFnaUNE0gHuAUFVX3lxTFBoNFh1ZlZ1c3Y4VDQ0UGxiOUsxRG5WV2lnUVlrVExrZjZ4d0tXY2FoRkJNYWdUUUxjYzBWNnNxS2tFZmNiNXBuUWRCd0g5bDNGQ3N1NVpoeW1xcGVVeTFOQjB4ODVMNGJ4NVZQMXAtUlR1anR3aWFMYzZ0NFZNaXdtcGlaUjAwWXJXMFNnQUtGUmdHYV95c2loRnpJMHlnVGp0UXRkcXNJVWgzc1ppSGtpZEt3MXVIS2Z3SVRTUGE0eDBqTzhjOG9xb0w1ZFdhcDBLODJnUW1oLU9OUlNqcGJ2QmFyZDdzdmVZcmZNMFE?oc=5"
         },
         {
           "outlet": "NDTV",
@@ -482,16 +569,21 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2NaSnVxU1RQYVlpdnN1aWQxTjg1SFNUdWtGNmc2RUs3eWloT1FJcVlXLTNvUVBYQkZlSmVOZU9FMUQ3MVRNRjlndWM2bUlxTm1ITkNxUkF4SENQbXlxUlpnYUNNeXloUS1HeW9zRnlkZm5yei1Rb3M3X01nSWYydWtocTVHQllBVFdRQjNLaGQ3Y2VZRXYzZ25VY2RKd1hkbFhheFpRWlBhQdIBsgFBVV95cUxPX1hhU2RBVVFsT083Ym1yc2dkV09NY3JBUC1PYmVYWG1HOUxxOFFoelhjUXZhd0pBUGlyX2hPeUZ3YUZ2YWVZXzlxRkZfdUluYi0wY2QzOUZCanZkQkZqeW1la2NtbXZBU0tocnlsNjhpZ1AtUllqSlVRTjg2V2xEUmhOX0RWZHJhOUNTLXFlVFFXTURhVkZFNGFWdkdLSmNTc2tmYThhakdHRkhLN2ttUW1B?oc=5"
         },
         {
+          "outlet": "Moneycontrol.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdHRzN01vQlcwamFvVzhwZkticGdWMUJqcXJrY2FNTGNyRzZyMHpLU2JyQ3M4MjRTSDZQbXlLSWtUbTgydE1sRDVyWTBrTGF1M3R3cUR0dmVjNzU2d2FERkpxSlBGSGRLUVNaUUlhZV9sejNoUkVaSzM2cDFxajZJQXpPTjFncjRkR3N2bWpoaVBCbW9keFAya1NnREJudVRpenpybURFb1ZNdkxUZV84RzdqYWM1MkpBaElIRmp4YlFlWVJPTGJPaW5oQk5wVzBINldmZmdfNTlTYlFzTUU2ZXNlcDFnaUNE0gHuAUFVX3lxTFBoNFh1ZlZ1c3Y4VDQ0UGxiOUsxRG5WV2lnUVlrVExrZjZ4d0tXY2FoRkJNYWdUUUxjYzBWNnNxS2tFZmNiNXBuUWRCd0g5bDNGQ3N1NVpoeW1xcGVVeTFOQjB4ODVMNGJ4NVZQMXAtUlR1anR3aWFMYzZ0NFZNaXdtcGlaUjAwWXJXMFNnQUtGUmdHYV95c2loRnpJMHlnVGp0UXRkcXNJVWgzc1ppSGtpZEt3MXVIS2Z3SVRTUGE0eDBqTzhjOG9xb0w1ZFdhcDBLODJnUW1oLU9OUlNqcGJ2QmFyZDdzdmVZcmZNMFE?oc=5"
+        },
+        {
           "outlet": "HR Katha",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEs0MlQ1cHA2N1l1bVBFZmZ0U3pHbDUxNU9fYVZMNVJ5UGhJclY1RFRxaWc3bHM5OHZ3QmVFTklUbFAyeXpuWkJ5VGptWnkyYnNwRFZFemFfRlNPRlJEVVFyX3hNY1RQbGRxX1VxQ2dsbTExTWlrSFZVd3Rvalp0QnBXd3BoR1kzejBRenIzY0pRSTBXbE5SQXJBMkJWeHRWaUFmRQ?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-16 15:30 IST",
-      "brief": "From Rs 20 lakh to Rs 80 crore in a year: Bihar real estate firm gifts 35 cars to employees; watch viral c. A crime-related story. Covered by 8 outlets, including NDTV and NDTV Profit.",
+      "brief": "From Rs 20 lakh to Rs 80 crore in a year: Bihar real estate firm gifts 35 cars to employees; watch viral c. A crime-related story. Covered by 7 outlets, including NDTV and The Times of India.",
       "image": "images/from-rs-20-lakh-to-rs-80-crore-in-a-year-bihar-real-estate-f.jpg",
       "image_kind": "photo"
     },
@@ -639,11 +731,6 @@
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSDU5MHJqTzl2SU9SX1FSaFY4TWxPVG05YXJ2dFdGRm4wM2VqZDEyb1hSOVV4TGJxM01fcXFLa3BYUVNFNHo3N3ZWTW5DTVR6TEoyTHV1d2x4dVMtNDFwS0NKNkV1WHdzNWI3S2FFX3ducThiY1ZlNm9yUDMwZE52cWliS0l4VFlwcjVmNkhLTHZrQ3BWVUN0M002QU9CTFp5NkNRTzVhdERpVXdHMFl4eGRySEJFZ3BBOFFXcjFNUFpIdk5ldzZHWnY3cUhza2h0eTlIN2ktNTlibW00dkh4WUU0Nm50cVRraERuSmlWTnhEd1U4dF9WNVRJdXRaNTVETHfSAYcCQVVfeXFMUGZLWi1NTU16NG5rMlNtSzJGMDhOc0tReXpYYmZVTmZudXZFNTR2cFdEM2FqMlhaYjZqVUlBejY0QjY3ai0wUmw2YnFEcE5ySHV5TGFNSVNTQldZbWFLcUFVQ1l2WW5CU3hnYmYxaTFORXhaNGNDeUNtcC1JTHRkRnloX1gwTkZ1a0NpNDJtX3UxcWU4R3RVZ18ydTE3bkIzTklwSTdrUjAtbnhSV0U5OWtLNmlyZ1JxUDR0MDQ0MkFnclJ4cXRpYldIa3JTWEh6eVp3NkdtMUpIdTVnczlXQmZxWFI4NWJiU0xqTHMyTUQybjhZeGZZZ3BqZWI1ZWM4eHVqSlN5NTQ?oc=5"
         },
         {
-          "outlet": "Rediff MoneyWiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFZYN1BxbklRR0lpcXYzV0hXX3ZUYVFiR19zRnZVVWFkU3NHanFVTjNwRVZCUGtCU2o3SmkyMjFGcEU5UFdnc3hISjVJMWlIUE9IRGtfZjEtaE9HTmZvVDdxSFVuaEFmZmplT1ZxSjJLRVB3X0xobHNib1l1c05kaTdBUkNiQm1KRmk3dUUyb3Zwb0ktemU1MUVsUS13RWpHUnl5cWFjTjhSN2lIaGhwSHRuVdIBuAFBVV95cUxOVm9BU1BxeHVKdkdEOVIzMklMejA4VFdjWFNydndIZVRFUEF0SjJwOGk4dzhaVEVSY1ZXSEhiZ1E1dlZrcXBLV1FuaURRekpnbFdOSVVzTDEwTnN3RE0tWW5ZNERfUlEtZTRieEc2UWdrNGE2NjFEWlg1eWJnbU1VMm1ld2VLd2xvQWlkWVp3dU9aaFpuQllfQUVzNWwtX2tZYzNQZ1FMYXYzd09Ta0pXcTJlRVo1dUZq?oc=5"
-        },
-        {
           "outlet": "The Week",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWG10eW5OWEV1Mlo0TzlqeGpUNnpkbHRBNDhORTJzNTRZbVJ4ZzJHV2tYX1RwZ3p6X3F4VVhrREgzZUdUbWNXRTZMMEJ1Y0tvZXhWNDYxZlRiQTNsME81MGJqNVJEa1NkSU9ZanBqeXZoTGhnaGFQSWhWMXlqT0lPdldoa3BURTEzcjZCeC01Y2wyZlc5YnpVdDItOTRnLU05LWpQeHhUbXRxY0FGNjlIcEVNS0FNa0YzMWhQYVRkdHhSVGpmYWVycWpZNjNQeWhJT0RCVEV3bktBZmpiZmZnMWtIYnhITWhF0gHuAUFVX3lxTE1Cak4yNW84ZkhEX0QtT1ZfbHRKbmYta2ZSdHJXbGlOUDVQNXBPVF9oZENOblhHbFl2RWIwQzYyTGEzSjFyNzAxSi05TjBndkNEWFZXTmM5SkVPVFhuNWJLOS1lM2h5MXZnOEVOWjQzVzE0NGRDbzdfUlc0WlVOanRYbkJ6YmhFX3dSTW1LXzNoV0NsVmlTRlh3RnE2SGNxSkJZTm5MVEhxYUpEYlNJN0ZkOC1naWtaOTVZQUYxYkVhZUxfV1p5Q1JPcHdTcnkzVEdBcGdvSjFqd3g2SERPd3F0LXlrUGI1NnhCQU9IWGc?oc=5"
@@ -654,19 +741,34 @@
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0pwdkdaT0NMRUVrU0N1WFZOdGhpVUNHWkN5YXAxTFo0N0ZZajVXV3BEWjZkUjNaUXA5ZER0VENmQXl6bTVFRTY2aG1FOTIxY0tQN2lfbFVLN2NxRlZNRmVqMkV1WTUyNWVQMnoybkcxcXNCdWMtNmNobFhzbmFQWU5PRHFWaHRQWmFXN0RIVG1NRVhEZlZlRXN3ZXZ3R21nWVV0d00tUGJaaDNwVzJESUtxRVlQQ19INS1DNmIteTNmSGlaaGt2WDNsNm0yUdIB0wFBVV95cUxNTi1MWGZ2ZFRoU3BXN2FtQ1FKRXpMUzBWZmZUXzFrVzNfSzNOTnNnYXZkMm5Xd3pMbHJSMHRlQ1pqdzlHMnFvQlRpWU5NZGJ5bXFsVU5lM19UeksyQ2JfQ082YjFRUlVZTWo5Z1hCdHJVeXUwVnJxckI3X29rRFpOekdFanVFYWpsMWFKMk5PcXUxSnhEU0VXcGVfeS1VVUJzRWdJSnY5T0ZuZTdWb2dfSVVrbzNURHRFT2VsYnhHYzNIRWtwLTBIV0M1bmFwODNPQ01R?oc=5"
         },
         {
+          "outlet": "Rediff MoneyWiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFZYN1BxbklRR0lpcXYzV0hXX3ZUYVFiR19zRnZVVWFkU3NHanFVTjNwRVZCUGtCU2o3SmkyMjFGcEU5UFdnc3hISjVJMWlIUE9IRGtfZjEtaE9HTmZvVDdxSFVuaEFmZmplT1ZxSjJLRVB3X0xobHNib1l1c05kaTdBUkNiQm1KRmk3dUUyb3Zwb0ktemU1MUVsUS13RWpHUnl5cWFjTjhSN2lIaGhwSHRuVdIBuAFBVV95cUxOVm9BU1BxeHVKdkdEOVIzMklMejA4VFdjWFNydndIZVRFUEF0SjJwOGk4dzhaVEVSY1ZXSEhiZ1E1dlZrcXBLV1FuaURRekpnbFdOSVVzTDEwTnN3RE0tWW5ZNERfUlEtZTRieEc2UWdrNGE2NjFEWlg1eWJnbU1VMm1ld2VLd2xvQWlkWVp3dU9aaFpuQllfQUVzNWwtX2tZYzNQZ1FMYXYzd09Ta0pXcTJlRVo1dUZq?oc=5"
+        },
+        {
           "outlet": "Multibagg AI",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc000Q1BudURKMFZGYWFiWVRtTDJYcDRVZDU1QzZxX0JaeG0zc1JqNC1rcXhBOWJaOGM2bHl5YlhOT2RkbjhId2FWZUgzM2V5VjMwNzhSTlRBbFdKM2wyY2hQRzZpT3JiTTVNQThJdkppS3NEUmszQTQ5YnA0TWFIal90eHY4ZDcz?oc=5"
         },
         {
-          "outlet": "Multibagg AI",
+          "outlet": "Livemint",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWjlfQXY0MVdhNVlIUjl3TXZrcmtRdzUtRlNGRmdZSTh4cFB5dU1rdkp0eUMzWi0wcktYRm1zaENiWmFsaFdxVmU2N3h6eFhKclh0aWZJb2tERnhURFJIbmRqSGFPbEpValNEb3Z1ejJCdVp5dmpZUWtIaVozQ0YxYg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMUoxd0RMVTVIeEs3cjdSLWpuZVg3ZzN1WG1VMGhKTkc4SElNQVBBTXBscGk1NGlmRF9jLTFXcW5ZUVk1eDRmUnd2bnktRDZxVGpVdURUbHZuSjJXUkc5dC1XR3ZUazhkU0VycHFqbUg4UWphV3JYSktVRDNiQng0QjRQQTIzbXNjRVhkUnphbkU1bExNWjJlMmpyY000eTJaMFN3WW5ueXZHTE9jZEdJaVlpYktRck5WQ1Qw0gHAAUFVX3lxTE5jNUdBRF9HaHNFNktZeE1Ob1pBcVdtaGFfTF96YVA3Sy1McFlQZnNkWHYxRDdNNDVWUkpkbi1VVHJBaVRvRjJRMlBPN3Bqb0I1YndFb0VUQnZ2bmItZDlTdkpQRWxVeTAtMFJ6S2FuU0lRZlhmSExvZ2Zqa2M5N0xxNFQ5Z05IczBDZGNLX0hiT0ZVajFhQmtaS0tZb1pybTN6Ml94VXpHRzF4bTRUX05JbFB4ek1nSGlFeUM2bG56eQ?oc=5"
         },
         {
           "outlet": "Dealroom",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcF9TWHFoZjVZNWpaQm1PZ2dlMmxaUC1SYVluejhWVzBPaHUxTnhIRmpYb2c4ZFBOM200Nk1abnJESTF4SlhDbHhmOXA5M0QzN3pweWN3dzFxVVJ0Y05JSFRLX3djdmRhNmNFUGZ3aFAyMzdKX1FDTEx0a1hJZm9OS1ByQjNVeTdyQlE?oc=5"
+        },
+        {
+          "outlet": "scanx.trade",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0twTVE0UWlXT1lwLWZJWGpLWURoTU5IZ01xazNIMThDVnl6QWQ4YjlqNnlSRU8wZXNPUmZ5RllsbS0wYTdTOE1OYjhRTkhqMFQ0RDVNMTNnTTBodXQ1dEg1eTBPZW5nM0x2ZkMxQm0zNWo5VDNyN21fcXl3M1FHQjFHdUxBNDNPUzR2NklDZ29kMV94MHhNVHRXWjQtbThCcDgzbGZGTzY5eGdUbUVHdFFoVTBaM1ZBd0RXaTRPZ0dxZw?oc=5"
+        },
+        {
+          "outlet": "Multibagg AI",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWjlfQXY0MVdhNVlIUjl3TXZrcmtRdzUtRlNGRmdZSTh4cFB5dU1rdkp0eUMzWi0wcktYRm1zaENiWmFsaFdxVmU2N3h6eFhKclh0aWZJb2tERnhURFJIbmRqSGFPbEpValNEb3Z1ejJCdVp5dmpZUWtIaVozQ0YxYg?oc=5"
         },
         {
           "outlet": "Multibagg AI",
@@ -679,21 +781,16 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM192QW5fNl9oc1pKQWhKN21PUGpFWThZdTllVUI4NEQ5cEk0amdTUUhLOFNjQmtEYWk2d3cxbWh5XzdlOTczRTBnV3JWdTk2M19WMWROVUZEb0VySmhDQWF3VWI4c1IzMVFhRmFtOXg1RExHRnRDQzBTb1htTUI0aE10dFpJcF9aRmpfRUZaTmVkbXVib2dwcjNHTDQ?oc=5"
         },
         {
-          "outlet": "scanx.trade",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0twTVE0UWlXT1lwLWZJWGpLWURoTU5IZ01xazNIMThDVnl6QWQ4YjlqNnlSRU8wZXNPUmZ5RllsbS0wYTdTOE1OYjhRTkhqMFQ0RDVNMTNnTTBodXQ1dEg1eTBPZW5nM0x2ZkMxQm0zNWo5VDNyN21fcXl3M1FHQjFHdUxBNDNPUzR2NklDZ29kMV94MHhNVHRXWjQtbThCcDgzbGZGTzY5eGdUbUVHdFFoVTBaM1ZBd0RXaTRPZ0dxZw?oc=5"
-        },
-        {
           "outlet": "Moneycontrol.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONXlXVS1KbktCWURpZzBBbXB3LU81ckVxSjJaejg2cV9USnpQbzlYWHVhX1FhUThzdXJmemVMM0FHQmJjUzdnZnFyMkRXYk9xdXJNaFhuQ0pvZVg0bkhfWHV1Z0dnTVJnM1JOWFlEOF9VMjF2QzdSV3ZlaXVhMVA3c0Fta0JXVVBObVhPc3lndUVrTXhZSEVrZnFNY0oza1VYckM5N05WR2FKb2RVbnNEMG5aam5tVEZWZ3EwSndOMXp0MERqZWFNQkJuX1pDa2ctVElwaHNJbkJmNXY4SGh4a3RYdXFuck45OVhoYTZkUHZQQkVxb1BzUNIB_gFBVV95cUxPbmRLeDhQQ25wZ2hSZ3h4bmNHRUowX0ZzUEwyZmpHZ2dRUFhyMVFTUGhMVXV5VmM1VjA1cUJqdVprTGNLQldQQk5tNTRrZ2VZUVA0UFR3bFJpd1JQYXJCZ1pyaVVvZWdHRFFtZzNXa25UdFVLTm9ZN0g3LWRQbEp6LS1GVklicGdYX0dKMVhBSVczSnVhblhwNEFpakNLeDV3eWduMDZIckdWXy1PZWNuZGtvM1VuRzh0MGVxTHJQUEEtT05JS1JUQ2R5TkloaFhTQm1TUmZUbHI5UDZOMEdnWDUwOG1EX053X2VRRm5DM1RscFo0OE56WUwtc1hKdw?oc=5"
         }
       ],
-      "source_count": 9,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-16 12:32 IST",
-      "brief": "Nexus Select Trust to acquire Patna mall for ₹975 crore; partners with Ambuja Neotia for two retail projec.. An economy-related story. Covered by 9 outlets, including BusinessLine and ET Realty.",
+      "brief": "Nexus Select Trust to acquire Patna mall for ₹975 crore; partners with Ambuja Neotia for two retail projec.. An economy-related story. Covered by 10 outlets, including BusinessLine and ET Realty.",
       "image": "images/nexus-select-trust-to-acquire-patna-mall-for-975-crore-partn.jpg",
       "image_kind": "photo"
     },
@@ -787,34 +884,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "840-37-vht-4-india-tv-hindi",
-      "headline": "बिहार बनाम तमिलनाडु मैच में बने 840 रन, लगे 37 छक्के, VHT में वैभव सूर्यवंशी की टीम को मिली 4 रनों से हार - India TV Hindi",
-      "summary": "",
-      "date": "2026-12-15",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "India TV Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUl3WGtYYlJPQXRwUjZ4VGpMOC1ocTdiVG8xQlFkVFl0MkVqNUZ0WjVoemhfV2VFSUJTckNnbHNWR2QybThmN3FkOUh0dTJJNThDeXZ3T2lRTEVhVnlFQmhLQU4wSFhQYVJja0lMSzlJdTUxQ0hBOENlWlN4M0JnbmNXX2tpUXB6ampTaXNYRy1JclFwUFQ4dGQ5LURPS1RkNmFvLVZJS25MTlBSd3U2OXlvNXJEMDgwdlY2SjN5Zk92dE41ajJsNG1VRHVTUkVjY0VFR29FQUd3aEREam5XNEl0UHROaHM0UjBsRnVxUFRUMC1nNDQyc2hTQ0RSNXZvUGlBNdIBigJBVV95cUxPUDFMMXJpWlhLZ1o0UFNSYnBCem1WWElOaVFLc0dsanZzQ0FjOFd2dTQ4a3ZmUHVVSkVRWGEtLTRBSHlWakxTUmNSb18wQlV5Z3R4OFlYa3lsSWpTV001aGdNODA2X2hyWXJ5aUZaVkN2SExpNTJOOXo2U0hyUmgxTGdlcnFzMzdaWTloaHVrOWFzcXZwUFJ2cnhJMkZMNkZRV3F3Tk5sU1NsWk9VWFVZcVFPM3JTSEVvLUJ5eC1TTVlPeHY4WGZWUW9VLVA3UVFEbDl2aVFMdDE3YVFkcjRONkRtbXZKUm1EQW1PejY0MlNma3JOTUlqOFBBOG9UdmRuQ3AwdW1ORlpmUQ?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcHpiZFQ3SkR5RWVGbWRscnY3dGxqOUd5Sk94T2g1a1F1cnBnc2k2cnc0VDZsbzlfNGxDenJWVjJLSWJCNUhsWVpUS0x4b2JZOERVekN0ajQ3YUhBd2NuOUtsZmZXa0JZQkozdkRrRHdYSGdlNXM1dTRpNGFxWXFHVjdkUjdPczhxM21jUUhpem51VE1GSTBtMDBMdDhPRnN2a19XdGFnZlNhV21zREpGaEFJRXJYRTZnY09zVlgwRVlnQVJod2luVy1KamtCR19ldkRHWHJRSXZoTnhrWmZjT2FPZ29lcHRY0gHuAUFVX3lxTE9Ud19FMEk3OGFLVTZLeXZ2bEw4X2RSSW5nbTZvWk96VjJLLVhYT0JWeXNjTzFNWlJ0X3p3SjdHSmhRTTZEeENaajNYT1hMRUxISTZJMnNvQUdydXNXUURCQUFWQ0gxYUt2eGdVNVlhSzBfdXplblRLcnZJbmlmWnotSUdOQkZxRnVMTXhRLXE4LTZGOTN3XzJmZmRrSk1XRXIxcGxDSUNRWTc0Zmt6T0JIa0xYVi1HRExJVHdNNndJUlpLQnZXYmt4OTJSSWlBcEctRGF4VXlJcWI1R0ZGWnNGUFQyQU5qcnRZcll3MlE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-15 09:52 IST",
-      "brief": "बिहार बनाम तमिलनाडु मैच में बने 840 रन, लगे 37 छक्के, VHT में वैभव सूर्यवंशी की टीम को मिली 4 रनों से हार। इसे India TV Hindi और ETV Bharat ने रिपोर्ट किया है।",
-      "image": "images/840-37-vht-4-india-tv-hindi.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "railways-to-run-special-trains-between-mumbai-delhi-and-patn",
       "headline": "Railways to run special trains between Mumbai, Delhi and Patna amid IndiGo flight disruptions - ET Infra",
       "summary": "",
@@ -829,16 +898,21 @@
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYkJINWk4TWg1VFRpU0k4TnJrQzVnWVd3d0JGcnloTERVRF9hSTF2eWtKS3lhdUVfNHBQd2Y2bTBkNXZFNWJEMGhnbW9SZExTM21BR2RsWmFpd3REWEkwdkNSREdnQmdtVnlZSy1rOWZrVWFvYk9nOTc1R05ENjlNRzVDbEVCREFJWms0WVY2MEVmYTFSTXJBSnQ1cDRZMkc3djZRa2pIZS1leEI0Q0dkZF9TUmQzaE9YcEw1Qkg0Z2R4c0t6RVRNSVpMRkYwME80U3AxbDNfZWkxWkZRdm5EMkdvWnVEcV9vVXI3MlV6bk3SAfYBQVVfeXFMTjIwTUlCeER0RE5vMTNLSzR3T0xMWFpWN25adEt2SVFSbXp6TlEwYzIxdGRkQVYxbkFUOTFEM1lZRlJFcE5xX0RxMnJFRDA3LUFqeXozeUhTekxzMzhpbDVscWdRWmo5dWIyOWZCZkFNRnpENjloaWFyV3d1UE5INnpkRVl1c1RFblV5Q1kxMlZjVVJ1ZzhpS25JcFFoR2xhN3JQYnZULXd0VVB5RkNKTFNubFU5d1Q1bTFqUmxxdnl3d0syRlpicnI2QW1xbHVfdGN2QzkxbGczaFBVQjM4eFA0eEl6ODE2YjVYZ2w1MHpZcGd4UTJ3?oc=5"
         },
         {
+          "outlet": "The Pioneer",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOanhjV3BkWWZ4X3M0RzZ1US1EZ241VGtZZGxfczVLaFN6alRzZmljS1k4cThLbmwzTUpwYlNvelhLdjJ2cFp3RVBaNTAzXzZ1VjM3WXZjaHdkZS12TnZZeHlxOXhzM3ZjekZEeWZRcXRPRm45X0l4MDBRcHpmd0tHdXBSN0pXN2F0ZFdkbXZKOExsd9IBnwFBVV95cUxQZmRLbnZBdUVZclhseVY1WUlXbFlHbEJmbmxQS1dZd3haMmhZdXEzdHJPdHROcC1KU0Rkby1hdnN6UGhBaDNSMS0tU3lrVEpkOUxPLTJlUzd4TER0ZG5Uc2VITlRFZENSd0txWTZCREU2Rmo0b0hLellJbW5qVkpjQmhHeHJ3ci1pSkVRdFlKdDE1eUZkdkw3a1JZakxJcmM?oc=5"
+        },
+        {
           "outlet": "Moneycontrol.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEs1R25TMmpOdVYxZUFad0FPZjhwclNTQVY3dXlZWHB0cWEwbVhZTXVLV2VUUTgyQkluNjdvUUFwVnltdEN0TllsUGtGMmZUQnBmN2dTR3Eya2RwX3BWajM2bG03eGVsdUV0d1VwRGMzOUVvdmJKRDRKWk9ubWFFSmdsckpnWGQ0NWppUG1yTHJhcFJaM1lrOUJWVWk4MmU2RE4xckVXVmRrT2ZISG5Na2lLMllkUEE3QTBGekNmams0TktHTl8xaFFYMTIzajlaMGfSAdcBQVVfeXFMUDRoOUFJR251c2QyV1UtQ1lBUTc5a2cyQkhQMWtwSGd4T3hvNVhTb2RyWnU4d0dXS2JwV2toSDM1bDh0ZHQ1S2psZmtjVW9pT3RrWHduQ2E5Z0lfa1haTU1ybTJCWWY2bkxhSU1vd1dqdWJRUlhEOUpEelNIT0kxWWZIVFR4b2pidjh5b1Y2aF9ScXVidVZzaXBrSFN2bmtMb3dXZGFXRlZHbW84TVpvZ1I3RnpHRk9Nd1VfWGhZNmZnS242aXA1ZHhNUkZuTFMtR21OSk5rRWs?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-14 20:17 IST",
-      "brief": "Railways to run special trains between Mumbai, Delhi and Patna amid IndiGo flight disruptions. A civic-infrastructure story. Covered by ET Infra and Moneycontrol.com.",
+      "brief": "Railways to run special trains between Mumbai, Delhi and Patna amid IndiGo flight disruptions. A civic-infrastructure story. Covered by 3 outlets, including ET Infra and The Pioneer.",
       "image": "images/railways-to-run-special-trains-between-mumbai-delhi-and-patn.jpg",
       "image_kind": "photo"
     },
