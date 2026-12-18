@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 19:24 UTC",
-  "generated_at_ist": "19 Dec 2026, 12:54 AM IST",
+  "generated_at": "2026-12-18 19:54 UTC",
+  "generated_at_ist": "19 Dec 2026, 01:24 AM IST",
   "story_count": 63,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
@@ -141,14 +141,19 @@
       "image_kind": "photo"
     },
     {
-      "id": "80-amar-ujala",
-      "headline": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी - Amar Ujala",
+      "id": "cm-80-jagran",
+      "headline": "बिहार में डिप्टी CM की कुर्सी पर निशांत की दावेदारी? 80 साल के बिजेंद्र यादव ने खुद ही उठाया नई पीढ़ी का सवाल - Jagran",
       "summary": "",
       "date": "2026-12-18",
       "topics": [
         "general"
       ],
       "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0NSX29zWlI5RThUM2syRW4yd0FtYnlUcXZmNFF1QW9xTFlPTXJKRWhqd21MWDFHcUJyc3FfODllcENrWlNzSE5qUDQxZmdXUlFDUUpPbUNyYTkzMW1WQXBBc3pKNFBHeF9Pa0c2aVNkcW44ek1LbjItdThhRHpPc1h3eWVGN3BxcXVta2pCX1U4aUpCU2U1YXhxRm90OGt5MFBsWE15Yw?oc=5"
+        },
         {
           "outlet": "Jagran",
           "type": "news",
@@ -165,11 +170,6 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMG4ySl9ubGZGdGxHWVBfMFE4M0hnV3NQMDI2eFJWT3pqLU9IUnpVeUhTQk9ON19hS19VbkNFaWw1dDJQOW50bk5IMVFnMDgyNy11MTYzLXgtQTJXMzhSOFJBQXFnbDdYY3NIMVAzeHAtNnl3VWNuWnp3YzM5c1pZYmR4bWlneTZZVW9XbGJmbTN4ODZ5cTJPVGpZcWEzbUVVZFNNREdZbGV2RHA0MkhKeTBPVll0WElNQkdnNkg3ZXVETW9s0gHKAUFVX3lxTE50cTRya2c2LVJweGhGN0ZNSkpVV3hsMEgzNGRzX0dQTzFReDFJMDVUWTdZWUZqLWVoVHpmel9DZ0V5S3p0aU4wYWowNTE0WW1HZEFrUzgxQmhQQkJWalgxQlRTZ09JTmlhOVdZMmdidmRGcGl3RlNwekw5OVdIRC1GLXA5enhURFdSZ25iT0VUTi1EeGVFYUMyX29KU2Q4OGkwY0pNaWRJUDNCOWczdjBOeXZnZHpsMUI2aWo5LTZHcGJTZmZZZUFRdmc?oc=5"
         },
         {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0NSX29zWlI5RThUM2syRW4yd0FtYnlUcXZmNFF1QW9xTFlPTXJKRWhqd21MWDFHcUJyc3FfODllcENrWlNzSE5qUDQxZmdXUlFDUUpPbUNyYTkzMW1WQXBBc3pKNFBHeF9Pa0c2aVNkcW44ek1LbjItdThhRHpPc1h3eWVGN3BxcXVta2pCX1U4aUpCU2U1YXhxRm90OGt5MFBsWE15Yw?oc=5"
-        },
-        {
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://www.amarujala.com/bihar/patna/nishant-kumar-deputy-cm-bihar-bijendra-yadav-jdu-statement-2026-12-18"
@@ -184,8 +184,8 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 19:19 IST",
-      "brief": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Amar Ujala शामिल हैं।",
-      "image": "images/80-amar-ujala.jpg",
+      "brief": "बिहार में डिप्टी CM की कुर्सी पर निशांत की दावेदारी? 80 साल के बिजेंद्र यादव ने खुद ही उठाया नई पीढ़ी का सवाल। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Amar Ujala शामिल हैं।",
+      "image": "images/cm-80-jagran.jpg",
       "image_kind": "photo"
     },
     {
@@ -434,8 +434,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "navbharat-times",
-      "headline": "प्रशांत किशोर की मुश्किलें बढ़ीं! बिहार विधानसभा आचार समिति ने भेजा जन सुराज के मुखिया को नोटिस - Navbharat Times",
+      "id": "abp-news",
+      "headline": "मुश्किल में प्रशांत किशोर! बिहार विधानसभा की आचार समिति ने भेजा नोटिस, क्या है मामला? - ABP News",
       "summary": "",
       "date": "2026-12-18",
       "topics": [
@@ -451,19 +451,14 @@
           "outlet": "ABP News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWDA2NkRRUTUxWWVHdUk2bHhLV1JNNlR2S3IwanJFM2YyVy10MURNbkQtU1pMelNPakktNF84aV9LZVdDdnhFUzRRSnpIWUlVSlNHbmZOSEN1SjYwQ211TUQ3VTVwOGVkdXZNMVVwbnlMWWQ1YUVYSXJPWkltWHdPZURPWGRhOEg0OXZFTDdvZ0xhVXJ3RUhRSmpOZlJ0ZGFySUpGV2JYMWlMb2d4U2k4SmFDa0VMUk4xMl9uSFp5dWJlMkdtSXM1YUhMZzFFaW03ZHBNd0NTUE02ZHl3d1NFeWtpUU92WUNSZXdz0gHwAUFVX3lxTE9ORnVPbjlualdDVnIyaGhPa2JUTUxtcGRmSUFJTzlXQm1XaGZRUlNsY2VaMmk1QXhhUGc2LVVaeE5zX3NLSERSNmJpRjFCYS1Ra0JnU2k1LUFwVVVaLW96UWFOWXlQb1VQc1I4MENrZ1B2TUt4b2pST1Utb2tuSW5PeC1JTkxYZ0lYUmdMWVhDb0Nnc2lnR1E3anYtOGxSbVAxTnRSenpPQmplTmdZTmJKNWNpRkU1eGtRMjc5U3pLYV9wYVV1N3lxZHBubC1pZzNWbmd1SF94OVVZSWNEWVpFS2Vrc1hodkRITFhnSEMwUQ?oc=5"
-        },
-        {
-          "outlet": "Navbharat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdHpDNzhqRmZtX2hoQUR2VkJMODI5aW56WEZFRHZOaDRxbmthSTM3Nk0yM0tmZHY5TkFfSEVXTm96OTJ5eGtHNmNDMTgzMHhUNVU4cVZTV1MwQkt2TEo5TFVGZ2diSl9TdERXMWRUREFqOFB2Wk5BVGFnWE02a0pmMXgxd05laUdqeFB3Ny1Dc29pU1hxQ2pzZm1oZm5IczVPSi10QTBCdWx2WmZCaERZUTJMOGtsenN0aERvdXc5SnVXZVN4TXl4TEUzdDNaNW9rQl9NT0ppQ0VXV2l1elMyZWxUQjFneE5fbzY2dlZzc0VqY1NkYnFvbGRGeVZDeUZVdm9KeG5Xa2h1dzZfNWJEOVhZanlkZ3I5eE5r0gGgAkFVX3lxTFBqTnBtVVN3LTV5aFJEcVE4NURpLWtESHVMbWFtWUc5b1U5ZG1wSXZERHlBOHp3cVpfZU10cTlhdTRlT3QwMFhaa1lEclN6OExZQjFhVnFTSUVVNGloZmhJSU5IYVVFdzYwZ1JlalJuaVhfaXNWekZHN2Y3dWRGZFdYTEJHMWktaUpRSFlJNkVvMXp3eTB2c3FMRndQVUUzaW1rZ3FNT1VLb1JXWTdzS2lMX3oxcTZzV0tYT3duZDNtSFZEZ3pZMFlCcXUxSnVXTjc3Nmp1M3F0VTAwM2xRakkzZ1lGMFJ0eVh3VzlLV0tGODJ3aFE1clVqY0l5TjYwV2V2cU9PWGtzcTVQa1lxV29GSWhCdENPT0pYMGRVYlhTYg?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-18 15:56 IST",
-      "brief": "प्रशांत किशोर की मुश्किलें बढ़ीं! बिहार विधानसभा आचार समिति ने भेजा जन सुराज के मुखिया को नोटिस। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ABP News शामिल हैं।",
-      "image": "images/navbharat-times.jpg",
+      "brief": "मुश्किल में प्रशांत किशोर! बिहार विधानसभा की आचार समिति ने भेजा नोटिस, क्या है मामला? इसे AajTak और ABP News ने रिपोर्ट किया है।",
+      "image": "images/abp-news.jpg",
       "image_kind": "photo"
     },
     {
@@ -665,49 +660,6 @@
       "latest_published_ist": "2026-12-18 13:44 IST",
       "brief": "Bihar to set up road safety cell to reduce accident deaths. A civic-infrastructure story. Covered by Hindustan Times and ThePrint.",
       "image": "images/bihar-to-set-up-road-safety-cell-to-reduce-accident-deaths-h.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "etv-bharat",
-      "headline": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल - ETV Bharat",
-      "summary": "",
-      "date": "2026-12-18",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUV0eDJnVEw2ZVltTTFGUG5NUDRHcFFWc3p2WVdSdXc5SWlISGNobjk0aXNtQVNNaERJblQzVThHTHV1REdndklhS0h0WkFhem9rWXpaOTNPQkpIWlJ6dmo4LURqc2pRdndfWm1zSmFaOEdycUloOW1JejVrZTJWTTRndWp0XzB0RXVCZ1pWcy1Pc1NqSVp1VjhIZEs1VDZj0gGmAUFVX3lxTE5WMFZCT0lNR2l0dUthSG5EdjBXVl8zSXh1aTZFbVQtcjJBMGpDUVBGSWJURWQ3TFZUMU5SQVpFdFRuMzJOa0xIelZqMEVqWkt3am54bHJjMU1YN1Y4a3NiRjZldk9sWTA2VXh2bEtGNmxhY3JXTnFnMFNZclZQanlCdnlXbGlGS01aeEthVUVZejNMcTFGVnc0c1M5UG0waUkteTdZanc?oc=5"
-        },
-        {
-          "outlet": "Navbharat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMlNQdGRPeVRsZkNNVmhlU1l3TzFrLXhmR1l5U09WQ1lOT2hmbGctdlNyLUZVVkhSV0RqanFsMzZZeVdEd3Y1NUpmci1OSklmSm81SExYVGFhQmQ1RXpIZlpnYjhvVWVnY05SbGR6aHlmT2ZWS3lMM2lEeG8xOVNKSk51SzlGYkFBa0xGdWNaMUJPZmNMbTZnLUROakItNlBYWUhWeXRPYjl2Vmx4amNhVTVwOHBpZlpzNWgtaThTUFlRSEhhaUxBMnROSWpHajR1T3h4dnU3YnA5OXBUOFRvV0VvUldhQldKRDJtbDF0MGdGTmh5MmhOd1FrZnQwanBHVHE0Z1JpWll0SDV3SnRNbmo0VlpVNmhCMzFZbXA5T2dyUS03UzVuTi1SQdIBsAJBVV95cUxQbWtkNEd2dnNmQmk1V2JYVEd4WWswUzhkOElFc0psNW5lZW1TVnRxcGZhblRzZTQ4VnNJcmFMcmhWQ2NwaG44TzVnR2lQZUFURUNwYWI3ZDNVVmdsTUJya3FQZVVuM0FuSkZOckRoanBIbjFpc3dCbFJKMjA0N2lnODhyZTQ2ZE5FNmg5VGllcnN6LXUtTWNiNmV3V19RUTYxaFpnWTNrZkhZQVd5c2ZzTzRpdENjbjE2X1FBVnl5OGhIYnNUbkJ3d3VWMGp5MHI3WFQ1ejlEamZmYkhoYUtiZWEwU3FtZmlDclA2VDYyYTFubzZrNFZ0cUNtM29OMUhYUGR6OGR3TUh4MGtwZWJTY1hiUlpWMU5QTEE3d2JtVEFVQUhjZEotLUEwOFgzclcw?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUZ4R0x2SnFSaFU1UGswOGR6VTFrUmVfcVJ5aFlvWGIxY0s3NUtoRnJLcmE1c1NieVJ0Sm9QdU9iZUJGMXYzVlhiNC1hMERyR1FMTWNXaHJsSDdRR253QVVlbjBuVDU1eUFrMlRHa3BQVDlkdW5MbWc1OGhZbFZFNUpfQmFzSUN10gGOAUFVX3lxTE1DVF9BTHRtRHE1dGluOHptNHFPeGgwWTJrZlFwWlZUNFl5dC1vX21iUkVJV3FQRHlYbFdUUU1PLUV2QUw2RUkzU0FiUHI0WDV2V3FrcUJmMU5BSUFiM056M2FsdE9MVzVpcHJGMjZIZmJ5bG00M1kxakZKWnpqMXBydFhka0lzbEZES3B2eHc?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdDdNcEVBYWl3aV8yTnk0UlVhV1hvQTRUU08zSTV3N3RWQnkzZlNxYmZmai1hUlpqOWVMWU96TktERFJpNDVGdXUxbExWQVFSOWFUVUNJLTYtX09RcjhXZHdrZG83bUR2eTVFdDFFMWhSREE2MzBBV2tPeHNkNmJQY0RoeUtaR3RZejFibWFDeTFnWHJoYjdpbTFINnFzc3Y2R3pSenctVkdBcEstUDJkWVAwc1JlSjF5NGFkcjVwSlZyWjV50gHKAUFVX3lxTE43Y1FuVFRfSXRKbk5jQXZ1VTBBS1B0WHo5TW9ZVUprWGlKRWNacUY3TjVNcnRwYURMUVVNQXY0UTZ6OWg1d1pzRTlxSWVVbTRyZ0FFd3l1dTZwdWFBc2hIbWNCdWUwTFFvWXRmeWFWeFJZYWVjYTMtSE9XT05BM0tjRF95T3g5Wko5NFNFNGd4clRhVmdEeFFPR0JkbzRxNUFfX1MweDBoWEMycnRHbzJiUTNxeUFydmtFNHJuR2txMkdGRGMybGMxOVE?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/patna/khan-sir-temporary-security-patna-high-court-order-2026-12-18"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-18 13:41 IST",
-      "brief": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Amar Ujala और Navbharat Times शामिल हैं।",
-      "image": "images/etv-bharat.jpg",
       "image_kind": "photo"
     },
     {
@@ -918,6 +870,34 @@
       "latest_published_ist": "2026-12-18 08:54 IST",
       "brief": "पटना-खगड़िया में बारिश, 19 जिलों में यलो अलर्ट: खगड़िया में घना कोहरा, जानिए आगे कैसा रहेगा मौसम। इसे Dainik Bhaskar और Amar Ujala ने रिपोर्ट किया है।",
       "image": "images/19-dainik-bhaskar.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "etv-bharat",
+      "headline": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल - ETV Bharat",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUZ4R0x2SnFSaFU1UGswOGR6VTFrUmVfcVJ5aFlvWGIxY0s3NUtoRnJLcmE1c1NieVJ0Sm9QdU9iZUJGMXYzVlhiNC1hMERyR1FMTWNXaHJsSDdRR253QVVlbjBuVDU1eUFrMlRHa3BQVDlkdW5MbWc1OGhZbFZFNUpfQmFzSUN10gGOAUFVX3lxTE1DVF9BTHRtRHE1dGluOHptNHFPeGgwWTJrZlFwWlZUNFl5dC1vX21iUkVJV3FQRHlYbFdUUU1PLUV2QUw2RUkzU0FiUHI0WDV2V3FrcUJmMU5BSUFiM056M2FsdE9MVzVpcHJGMjZIZmJ5bG00M1kxakZKWnpqMXBydFhka0lzbEZES3B2eHc?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdDdNcEVBYWl3aV8yTnk0UlVhV1hvQTRUU08zSTV3N3RWQnkzZlNxYmZmai1hUlpqOWVMWU96TktERFJpNDVGdXUxbExWQVFSOWFUVUNJLTYtX09RcjhXZHdrZG83bUR2eTVFdDFFMWhSREE2MzBBV2tPeHNkNmJQY0RoeUtaR3RZejFibWFDeTFnWHJoYjdpbTFINnFzc3Y2R3pSenctVkdBcEstUDJkWVAwc1JlSjF5NGFkcjVwSlZyWjV50gHKAUFVX3lxTE43Y1FuVFRfSXRKbk5jQXZ1VTBBS1B0WHo5TW9ZVUprWGlKRWNacUY3TjVNcnRwYURMUVVNQXY0UTZ6OWg1d1pzRTlxSWVVbTRyZ0FFd3l1dTZwdWFBc2hIbWNCdWUwTFFvWXRmeWFWeFJZYWVjYTMtSE9XT05BM0tjRF95T3g5Wko5NFNFNGd4clRhVmdEeFFPR0JkbzRxNUFfX1MweDBoWEMycnRHbzJiUTNxeUFydmtFNHJuR2txMkdGRGMybGMxOVE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-18 07:28 IST",
+      "brief": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल। इसे Prabhat Khabar और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/etv-bharat.jpg",
       "image_kind": "photo"
     },
     {
