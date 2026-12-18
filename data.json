@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18 20:24 UTC",
-  "generated_at_ist": "19 Dec 2026, 01:54 AM IST",
-  "story_count": 63,
+  "generated_at": "2026-12-18 20:54 UTC",
+  "generated_at_ist": "19 Dec 2026, 02:24 AM IST",
+  "story_count": 65,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -127,7 +127,6 @@
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-18 22:20 IST",
       "brief": "बिहार के वैशाली में ट्रिपल मर्डर से हड़कंप, मामा-भांजा समेत 3 को गोलियों से भूना; घर पर 50 राउंड से ज्यादा फायरिंग - TV9 Hindi। इसे TV9 Hindi और Amar Ujala ने रिपोर्ट किया है।",
-      "image_credit": "Amar Ujala",
       "image": "images/3-50-tv9-hindi.jpg",
       "image_kind": "photo"
     },
@@ -205,7 +204,7 @@
       "latest_published_ist": "2026-12-18 19:38 IST",
       "brief": "On the occasion of the 360th Prakash Parva, Northern Railway will run a special train: Jammu Tawi - Patna - Jammu Tawi (04636/04635) Reserved Special Express. Covered by KNS – Kashmir News Service and JK News Today.",
       "image": "images/on-the-occasion-of-the-360th-prakash-parva-northern-railway-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "80-amar-ujala",
@@ -237,6 +236,11 @@
           "url": "https://www.amarujala.com/bihar/patna/nishant-kumar-deputy-cm-bihar-bijendra-yadav-jdu-statement-2026-12-18"
         },
         {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/nishant-kumar-will-be-deputy-cm-bihar-bijendra-prasad-yadav-statement-jdu-3228771"
+        },
+        {
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUo3RTM0ZGFfd0g2cVFIYVBOLUlyODd3cW1yS054ZVR1STlsampoZVBQamZZclJtbFRUZFlrRE5aYTU3dG1vVElMd2FRdjNmSHd1YVpaYWcwYmo2b0xpdGdBUEM3NUJ4WEkzaF9fczZWdWhJVThkX3RQU3B6RC1WX25vcnBlc2Y0LXhsSzFweTRzVEJIQWw3bTNDTXpZcTBkYTgyOUN3YnZ4aElMZmNDUGRUVS1ZMUNL?oc=5"
@@ -247,12 +251,45 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0NSX29zWlI5RThUM2syRW4yd0FtYnlUcXZmNFF1QW9xTFlPTXJKRWhqd21MWDFHcUJyc3FfODllcENrWlNzSE5qUDQxZmdXUlFDUUpPbUNyYTkzMW1WQXBBc3pKNFBHeF9Pa0c2aVNkcW44ek1LbjItdThhRHpPc1h3eWVGN3BxcXVta2pCX1U4aUpCU2U1YXhxRm90OGt5MFBsWE15Yw?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 19:19 IST",
-      "brief": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और Amar Ujala शामिल हैं।",
+      "brief": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और Amar Ujala शामिल हैं।",
       "image": "images/80-amar-ujala.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "amar-ujala",
+      "headline": "बिहार: उपेंद्र कुशवाहा की पार्टी में आर-पार की जंग, तीन बागी विधायकों की सदस्यता खत्म कराने पहुंचे किसके पास? - Amar Ujala",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOREJYMjVRSmhMaVVWRzF1MXVJNTdmeVJ5V2YwNTZKZ0dLc285aksybHlQVUZ5YjhURU5PVkxBbExLTjloT0tNdEtPMktKRTU0Wk1YLXg1b1huMzRDUHJPdHVCcWt5T0JDRm5xRllBVVc0U0tNUUxuUnBWbnp1dmYwVEVldWlJVjhsRW5xYmVPSmstTDk4RW1zc3UxaUliTFJmcnhlY3dKRVAyVXJTY1VPLWx5eDJiSUZZYzkxdjlIZDNpbGsyNy14MFAxTG10aHZoN3VDc1ltMFQxTTTSAeABQVVfeXFMT3F6R3J2c1o2b2tRUVVQM3F0TmZWVmU5SmN2bGlDRXpVZVlsX09wbjlMY1ZkaktybnFvd2EteHE0c3V2T2tHUWJfLTN0WXU2SWxFYXBRN0dkdDVkWUlmc3E4bzFHeFM4OG1yN0lrc3BjNlNBZVJhODJIM3p5U0xoTkFoT29YSzRUY2xsSUU2RVZwYmhHRDFvd0lMejZzT0NYQzhQN05QV0tmWkRlWFJMU2g4WU9OYzJTSzR6VVB2Um9wRUxud2dRREtqNnJDVWQwVk5pd1VDczhxaEo3M2NMTkc?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/patna/bihar-a-showdown-within-upendra-kushwaha-s-party-to-whom-did-they-turn-to-seek-the-termination-2026-12-18"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/upendra-kushwaha-party-rlm-approaches-the-speaker-to-cancel-membership-of-3-mlas-3228902"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-18 18:56 IST",
+      "brief": "बिहार: उपेंद्र कुशवाहा की पार्टी में आर-पार की जंग, तीन बागी विधायकों की सदस्यता खत्म कराने पहुंचे किसके पास? इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
@@ -345,6 +382,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "abp-news",
+      "headline": "खान सर की सुरक्षा पर पटना हाईकोर्ट का बड़ा आदेश, अपने खर्च पर रख सकेंगे गार्ड - ABP News",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFBYSmQyY2h6UGpnb3NSZ3ltaTZaLWtySk0tNm5DaTVDNWNGQnlrZTYyamhBUDdqNmpNZlBiNENLT2JiQndXVmtoNEFOX3RRSjV4VWpvTkUwUlc2YzlFdkM1LW5wZG0wRnZkTjNTaUFtM1Azc3pLZUNfN1hJNXhWWGRfeVQwTGhjelFlaWhFNVNOeDdXYjBuREphOFpXZVllQmJPNnZfb3pyTXZwX0pYaGE4MG44RHPSAbwBQVVfeXFMUEFnSzNZYTdYQ1p5MzNLNjIxd29ERm1NQlFwNmN1MGZJRExEbEV4MGMwMFJHczRPbWszSVByUWZVR0xXN1RYdG5ZcE9fUEFFQ2RHbDMzcUxIcUNadjdXaGxydzdOXzJ4UjFrd1NhTWZhalhLenVUM3RDd0dpUmNFN0NnMkNGdVQ5cWVBcC03bG94VTNtNEM1RnQtSUtwMm1CUjlvT1VtZkNGSHpEY2p0NEJ5NmVSd0U3TnhYTTQ?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/patna-high-court-khan-sir-security-temporary-protection-order-bihar-ann-3228792"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-18 17:45 IST",
+      "brief": "खान सर की सुरक्षा पर पटना हाईकोर्ट का बड़ा आदेश, अपने खर्च पर रख सकेंगे गार्ड। इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/abp-news.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "leave-encashment-is-property-protected-under-article-300a-ca",
       "headline": "Leave Encashment Is Property Protected Under Article 300A, Cannot Be Withheld Without Legal Authority: Patna High Court - Court Book",
       "summary": "",
@@ -402,7 +467,7 @@
       "image_kind": "photo"
     },
     {
-      "id": "amar-ujala",
+      "id": "amar-ujala-187e58",
       "headline": "बिहार: सीवान में भीषण सड़क हादसा, स्कॉर्पियो-ऑल्टो की आमने-सामने भिड़ंत; एक ही परिवार के तीन लोग गंभीर - Amar Ujala",
       "summary": "",
       "date": "2026-12-18",
@@ -436,7 +501,7 @@
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-18 16:14 IST",
       "brief": "बिहार: सीवान में भीषण सड़क हादसा, स्कॉर्पियो-ऑल्टो की आमने-सामने भिड़ंत; एक ही परिवार के तीन लोग गंभीर। इसे Jagran और Amar Ujala ने रिपोर्ट किया है।",
-      "image": "images/amar-ujala.jpg",
+      "image": "images/amar-ujala-187e58.jpg",
       "image_kind": "photo"
     },
     {
@@ -490,13 +555,18 @@
           "outlet": "Navbharat Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdHpDNzhqRmZtX2hoQUR2VkJMODI5aW56WEZFRHZOaDRxbmthSTM3Nk0yM0tmZHY5TkFfSEVXTm96OTJ5eGtHNmNDMTgzMHhUNVU4cVZTV1MwQkt2TEo5TFVGZ2diSl9TdERXMWRUREFqOFB2Wk5BVGFnWE02a0pmMXgxd05laUdqeFB3Ny1Dc29pU1hxQ2pzZm1oZm5IczVPSi10QTBCdWx2WmZCaERZUTJMOGtsenN0aERvdXc5SnVXZVN4TXl4TEUzdDNaNW9rQl9NT0ppQ0VXV2l1elMyZWxUQjFneE5fbzY2dlZzc0VqY1NkYnFvbGRGeVZDeUZVdm9KeG5Xa2h1dzZfNWJEOVhZanlkZ3I5eE5r0gGgAkFVX3lxTFBqTnBtVVN3LTV5aFJEcVE4NURpLWtESHVMbWFtWUc5b1U5ZG1wSXZERHlBOHp3cVpfZU10cTlhdTRlT3QwMFhaa1lEclN6OExZQjFhVnFTSUVVNGloZmhJSU5IYVVFdzYwZ1JlalJuaVhfaXNWekZHN2Y3dWRGZFdYTEJHMWktaUpRSFlJNkVvMXp3eTB2c3FMRndQVUUzaW1rZ3FNT1VLb1JXWTdzS2lMX3oxcTZzV0tYT3duZDNtSFZEZ3pZMFlCcXUxSnVXTjc3Nmp1M3F0VTAwM2xRakkzZ1lGMFJ0eVh3VzlLV0tGODJ3aFE1clVqY0l5TjYwV2V2cU9PWGtzcTVQa1lxV29GSWhCdENPT0pYMGRVYlhTYg?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/prashant-kishor-faces-trouble-objectionable-remarks-regarding-nda-mlas-bihar-legislative-assembly-premises-ann-3228815"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 15:56 IST",
-      "brief": "प्रशांत किशोर की मुश्किलें बढ़ीं! बिहार विधानसभा आचार समिति ने भेजा जन सुराज के मुखिया को नोटिस। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें ABP News और AajTak शामिल हैं।",
+      "brief": "प्रशांत किशोर की मुश्किलें बढ़ीं! बिहार विधानसभा आचार समिति ने भेजा जन सुराज के मुखिया को नोटिस। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें ABP News और AajTak शामिल हैं।",
       "image": "images/navbharat-times.jpg",
       "image_kind": "photo"
     },
@@ -711,14 +781,19 @@
       ],
       "sources": [
         {
-          "outlet": "Prabhat Khabar",
+          "outlet": "Amar Ujala",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUZ4R0x2SnFSaFU1UGswOGR6VTFrUmVfcVJ5aFlvWGIxY0s3NUtoRnJLcmE1c1NieVJ0Sm9QdU9iZUJGMXYzVlhiNC1hMERyR1FMTWNXaHJsSDdRR253QVVlbjBuVDU1eUFrMlRHa3BQVDlkdW5MbWc1OGhZbFZFNUpfQmFzSUN10gGOAUFVX3lxTE1DVF9BTHRtRHE1dGluOHptNHFPeGgwWTJrZlFwWlZUNFl5dC1vX21iUkVJV3FQRHlYbFdUUU1PLUV2QUw2RUkzU0FiUHI0WDV2V3FrcUJmMU5BSUFiM056M2FsdE9MVzVpcHJGMjZIZmJ5bG00M1kxakZKWnpqMXBydFhka0lzbEZES3B2eHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUV0eDJnVEw2ZVltTTFGUG5NUDRHcFFWc3p2WVdSdXc5SWlISGNobjk0aXNtQVNNaERJblQzVThHTHV1REdndklhS0h0WkFhem9rWXpaOTNPQkpIWlJ6dmo4LURqc2pRdndfWm1zSmFaOEdycUloOW1JejVrZTJWTTRndWp0XzB0RXVCZ1pWcy1Pc1NqSVp1VjhIZEs1VDZj0gGmAUFVX3lxTE5WMFZCT0lNR2l0dUthSG5EdjBXVl8zSXh1aTZFbVQtcjJBMGpDUVBGSWJURWQ3TFZUMU5SQVpFdFRuMzJOa0xIelZqMEVqWkt3am54bHJjMU1YN1Y4a3NiRjZldk9sWTA2VXh2bEtGNmxhY3JXTnFnMFNZclZQanlCdnlXbGlGS01aeEthVUVZejNMcTFGVnc0c1M5UG0waUkteTdZanc?oc=5"
         },
         {
           "outlet": "Navbharat Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMlNQdGRPeVRsZkNNVmhlU1l3TzFrLXhmR1l5U09WQ1lOT2hmbGctdlNyLUZVVkhSV0RqanFsMzZZeVdEd3Y1NUpmci1OSklmSm81SExYVGFhQmQ1RXpIZlpnYjhvVWVnY05SbGR6aHlmT2ZWS3lMM2lEeG8xOVNKSk51SzlGYkFBa0xGdWNaMUJPZmNMbTZnLUROakItNlBYWUhWeXRPYjl2Vmx4amNhVTVwOHBpZlpzNWgtaThTUFlRSEhhaUxBMnROSWpHajR1T3h4dnU3YnA5OXBUOFRvV0VvUldhQldKRDJtbDF0MGdGTmh5MmhOd1FrZnQwanBHVHE0Z1JpWll0SDV3SnRNbmo0VlpVNmhCMzFZbXA5T2dyUS03UzVuTi1SQdIBsAJBVV95cUxQbWtkNEd2dnNmQmk1V2JYVEd4WWswUzhkOElFc0psNW5lZW1TVnRxcGZhblRzZTQ4VnNJcmFMcmhWQ2NwaG44TzVnR2lQZUFURUNwYWI3ZDNVVmdsTUJya3FQZVVuM0FuSkZOckRoanBIbjFpc3dCbFJKMjA0N2lnODhyZTQ2ZE5FNmg5VGllcnN6LXUtTWNiNmV3V19RUTYxaFpnWTNrZkhZQVd5c2ZzTzRpdENjbjE2X1FBVnl5OGhIYnNUbkJ3d3VWMGp5MHI3WFQ1ejlEamZmYkhoYUtiZWEwU3FtZmlDclA2VDYyYTFubzZrNFZ0cUNtM29OMUhYUGR6OGR3TUh4MGtwZWJTY1hiUlpWMU5QTEE3d2JtVEFVQUhjZEotLUEwOFgzclcw?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUZ4R0x2SnFSaFU1UGswOGR6VTFrUmVfcVJ5aFlvWGIxY0s3NUtoRnJLcmE1c1NieVJ0Sm9QdU9iZUJGMXYzVlhiNC1hMERyR1FMTWNXaHJsSDdRR253QVVlbjBuVDU1eUFrMlRHa3BQVDlkdW5MbWc1OGhZbFZFNUpfQmFzSUN10gGOAUFVX3lxTE1DVF9BTHRtRHE1dGluOHptNHFPeGgwWTJrZlFwWlZUNFl5dC1vX21iUkVJV3FQRHlYbFdUUU1PLUV2QUw2RUkzU0FiUHI0WDV2V3FrcUJmMU5BSUFiM056M2FsdE9MVzVpcHJGMjZIZmJ5bG00M1kxakZKWnpqMXBydFhka0lzbEZES3B2eHc?oc=5"
         },
         {
           "outlet": "ETV Bharat",
@@ -729,18 +804,13 @@
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://www.amarujala.com/bihar/patna/khan-sir-temporary-security-patna-high-court-order-2026-12-18"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUV0eDJnVEw2ZVltTTFGUG5NUDRHcFFWc3p2WVdSdXc5SWlISGNobjk0aXNtQVNNaERJblQzVThHTHV1REdndklhS0h0WkFhem9rWXpaOTNPQkpIWlJ6dmo4LURqc2pRdndfWm1zSmFaOEdycUloOW1JejVrZTJWTTRndWp0XzB0RXVCZ1pWcy1Pc1NqSVp1VjhIZEs1VDZj0gGmAUFVX3lxTE5WMFZCT0lNR2l0dUthSG5EdjBXVl8zSXh1aTZFbVQtcjJBMGpDUVBGSWJURWQ3TFZUMU5SQVpFdFRuMzJOa0xIelZqMEVqWkt3am54bHJjMU1YN1Y4a3NiRjZldk9sWTA2VXh2bEtGNmxhY3JXTnFnMFNZclZQanlCdnlXbGlGS01aeEthVUVZejNMcTFGVnc0c1M5UG0waUkteTdZanc?oc=5"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 13:41 IST",
-      "brief": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Navbharat Times शामिल हैं।",
+      "brief": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Amar Ujala और Navbharat Times शामिल हैं।",
       "image": "images/etv-bharat.jpg",
       "image_kind": "photo"
     },
@@ -856,6 +926,49 @@
       "image_kind": "photo"
     },
     {
+      "id": "nia-raids-11-locations-in-bihar-up-in-ammunition-smuggling-c",
+      "headline": "NIA raids 11 locations in Bihar, UP in ammunition smuggling case | Tap to know more | Inshorts - Inshorts",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "crime"
+      ],
+      "sources": [
+        {
+          "outlet": "Inshorts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjVKVWlvT29YWFd0Z2Y4WjB5M0RUcW1aSnFjX2owaGJSMGtyUGRBM1dZamZFYmlLVU1NYmFNMll3WFpSb2pNUkg1djlIV283OFh0UWpFM2lCaFRsUTFTeHJVaGIyUlNsVDZXd0lrMFhJeXVDTmpBSURUTl93QjdPOUk2a3N6TUFxRmx4WURRZVBEOGNtbldUeVpreFZubEpQWG9v0gGoAUFVX3lxTE9ta1FucXU2bHJad094MTNGWk5NZ3pvNlhxaE9xYTFnaC1mQV82bXo5cmw2bC1zSjB4WnBKb0FXOUtiUzM2YmJlRk5MOXNGRkw2S3Z0c1U3V3ItSGNnLWZud0hmZjcwdHZzT2ZzRERzTkRfM0oxZHV5aDJLMXJZQzNTSURhZVFqSFB4c3BKa3pLNnBaZVJjVy1XMENTZmlvY3FJaHBfejhMcg?oc=5"
+        },
+        {
+          "outlet": "Inshorts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNktKdm9hbnJIYTRwRVAyYjVJa3JFWHZJdjdWaEhpUm16VHpiamFDdlVuQXFSUFJ0UVBVUzBBX1FZX09qZDlHRXE4NXFtOUZ0Z1BpbVU4NWtyOXFOcTdvMlU3a3RfTFRRZHpBTGQyU0FFU1ZrclNCR3d6TzltbFV0Y1R3b0dsZVUtSGs0V1dDV1p3NFBZeWtTWElZTUo3NjZ6RE000gGoAUFVX3lxTFBROVdBR2NxUDZ6WUhLaUtaUDhkZ2hjV0xuRU54NllCSWxDRkFqM2I1TUI0MnlXWFBaU0dpNGsyQXE0aEtPSEZGTFJkTU5vVWZQaUJEMUJscWRpOUNfd3UxV1JWV0RYMGJ5d1VwMG92RUwxU0pzMktyVWxyb01QN21EOVJqZks4WHp3MDNJYXpPV2lFcWRkQW85c0RPSW5kTC0weklWQ2JyaA?oc=5"
+        },
+        {
+          "outlet": "The Pioneer",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjRrTjg1Nkd0cmhkY3FJNGQzSkdEdEVtRGR5ZHFXMVVKVVNZRExvRUVPTWtSNmZYSFlOSzYwcDB2YU5seDUtRm9admRhYWFPNGJUSjNyenNlblFWVnhxX0JDenBDV0VRUjZHNEtjX0c3MENpejNmcEYwc3dLVWNrR3hTUTl5UGhFYWR3ZkRaV2RBUndKREJ5aFhmVWJRY1oxTVNfME04S29LZFM4ZVHSAbsBQVVfeXFMTXNoU1VLa01EYi1wRVljTFB4SE9zYzAya0xHQzFrQnA1QllhQk5hMks4ck5Kb05Yc0p0Z25ndXdkUjBrVHdjTk9GQW5HTjNsYlZOQ1FaQzc4RDc1NGlFbnIwbF9TMGdHUmtFcHhfa0IxcEZKX21BS3F1R0hmZXJQTjgwYzZDVHNoMDc2U0MzdXBYMUxuVmFNaGlVT0FqWm5rX0xhMWhzcW56eUdPZWU2dzAzTGFoaHNmcTNFUQ?oc=5"
+        },
+        {
+          "outlet": "News18",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVE0YU9Zc1RsaG9zb3ZhdzY2dXJhWmlsZ1U1bFMtRjFVb05wUGk2VW9oWHlBRlE4aTY0MDdqNXVFbE1GTnhQek1HTmx2NEZQbmFjQTI4RUw1RnctRmJEUjBoOW5rS2RGeTEydlE2MHZhclc1WTd3akttZkhQcG40cGtHQ2k1bnFmVVRXZTBJcUpCV28xWXY5dnQ3RW93NGZXNGxtWjhEY3FoN0U0eUJ4X05TUFVTcTNtVGRyTTJkWEVQUnNRQk5wWU1NcllQOVdRbjl0SEdZUDhmbXFtNXfSAeMBQVVfeXFMUFFNamZsa0JJeGNRVTBDY3NOUWVtUVRhVUxRRDJCajl1WG1Vd0NvWVhGVlJabUc4azhFaDJIS1pRMi1CMVJZbEdoQXZMTG9PY0EzQnVYSkJYSUdBY2E3NGRTd0ZLNDRkY2I2WlA5U3dPRl9CZDdMZEgtUmNYWF9LRno0elNTRnlwakgtTUZhNzN2SjNCOXk1SUJWNEwwSTNMdG5xOTU5ejlFMjFIcWlEUDlXNVdLdE93d2YtNzdGc2JWS2VraGx3UnpreDBuT3JsbkpUaXdMa0JVNUptb1k0LUNfUVU?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbEtJRTVjcUJzc0Q1bGxLVElER2hXdzFrTmg1MGpkWXNYR2g4TFpOQmpkeHFyQnpreGYyaVI5M08yak9zOXg5MU1OMkh3eUFWQjZVWWE2QjdaamNQV2RaYUpKbzNzSzczMGdrbHEtZGNlVTEyUTFWTEh1MC1XYTlGcW1HT0NIZTgxbzRMUDA3WVZ2OFZESDRsbnh3TzZUQkVHSWdVdHFJOVNpc1RUZWFac2o5V0XSAbcBQVVfeXFMT0VaeEYzN0hZNFAyNVk3VFpvUjRtajFSR3hZVmw0eHBNXzlCTjRuUzN6TG5vOFE5ZG5QV1FUc2JnS2xqQ2ppUExYRlRhdHhrY0taRmR6d3RqaUdINkp6VXpLY0YzeVRJTHV2ejEycl9VcW5PVFdGVlg1eUJKNGZSMEhJeERsSldobTJTZjYtamxPTWV3eW5RNDIwZ0wxVUl5UHV6RXE2VXk1cEV0Uzl5ell4MlhueWtJ?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-18 12:07 IST",
+      "brief": "NIA raids 11 locations in Bihar, UP in ammunition smuggling case | Tap to know more. A crime-related story. Covered by 4 outlets, including Inshorts and The Pioneer.",
+      "image": "images/nia-raids-11-locations-in-bihar-up-in-ammunition-smuggling-c.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "jagran-1505ed",
       "headline": "बिहार में अब ट्रक से नहीं, गंगा नदी से होगी सोन के बालू की सप्लाई; पटना से कटिहार तक नावों का नया रूट तैयार - Jagran",
       "summary": "",
@@ -881,44 +994,6 @@
       "latest_published_ist": "2026-12-18 11:10 IST",
       "brief": "बिहार में अब ट्रक से नहीं, गंगा नदी से होगी सोन के बालू की सप्लाई; पटना से कटिहार तक नावों का नया रूट तैयार। इसे Jagran और ABP News ने रिपोर्ट किया है।",
       "image": "images/jagran-1505ed.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "nia-raids-11-locations-in-bihar-up-in-ammunition-smuggling-c",
-      "headline": "NIA raids 11 locations in Bihar, UP in ammunition smuggling case | Tap to know more | Inshorts - Inshorts",
-      "summary": "",
-      "date": "2026-12-18",
-      "topics": [
-        "crime"
-      ],
-      "sources": [
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbEtJRTVjcUJzc0Q1bGxLVElER2hXdzFrTmg1MGpkWXNYR2g4TFpOQmpkeHFyQnpreGYyaVI5M08yak9zOXg5MU1OMkh3eUFWQjZVWWE2QjdaamNQV2RaYUpKbzNzSzczMGdrbHEtZGNlVTEyUTFWTEh1MC1XYTlGcW1HT0NIZTgxbzRMUDA3WVZ2OFZESDRsbnh3TzZUQkVHSWdVdHFJOVNpc1RUZWFac2o5V0XSAbcBQVVfeXFMT0VaeEYzN0hZNFAyNVk3VFpvUjRtajFSR3hZVmw0eHBNXzlCTjRuUzN6TG5vOFE5ZG5QV1FUc2JnS2xqQ2ppUExYRlRhdHhrY0taRmR6d3RqaUdINkp6VXpLY0YzeVRJTHV2ejEycl9VcW5PVFdGVlg1eUJKNGZSMEhJeERsSldobTJTZjYtamxPTWV3eW5RNDIwZ0wxVUl5UHV6RXE2VXk1cEV0Uzl5ell4MlhueWtJ?oc=5"
-        },
-        {
-          "outlet": "The Pioneer",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjRrTjg1Nkd0cmhkY3FJNGQzSkdEdEVtRGR5ZHFXMVVKVVNZRExvRUVPTWtSNmZYSFlOSzYwcDB2YU5seDUtRm9admRhYWFPNGJUSjNyenNlblFWVnhxX0JDenBDV0VRUjZHNEtjX0c3MENpejNmcEYwc3dLVWNrR3hTUTl5UGhFYWR3ZkRaV2RBUndKREJ5aFhmVWJRY1oxTVNfME04S29LZFM4ZVHSAbsBQVVfeXFMTXNoU1VLa01EYi1wRVljTFB4SE9zYzAya0xHQzFrQnA1QllhQk5hMks4ck5Kb05Yc0p0Z25ndXdkUjBrVHdjTk9GQW5HTjNsYlZOQ1FaQzc4RDc1NGlFbnIwbF9TMGdHUmtFcHhfa0IxcEZKX21BS3F1R0hmZXJQTjgwYzZDVHNoMDc2U0MzdXBYMUxuVmFNaGlVT0FqWm5rX0xhMWhzcW56eUdPZWU2dzAzTGFoaHNmcTNFUQ?oc=5"
-        },
-        {
-          "outlet": "Inshorts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNktKdm9hbnJIYTRwRVAyYjVJa3JFWHZJdjdWaEhpUm16VHpiamFDdlVuQXFSUFJ0UVBVUzBBX1FZX09qZDlHRXE4NXFtOUZ0Z1BpbVU4NWtyOXFOcTdvMlU3a3RfTFRRZHpBTGQyU0FFU1ZrclNCR3d6TzltbFV0Y1R3b0dsZVUtSGs0V1dDV1p3NFBZeWtTWElZTUo3NjZ6RE000gGoAUFVX3lxTFBROVdBR2NxUDZ6WUhLaUtaUDhkZ2hjV0xuRU54NllCSWxDRkFqM2I1TUI0MnlXWFBaU0dpNGsyQXE0aEtPSEZGTFJkTU5vVWZQaUJEMUJscWRpOUNfd3UxV1JWV0RYMGJ5d1VwMG92RUwxU0pzMktyVWxyb01QN21EOVJqZks4WHp3MDNJYXpPV2lFcWRkQW85c0RPSW5kTC0weklWQ2JyaA?oc=5"
-        },
-        {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVE0YU9Zc1RsaG9zb3ZhdzY2dXJhWmlsZ1U1bFMtRjFVb05wUGk2VW9oWHlBRlE4aTY0MDdqNXVFbE1GTnhQek1HTmx2NEZQbmFjQTI4RUw1RnctRmJEUjBoOW5rS2RGeTEydlE2MHZhclc1WTd3akttZkhQcG40cGtHQ2k1bnFmVVRXZTBJcUpCV28xWXY5dnQ3RW93NGZXNGxtWjhEY3FoN0U0eUJ4X05TUFVTcTNtVGRyTTJkWEVQUnNRQk5wWU1NcllQOVdRbjl0SEdZUDhmbXFtNXfSAeMBQVVfeXFMUFFNamZsa0JJeGNRVTBDY3NOUWVtUVRhVUxRRDJCajl1WG1Vd0NvWVhGVlJabUc4azhFaDJIS1pRMi1CMVJZbEdoQXZMTG9PY0EzQnVYSkJYSUdBY2E3NGRTd0ZLNDRkY2I2WlA5U3dPRl9CZDdMZEgtUmNYWF9LRno0elNTRnlwakgtTUZhNzN2SjNCOXk1SUJWNEwwSTNMdG5xOTU5ejlFMjFIcWlEUDlXNVdLdE93d2YtNzdGc2JWS2VraGx3UnpreDBuT3JsbkpUaXdMa0JVNUptb1k0LUNfUVU?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-18 10:10 IST",
-      "brief": "NIA raids 11 locations in Bihar, UP in ammunition smuggling case | Tap to know more. A crime-related story. Covered by 4 outlets, including Rediff.com and The Pioneer.",
-      "image": "images/nia-raids-11-locations-in-bihar-up-in-ammunition-smuggling-c.jpg",
       "image_kind": "photo"
     },
     {
@@ -955,8 +1030,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "jdu-to-contest-up-polls-nitish-kumar-s-son-to-campaign-in-bi",
-      "headline": "JDU to contest UP polls, Nitish Kumar's son to campaign in Bihar-border seats - India Today",
+      "id": "jd-u-looks-beyond-bihar-to-contest-up-assembly-elections-as-",
+      "headline": "JD(U) looks beyond Bihar, to contest UP assembly elections as NDA partner - The Times of India",
       "summary": "",
       "date": "2026-12-17",
       "topics": [
@@ -964,22 +1039,32 @@
       ],
       "sources": [
         {
-          "outlet": "The New Indian Express",
+          "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlloaVp2NUgtQnRBRDg3cWtxQUdTOUh4YW5GM0xoTkN4Um5CTUVfS3QyTl9JOUxFcklzRUcybXRfUXFINzdTZlZpbXlud1NrODVQeGJVN2lBd05CalYydFZsa0xwWHl1Y3FaQ2JkTDBMTFhuMXJSQkhzaDRKT1hPR0ZtR1oxVV9WMW5pOFFVVjZXejVDMEhWXzV3ZUlLeG5MMThLd0dxUEc0aXZfZS1EV2diaXhCTHVTTlAxeWh2eEpPVmxfNThr0gHUAUFVX3lxTFBiOGxMdEN5eVB5YnRERUdpZ3BjT2Zoc0R3dGVrOF8yQ0lGS05jN0MtR3hDU0N5aFlQUGlYNGdFc2RwQUhNc3h2YkF0QWpROGFkdDAwWEt4eTduR3pDaGh2bmg2SHdlREpJVTRXeUxSVEQ0RHJLNjE3c0k1MlZGTEZrV3J4dkJ4cmhpT2p3bmVxelh2ZUNmdGc2U2JPdm1hZzY2c1pBbHBWa1VHNVVDdkh6NTdEdEMxWnJDeEJIMlBobFFZc0lLajZzV0RDSUVBc0xacVVO?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWQtMHJaVElhQVJVbjRoYkxzZkhwYm5hVDFzV3VGLU9EbEdJaERGeFA0OU9YcEQxVkUzNWctYm0xMWRZNVZpNmhfU0pTb0thcEVOOUwxcl9Ia2FvUkZjcWxOUTlRbFpEejRnT1pZODhVUHJBd29tOGx0RFAyZG5pTy1zd25LZEx0ZGt4UFg2TTVUQXZUbHJmeFAtZVlZUkxaeVRmMS1NRmpqZEc0ZmlaOENic9IBuAFBVV95cUxQTWNlSU5FTlBLZ3dPcFp2LVZCWENyODFsV3JJa2FMdEpJR2RpeWYwNmttRWxtODFzUHpqdnE4dUItRG9hMGdpUGQtclhyRS1fN0hKUmdSTW1VUDZ6NUxXS2EzTzlTYkJycFFaN3BRX2ZHVjFVTjc2TUE3bVoxdHhQR3hmSnBzMVpLWGNENHlYQXZuVFU3bDkxREtyMlV6M0xfTDg0RC0wSG9CUjY0UndPUlBZdHNDSmk3?oc=5"
         },
         {
           "outlet": "India Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1lxLVYxazBrXzhUczZDU0xnVm9IZHJvUTRSUGFBTXhyX3dJQUlUa0JWYVdaWV9ER1ktbkFfTlZRT3hoOW01ODhFS3FRTFdEMmdXd2NSUVBmZXFFaE1EMnFmOVFhdHZfM1NhVkhDUXpXczdCZ1NvTkh6cmxVdGFQS0NUYzZOdWV1dC14SkxrUlhFOEhOcWZaeUM3WTYyOVRrbUFQZlF3dDRRZURNN0RXQmFkMUJUUUZtalNWS9IBwgFBVV95cUxQTmFHWEwxS1U0MjYycWo3RjVFNDN1dHowQzF6NlZPSnAyN29RNDVjVmNGcnQzdnV3bE94dUgycm5iMUduSUVRS1FOa0VEb0FYZko2dzJlZkx5WWMzX2NqaFZiVHJyZm9pZzQ5bDJ3NEtLTG82MzNoZjdrNGdvOUdkS21QMzVDSWh6SzVkb1pid1d4eDB1Z3QzQW95UzA4MlRVRjc1RWRNeG4wX2c0dzhkckEtR0llTXNLVjVXNGVrWXFnZw?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSllaTU5tRW55VzFpRGdsblJ6WkhFVXBYTE5zOE1JS0U1Q0ZzN2k2TFRTQ00xZGpEdUM1elZlR1lZUm9uVkRNSzRCYTZKVnQ4NGZ0Mmx3bTZ1a2ZZck90SmJRUVMxczM5b1NGTFY1cWtmRlZ5UTcyV0Ftckk3Ny0tUHVqcEFoSFFZMENrT253cDZEdEtUb2QyclQwWWpra3VlVmQwZTlzRUU0U0wzMHQ2QnFBcFdvdFJUTThTV2s2YkRKSUlkeDZ6RWtCbkdzNmV6YjBBVdIB2gFBVV95cUxQZG93SWpteGVpVjJTVEFWOFNON3hnZjlXelRMREotdHFsY29NMDFfTFJtNmVreUo5cExhQ2pZcGVoTmVfVzNzTVRiV2dOUjNKZ3doZXczVkQyOGQzdmdEbUdYcjhwVEdwLTI5ekoxQmRhMVdoTFRlblhZZjdNN2hZS055ZjV2LVU4NlFMX0dTYWlGVWwwN05yVTd1MVVNVG9GUkZwejJhR29BY0pKeEpDWEpNVEVQUWcxamdTVjlXT3ZVZ0lveWhOb3F4RVFQcEl3dFlRZXl0dDRXQQ?oc=5"
+        },
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlloaVp2NUgtQnRBRDg3cWtxQUdTOUh4YW5GM0xoTkN4Um5CTUVfS3QyTl9JOUxFcklzRUcybXRfUXFINzdTZlZpbXlud1NrODVQeGJVN2lBd05CalYydFZsa0xwWHl1Y3FaQ2JkTDBMTFhuMXJSQkhzaDRKT1hPR0ZtR1oxVV9WMW5pOFFVVjZXejVDMEhWXzV3ZUlLeG5MMThLd0dxUEc0aXZfZS1EV2diaXhCTHVTTlAxeWh2eEpPVmxfNThr0gHUAUFVX3lxTFBiOGxMdEN5eVB5YnRERUdpZ3BjT2Zoc0R3dGVrOF8yQ0lGS05jN0MtR3hDU0N5aFlQUGlYNGdFc2RwQUhNc3h2YkF0QWpROGFkdDAwWEt4eTduR3pDaGh2bmg2SHdlREpJVTRXeUxSVEQ0RHJLNjE3c0k1MlZGTEZrV3J4dkJ4cmhpT2p3bmVxelh2ZUNmdGc2U2JPdm1hZzY2c1pBbHBWa1VHNVVDdkh6NTdEdEMxWnJDeEJIMlBobFFZc0lLajZzV0RDSUVBc0xacVVO?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-17 22:07 IST",
-      "brief": "JDU to contest UP polls, Nitish Kumar's son to campaign in Bihar-border seats. A politics-related story. Covered by The New Indian Express and India Today.",
-      "image": "images/jdu-to-contest-up-polls-nitish-kumar-s-son-to-campaign-in-bi.jpg",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-17 22:52 IST",
+      "brief": "JD(U) looks beyond Bihar, to contest UP assembly elections as NDA partner. A politics-related story. Covered by 3 outlets, including The Times of India and India Today.",
+      "image": "images/jd-u-looks-beyond-bihar-to-contest-up-assembly-elections-as-.jpg",
       "image_kind": "photo"
     },
     {
