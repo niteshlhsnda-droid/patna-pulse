@@ -1,9 +1,62 @@
 {
-  "generated_at": "2026-12-18 09:24 UTC",
-  "generated_at_ist": "18 Dec 2026, 02:54 PM IST",
-  "story_count": 60,
+  "generated_at": "2026-12-18 09:54 UTC",
+  "generated_at_ist": "18 Dec 2026, 03:24 PM IST",
+  "story_count": 58,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "80-amar-ujala",
+      "headline": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी - Amar Ujala",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "AajTak",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMG4ySl9ubGZGdGxHWVBfMFE4M0hnV3NQMDI2eFJWT3pqLU9IUnpVeUhTQk9ON19hS19VbkNFaWw1dDJQOW50bk5IMVFnMDgyNy11MTYzLXgtQTJXMzhSOFJBQXFnbDdYY3NIMVAzeHAtNnl3VWNuWnp3YzM5c1pZYmR4bWlneTZZVW9XbGJmbTN4ODZ5cTJPVGpZcWEzbUVVZFNNREdZbGV2RHA0MkhKeTBPVll0WElNQkdnNkg3ZXVETW9s0gHKAUFVX3lxTE50cTRya2c2LVJweGhGN0ZNSkpVV3hsMEgzNGRzX0dQTzFReDFJMDVUWTdZWUZqLWVoVHpmel9DZ0V5S3p0aU4wYWowNTE0WW1HZEFrUzgxQmhQQkJWalgxQlRTZ09JTmlhOVdZMmdidmRGcGl3RlNwekw5OVdIRC1GLXA5enhURFdSZ25iT0VUTi1EeGVFYUMyX29KU2Q4OGkwY0pNaWRJUDNCOWczdjBOeXZnZHpsMUI2aWo5LTZHcGJTZmZZZUFRdmc?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWRGaGktaWkwU1RPLU9jTHBFRkVSX1FJcE1uc2JnVnEzQkdKYnZVTERCZERHX0tZblAzWnhBVTB6djIxeE1TSHo3T285N3lqYk1JUlcwdGpFdlMySFpRSUpFYjZaWF9XdkgzOUtrV3dWejBiSU5EcndrVE02VmRROFhKNDFHUFBMYnpsZXhrZ1hjXzRpNE84VTlSLUo4WHJUZkhESElCbjhwNDjSAbABQVVfeXFMTkFUR3RIRzBpVXpTMDJwNGhQVzB2S3F2MlZ3Z2xpdmwzbGVpaGRtWjB6MzVNdU9FQVFfOTYtYlZPdGUzZGtJdnAxWDhfaXhkcGZIMUFDZ1IxbTJhQWxFQzdVNEFUWUNzbml2MHdGcUZEcTduZElSRUxYSFdzQmdIWTdjLV9QekVqVEp4S1lrZGtNWG1ZZmlsLUxNa3F4d3JxcG5IaV9WQ1VoRXlSQ0Jmd0M?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkNrMlVESDVCaVJ0X0JsNGFZcWlOOVFFWTRFMXZ4MUtaUWxreWNLS29VZ2pDemExb2ZCVlcxc0VWM3huWjI4amgydTN5X0lhYWFTY0tBeW12ZTBIdlI5Z2dURVJtZGFvUER2WnU1SFFzNlk4ZUszRmdOeXdGSHcxcDhVQ3lxcG5wMWp3SjhOZnlDMkVPcG4ycHlUVGVuVmlVUTJCMDYzVVFBbDTSAbABQVVfeXFMUGgyRDVSeVZjUHFxaHFRRWlXXzBWR0lYUTRLTnZkdkFqM1ItbjktM0RFdC1NWmZkQWZ5ckxGUl96Nkc5V20tZEhhN0ZyNUVnZ2FpMW9vTTloM2wxUlg3UlQ1UlRmQUYtOS1KeFJUWHQybFNhdlE2V1FILThTWHRkTTdZMl9kVkhwN25WcWZEbWp3N0p5Zk1tWHRzaTBXNDJ4bW5BRUUwOG1RdVNRN0NmclA?oc=5"
+        },
+        {
+          "outlet": "Webdunia",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTnVoN2tMTG82S1g4b19UUS1va1NiQUNhU0NuY3kzSFA0MzZlS3YwcE53OHg0a000U0NRYndrMmxJdjZiVXZYTEdjaDBGalR6bl81ZUx3M2xkRmp6bGhSS0lmdDRlZUNUdWtmcTJJdzRHaTg1TkUxZ0lxTTJXODcxQ2stdXpSRWRlWUdWVTBreUdVRnV2ejVDUnphMVpwaE9wcXlJaTdMM2ZGUllaVkJSM0VfaFl3eW9nc19qNnlORnpyclNTMFJnclFuR25Kdl9COTczdjduVE5scDTSAeMBQVVfeXFMTjdJLWV2dDM2Q2NVSGVXbGVnSzRUZVJ6RG1JZzR2b0NNRnRKV0VwbUlVXzJ1SnBkWWJOdFJ2OUU2Q1VNYjJTcjA1NEg4STZ6bXJ3TE9leno5TnZzWkY5WXJ6OVV2TnlJQ3oyWHRPX3FpY2tBc0lzQW5MVVFCdldvaVRHbkhNTHZtTjIzMTZtTWZ3UlB1ekFOSGVjZERwR1RPZWFUSzBuMlFrbkotVjhHbzk2YkxXeDlEUUwzeEE4VkVxdm9SY2hCTVZKSlNsZVBkZExfajNWMzVic0dsSUM4NmV5OHc?oc=5"
+        },
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21zY1ZITk9kSmVPcTVDdzFGTXlFenh2SnpCVmNWamlMcm14S2ZRa1J3OHhRTzNsdVJPcmJiWTMzV05iTUJ1SEI2aTJibXdOR2RXdHBGcnpXTElGSHMtNTYyc01lNjFrM2FudjdsNjNEa19keUFYWWk1WFQtZGV0VjluOEdZRUZHdzVvVE1sOUZQVGVOQ3dKMmVncmNJTGZncUxtV2R6eGpRdnNqNmFjaUdkTDNnOGktOWlwSUFoVk9wLUlacGQzMnZXNmtqZzjSAdQBQVVfeXFMTm5MNVN0eDM5U3RVS0kxLVBRZWttOEVnNnU3Z01kek5ObHJId2Q2bEVXaWJKMFh4MVMzOUROZ0Q5UWZBOVZHTFpmWXlmNFhsR3BseVJGdkh2T0tsR1hMR0trdnIzNEswVzFqUENqYVJiS3dXanBVNV9hbUJwb3djUXlWRXZlaGhXZnh2TGtiVTVfNU5MUGpyNVBfR0o2VXFCSEVUX3pCQTlPWEdpRTFCSnFZUXZ6Nk5ITnJuVUkwMmhkOGQ2dUpreWpHMVNuODFCaXN6OEo?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/patna/nishant-kumar-deputy-cm-bihar-bijendra-yadav-jdu-statement-2026-12-18"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://www.prabhatkhabar.com/state/bihar/bihar-cabinet-deputy-cm-candidate-nishant-kumar-bijendra-yadav-statement-political-update"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-18 14:57 IST",
+      "brief": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी। राजनीति से जुड़ी ख़बर। इसे 6 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और Amar Ujala शामिल हैं।",
+      "image": "images/80-amar-ujala.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "haryana-s-six-hour-sewing-machine-challenge-inspired-by-biha",
       "headline": "Haryana's six-hour sewing machine challenge, inspired by Bihar's car contest, ends with Bhiwani woman winning | Trending - Hindustan Times",
@@ -35,7 +88,7 @@
       "latest_published_ist": "2026-12-18 14:40 IST",
       "brief": "Haryana's six-hour sewing machine challenge, inspired by Bihar's car contest, ends with Bhiwani woman winning. Covered by 3 outlets, including News18 and NDTV.",
       "image": "images/haryana-s-six-hour-sewing-machine-challenge-inspired-by-biha.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "bihar-board-announces-free-jee-neet-coaching-in-patna-hostel",
@@ -78,7 +131,7 @@
       "latest_published_ist": "2026-12-18 14:33 IST",
       "brief": "Bihar Board announces free JEE, NEET coaching in Patna; hostel facilities and scholarships included. Covered by 5 outlets, including India Today and NDTV.",
       "image": "images/bihar-board-announces-free-jee-neet-coaching-in-patna-hostel.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "bihar-bans-private-coaching-classes-during-school-hours-gove",
@@ -100,6 +153,11 @@
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ1VqZnh2TTlNaWdDUFpBUFN4R1JZdlpwWWNnam93U1ZJQVNETV9SSktGcE1YWFVZNnJVQ2JTelhqSWpYbkt1MGlJX05DWjcxWGhtb21mMzJhRkt6SkRMRlJxa3htUE9kWkh3MUV2ay1oUFk1Qjg2TkVPOVVqd2JLXzI5UlFqOThqWXl6Y2hUdFZjUkYya3oydWlEMnFSNmtGbU5OblpCOHYtTFduNm9xdndJX3BuMnJfRXZZN1BmOFN5TEdTNmpDRDdaQ1J3TWZnNlBULWhhYWNzVVVLQzFNaDZUQldBUUJPSUtjQkw2Y0hCLTdnRlVLWGpLT1FhdTlZVG9wMWpyRdIBjAJBVV95cUxQQ2s2UWdDNDd1U0w0a1FNN3pIS1RzZndqMlNZeXJZNjNjSnJ3N2dZVl9QcU1JaTRteU81VGhwZFNlTElXcENlWjFkN084LUhESVNnQ25heUpjMFlXeERhcy15NFNqZnY0dFZwdTRPSVN1MGxqZ21qN1FLcWVtVXV4S3lYZFBfWVc0dVVRVnZtUG5XdWFXX205RmNDeHN6SmhNWVYxYlJMZFdqNEtzZVZHS2w2NndrZWFMVkNOdXQzYjJEOTlNd1FWcExOSTBtMElXSURmMnV3cjZobUtBRXpxSDZQNUhZeW5VcUEzMU9CYUN5dTNQZDJMMWR4WjktUEJEMTVfeWd5UXZreFQ1?oc=5"
         },
         {
+          "outlet": "EdexLive",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3VheTA0Y1hPNy1Xb19oUGxGVnNSaURQR2VpRDFjb3FqVUM4OU51N3Voc2ZCRVNkdzJidXR3a3JoU0ptX3NoQzNhSFhiQlVXQlFKV1o2dUowamo3X2pGVTRWR05xWTdFdjZNY0xzZUtNLTVlMWk2dmZqN3Y3dGVjRGtGOENFX1owd0ZFd0pXQU5hUFN2SlRaTUh3Z07SAaoBQVVfeXFMT0NtbUcySWZhNjlsTm5PblVVUXZWc2tvUjRUU0VkOGE0YjQxdjZXbWo2cEc5Q3JHS1F0c0ZpZGk3bTFTTS15czkyNF95d1ltV1AtSURpUXhSbEozQUZLUmlYb2V6MVdfN3FseHlROUl1UUs5LTZPbEozNVJqZ2dqQ0dFNERjMGlGajg3cmRPVjE1LWdtOXoydlNWZEJyWkEyVHRHT2twUi11S0E?oc=5"
+        },
+        {
           "outlet": "CNBC TV18",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUNWNDFBR2l3a0JJQzFyWW1oNWxjN0owVENtSzFmcmtvdGx5c0RhZ1JBV2syUk1iSllhbVBWTXFua21kN0lSWEF6VlREZmJQRE1zMXpaUGd5NlFvWl9vLXhtY19NV1d2ZVJ2cWYzWlhzaTdpc2xBOVd3U3NGbWR5M05tLXl5RjZtVElkUUVoSHg4bXJrdGQwZGpCVDdYeEplcUNqQUdtbWxRcGZvdzdMTVRJOGo5V0ZraU8tUEdNQUdHbkgtQVkwcNIBzgFBVV95cUxNT284X0g3UHNTcDlXaVZTeFQ2QS1ZT3pqSWVyWHd4TXl3NFgtdDd1OXhyS3JRT2ZLc01EMHFwY1pFSEpuRmJMVXZGTEEtR0xqUTBkdmdOVHB1UUx4YmlmWjBYbDd0ejhMa1B2M2FXX3lPQ015ZUszVExmd0xDbXVucHdnaW1YWjZRazVXYkVVRjJHM3VuX3phVHh4XzUxVks5RTJoZXh3X25nTnVyaGdYWERsdEUtbUd4M19OVU40clg5V2dXRE44aWhDWnpWdw?oc=5"
@@ -110,11 +168,11 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeDVocjRQdlVfN0xNVFNsdDR0SzhCMEZSdFBuTnJOZldLZF96Ykh3QWg2ZUdsWnF1bzl3TkZQU3N3amQwakoySHl6TFNySFpVckk4cDN0amYxOGpKcnQ5N3NFQm9uVDdTMHpDQzMtX3A2c2hwLTJCQzlJVTd6QXFQZXB4Ymt2S1VtQmZxS1Mwc3R3dTN6WkN3cHRXOU1tbkd1bjIyYXZKOTFuT2xuYTRmUmQ3UWZzbVFGc2txTQ?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 14:01 IST",
-      "brief": "Bihar bans private coaching classes during school hours; government plans stricter school monitoring. An education-related story. Covered by 4 outlets, including ThePrint and The Times of India.",
+      "brief": "Bihar bans private coaching classes during school hours; government plans stricter school monitoring. An education-related story. Covered by 5 outlets, including ThePrint and The Times of India.",
       "image": "images/bihar-bans-private-coaching-classes-during-school-hours-gove.jpg",
       "image_kind": "photo"
     },
@@ -238,14 +296,14 @@
       ],
       "sources": [
         {
-          "outlet": "Navbharat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMlNQdGRPeVRsZkNNVmhlU1l3TzFrLXhmR1l5U09WQ1lOT2hmbGctdlNyLUZVVkhSV0RqanFsMzZZeVdEd3Y1NUpmci1OSklmSm81SExYVGFhQmQ1RXpIZlpnYjhvVWVnY05SbGR6aHlmT2ZWS3lMM2lEeG8xOVNKSk51SzlGYkFBa0xGdWNaMUJPZmNMbTZnLUROakItNlBYWUhWeXRPYjl2Vmx4amNhVTVwOHBpZlpzNWgtaThTUFlRSEhhaUxBMnROSWpHajR1T3h4dnU3YnA5OXBUOFRvV0VvUldhQldKRDJtbDF0MGdGTmh5MmhOd1FrZnQwanBHVHE0Z1JpWll0SDV3SnRNbmo0VlpVNmhCMzFZbXA5T2dyUS03UzVuTi1SQdIBsAJBVV95cUxQbWtkNEd2dnNmQmk1V2JYVEd4WWswUzhkOElFc0psNW5lZW1TVnRxcGZhblRzZTQ4VnNJcmFMcmhWQ2NwaG44TzVnR2lQZUFURUNwYWI3ZDNVVmdsTUJya3FQZVVuM0FuSkZOckRoanBIbjFpc3dCbFJKMjA0N2lnODhyZTQ2ZE5FNmg5VGllcnN6LXUtTWNiNmV3V19RUTYxaFpnWTNrZkhZQVd5c2ZzTzRpdENjbjE2X1FBVnl5OGhIYnNUbkJ3d3VWMGp5MHI3WFQ1ejlEamZmYkhoYUtiZWEwU3FtZmlDclA2VDYyYTFubzZrNFZ0cUNtM29OMUhYUGR6OGR3TUh4MGtwZWJTY1hiUlpWMU5QTEE3d2JtVEFVQUhjZEotLUEwOFgzclcw?oc=5"
-        },
-        {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUZ4R0x2SnFSaFU1UGswOGR6VTFrUmVfcVJ5aFlvWGIxY0s3NUtoRnJLcmE1c1NieVJ0Sm9QdU9iZUJGMXYzVlhiNC1hMERyR1FMTWNXaHJsSDdRR253QVVlbjBuVDU1eUFrMlRHa3BQVDlkdW5MbWc1OGhZbFZFNUpfQmFzSUN10gGOAUFVX3lxTE1DVF9BTHRtRHE1dGluOHptNHFPeGgwWTJrZlFwWlZUNFl5dC1vX21iUkVJV3FQRHlYbFdUUU1PLUV2QUw2RUkzU0FiUHI0WDV2V3FrcUJmMU5BSUFiM056M2FsdE9MVzVpcHJGMjZIZmJ5bG00M1kxakZKWnpqMXBydFhka0lzbEZES3B2eHc?oc=5"
+        },
+        {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMlNQdGRPeVRsZkNNVmhlU1l3TzFrLXhmR1l5U09WQ1lOT2hmbGctdlNyLUZVVkhSV0RqanFsMzZZeVdEd3Y1NUpmci1OSklmSm81SExYVGFhQmQ1RXpIZlpnYjhvVWVnY05SbGR6aHlmT2ZWS3lMM2lEeG8xOVNKSk51SzlGYkFBa0xGdWNaMUJPZmNMbTZnLUROakItNlBYWUhWeXRPYjl2Vmx4amNhVTVwOHBpZlpzNWgtaThTUFlRSEhhaUxBMnROSWpHajR1T3h4dnU3YnA5OXBUOFRvV0VvUldhQldKRDJtbDF0MGdGTmh5MmhOd1FrZnQwanBHVHE0Z1JpWll0SDV3SnRNbmo0VlpVNmhCMzFZbXA5T2dyUS03UzVuTi1SQdIBsAJBVV95cUxQbWtkNEd2dnNmQmk1V2JYVEd4WWswUzhkOElFc0psNW5lZW1TVnRxcGZhblRzZTQ4VnNJcmFMcmhWQ2NwaG44TzVnR2lQZUFURUNwYWI3ZDNVVmdsTUJya3FQZVVuM0FuSkZOckRoanBIbjFpc3dCbFJKMjA0N2lnODhyZTQ2ZE5FNmg5VGllcnN6LXUtTWNiNmV3V19RUTYxaFpnWTNrZkhZQVd5c2ZzTzRpdENjbjE2X1FBVnl5OGhIYnNUbkJ3d3VWMGp5MHI3WFQ1ejlEamZmYkhoYUtiZWEwU3FtZmlDclA2VDYyYTFubzZrNFZ0cUNtM29OMUhYUGR6OGR3TUh4MGtwZWJTY1hiUlpWMU5QTEE3d2JtVEFVQUhjZEotLUEwOFgzclcw?oc=5"
         },
         {
           "outlet": "Amar Ujala",
@@ -267,7 +325,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 13:41 IST",
-      "brief": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Navbharat Times और Prabhat Khabar शामिल हैं।",
+      "brief": "सुरक्षा याचिका पर खान सर को पटना हाईकोर्ट से अंतरिम राहत, राज्य सरकार से मांगा जवाब, सड़क हादसे पर भी जज ने किया सवाल। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Navbharat Times शामिल हैं।",
       "image": "images/etv-bharat.jpg",
       "image_kind": "photo"
     },
@@ -370,8 +428,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "news18-hindi",
-      "headline": "यूपी चुनाव के बाद बिहार मंत्रिमंडल में होगा बड़ा फेरबदल, निशांत कुमार बनेंगे डिप्टी सीएम! - News18 Hindi",
+      "id": "amar-ujala",
+      "headline": "बिहार: मोतिहारी में भीषण सड़क हादसा, कार की टक्कर से बाइक सवार चाची-भतीजे की मौत, मासूम गंभीर रूप से घायल - Amar Ujala",
       "summary": "",
       "date": "2026-12-18",
       "topics": [
@@ -379,55 +437,42 @@
       ],
       "sources": [
         {
-          "outlet": "AajTak",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMG4ySl9ubGZGdGxHWVBfMFE4M0hnV3NQMDI2eFJWT3pqLU9IUnpVeUhTQk9ON19hS19VbkNFaWw1dDJQOW50bk5IMVFnMDgyNy11MTYzLXgtQTJXMzhSOFJBQXFnbDdYY3NIMVAzeHAtNnl3VWNuWnp3YzM5c1pZYmR4bWlneTZZVW9XbGJmbTN4ODZ5cTJPVGpZcWEzbUVVZFNNREdZbGV2RHA0MkhKeTBPVll0WElNQkdnNkg3ZXVETW9s0gHKAUFVX3lxTE50cTRya2c2LVJweGhGN0ZNSkpVV3hsMEgzNGRzX0dQTzFReDFJMDVUWTdZWUZqLWVoVHpmel9DZ0V5S3p0aU4wYWowNTE0WW1HZEFrUzgxQmhQQkJWalgxQlRTZ09JTmlhOVdZMmdidmRGcGl3RlNwekw5OVdIRC1GLXA5enhURFdSZ25iT0VUTi1EeGVFYUMyX29KU2Q4OGkwY0pNaWRJUDNCOWczdjBOeXZnZHpsMUI2aWo5LTZHcGJTZmZZZUFRdmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1pYV0t3THhsRkFZOGxLV0hZMkJRdmptNFREOE1lNlpTSFZ4S0dxZ183REhNcUJhZlgxdFZZbmJsWUhXU2ZCM1dsWGJ3RHM5bDlOMkx1Tmc2aDZXZXhwVk1nRWY3LU5HdHd3S2tNTGxiaXNzLWRsekFYeXczb2hUMXZnblptSXEyTnREaDRLQ2NJYVhFdjA1MWpVQmM5ZlY1X2c?oc=5"
         },
         {
-          "outlet": "ABP News",
+          "outlet": "Navjivan",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkNrMlVESDVCaVJ0X0JsNGFZcWlOOVFFWTRFMXZ4MUtaUWxreWNLS29VZ2pDemExb2ZCVlcxc0VWM3huWjI4amgydTN5X0lhYWFTY0tBeW12ZTBIdlI5Z2dURVJtZGFvUER2WnU1SFFzNlk4ZUszRmdOeXdGSHcxcDhVQ3lxcG5wMWp3SjhOZnlDMkVPcG4ycHlUVGVuVmlVUTJCMDYzVVFBbDTSAbABQVVfeXFMUGgyRDVSeVZjUHFxaHFRRWlXXzBWR0lYUTRLTnZkdkFqM1ItbjktM0RFdC1NWmZkQWZ5ckxGUl96Nkc5V20tZEhhN0ZyNUVnZ2FpMW9vTTloM2wxUlg3UlQ1UlRmQUYtOS1KeFJUWHQybFNhdlE2V1FILThTWHRkTTdZMl9kVkhwN25WcWZEbWp3N0p5Zk1tWHRzaTBXNDJ4bW5BRUUwOG1RdVNRN0NmclA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHFwX3FhUXBpRnlfOVJkekZWckVndXMtcUFiZHhqbEFGcjFmV2ptRmVGQ0VTYWE3d1d1ODVEM3pyR2dDV2RFcWpBdjVrVWJnN1JZQ095ZUIxYlR2WTNlZ3VIZ2paZ25QY1JOeXB6c3hONkR3VFpFbnUtSFhvZl9IdmwxMTRDbDc3SlYtN0l0WWJ0V2IzZFJWbTVES0xQQTg1VVAwRmMtZ3RzX1hzcERoek1JQ2cwT1RYMFNkWkpaRkRXTHE2YjRiWXdxU0VlR2vSAdwBQVVfeXFMUFAzNEhGdmM0QzhKTUJUT1BETHlNZC1FX0ZqeTNyb0IwN0NoRVJQNVY0YWFhNHVlYTlQNlJWTDVZd2dqUV9DTXMxMnNUNkRyMUFhLWRWcWxfZ3ZwNURPdGY1TkxoWnl3WDJjRnNNM2pZWnRjanJVV0tuaFJGVVNnN3dLQW1ueEU4aVlwR25zTjZUMnV0WVVaVjkyY1FDSVZoRWNRVmUwMXJiZGhSVUtEUjJnT0ViM1JQNmlzbXBBbWZHdDIxWS1PZTFUcVJtbmtwaHA0b0kzMllNLWp0Uw?oc=5"
         },
         {
-          "outlet": "News18 Hindi",
+          "outlet": "Amar Ujala",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21zY1ZITk9kSmVPcTVDdzFGTXlFenh2SnpCVmNWamlMcm14S2ZRa1J3OHhRTzNsdVJPcmJiWTMzV05iTUJ1SEI2aTJibXdOR2RXdHBGcnpXTElGSHMtNTYyc01lNjFrM2FudjdsNjNEa19keUFYWWk1WFQtZGV0VjluOEdZRUZHdzVvVE1sOUZQVGVOQ3dKMmVncmNJTGZncUxtV2R6eGpRdnNqNmFjaUdkTDNnOGktOWlwSUFoVk9wLUlacGQzMnZXNmtqZzjSAdQBQVVfeXFMTm5MNVN0eDM5U3RVS0kxLVBRZWttOEVnNnU3Z01kek5ObHJId2Q2bEVXaWJKMFh4MVMzOUROZ0Q5UWZBOVZHTFpmWXlmNFhsR3BseVJGdkh2T0tsR1hMR0trdnIzNEswVzFqUENqYVJiS3dXanBVNV9hbUJwb3djUXlWRXZlaGhXZnh2TGtiVTVfNU5MUGpyNVBfR0o2VXFCSEVUX3pCQTlPWEdpRTFCSnFZUXZ6Nk5ITnJuVUkwMmhkOGQ2dUpreWpHMVNuODFCaXN6OEo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaVpxVlpBSFAyN2lnc1pSR2NJMmwwcG90Y2kwWXB2aGdMNXptNmJXWTI4RWFUc1Q1SHNTVHNTcS1XaGhMWmtabmVxdmZDbGZiLXZsaDU4b0NlX1VRcWRBaUM2Und6OWRDdloyMkJMY1RhSjZFeFREc1N3S3RYSWZWcXBPeGJEOU1ZYldaeEFBM05qWERqblZfSTVtZV9xMFFRc3RscVNuYTN3UjJmdkd5bkladnI2R1NPaU9JWXdJRGRNNnlMaTdvckNTOEdYbGUyOERJVjg2VdIB3AFBVV95cUxQeEJvVGNFSHZYUXlBX3puX1hmQ043dUJ3eU9sMHpfcXcwYTBSMEdTUlpkTlEzQmhkVzlDRE1uOUxwajQzVjdSVjBYcUpRbU9wSTBDV2R2UkpRTVFYS1IxVTR3Z3lNSW1HQ1hBZE5kQ0tLeFJZcDJFZ2tzZUljbGRBN1d2ZkxXbjlDVEhNR2IzTXVOak9KMFJTVF82MFZsZEFDS0g5cTJka3JaUUNXX09DR0dMc0wtTlhmc3dPVjJpcEEwOFp2cFhtcmxKNWRFODRZOGxPdDZxQkZqUU5t?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/patna/nalanda-noorsarai-bus-auto-collision-5-killed-fog-accident-patna-news-c-1-1-noi1243-5046330-2026-12-18"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/muzaffarpur/horrific-road-accident-in-motihari-aunt-and-nephew-killed-after-being-hit-by-a-car-bihar-news-muzaffarpur-news-c-1-1-noi1371-5043063-2026-12-17"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYjkwa1NCUDF0NjFNZDVodXRVNmV5QjlIX3ctc2lVaFYzazhNQkpPQlVMOFVHaUN1V1hTbjJESEVRT3IwVm9tUTluc19zcEoxTEVNUWFURzlaMGUwSXZmdTR3U1FhN2RTcmxFZjcxbmgtUjhPZ3g4NHFXYm9DenY5UHphOGx5ckYtdE9DSWVSWjdnY0FiakFmS2c4bDFvektTQjNkVzgteC03dWkwUnYzZ0pPRmFvSjhBTEU1VzRvZndXOHJGdWVfX3NtclBWanduek5lSXA2R2Q5YXdnTFh1Z0Rnbjk5dWNuRU9jSW5kSFFWeGFOX2RKcHpwM00wRmVYQ1gyWnVvbzhFVERvakx3Y3B5el9Ld9IBmwJBVV95cUxOdzdDX2UzajhEQ3F1aTRfcUxsT1ducWRKRUJ6ZEgwLW9fZDQ4a2QxaFQ1aXJZbU5DeHh2VWJKTWJLeTNaSWxEdm9Uckoya2p2VkRSVHpLR2U3dERNLTlDQVR3RWhMTHpZcmdFa0Q0bXB2LU5heEdtS1BhSkVjQ19tRXFOTHcwN1dBdHVxZER6STFqbTBoY19pWlVIcndMdGFkbmlSb0lOQ1hZbUl6Rzk3MkFJQjgzU01UNEZUV1NfZmt0bVVHMGs2andtUkFJRkFsbDYtYzduc1pLTUNFcVZPWjlmZURRX0YwWXFLNHNtZjl2RUtuUl82d3V4dHp0UGxraWVDd0ZFWG9UZmd2c3VFenFaank3SmNVYS1R?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-18 13:29 IST",
-      "brief": "यूपी चुनाव के बाद बिहार मंत्रिमंडल में होगा बड़ा फेरबदल, निशांत कुमार बनेंगे डिप्टी सीएम! - News18 Hindi। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ABP News शामिल हैं।",
-      "image": "images/news18-hindi.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "jdu-succession-bihar-deputy-cm-sanjay-jha-can-son-nishant-ku",
-      "headline": "JDU Succession Bihar Deputy CM Sanjay Jha: Can Son Nishant Kumar Fill Nitish Kumar's Shoes In Bihar Politics? - NDTV",
-      "summary": "",
-      "date": "2026-12-18",
-      "topics": [
-        "politics"
-      ],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdDNoYjJYUGwtTUwyOGlUYjNINUxxbDRWX0xxN0QzS3pnQWVCRGRNRmltT3VCb1VSb09LRkRNZE5FQjBXZW1uLUllVW5VZUV3MGI3VjZnWGVBMGdEQXJraVNrSWstNE1jOVVhakhUV3VQM3hjQ1Z0YnZaN25iVk94ZFBHcUlwSEMyOUotb2NZc1BXY0trenRELXF1NS10ZjZZbWFPb1NiSmdfX0pMY1hTRUp4blg0V081V0RDNmpqZ2xnZVBJeG8tMmZTS3hMLURUUXZGbHYxY3FQVmVsMWFXOQ?oc=5"
-        },
-        {
-          "outlet": "Cobrapost",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGhkOVNoNmFuOWlONFhVcVhNc0hGQ2NGaEo4cFM3cGZqX3dkWmw5TzliNHdyRXVHM2RxaTU2NHFIQWtTcC11WUdvYnVVOXlOY1dmMWRSXzBfdHdzNTUwRzZNLWM2bTRxeWRoRHYzcng0V28ySnN1MXFJYXF1ZXVWX1BrV2hRQ0c5bDdRWlhYbE1na0tJdlE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-18 12:14 IST",
-      "brief": "JDU Succession Bihar Deputy CM Sanjay Jha: Can Son Nishant Kumar Fill Nitish Kumar's Shoes In Bihar Politics? A politics-related story. Covered by NDTV and Cobrapost.",
-      "image": "images/jdu-succession-bihar-deputy-cm-sanjay-jha-can-son-nishant-ku.jpg",
+      "latest_published_ist": "2026-12-18 13:15 IST",
+      "brief": "बिहार: मोतिहारी में भीषण सड़क हादसा, कार की टक्कर से बाइक सवार चाची-भतीजे की मौत, मासूम गंभीर रूप से घायल। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Navjivan शामिल हैं।",
+      "image": "images/amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
@@ -516,75 +561,22 @@
       ],
       "sources": [
         {
-          "outlet": "Jansatta",
+          "outlet": "India TV Hindi",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTUlmUVNDNnZ6amdZZTJWSWVOcWJlNFpFTkJJMGpRWmxWUUFDcEFMUkM0MVFHdGlWUUxEa1otNXAySVhnWVhCenU0UUh5Q0xhRzZDejlSdVplVmtEa3ZGMWxBVkZ5Z2hyVGJIRzVTalJ5azJHcmtKTGkybXM4SlRuaUZILUNPOVI5ZVZYT2VfTnk0MkVTbGxrWk9ocXVkX0NWcDljZzZleVJQWDFxNnVGTXhrMVM2NkRpc1h4NHd5Q2xlOW9fX1JJ0gHOAUFVX3lxTE1tVS1LLWoyX1VfNzA1UnctdG41S1hSYmhHMndmdWlfb2dPRHhRbnQ3TVBjb04zMGtadlltVF9WdXJXLWg4eTRfblQxV21hR0NvV2U4MkpqdWRoVXQ2c3cxS0ZqWHlGU2RabTQwVk9nUUxDbG5YcHdkYndlcHZaNk5nQlVXZkxjOVR6Y0diTWtKWUd0bk1fSlV6SFEyRS1mTy01S3ZTWTRseFVtZ1JsamRsSm1Gdk5kUlEwT1daVXZTS3lvX3B3TU1CbHBtM0pB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnVaODN0V0MwOV9nRzlfS052NHZhQXp6T1g3N2l1M1UwTHNpd0tpYmVjc1hyY0lNbE4tY0REV2tuazZQWmJXaXJQd3FMQmticmFBTkZDenhkZy1Fa20wV3NiQzZGQkl6TVVrbXBWLXBvWEZrUlRKcFcxM0FpcEFwUkJiNDAtYjVMOHNMQnhtWHpqZ2dzd2RzOFlCMVRQUHJRVl9oT3VzNmx3VjZJREpUaHBkdDXSAboBQVVfeXFMUFRmWnlTODdjSldYMi1OTHFQVXFIaVJwU2xtU2hFMHBVRTV5WGk3NHNQNTlSNXpuQzJTNnA3Q05SNUd3bERSdVhPZ2dubWNJSUlBMTRFbHFLRE1oY2hZTUFxT2tKU193dlRvT3Nrd01JUWxRTWRvUWZ1a1p4S25ocEI5akxHcnQ3bUk4VGM0czZjQkdCLUpxQzJGeXZmV2EydTFFdnlSRXQyQTRydWpmRVhKbUF0cmRLS2tn?oc=5"
         },
         {
           "outlet": "News18 Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSVc4MkV5NGdpRUdrT1JtUEEzQ1R6NjhwcVI0dFZ1ZWp6MGZXMWRodlFMZ2NtU3IxcXJuS1BCTllONGVWSnQ5YVFRUzhybHd0b3pQYUkwUXlKYVBUTmRjaDlGYzJjZ2ZBRktsdVRPRGVoUDVzLU5QUzE4eUJrYjV0aFk0cDdoOHB5M05TZzUyNG1VQTNaWXBDNnJFZldlaVBnbXZDbEJKZ2s0clRfanJqQW9PV1pBQWgzTkZjYURZcDZmMV9KckHSAcsBQVVfeXFMTmVOWlhOLXNBeGJRMzZmRlZqWlg2cEN5TFIyWUcwcS1IMmtiaVk0X0lLYy1PckNkWkpDc3V5VVZXclJONTF2ZUdGRGVjbWxlY2M4dnlVWDMweEJ0eXBkV184Nkxpc1ZrQUlZdGhIM0FMSV82OWhuSGo1TTRiTFdDRTlyMk9fVDdlMEI5bkVySnBqOGJndEh3WUJsY2dyT01CeE9vMU1EMDJGeXdNMDR6c1o3bnVlazZodWg4OVNfWXJJc1dDSGhzeDFLS2c?oc=5"
-        },
-        {
-          "outlet": "India TV Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnVaODN0V0MwOV9nRzlfS052NHZhQXp6T1g3N2l1M1UwTHNpd0tpYmVjc1hyY0lNbE4tY0REV2tuazZQWmJXaXJQd3FMQmticmFBTkZDenhkZy1Fa20wV3NiQzZGQkl6TVVrbXBWLXBvWEZrUlRKcFcxM0FpcEFwUkJiNDAtYjVMOHNMQnhtWHpqZ2dzd2RzOFlCMVRQUHJRVl9oT3VzNmx3VjZJREpUaHBkdDXSAboBQVVfeXFMUFRmWnlTODdjSldYMi1OTHFQVXFIaVJwU2xtU2hFMHBVRTV5WGk3NHNQNTlSNXpuQzJTNnA3Q05SNUd3bERSdVhPZ2dubWNJSUlBMTRFbHFLRE1oY2hZTUFxT2tKU193dlRvT3Nrd01JUWxRTWRvUWZ1a1p4S25ocEI5akxHcnQ3bUk4VGM0czZjQkdCLUpxQzJGeXZmV2EydTFFdnlSRXQyQTRydWpmRVhKbUF0cmRLS2tn?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-18 11:00 IST",
-      "brief": "'कांग्रेस से गठबंधन टूट गया है, अपने कार्यकर्ताओं को यह साफ कर दे RJD', बिहार प्रदेश कांग्रेस अध्यक्ष राजेश। राजनीति से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jansatta और News18 Hindi शामिल हैं।",
+      "brief": "'कांग्रेस से गठबंधन टूट गया है, अपने कार्यकर्ताओं को यह साफ कर दे RJD', बिहार प्रदेश कांग्रेस अध्यक्ष राजेश। राजनीति से जुड़ी ख़बर। इसे India TV Hindi और News18 Hindi ने रिपोर्ट किया है।",
       "image": "images/rjd-india-tv-hindi.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "amar-ujala",
-      "headline": "बिहार: मोतिहारी में भीषण सड़क हादसा, कार की टक्कर से बाइक सवार चाची-भतीजे की मौत, मासूम गंभीर रूप से घायल - Amar Ujala",
-      "summary": "",
-      "date": "2026-12-18",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1pYV0t3THhsRkFZOGxLV0hZMkJRdmptNFREOE1lNlpTSFZ4S0dxZ183REhNcUJhZlgxdFZZbmJsWUhXU2ZCM1dsWGJ3RHM5bDlOMkx1Tmc2aDZXZXhwVk1nRWY3LU5HdHd3S2tNTGxiaXNzLWRsekFYeXczb2hUMXZnblptSXEyTnREaDRLQ2NJYVhFdjA1MWpVQmM5ZlY1X2c?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaVpxVlpBSFAyN2lnc1pSR2NJMmwwcG90Y2kwWXB2aGdMNXptNmJXWTI4RWFUc1Q1SHNTVHNTcS1XaGhMWmtabmVxdmZDbGZiLXZsaDU4b0NlX1VRcWRBaUM2Und6OWRDdloyMkJMY1RhSjZFeFREc1N3S3RYSWZWcXBPeGJEOU1ZYldaeEFBM05qWERqblZfSTVtZV9xMFFRc3RscVNuYTN3UjJmdkd5bkladnI2R1NPaU9JWXdJRGRNNnlMaTdvckNTOEdYbGUyOERJVjg2VdIB3AFBVV95cUxQeEJvVGNFSHZYUXlBX3puX1hmQ043dUJ3eU9sMHpfcXcwYTBSMEdTUlpkTlEzQmhkVzlDRE1uOUxwajQzVjdSVjBYcUpRbU9wSTBDV2R2UkpRTVFYS1IxVTR3Z3lNSW1HQ1hBZE5kQ0tLeFJZcDJFZ2tzZUljbGRBN1d2ZkxXbjlDVEhNR2IzTXVOak9KMFJTVF82MFZsZEFDS0g5cTJka3JaUUNXX09DR0dMc0wtTlhmc3dPVjJpcEEwOFp2cFhtcmxKNWRFODRZOGxPdDZxQkZqUU5t?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1gxYkMteFRoV2x3dHB2WmpBLWVYOTNwbnN6ZDh0VXFWWFptTDNhYWdCVHE5OENIX19MRHRYMnRIMEpEWEIxXzUzd0d1QkVBbDRvelFqeUhtVkItRDlUQXdFX3BOdGxRQzJJazlyUTV5OGdhbmg2TDBqTWI5YUpYSkg1a2FHSVFEdFNtbjhaNlBtZlhnZFRrSGoyT0pXRFlNX1JEajBNWUM1VEpiR2V2YVVGckR0UFBmWW5JRUVCOHBKeXJaWFBpM1Ewd9IB0AFBVV95cUxQbU9DZXp3c05XRjlJYlozZmdudHJIVlhqLUJUNVp2ZzI3cWdHZUNMeVRzNUdvZmlfSUc3RjNPUUk1WFAweVZaWktDOFBJTHRoQ2tjbm1ZdXppZVhGU19IVXhSMUtfT1RnWXhKb3ZLdEdqaFVvV3RyWTRnSTU2SnNLYm40a0Q2N2plU1gzczFPaVAxd1hHUDU2MFowVUpyeFk3cEp4YlRtZ0ttemRqdzBOYlI1dG5Ga1NZa29ycXNoRk5jckJfYXNtRVQ0Rl9vOWN3?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/patna/nalanda-noorsarai-bus-auto-collision-5-killed-fog-accident-patna-news-c-1-1-noi1243-5046330-2026-12-18"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/muzaffarpur/horrific-road-accident-in-motihari-aunt-and-nephew-killed-after-being-hit-by-a-car-bihar-news-muzaffarpur-news-c-1-1-noi1371-5043063-2026-12-17"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYjkwa1NCUDF0NjFNZDVodXRVNmV5QjlIX3ctc2lVaFYzazhNQkpPQlVMOFVHaUN1V1hTbjJESEVRT3IwVm9tUTluc19zcEoxTEVNUWFURzlaMGUwSXZmdTR3U1FhN2RTcmxFZjcxbmgtUjhPZ3g4NHFXYm9DenY5UHphOGx5ckYtdE9DSWVSWjdnY0FiakFmS2c4bDFvektTQjNkVzgteC03dWkwUnYzZ0pPRmFvSjhBTEU1VzRvZndXOHJGdWVfX3NtclBWanduek5lSXA2R2Q5YXdnTFh1Z0Rnbjk5dWNuRU9jSW5kSFFWeGFOX2RKcHpwM00wRmVYQ1gyWnVvbzhFVERvakx3Y3B5el9Ld9IBmwJBVV95cUxOdzdDX2UzajhEQ3F1aTRfcUxsT1ducWRKRUJ6ZEgwLW9fZDQ4a2QxaFQ1aXJZbU5DeHh2VWJKTWJLeTNaSWxEdm9Uckoya2p2VkRSVHpLR2U3dERNLTlDQVR3RWhMTHpZcmdFa0Q0bXB2LU5heEdtS1BhSkVjQ19tRXFOTHcwN1dBdHVxZER6STFqbTBoY19pWlVIcndMdGFkbmlSb0lOQ1hZbUl6Rzk3MkFJQjgzU01UNEZUV1NfZmt0bVVHMGs2andtUkFJRkFsbDYtYzduc1pLTUNFcVZPWjlmZURRX0YwWXFLNHNtZjl2RUtuUl82d3V4dHp0UGxraWVDd0ZFWG9UZmd2c3VFenFaank3SmNVYS1R?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-18 10:27 IST",
-      "brief": "बिहार: मोतिहारी में भीषण सड़क हादसा, कार की टक्कर से बाइक सवार चाची-भतीजे की मौत, मासूम गंभीर रूप से घायल। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Amar Ujala शामिल हैं।",
-      "image": "images/amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
@@ -763,39 +755,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "nia-amar-ujala",
-      "headline": "बिहार: मुजफ्फरपुर में आर्म्स तस्करी नेटवर्क पर NIA का बड़ा एक्शन, आधा दर्जन ठिकानों पर एक साथ छापेमारी - Amar Ujala",
-      "summary": "",
-      "date": "2026-12-17",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxORV9fbk1obnVwd1BHaGVuLXJEbWVnZ2VsR2hYQnJBMjlFSy05U3VQbng0UFc4WG1CczdOZDRNQ2pucm10VHpMbEh3eVFZOGNBSzZ4cng5Q1VMcEVCZGNTQVlDNmprV3RHODBhRVRmYmFvLUQ2WmVaMEJIMm9STEREM3FTUFNORFhRMjlTXzU5cHc4ZmdlMk0yOHp5NlFIZUw0bzFKVllaWEg2R0liYWNKY252TmtyQ2wya1RHVGd0cGFEemxnczNHYXB5eC1sVWpZcFo1SFZlMEotdUhUM3pkM3lKQTYyVVlTNnEzd2hlc1NwMDREaW9TQnptRTNjOFpMbHg5WkJsSG1WX05WZHltTVRnaVVIemJ4M1h1ZFp0OHc4d0RHQ1VEUVh3SEvSAbICQVVfeXFMTUNpVjVlS1g5a3NJaGF2cHNqVXhsZWlmNEdVckZtb2RnZEFoNkZ2SFYyaXI1WlFzREtWUjl4QTBjTUdUaHZoemhnN0hQWTFJcUlNTWU3RnZzcG1ZcFpoaDN1dTFjVThRSGhfOU8yWWxlMllOcEh4WUFHREotWWVMQ0ZMVWRwYldoSW1VdFZpbnFTZzYzZzFPUGlCcFdmamFsT2NXR2lWVzQzbjJFTTdQQ084NnZFMzA3MkdwNkkwZkdZYWdhOC04emFPdXZlbEJTQ2ZMSnNIUGFTeXF3REtSdWIwbV90RC12bTZOQUxiUXNwX29LeTRvT1c3cUxNa3N3ak5LaXJrWDFpd21uYVB0V3BTc3dJeE12OWpKSTg3ZVkzMmVtSklrVDVqUFNfcmZJdWpn?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-nia-raid-searches-conducted-half-dozen-locations-connection-with-an-arms-smuggling-case-muzaffarpur-news-c-1-1-noi1376-5045454-2026-12-17"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTl2NjZmRmZIbmxyYlN3dmwxQXByOXRzQi1GaFlRaWdhZUV6Yk9lRkloNXlMQTlUaTltQTJfNEJTd3dhVnBTM2MteENwMGNpWi02VnZHY3ItNHdjWjZyZW4zUTJncUQwOFFpWHJaeVRrLUt5NTVXQTdEQXFSaFBaWE9fLVR2c1oyR0xVUUdwRlVBTXBVYVVpcm43Vl9UVmoxX0RCLVBFb2hYNWhtV3Q1dlptdw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-17 21:44 IST",
-      "brief": "बिहार: मुजफ्फरपुर में आर्म्स तस्करी नेटवर्क पर NIA का बड़ा एक्शन, आधा दर्जन ठिकानों पर एक साथ छापेमारी। इसे Amar Ujala और Jagran ने रिपोर्ट किया है।",
-      "image": "images/nia-amar-ujala.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "bihar-police-si-exam-2026-not-cancelled-bpssc-to-probe-fake-",
       "headline": "Bihar Police SI exam 2026 not cancelled, BPSSC to probe fake AI-generated notice - India Today",
       "summary": "",
@@ -822,7 +781,7 @@
       "latest_published_ist": "2026-12-17 18:24 IST",
       "brief": "Bihar Police SI exam 2026 not cancelled, BPSSC to probe fake AI-generated notice. A crime-related story. Covered by The Times of India and India Today.",
       "image": "images/bihar-police-si-exam-2026-not-cancelled-bpssc-to-probe-fake-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "2-dainik-bhaskar",
