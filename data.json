@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18 23:24 UTC",
-  "generated_at_ist": "19 Dec 2026, 04:54 AM IST",
-  "story_count": 64,
+  "generated_at": "2026-12-18 23:54 UTC",
+  "generated_at_ist": "19 Dec 2026, 05:24 AM IST",
+  "story_count": 67,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -35,7 +35,7 @@
       "latest_published_ist": "2026-12-19 04:33 IST",
       "brief": "Govt to set up road safety cell to halve deaths by 2030. A civic-infrastructure story. Covered by 3 outlets, including The Times of India and Hindustan Times.",
       "image": "images/govt-to-set-up-road-safety-cell-to-halve-deaths-by-2030-the-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "7-20-6-dainik-bhaskar",
@@ -87,7 +87,6 @@
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-19 04:28 IST",
       "brief": "बिहार के 7 जिलों में घने कोहरे का अलर्ट: 20 दिसंबर के बाद बदल सकता मौसम, औरंगाबाद का पारा 6 डिग्री सेल्लिसय... मौसम से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और Amar Ujala शामिल हैं।",
-      "image_credit": "Amar Ujala",
       "image": "images/7-20-6-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
@@ -146,6 +145,39 @@
       "brief": "Contractor among three shot dead in Vaishali village. Covered by The Times of India and NewsBytes.",
       "image": "images/contractor-among-three-shot-dead-in-vaishali-village-the-tim.jpg",
       "image_kind": "photo"
+    },
+    {
+      "id": "bihar-3-killed-in-suspected-gang-war-over-dominance-in-vaish",
+      "headline": "Bihar: 3 killed in suspected gang war over dominance in Vaishali; over 40 cartridges recovered - ANI News",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNakhMTEY1Y041a29peHdEMWo4dTdpOEItU3BVQWpZN1pxWlhJYWFhdGxtM0t0OVBsOVh0RnpmUmZQd0tCZGZkYmlXN3d2anJhNG1HSnYycGNRakFrbzZqNVdWQnBpdmo5YXlvcFZSQ1Vqb3psRlplSXJwc1I1d2tLNHNlQjl6QmhkMG5nUUNqdUY2S1VOS0NtZUdwVklnbm14dXln0gGmAUFVX3lxTFAxS1FONUp4UldULWVMVmRmM3FOVnJJSnVhb2phUVNHRHBHWi04YXFvdDNTMXJqQjZzaDV3OFY3NDNTbndxbExlR0NPOG5jLUk2YUJjWWFpbDJKXzRqOGl1VUw3elZpUEJJYTNMcW4yWWdPS2cwbU5kd0ZGcGxvUkxHY0V0OExzNUNlNlhmS29PeGxjTC1IeEVpNk43VUVLZ1RiWGw1VEE?oc=5"
+        },
+        {
+          "outlet": "The News Mill",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3pSZjJOUk0zc2kxU0Zud1l6ZHJLNms4VzZieU15elVoeTBNSHc3S2tkdTNNQmxPUmN2U1BLUnJSQm84bmZ6cFNjWWtRTnltZV9uN1gzZUNVYXBpMEVKS2thU3FFajlWQjBHMGNja1dWb3FEV2diNXFxTXNGV1J6bUhSNGxNU2ZaY2gzdjVwaw?oc=5"
+        },
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT2hXdk9GT1dvVHQwN1J0SldPMEZxUXBrdW5kUTBsZXhXb0l5bFpoc1ZYT0Z1ZVBaTUlUT3BIek1ZaXVUalBCU3RJV3U5Rm5EZHBtV1E5R0tJRzdWbkJHb2xSX1ZSSTNTLWFqZGU1T2tLMW5xSXMxamhrc094NHJXbE9DVEtIUFJNYTlxSkJwSF9PbVFnWTIwSklsZnl6YjBjNkZkM3ZPUjQ3ZjRjT3ZlOEZySEtPUldLTkNUcVE2bHlpM1ItMGFaXzZfOWwzSnVTVDRDZWlxNEtPb2Jwalh1aUh2UDVxX0hvN1AzVENn?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-19 02:04 IST",
+      "brief": "Bihar: 3 killed in suspected gang war over dominance in Vaishali; over 40 cartridges recovered. Covered by 3 outlets, including Rediff.com and The News Mill.",
+      "image": "images/bihar-3-killed-in-suspected-gang-war-over-dominance-in-vaish.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "over-1-000-ambulances-fined-rs-87-lakh-for-safety-violations",
@@ -266,6 +298,34 @@
       "brief": "बिहार के वैशाली में ट्रिपल मर्डर से हड़कंप, मामा-भांजा समेत 3 को गोलियों से भूना; घर पर 50 राउंड से ज्यादा फायरिंग - TV9 Hindi। इसे TV9 Hindi और Amar Ujala ने रिपोर्ट किया है।",
       "image": "images/3-50-tv9-hindi.jpg",
       "image_kind": "photo"
+    },
+    {
+      "id": "five-killed-in-bus-auto-collision-amid-dense-fog-in-bihar-s-",
+      "headline": "Five killed in bus-auto collision amid dense fog in Bihar’s Nalanda - The Hans India",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ21iNERRSEJrckZ2N28xQU5USFlzSTBYR0RTUEFWU2hDOXRVU0Z2V3BPSzZxekYwNmhTdllUSG9wVmRIWDBWTm5BZFNKck16ZUJXVVFIUFFpU25kQ0VLUi1MNVpWNHFwcUdnZS1NYnMwd3ZIanpCVmw3Z0Y1Z0E4emhYRHNpNnBkRDN4djZKVmQzN3AtYTk3WGxtel9uRnZxREFyR1lTRVZ0bHAwREV6ZGVVSFNuT2k5VGstatIBwgFBVV95cUxPX1JNQ2VCWXdIZTVyb3FuTm9yWi1Ma0xFNmxGTWVEd25jcWpjeGFuTGFHN3g3TzhHd1V1MUd2cFNLZS1PeG14bU8ySWotQjR6Uk1XYVNvUldHRUNZdHQwZnFfU3c4SlgtYy1yLTN4bVdrNXRrTTFlZTdnQWtnOWVQamRaRklHelM0OElCejYtS2M3NW1hd3k2OWhyUHcyMEZjd3JCRHpYNmFDMjJ0Z2dlMU0yLWk3dnRlbnJUay16Z1FsZw?oc=5"
+        },
+        {
+          "outlet": "The Hans India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWhhSnRaTGVsUWdmeVEtMkF3ZU9KMEUwREpRXzBGdTJmRzgyN0RrMnN1RUw5dDNzdXpqdmMtcXBaZTJuMm00UWlaMGhmZmVZX3kzM1loWExrVDU5NUJubnRiMUVZdGxxa094SmdGR2ktdllrNHZGb0tOWnJranM5VlpDZGcyXzB5cHhkdFRVaVByOWNjaWtFNjktaExsY2RFNHdTSEU2TUJHNXJPWlpOWGluU0psVURN0gG-AUFVX3lxTFA0OHZidURpTkRyZ09KMThKdFNudWloZDRiN2N6aWRPUVI2QlgzQUxrVnNCV0lEazA1RHRGbFRaLUhIR2FGMklGcy1pT0N1YnVmRzZiLUtNMXhxTzRBaUlPTzlCSy0yTkR5bFV5UnZGWE1ZNi1iYnBXX1ZrdlRoX3NZbFNEZ1lXS2ZNVnFPTU9RVjE0Q2libjJzT0hZRS12S1MwTGdJbUZ0WkVCLUtXbmFTZUxZVVBNOS0yd3cybUE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-18 21:29 IST",
+      "brief": "Five killed in bus-auto collision amid dense fog in Bihar’s Nalanda. Covered by The Times of India and The Hans India.",
+      "image": "images/five-killed-in-bus-auto-collision-amid-dense-fog-in-bihar-s-.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "23-ips-4-dg-6-ig-12-dig-ssp-jagran",
@@ -458,6 +518,39 @@
       "image_kind": "photo"
     },
     {
+      "id": "16-80-video-ndtv-india",
+      "headline": "बिहार में वंदे भारत ट्रेन से शराब तस्करी, शरीर पर टेप से बांधी 16 बोतलें, दो बैग 80 और बोतलें निकलीं, VIDEO - NDTV India",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "NDTV India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGVMXzhyRnJKMlpXTk4tZm0tR3FVNzRuNThaNlc0NHZiRU4xYzhoeTVwWHQ1aEFnZzBaa2RqX2JBbzhCU0NtZzliTEpORXNMRDRnUFhJOVhqNkhHaEZfdG94ZzJVVGlaZTk5S3E0S2JfaFJBZjAxUklMVlBOSXBnMC1SdnYxbzdVT0JIbVFFdmlKb1V3SmI1YldHcGlGOXB0VldzOGl3aWsyRFNYSjF0bVJfOGZzNjBza2U4ZGxKN29ZaWpZMVBId1B0dkE1QVpMNVEzMWJUamp3TE8xZ2NpUw?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWdtYWYzRG1FcEVaNDN0NzFaM3QzVDMwNVpOUXpMU2dERjBoM3FKQmQ2NVI3b0lXMzE4Rjh3dzRyRVJKVnFKd1MycWlhcHZERzY2OGp0OVBraVFsQVhNNmFiNldiWDFEMnBXeVpqMFdaaFY1d3U0NzhwMWVSSHhERHdIS1ZCOVZPZEs1akxwNnJqalVEWnRqTnFjaEhTQUw0SXB6MGN1Ukxpd0dXNzJzcmRNYw?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkJ3NU1uR3VpNl9EbXFhVjg5RXd0Qks0SzZkU1g4cjNrM01nY3U0LTU0QWtPOFZ5SnZxUks2X2wwMmRCbzJNQkRDVkdiMG9NaUVveHhUa2dBcXBSOUt4X3NWUWVsakhCVk03SThQMWQ3WGxlelVhNzJjQmxIS3FNWEJaRHQzdVBmdmFCOVVpY3dfVWxISURrQjYtV290T3FfSHh0RUhzZzhfcndpandMcDAzb1N6TmRUZ2FIVm9B0gHDAUFVX3lxTFBEdTZILUNyU1V1Wk5tdHVNZWpMWFR0UnRMaWVnNEJWR25nanVfeVdMVldVS2JKSm94MHg1bWZHMnpvMW5LeWtxMmFKdmFheXRMbUdQTjRIOWJxVjdzUzRGZzVNRHZXcG9DOFcyX3pJRmwtajAzcWYyZmVNcnBLQmlYamRzQnVPWTdaQ0gwdk1EOGIyR01vcFdubjlQUTFCNG50Q0VLWk5sc1ZqQTA0Ql91X1dFS2hiTDVpS1d6d1BhRURoZw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-18 18:07 IST",
+      "brief": "बिहार में वंदे भारत ट्रेन से शराब तस्करी, शरीर पर टेप से बांधी 16 बोतलें, दो बैग 80 और बोतलें निकलीं, VIDEO। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें NDTV India और Jagran शामिल हैं।",
+      "image": "images/16-80-video-ndtv-india.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "2027-tbm-jagran",
       "headline": "पटना मेट्रो: फरवरी 2027 में उतरेगी TBM, शुरू होगी सुरंग की खोदाई; जू और जंक्शन स्टेशन का काम तेज - Jagran",
       "summary": "",
@@ -613,8 +706,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "navbharat-times-508d00",
-      "headline": "प्रशांत किशोर की मुश्किलें बढ़ीं! बिहार विधानसभा आचार समिति ने भेजा जन सुराज के मुखिया को नोटिस - Navbharat Times",
+      "id": "abp-news-01c561",
+      "headline": "मुश्किल में प्रशांत किशोर! बिहार विधानसभा की आचार समिति ने भेजा नोटिस, क्या है मामला? - ABP News",
       "summary": "",
       "date": "2026-12-18",
       "topics": [
@@ -622,19 +715,14 @@
       ],
       "sources": [
         {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWDA2NkRRUTUxWWVHdUk2bHhLV1JNNlR2S3IwanJFM2YyVy10MURNbkQtU1pMelNPakktNF84aV9LZVdDdnhFUzRRSnpIWUlVSlNHbmZOSEN1SjYwQ211TUQ3VTVwOGVkdXZNMVVwbnlMWWQ1YUVYSXJPWkltWHdPZURPWGRhOEg0OXZFTDdvZ0xhVXJ3RUhRSmpOZlJ0ZGFySUpGV2JYMWlMb2d4U2k4SmFDa0VMUk4xMl9uSFp5dWJlMkdtSXM1YUhMZzFFaW03ZHBNd0NTUE02ZHl3d1NFeWtpUU92WUNSZXdz0gHwAUFVX3lxTE9ORnVPbjlualdDVnIyaGhPa2JUTUxtcGRmSUFJTzlXQm1XaGZRUlNsY2VaMmk1QXhhUGc2LVVaeE5zX3NLSERSNmJpRjFCYS1Ra0JnU2k1LUFwVVVaLW96UWFOWXlQb1VQc1I4MENrZ1B2TUt4b2pST1Utb2tuSW5PeC1JTkxYZ0lYUmdMWVhDb0Nnc2lnR1E3anYtOGxSbVAxTnRSenpPQmplTmdZTmJKNWNpRkU1eGtRMjc5U3pLYV9wYVV1N3lxZHBubC1pZzNWbmd1SF94OVVZSWNEWVpFS2Vrc1hodkRITFhnSEMwUQ?oc=5"
-        },
-        {
           "outlet": "AajTak",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRU03cHh1dTJ0cGc0akJZWE5QMWNramdrYmxMeU5ZTFZidUNqX3FnVW5fZFUyNkpNSE9VVUstT0FnMFlkRm5CTXhsUzN4MzZPREdfSExPdzZHQWRBTGJhN1hKOEtMLS1ydUJabGJyTUlZeEFYYkdWNlhjVVdwdlNwQ1dMd254MXJtOVpvR2gzM1psYW1sZktIR0kxeGN4UGhXb21VazN1dmVoczBJWFFTTlZWZ1p2amZlUWlEblh1SzROM3lPMThfLUhtenFjSU3SAdQBQVVfeXFMT1NDdEF5ZC00YWRPZ0E2LTdHMUJCcmhieFllTjJxQ2o5QWMzeWllSW5IVlhlZ0J4TkJqU3R3SjlTdFBhME1QdmgzT1lKdHNFVDEyYXdDalZiYVQxNW0wal9EbGVJekNCRmtfaFBXd0hFZi1oVHdwemNjYjV4eHBjUER6NHdCQkF5dnJkVFFybnY5c2NRSVBxdHFWMkdvdlQ1UWtuMEpFVzJBQWg5b0dzbk1tTExFQldGSVU5TVIxVGhYeHBabmpOeTR1WWVLdldFTnczWDE?oc=5"
         },
         {
-          "outlet": "Navbharat Times",
+          "outlet": "ABP News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdHpDNzhqRmZtX2hoQUR2VkJMODI5aW56WEZFRHZOaDRxbmthSTM3Nk0yM0tmZHY5TkFfSEVXTm96OTJ5eGtHNmNDMTgzMHhUNVU4cVZTV1MwQkt2TEo5TFVGZ2diSl9TdERXMWRUREFqOFB2Wk5BVGFnWE02a0pmMXgxd05laUdqeFB3Ny1Dc29pU1hxQ2pzZm1oZm5IczVPSi10QTBCdWx2WmZCaERZUTJMOGtsenN0aERvdXc5SnVXZVN4TXl4TEUzdDNaNW9rQl9NT0ppQ0VXV2l1elMyZWxUQjFneE5fbzY2dlZzc0VqY1NkYnFvbGRGeVZDeUZVdm9KeG5Xa2h1dzZfNWJEOVhZanlkZ3I5eE5r0gGgAkFVX3lxTFBqTnBtVVN3LTV5aFJEcVE4NURpLWtESHVMbWFtWUc5b1U5ZG1wSXZERHlBOHp3cVpfZU10cTlhdTRlT3QwMFhaa1lEclN6OExZQjFhVnFTSUVVNGloZmhJSU5IYVVFdzYwZ1JlalJuaVhfaXNWekZHN2Y3dWRGZFdYTEJHMWktaUpRSFlJNkVvMXp3eTB2c3FMRndQVUUzaW1rZ3FNT1VLb1JXWTdzS2lMX3oxcTZzV0tYT3duZDNtSFZEZ3pZMFlCcXUxSnVXTjc3Nmp1M3F0VTAwM2xRakkzZ1lGMFJ0eVh3VzlLV0tGODJ3aFE1clVqY0l5TjYwV2V2cU9PWGtzcTVQa1lxV29GSWhCdENPT0pYMGRVYlhTYg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWDA2NkRRUTUxWWVHdUk2bHhLV1JNNlR2S3IwanJFM2YyVy10MURNbkQtU1pMelNPakktNF84aV9LZVdDdnhFUzRRSnpIWUlVSlNHbmZOSEN1SjYwQ211TUQ3VTVwOGVkdXZNMVVwbnlMWWQ1YUVYSXJPWkltWHdPZURPWGRhOEg0OXZFTDdvZ0xhVXJ3RUhRSmpOZlJ0ZGFySUpGV2JYMWlMb2d4U2k4SmFDa0VMUk4xMl9uSFp5dWJlMkdtSXM1YUhMZzFFaW03ZHBNd0NTUE02ZHl3d1NFeWtpUU92WUNSZXdz0gHwAUFVX3lxTE9ORnVPbjlualdDVnIyaGhPa2JUTUxtcGRmSUFJTzlXQm1XaGZRUlNsY2VaMmk1QXhhUGc2LVVaeE5zX3NLSERSNmJpRjFCYS1Ra0JnU2k1LUFwVVVaLW96UWFOWXlQb1VQc1I4MENrZ1B2TUt4b2pST1Utb2tuSW5PeC1JTkxYZ0lYUmdMWVhDb0Nnc2lnR1E3anYtOGxSbVAxTnRSenpPQmplTmdZTmJKNWNpRkU1eGtRMjc5U3pLYV9wYVV1N3lxZHBubC1pZzNWbmd1SF94OVVZSWNEWVpFS2Vrc1hodkRITFhnSEMwUQ?oc=5"
         },
         {
           "outlet": "ABP Live",
@@ -642,12 +730,40 @@
           "url": "https://www.abplive.com/states/bihar/prashant-kishor-faces-trouble-objectionable-remarks-regarding-nda-mlas-bihar-legislative-assembly-premises-ann-3228815"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 15:56 IST",
-      "brief": "प्रशांत किशोर की मुश्किलें बढ़ीं! बिहार विधानसभा आचार समिति ने भेजा जन सुराज के मुखिया को नोटिस। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें ABP News और AajTak शामिल हैं।",
-      "image": "images/navbharat-times-508d00.jpg",
+      "brief": "मुश्किल में प्रशांत किशोर! बिहार विधानसभा की आचार समिति ने भेजा नोटिस, क्या है मामला? इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ABP News शामिल हैं।",
+      "image": "images/abp-news-01c561.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "prashant-kishor-questions-adani-s-higher-power-tariff-in-bih",
+      "headline": "Prashant Kishor questions Adani's higher power tariff in Bihar, cites Rs 51,000 crore cost - Telegraph India",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "economy"
+      ],
+      "sources": [
+        {
+          "outlet": "Telegraph India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNk1JNmx0LVU0eEtrcU8tcm5Da2VDRlo0RmxuSUVXU2RrZ29MUlJPVlZkRmlnNUZrQkhZaG9wVXJEek5sbURWcWxWSENlcWM1SVc2cVdmRENCZE1DS0k3b0R1SDVvQjBxandyaVc1cUZHY2pZd1piMlpDNTY3U2NPSWU3WHJ3WmpXUGNfRHlpQU9JX0ZlaUEyMGVnSjhYb0N5M1I1MkRlTl9BVWdRakhHcHBmVk5rSWxCeHhUY2dldnAxVm1uYzJWQ3RtMHhHS3B2NTNR0gHYAUFVX3lxTFBZMFFvUVhRam1lb3pEYkFDVnBwUmVoRWtTQ1lpX0N1Q1drNU1OeWJvd0tpel9WM2Z0c1BYd3YyUnYyaUlNT3RPQndQc0JSbE9sSFlXZlNySHdPME5ZbjQ2ZlJSNndOMlBMcWhVam82aXhkUC1JOHlXQzBUNmJvRlg2TEFEV0RvR3Bxa2E5MVgyVFhNT1hzbzA2VlJqQzU1X1BiRnFjNkhiUVJSa01NZzR2dlBoVGkxREs4UTlWY09lelJ1VC00ZGoxbVA0QzJIMExySUZUdnkyTA?oc=5"
+        },
+        {
+          "outlet": "United News of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd05Hb0dxaC13aklvd1Z0c1JBbURhR3lxZFVzbzVGVmpVZk1VdFQtbUVvRXh2UFd3T1NEX0I0T2dpdFZjSlZTYkdSWWZ5OW5vVjJYTFJLaEN4NmFTel9MVDBiN3pTeTM3UHlmTGdLSzg1YjVuVFhLbldISXIwa3ZHY09OUVctLTJCMzBoaklCem5weW1IWllubEp1a0dFYnJjSmRnb0VMcWJEZDlMd0xFRUtFaWZfYklXN2gzYjhnLU4wbkdQdlctY2Rn?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-18 14:41 IST",
+      "brief": "Prashant Kishor questions Adani's higher power tariff in Bihar, cites Rs 51,000 crore cost. An economy-related story. Covered by Telegraph India and United News of India.",
+      "image": "images/prashant-kishor-questions-adani-s-higher-power-tariff-in-bih.jpg",
       "image_kind": "photo"
     },
     {
@@ -855,14 +971,14 @@
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLUZVcVlYV1VRdUNWdTZ4YXhaVUFrMGkwZ2I2SzJzYjgxSDJ1TjJiVnlscTJqb3JBMk0xZkpfSHZOWmlRRHhiM1NLcUhnZjNzWDVfTXlUV3ZhdUNYa1lZTDZvSHZZSkJpZE0xc3JzaUpZTDJoTHROUGlrMjMyTTdZNEt6VE5ZazF3cmtkMjQ5THM0cDd2RnZid0RGWjFWM3lDRXFVLU9QSnhPNTBzUFYwWkxhajI0eVNJc19jWXFadWsyVXNjSnFtN1ZRTHdmMDlTM1IwREQ4Ujk5UnM0LS04Y3RLZGtkcF8wc3JMcGJPYlJxMG1lek1UZndZSC0?oc=5"
         },
         {
-          "outlet": "Livemint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMUoxd0RMVTVIeEs3cjdSLWpuZVg3ZzN1WG1VMGhKTkc4SElNQVBBTXBscGk1NGlmRF9jLTFXcW5ZUVk1eDRmUnd2bnktRDZxVGpVdURUbHZuSjJXUkc5dC1XR3ZUazhkU0VycHFqbUg4UWphV3JYSktVRDNiQng0QjRQQTIzbXNjRVhkUnphbkU1bExNWjJlMmpyY000eTJaMFN3WW5ueXZHTE9jZEdJaVlpYktRck5WQ1Qw0gHAAUFVX3lxTE5jNUdBRF9HaHNFNktZeE1Ob1pBcVdtaGFfTF96YVA3Sy1McFlQZnNkWHYxRDdNNDVWUkpkbi1VVHJBaVRvRjJRMlBPN3Bqb0I1YndFb0VUQnZ2bmItZDlTdkpQRWxVeTAtMFJ6S2FuU0lRZlhmSExvZ2Zqa2M5N0xxNFQ5Z05IczBDZGNLX0hiT0ZVajFhQmtaS0tZb1pybTN6Ml94VXpHRzF4bTRUX05JbFB4ek1nSGlFeUM2bG56eQ?oc=5"
-        },
-        {
           "outlet": "Rediff MoneyWiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFZYN1BxbklRR0lpcXYzV0hXX3ZUYVFiR19zRnZVVWFkU3NHanFVTjNwRVZCUGtCU2o3SmkyMjFGcEU5UFdnc3hISjVJMWlIUE9IRGtfZjEtaE9HTmZvVDdxSFVuaEFmZmplT1ZxSjJLRVB3X0xobHNib1l1c05kaTdBUkNiQm1KRmk3dUUyb3Zwb0ktemU1MUVsUS13RWpHUnl5cWFjTjhSN2lIaGhwSHRuVdIBuAFBVV95cUxOVm9BU1BxeHVKdkdEOVIzMklMejA4VFdjWFNydndIZVRFUEF0SjJwOGk4dzhaVEVSY1ZXSEhiZ1E1dlZrcXBLV1FuaURRekpnbFdOSVVzTDEwTnN3RE0tWW5ZNERfUlEtZTRieEc2UWdrNGE2NjFEWlg1eWJnbU1VMm1ld2VLd2xvQWlkWVp3dU9aaFpuQllfQUVzNWwtX2tZYzNQZ1FMYXYzd09Ta0pXcTJlRVo1dUZq?oc=5"
+        },
+        {
+          "outlet": "Livemint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMUoxd0RMVTVIeEs3cjdSLWpuZVg3ZzN1WG1VMGhKTkc4SElNQVBBTXBscGk1NGlmRF9jLTFXcW5ZUVk1eDRmUnd2bnktRDZxVGpVdURUbHZuSjJXUkc5dC1XR3ZUazhkU0VycHFqbUg4UWphV3JYSktVRDNiQng0QjRQQTIzbXNjRVhkUnphbkU1bExNWjJlMmpyY000eTJaMFN3WW5ueXZHTE9jZEdJaVlpYktRck5WQ1Qw0gHAAUFVX3lxTE5jNUdBRF9HaHNFNktZeE1Ob1pBcVdtaGFfTF96YVA3Sy1McFlQZnNkWHYxRDdNNDVWUkpkbi1VVHJBaVRvRjJRMlBPN3Bqb0I1YndFb0VUQnZ2bmItZDlTdkpQRWxVeTAtMFJ6S2FuU0lRZlhmSExvZ2Zqa2M5N0xxNFQ5Z05IczBDZGNLX0hiT0ZVajFhQmtaS0tZb1pybTN6Ml94VXpHRzF4bTRUX05JbFB4ek1nSGlFeUM2bG56eQ?oc=5"
         },
         {
           "outlet": "Dealroom",
@@ -881,34 +997,6 @@
       "latest_published_ist": "2026-12-18 13:32 IST",
       "brief": "Blackstone-backed Nexus Select Trust to acquire Patna's City Centre Mall for INR 975 crore in its eastern India push. An economy-related story. Covered by 12 outlets, including VCCircle and The Economic Times.",
       "image": "images/blackstone-backed-nexus-select-trust-to-acquire-patna-s-city.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "can-son-nishant-kumar-fill-nitish-kumar-s-shoes-in-bihar-pol",
-      "headline": "Can Son Nishant Kumar Fill Nitish Kumar's Shoes In Bihar Politics? - Cobrapost",
-      "summary": "",
-      "date": "2026-12-18",
-      "topics": [
-        "politics"
-      ],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdDNoYjJYUGwtTUwyOGlUYjNINUxxbDRWX0xxN0QzS3pnQWVCRGRNRmltT3VCb1VSb09LRkRNZE5FQjBXZW1uLUllVW5VZUV3MGI3VjZnWGVBMGdEQXJraVNrSWstNE1jOVVhakhUV3VQM3hjQ1Z0YnZaN25iVk94ZFBHcUlwSEMyOUotb2NZc1BXY0trenRELXF1NS10ZjZZbWFPb1NiSmdfX0pMY1hTRUp4blg0V081V0RDNmpqZ2xnZVBJeG8tMmZTS3hMLURUUXZGbHYxY3FQVmVsMWFXOdIB6AFBVV95cUxPY095NV9OSW8xOTRQd0V1bTdtdTFjWGFhNHlCZVVHQ3VqZzJ4ZzFBRDFtdnhaU01aZl9GT1VmeGg4NURTQTFKamJfdndKZ0VjZVN3Tm91aUhubTNCa3EzcWpBWmhzcnZ5SFJhWWIzUzl1Q3FiTzZuSFlmUGpIMk5YcHduRVIzVERDbkx1Z0dYeGxZRVRqVjhtemRsS3I4V1VrbXU3eGVacUJRcTY2ekFGRjQxNTBOMnV5MUxobWgxVFFGTUlFNWdRazFoWXIzTVBRTlFSYi1XOFZHcUx0YjZKZ1ozNDlHODMt?oc=5"
-        },
-        {
-          "outlet": "Cobrapost",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGhkOVNoNmFuOWlONFhVcVhNc0hGQ2NGaEo4cFM3cGZqX3dkWmw5TzliNHdyRXVHM2RxaTU2NHFIQWtTcC11WUdvYnVVOXlOY1dmMWRSXzBfdHdzNTUwRzZNLWM2bTRxeWRoRHYzcng0V28ySnN1MXFJYXF1ZXVWX1BrV2hRQ0c5bDdRWlhYbE1na0tJdlE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-18 12:14 IST",
-      "brief": "Can Son Nishant Kumar Fill Nitish Kumar's Shoes In Bihar Politics? A politics-related story. Covered by NDTV and Cobrapost.",
-      "image": "images/can-son-nishant-kumar-fill-nitish-kumar-s-shoes-in-bihar-pol.jpg",
       "image_kind": "photo"
     },
     {
@@ -934,23 +1022,13 @@
           "outlet": "News18",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVE0YU9Zc1RsaG9zb3ZhdzY2dXJhWmlsZ1U1bFMtRjFVb05wUGk2VW9oWHlBRlE4aTY0MDdqNXVFbE1GTnhQek1HTmx2NEZQbmFjQTI4RUw1RnctRmJEUjBoOW5rS2RGeTEydlE2MHZhclc1WTd3akttZkhQcG40cGtHQ2k1bnFmVVRXZTBJcUpCV28xWXY5dnQ3RW93NGZXNGxtWjhEY3FoN0U0eUJ4X05TUFVTcTNtVGRyTTJkWEVQUnNRQk5wWU1NcllQOVdRbjl0SEdZUDhmbXFtNXfSAeMBQVVfeXFMUFFNamZsa0JJeGNRVTBDY3NOUWVtUVRhVUxRRDJCajl1WG1Vd0NvWVhGVlJabUc4azhFaDJIS1pRMi1CMVJZbEdoQXZMTG9PY0EzQnVYSkJYSUdBY2E3NGRTd0ZLNDRkY2I2WlA5U3dPRl9CZDdMZEgtUmNYWF9LRno0elNTRnlwakgtTUZhNzN2SjNCOXk1SUJWNEwwSTNMdG5xOTU5ejlFMjFIcWlEUDlXNVdLdE93d2YtNzdGc2JWS2VraGx3UnpreDBuT3JsbkpUaXdMa0JVNUptb1k0LUNfUVU?oc=5"
-        },
-        {
-          "outlet": "The Pioneer",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjRrTjg1Nkd0cmhkY3FJNGQzSkdEdEVtRGR5ZHFXMVVKVVNZRExvRUVPTWtSNmZYSFlOSzYwcDB2YU5seDUtRm9admRhYWFPNGJUSjNyenNlblFWVnhxX0JDenBDV0VRUjZHNEtjX0c3MENpejNmcEYwc3dLVWNrR3hTUTl5UGhFYWR3ZkRaV2RBUndKREJ5aFhmVWJRY1oxTVNfME04S29LZFM4ZVHSAbsBQVVfeXFMTXNoU1VLa01EYi1wRVljTFB4SE9zYzAya0xHQzFrQnA1QllhQk5hMks4ck5Kb05Yc0p0Z25ndXdkUjBrVHdjTk9GQW5HTjNsYlZOQ1FaQzc4RDc1NGlFbnIwbF9TMGdHUmtFcHhfa0IxcEZKX21BS3F1R0hmZXJQTjgwYzZDVHNoMDc2U0MzdXBYMUxuVmFNaGlVT0FqWm5rX0xhMWhzcW56eUdPZWU2dzAzTGFoaHNmcTNFUQ?oc=5"
-        },
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbEtJRTVjcUJzc0Q1bGxLVElER2hXdzFrTmg1MGpkWXNYR2g4TFpOQmpkeHFyQnpreGYyaVI5M08yak9zOXg5MU1OMkh3eUFWQjZVWWE2QjdaamNQV2RaYUpKbzNzSzczMGdrbHEtZGNlVTEyUTFWTEh1MC1XYTlGcW1HT0NIZTgxbzRMUDA3WVZ2OFZESDRsbnh3TzZUQkVHSWdVdHFJOVNpc1RUZWFac2o5V0XSAbcBQVVfeXFMT0VaeEYzN0hZNFAyNVk3VFpvUjRtajFSR3hZVmw0eHBNXzlCTjRuUzN6TG5vOFE5ZG5QV1FUc2JnS2xqQ2ppUExYRlRhdHhrY0taRmR6d3RqaUdINkp6VXpLY0YzeVRJTHV2ejEycl9VcW5PVFdGVlg1eUJKNGZSMEhJeERsSldobTJTZjYtamxPTWV3eW5RNDIwZ0wxVUl5UHV6RXE2VXk1cEV0Uzl5ell4MlhueWtJ?oc=5"
         }
       ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-18 12:07 IST",
-      "brief": "NIA raids 11 locations in Bihar, UP in ammunition smuggling case | Tap to know more. A crime-related story. Covered by 4 outlets, including Inshorts and News18.",
+      "brief": "NIA raids 11 locations in Bihar, UP in ammunition smuggling case | Tap to know more. A crime-related story. Covered by Inshorts and News18.",
       "image": "images/nia-raids-11-locations-in-bihar-up-in-ammunition-smuggling-c.jpg",
       "image_kind": "photo"
     },
@@ -983,8 +1061,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "jdu-to-contest-up-polls-nitish-kumar-s-son-to-campaign-in-bi",
-      "headline": "JDU to contest UP polls, Nitish Kumar's son to campaign in Bihar-border seats - India Today",
+      "id": "jd-u-looks-beyond-bihar-to-contest-up-assembly-elections-as-",
+      "headline": "JD(U) looks beyond Bihar, to contest UP assembly elections as NDA partner - The Times of India",
       "summary": "",
       "date": "2026-12-17",
       "topics": [
@@ -992,22 +1070,32 @@
       ],
       "sources": [
         {
-          "outlet": "The New Indian Express",
+          "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlloaVp2NUgtQnRBRDg3cWtxQUdTOUh4YW5GM0xoTkN4Um5CTUVfS3QyTl9JOUxFcklzRUcybXRfUXFINzdTZlZpbXlud1NrODVQeGJVN2lBd05CalYydFZsa0xwWHl1Y3FaQ2JkTDBMTFhuMXJSQkhzaDRKT1hPR0ZtR1oxVV9WMW5pOFFVVjZXejVDMEhWXzV3ZUlLeG5MMThLd0dxUEc0aXZfZS1EV2diaXhCTHVTTlAxeWh2eEpPVmxfNThr0gHUAUFVX3lxTFBiOGxMdEN5eVB5YnRERUdpZ3BjT2Zoc0R3dGVrOF8yQ0lGS05jN0MtR3hDU0N5aFlQUGlYNGdFc2RwQUhNc3h2YkF0QWpROGFkdDAwWEt4eTduR3pDaGh2bmg2SHdlREpJVTRXeUxSVEQ0RHJLNjE3c0k1MlZGTEZrV3J4dkJ4cmhpT2p3bmVxelh2ZUNmdGc2U2JPdm1hZzY2c1pBbHBWa1VHNVVDdkh6NTdEdEMxWnJDeEJIMlBobFFZc0lLajZzV0RDSUVBc0xacVVO?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWQtMHJaVElhQVJVbjRoYkxzZkhwYm5hVDFzV3VGLU9EbEdJaERGeFA0OU9YcEQxVkUzNWctYm0xMWRZNVZpNmhfU0pTb0thcEVOOUwxcl9Ia2FvUkZjcWxOUTlRbFpEejRnT1pZODhVUHJBd29tOGx0RFAyZG5pTy1zd25LZEx0ZGt4UFg2TTVUQXZUbHJmeFAtZVlZUkxaeVRmMS1NRmpqZEc0ZmlaOENic9IBuAFBVV95cUxQTWNlSU5FTlBLZ3dPcFp2LVZCWENyODFsV3JJa2FMdEpJR2RpeWYwNmttRWxtODFzUHpqdnE4dUItRG9hMGdpUGQtclhyRS1fN0hKUmdSTW1VUDZ6NUxXS2EzTzlTYkJycFFaN3BRX2ZHVjFVTjc2TUE3bVoxdHhQR3hmSnBzMVpLWGNENHlYQXZuVFU3bDkxREtyMlV6M0xfTDg0RC0wSG9CUjY0UndPUlBZdHNDSmk3?oc=5"
         },
         {
           "outlet": "India Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1lxLVYxazBrXzhUczZDU0xnVm9IZHJvUTRSUGFBTXhyX3dJQUlUa0JWYVdaWV9ER1ktbkFfTlZRT3hoOW01ODhFS3FRTFdEMmdXd2NSUVBmZXFFaE1EMnFmOVFhdHZfM1NhVkhDUXpXczdCZ1NvTkh6cmxVdGFQS0NUYzZOdWV1dC14SkxrUlhFOEhOcWZaeUM3WTYyOVRrbUFQZlF3dDRRZURNN0RXQmFkMUJUUUZtalNWS9IBwgFBVV95cUxQTmFHWEwxS1U0MjYycWo3RjVFNDN1dHowQzF6NlZPSnAyN29RNDVjVmNGcnQzdnV3bE94dUgycm5iMUduSUVRS1FOa0VEb0FYZko2dzJlZkx5WWMzX2NqaFZiVHJyZm9pZzQ5bDJ3NEtLTG82MzNoZjdrNGdvOUdkS21QMzVDSWh6SzVkb1pid1d4eDB1Z3QzQW95UzA4MlRVRjc1RWRNeG4wX2c0dzhkckEtR0llTXNLVjVXNGVrWXFnZw?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSllaTU5tRW55VzFpRGdsblJ6WkhFVXBYTE5zOE1JS0U1Q0ZzN2k2TFRTQ00xZGpEdUM1elZlR1lZUm9uVkRNSzRCYTZKVnQ4NGZ0Mmx3bTZ1a2ZZck90SmJRUVMxczM5b1NGTFY1cWtmRlZ5UTcyV0Ftckk3Ny0tUHVqcEFoSFFZMENrT253cDZEdEtUb2QyclQwWWpra3VlVmQwZTlzRUU0U0wzMHQ2QnFBcFdvdFJUTThTV2s2YkRKSUlkeDZ6RWtCbkdzNmV6YjBBVdIB2gFBVV95cUxQZG93SWpteGVpVjJTVEFWOFNON3hnZjlXelRMREotdHFsY29NMDFfTFJtNmVreUo5cExhQ2pZcGVoTmVfVzNzTVRiV2dOUjNKZ3doZXczVkQyOGQzdmdEbUdYcjhwVEdwLTI5ekoxQmRhMVdoTFRlblhZZjdNN2hZS055ZjV2LVU4NlFMX0dTYWlGVWwwN05yVTd1MVVNVG9GUkZwejJhR29BY0pKeEpDWEpNVEVQUWcxamdTVjlXT3ZVZ0lveWhOb3F4RVFQcEl3dFlRZXl0dDRXQQ?oc=5"
+        },
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlloaVp2NUgtQnRBRDg3cWtxQUdTOUh4YW5GM0xoTkN4Um5CTUVfS3QyTl9JOUxFcklzRUcybXRfUXFINzdTZlZpbXlud1NrODVQeGJVN2lBd05CalYydFZsa0xwWHl1Y3FaQ2JkTDBMTFhuMXJSQkhzaDRKT1hPR0ZtR1oxVV9WMW5pOFFVVjZXejVDMEhWXzV3ZUlLeG5MMThLd0dxUEc0aXZfZS1EV2diaXhCTHVTTlAxeWh2eEpPVmxfNThr0gHUAUFVX3lxTFBiOGxMdEN5eVB5YnRERUdpZ3BjT2Zoc0R3dGVrOF8yQ0lGS05jN0MtR3hDU0N5aFlQUGlYNGdFc2RwQUhNc3h2YkF0QWpROGFkdDAwWEt4eTduR3pDaGh2bmg2SHdlREpJVTRXeUxSVEQ0RHJLNjE3c0k1MlZGTEZrV3J4dkJ4cmhpT2p3bmVxelh2ZUNmdGc2U2JPdm1hZzY2c1pBbHBWa1VHNVVDdkh6NTdEdEMxWnJDeEJIMlBobFFZc0lLajZzV0RDSUVBc0xacVVO?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-17 22:07 IST",
-      "brief": "JDU to contest UP polls, Nitish Kumar's son to campaign in Bihar-border seats. A politics-related story. Covered by The New Indian Express and India Today.",
-      "image": "images/jdu-to-contest-up-polls-nitish-kumar-s-son-to-campaign-in-bi.jpg",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-17 22:52 IST",
+      "brief": "JD(U) looks beyond Bihar, to contest UP assembly elections as NDA partner. A politics-related story. Covered by 3 outlets, including The Times of India and India Today.",
+      "image": "images/jd-u-looks-beyond-bihar-to-contest-up-assembly-elections-as-.jpg",
       "image_kind": "photo"
     },
     {
