@@ -1,250 +1,9 @@
 {
-  "generated_at": "2026-12-19 15:24 UTC",
-  "generated_at_ist": "19 Dec 2026, 08:54 PM IST",
-  "story_count": 65,
+  "generated_at": "2026-12-19 15:54 UTC",
+  "generated_at_ist": "19 Dec 2026, 09:24 PM IST",
+  "story_count": 64,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
-    {
-      "id": "dsp-ndtv-india",
-      "headline": "पटना में कांग्रेस सांसद तारिक अनवर के आवास पर युवक ने की आत्महत्या, DSP का बेटा बताया जा रहा मृतक - NDTV India",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "ThePrint Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcW91NU50MTBSSmhDT1VGQlJYYUw3NV90dWpWTGNZZkltejN3ejZWejBhT2huZlNjR0k0VE5zWkx0NWVzbklxNkxDRDFlbTFFNWJnX2JfUHlXMzdHUk51VTI3dGlobzczM3RhVkJfWWJXa2s1TGhVWHc2S1J4TFNTSnRXcDVXaG5ZV1FybmxJX1gxZ2xzXzh5NFRKemJ2TzNkZUVtamxGQWpMaHA0bkQ4cVlFUURvbjlNcWtB0gHAAUFVX3lxTE9qWkZURWRhWi1VVEt2YVVjNEtabkxyM2xUX2E1eW40b0lpaldDcGRRbXpFR0ZEV1FQLTlZZDlmWUpEZkFnWjhNSFYySUFtQzR0ejlmTFdLMGF5Tk1sMFNLdkxrdl9ZblBHODFGVUdYY0VkSFVzMHZhalZGYjVpV2VpZVJiS1ZIU29lQmdWcmp5X3VkMVE3Z2ZqS2lwUmZUSnBTeXhNbzFkS0VvV3JIR2pEUThxaWJtZEllYXc1RThJcw?oc=5"
-        },
-        {
-          "outlet": "Jansatta",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONk5kTXJKNHZBUjJ3M0lmRjFSNk9qMTFCNWxxVktOaFRoQUU5aDBQS0UzbUdKWmJ2SG15MEdoS0VldU5xOUlNdnNLOU5DTDRqMlNtRGhtU1N6R1lYc1FGNjZRdGtVeHZsUUdrd1JmZlZBVnhtTE9sM0VKWmkzVE1FVkZDbU5lQ0hPQVdBNFVvWHVodkpKdGV0Z1l3RUtTdmx3bkZaeGRLcVVkOTFHS3RVSllScHZBMDZpSXlLNnZNUm1MdWlBRklTUURPcGN2S2RsZkhnSm1QSVJlNjB3dEdSQnNaWEk5WVY0UXQweXBIenTSAfcBQVVfeXFMUEVlWFRDN0xOWFNHR2t4bUZPck5SNHBaMGZPLTJybURkRXhvYlBDQlpsbW00UFpMLUE0QzN2Y1NZemNiRlluMzhTOFdDeUdodlo2LVNpQVBZYksxci1KSlhiWFJtdDhUT3pSOGJCaDZOM0pwTklOTWIzZzNnaFJyMlZ2ZThqRWpQX3pxWjFyWjU3aDdmeHNuWkdqNDR0SC1XUGtZOFRDT3JHaE40ckZzYndSXzJIbUlHUklLLVZnclRKaHJrQ0FENncxUDM1d2Q4LXh5NEFjaDVqM1VaZVZ1aXZhSmhnN1l1QzlFU1ZDeW5EeURVb2gydw?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlFlb0dpMU1VOENwZTFNQ3Z0clNPV3hraDB3TEZGZnViQjBnM0w2UmRCTGMzcVZYYzNLbmdxLVhJQjNkcGcxMWRZRU5rQ3BoS1dkOGNiODk5QWxZZWl2RDRhRUY3SkRZS0VSVkw2MlNPNEZyNDl5QUp4UUVxR2VIcFNNeXFwQmFqOWo3X3dvWEZpOUFTeGNCN2hpTWhzUFBXZzI1bllIQ0hWdmVjcWFBWGJjMnpkOWRMYXZ4SkVCVVRtUEd0N3dmSlozZ1BhblRRWnRDNUYyU2NnR3ZPQnhjRNIB5gFBVV95cUxPQVJsTXpWdGVLTlNXc2xBeUNrWHNaQ1Njc0xqc3pEbHAxeTdPRWN2SWdUMVJSdVRSaGU5VEFkV0dZTFEyUThpS3RtaHdkbmFPMVV3YXhTNVdLVDBEM0Z1UUE2UWhUOXJ0Z1J5Rm81NS1Ja2R4OHlId3FwSmlqY2pWWWRIMjUzVTFsQWVaVXMtUWR1U1FRZUh2NzY2UmpUSXpOMWxFUU41NGY4cm0xbTdjTFhYcGRzTDVHdEFKN0R6MHdEVElJRk1ELWIzSTBqU041bEtiUVZjdkxHdWZiMW9nWXU4MEFVZw?oc=5"
-        },
-        {
-          "outlet": "NDTV India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjNSRlhaV3d0QzBPNERqMmFYWGNnclg2NkNfNTVVR2FqMHFRTGgyek5nZ2dNT3FoaDhMWkY2SERIZHFzXzdoMW1CMU83anpfNWdHNFVhenM5bmI0LTNNV0ZfcGZvbGdibW9fY0lHSVozUHVJekE5STdPVE9fRmxwczFrdno1dmdhUWlpb0VxZDE3WVc3ZmJiempSU01sbmpuVWZRYXRYU3UtQQ?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/bihar-suspicious-death-of-a-doctor-in-the-guest-house-of-mp-tariq-anwar-in-patna-dead-body-found-in-room-2026-12-19"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-19 20:21 IST",
-      "brief": "पटना में कांग्रेस सांसद तारिक अनवर के आवास पर युवक ने की आत्महत्या, DSP का बेटा बताया जा रहा मृतक। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें ThePrint Hindi और Jansatta शामिल हैं।",
-      "image": "images/dsp-ndtv-india.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "video-caught-on-camera-truck-plunges-into-river-after-tyre-b",
-      "headline": "Video | Caught On Camera: Truck Plunges Into River After Tyre Burst In Bihar, Driver Killed - NDTV",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "civic"
-      ],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamU0elN3S2Q4NGwyeEJOdVdzSWlZeUp5VG0yS2RacWY3Tm40NmdBZ2thTmFYdnVfc2p5XzRCMG0zVm51cGt1QlN5MnN1a196ek1veFNOTVc3WHM1OTFuTF9zYkNsTndOeDZuZEdEYWpJMU1GbDNNUDliNmFwMng4TlRDV1hvUEpLeGVOUFBjSy0yVkdzUG9HaE01Z0QtWjVLMm5uX0phSTBIYUtkMUxF?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeDdYN2ZDOFFVQXlYX3hNbmUwVVI4SXUxM2FpSFQzZElLUnF4a0NuS0hHWjZZX1F6V3NXT2ZJcDd6ZEFfMTQ0VXFYNVFyeHlGeXhobFpPVmZ2ZUFQaEtZaVpHdF9TdmlVZzlkSGgtWXY2a0Zod2dTaEdVakh6NXRjQk9nT3lnRE1vVmpvQlhtNUpwbWhQMjZTeDBGcE9sQW5KLVkyUVJ2dDd4amxHOTVoMGFQMU8taUI5Smw2cFNGczVPdWdtUVJxVlctZUJzbUlnX3VHUVY4endCTmPSAeABQVVfeXFMUFpWX3FtUGY4dGxhNmpDYjVFVjFWTS1JWllfZ3R2LXcxelRMX3oydXVxY1d1RUJDdENUNGpKM2lsM0tXOHJOVWJ0WGlFbkNTOXVoTlhYdXM1dnBLRU5ybXl3T1pvWUo5LWdPampsdFJCOU5HdGJRblNFNV85RGdOUkhHY09JNHEzRENaVnpwU016ckFuazhEbFZSUjJaR1NCakdSNllMMlV1MWhtQW00VFpGQTRuUlMxS2g4R2xBcHNuaHIyT3RhaElQYmt0VDNrOUFfZkZfSVkyRVJ2SzBSc1U?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSmVKUWsyTEFDaDhIblMxdUh6b3RVdGJtMWhUSkFqb1F1bE5EZWVPUlVRNnRDNjJlYkptZHVQTGE2enh1LV9xNDNvckhrd2dwckRudkIxdkFfeTNEeUZuSVFaX0ZVS3lqTU9lZDQzV2pteXR1UGVUeTl5R1lnMUNra1BIOF85RWJNYUlTc0ozLWFFYzA1cm9naEcyemVwQjlZLWpIeDhBcHMxeVRCSl9mN3BTRWNkdFZVS0ZjUTFsTzdJdXFxXy1TajFYcmtmRFJRQ29sSm1JTWZ3RktR?oc=5"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1dXdm1WcUdsMjNCb1V2dFZWRldwMndCMjRUTzFValFTSHg0Z1RjOENUdExmVkl5b1BhZGRibGl1SHAzd01IWGxOVmtDb0sycDdaVWxuZjZETDEzOGp0UmdQeE0tQU9lZjhOZXpESEx3WmNCcTRkcDB5cTFaZHhvOXhxemt2X01sN3NncDNLTjhjSmwwVWtOS01rcThCUmtYcDMxZmJvNUlDZl9LMHFhckk4dF9BdUE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 20:20 IST",
-      "brief": "Video. A civic-infrastructure story. Covered by NDTV and The Times of India.",
-      "image": "images/video-caught-on-camera-truck-plunges-into-river-after-tyre-b.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "clat-2027-120-112-75-19-dainik-bhaskar",
-      "headline": "CLAT 2027 में पटना की शौर्यांशी बिहार टॉपर: 120 में से 112.75 अंक मिले, देश में 19वीं रैंक, नॉर्थ-ईस्ट जोन ... - Dainik Bhaskar",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXh4VmVuRnZSdU01YThQeFBNOHFFaVdXQ2pOSDFBX3ZiSm04cnB6bWdkeXlQd29ZZVdKU1FRV0hhOC1vRXZBeVBhQzFXei1NWE5WdTU1c2d5SDRVNWhnRzByWklIZ1AxblFjdDdXRmZBa3Y0SWs5a1Q4TUY2dlN3TXcxOURGWWZEYl9yZnp4Q3lWcjQ1YnRWN3diRUJ0bVFQRkdFdERTWGtiNVdndEow?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVG5QMkczbG45T3JnYWtlcjJ5X1M0dXFzZ1JnT0Y0YXRZSXlPMkNTRFlzdHdnZEFpUi1QZENBZlRKRVotX1BmTmRQY1dfTnkzRTZsaXN4bFhrQ3Jjc1BRbmFxMUM2UEFpM3RmR3pqTHFmQ3lWd1JHUzBLdU40MFRKaWVPbUFmV3c2N01IeEtqM0JiUWVYQ2xNUnJuVlRwTjlEQWl3b2oxN2ZnUENXZzJtbzV6ekZpSmtlQTc40gHAAUFVX3lxTE4wMll3Wi1jZlVUX0NDdlFwQjRrNGdPelMzRnRxVGlzbnMxUV9MWDRXTWdfSUVGdlVDb3ZMX0ZlNlNFVkxra0QzQ0N6ZnBUSjUtaTZzcnRJc090QzFCTWppLVZOb3Q5ZmpFQjVpajJ5bFFOQWZkOHN2UnBmcm9jNDNIWDBqQVl0SGtvUVJzMlozTmNQSEQ5U1hjMDRGVDZhMV84ekw5RXh1NFBrY1hZOWR2U2VGQlFnMDdBc3dibGM1Nw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 20:11 IST",
-      "brief": "CLAT 2027 में पटना की शौर्यांशी बिहार टॉपर: 120 में से 112.75 अंक मिले, देश में 19वीं रैंक, नॉर्थ-ईस्ट जोन ... इसे Jagran और Dainik Bhaskar ने रिपोर्ट किया है।",
-      "image": "images/clat-2027-120-112-75-19-dainik-bhaskar.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "patna-school-closed-today-19-8-dm-jagran-josh",
-      "headline": "Patna School Closed Today (19 दिसंबर): पटना में प्री-स्कूल, आंगनबाड़ी और 8वीं तक के स्कूल बंद, DM का आदेश जारी - Jagran Josh",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "education"
-      ],
-      "sources": [
-        {
-          "outlet": "India TV Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTW56OXg5VFRDbTVZeUgwd1BJOElaWUJMb0E0QWZtTEFOYXc2bUFpV3cxZURVWkNJaDY5Y255YnNPdXFVb1l6MzRGaldlUXphQklpbGtVeXRubE1UNnRxUVdTWlJsbGNTSTc1OGE5NDBOb3g2RlNVTGZZSllPYkVWa05pTXBPaVpKOUl2YlNWTzYxRGZUVmxNYnhpWDlpZzUwZFo5NHBXUUdqbm93dVprTUJkVHU2aUlUbHJlMEtOQWpIMzRTY3oxUnczNnZwQ1RkNXRn0gHYAUFVX3lxTE82OExyMDc4WXNBS3JhVjhMU1ozR0JsbzJVcjdHZ2pTUnZrVEUyS3NzRnl4SGpmUXlyYnNydWdTRE50RnVSNVRnZnhpR1pwVURXX1E1ZjZrb1gtVzA0Y2VwZnAzNGp0bmhMVlpYMHdLVTROVTZtanlTS0xDeUV5RzBFbHRsd3k5Y1BmSW9xRXVuTmhOQUNPdno2QUN4Q1ItOFRQYkg2Ylk2WE5qZGsxZnZsVVNrSnhCTWV6eE5zYko5aGs2cUZmR2kyTFVJYW9fYXhYR2w4cVlPRg?oc=5"
-        },
-        {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUnIzTXhXZWZiR2hsQlY3MW15UE5EZWY3NHphZzIyRVhkM3ZqSnNvdWNfMmE3ZzE1RHFPcFFOMUF1Ymo3T3h2N2RJbjV4OEx0bnBrSldLTnNvU1YtbktWamhzOG1yelNEX3ZUS1dheDcxdTVDWHhLUDViYlVsUnVSTHY3b0ZjR256RnNmV1lXSmk1MTVwX0UtTFVraXFjMTFGdUxKQXhxa0hudWZ4aGF1VUxXUjZaNVJLZjlmQkZGc2s5SzVZV0wwZ0QzWEfSAdIBQVVfeXFMUFc0M3hhQWw5QnlYRVRnZ3dsLU5ZblY5VndVY01sbDd2OExHaUE2SWowRDlnSXlzMzZkdTBoY2FJNW1uMklFNkNlbWFTOEQwM1dLM0dqVGpCVWVVOWJ1OU5kOWkzb3dfdUhSVlpZR3pyUXV0ZmxhNXVXWGpzU3hWcDNtS19LbXRranZBUi1HZDBza09XSEFlS1VqNEQwRzJfT0liQ3dFM0Fjckl1SnFPU2FpQXpHN3R1QzJZdG56R0FObDRCYml2ZkM4SkZvLUU2cTFB?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0hKVmhzWTNIZDlmN1NWX0pqVU9TcEtHcWdwMy1scmYtN3VhclVHM1RiXzAwZnB1R1ZaQTd6dTVWSmt0RzFYZXBxeTVnLXpiVG9nZTBkbERKWjlVdy1xa3hnTllkYzZ6bDJ4XzJaZlduYkVPRkgwNW9qZzU0bmJfODJReU9iM0NrTl92ZDBoRzREekg4UmRuakxPckZZYUQ1dWNpR3BRQ2E2YThfOFoxTnRKdDE?oc=5"
-        },
-        {
-          "outlet": "News18 Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWjVBQWwyejJMMVoyWjQ1T2JDUzc2NnBHd1NfcWNuRW45UnBUMkZWaFRXTktWNE5OMk43cWRJSmFkR25HUFFFVHgwdUhOcDQ0WU5aRFpDMFh3NUdoekFYc1Iwd1Q1eTRwdmcya1AtRTRSTV9WSDZUNkU2VmlXZTVaeXNLaDJ5NFNwREg1a3htMmFuSnBJZFBXRjJyeHdGb0R4akZ6c0pucWd5cmtqZ0xUN3hkdVdIQzFvaXB4ZFAtTXBmRTJMUzdZetIBzgFBVV95cUxPM3hiWEM3cTkzWG9xSVhYMnNQSUI5a2Q0TXJvUUE4eFBpbjVEUV90OTZqaEMxUERBb2VWUkFkS2FYekM2WExlS0hvczV2a1dsRzNIeE03c1hZS1d2ZGdCRnNWVWZDS0x1MldkdFJUNC13OGFBd25VRU8xSFRmTXNpVG9zVjBKTjJrdV9Jc2czS241NXdSM21IbWhUUXFac2xFOVl2Z2I1cG8weWJYT3llMGlWYzJid1hxc1BIYlRtZXNqMkUwODFRYWlfYS1PQQ?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS284Z3BYSlpiMllsMkJmeVFja3dmc1lUN3M4eDBfY3J5Q2QtaFZ2THZfWGNhZTVZQlB1VEdFN3p0eWhaQ0s1emxuX2lmd3NBS3ZoREhZUkNQRTY0VWZKMHdnTk9aS3dIVDJPblAxc3BISDRYSTE4Zy1ZZmgtSkJRMjNjV282enZqU3ktMDBIcURFZVhoanpYVHdCZUZsdnZqZlZoLTB5cUg1VG1DQW13NlZUaklBV3ZIdmlzTEVR0gHDAUFVX3lxTE5TVU9NMVVCMlhSWWNTcEVRUmc1VTVubFlWY3ZtbFp1RUQ2U052dlkza0t2b2R2SnRxMmphVmdtNE80VmZBWmluRE9YaGV6U0tpeUJBZWgxaEdlY0ZvUk53M29ZUnNJajVmS0U0S2NyLTJYMnpUZmpnUmRNbzZ1U0xqdEZVVEUxNlRTcDl5dEZEdzlQTFVramNhNnUwcVM4cS1qdHAyOFJjcmVRWWNLYlRjUUl2aEJtSGszV245bkpyX2tEYw?oc=5"
-        },
-        {
-          "outlet": "ABP Live",
-          "type": "news",
-          "url": "https://www.abplive.com/states/bihar/patna-dm-orders-closure-of-schools-up-to-class-8-on-december-19-due-to-severe-cold-wave-3229015"
-        },
-        {
-          "outlet": "Jagran Josh",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVhJVURkYnNjYm5xdUdINXprdS1vSlB0Nkc4R3VBbF9DNGd2U05vZHdocnNERVprTTEySUY1ZHdqd1RTR0MxZkJlc2lIeEUxQVdxTHh6eEF5M05sNlNMeEdfWDRzV0tVQkdoQVV5dERNQTBuTG9rX2ZFQWc0NEpVZmxReHpmWERBdTdyRWM2ejZMM0ZYTjFqbXpQbWZoYkIzX0RobUg4b1VydEd0LVZBVnQtMVlGTV9Lc05OcnFoYjdwUUJkS2l3NFdERmxOM01lN2h2bdIB2wFBVV95cUxNbzBNaTZxd2xHTC1WWEdjVkFoS0RDWFBEQjNjZDBZSU9FRlQ0a1MtLUZrYUZ2aU0xcEh5WkJ3TzVWWWRzblZVOE5qcWNmR1BPQXE1OGc5SXgzTTFCS3Q4elRPNkVDRGpRTVE0aGg2MndTS3FrTXNlbWZmWE9lSnhlRFA3LXFRNkoyMV9HSjVYTlV1U1B1VFI0dUIwM3J6UGNJWU04VWN1OEtWblM2ck9RY25rNmZVUDFUVXJiQjllOU1iSThMMnMyZHdpX2ljWk1SWWJnRnpTSGFpNmc?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZl80aDZWa0JMdHhiU2M4SFF4ZllvQXkzbDN0VnRnZ1hNSHJvR1hseDBaUFk4ZW9INVNzbXlCczJvMGk2cnhFWVZfTmlJV2xQVU95b0NaWms5dXJYZkxzbWV1NFNjX3VFa3RYZldqTllFaWEwLVNOZjdnUmE2T2ZJODRxV3BJbkh3OEtUdGtyb25IcUtMbUtJVGYyWVIzWEY3YlFvUHpUWTdyZ2_SAbABQVVfeXFMTk1Kcll2aDZpQUowbElPZjBUUGVmaHhhTnBXNU1nbnExWVMxOFVLZ2NPVUNyX0xSSUtuaEltUm10OE1GczJxWFpENjFVRWI0dXRxRl9zczJQX0x3Q1kxNjdBemJQTUFKeTZ1YTE2T0gtYjlFUmVKUmNnODNvZ2NVN0d1RE12aGRvUTltek1QRFNMTnYxZ3hUSGJfVTAtRElXTjBhRHlaa0JkbXVfV3ZHV3Y?oc=5"
-        }
-      ],
-      "source_count": 7,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-19 20:10 IST",
-      "brief": "Patna School Closed Today (19 दिसंबर): पटना में प्री-स्कूल, आंगनबाड़ी और 8वीं तक के स्कूल बंद, DM का आदेश जारी। शिक्षा से जुड़ी ख़बर। इसे 7 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और ABP News शामिल हैं।",
-      "image": "images/patna-school-closed-today-19-8-dm-jagran-josh.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "ex-dsp-s-son-found-dead-under-mysterious-circumstances-at-co",
-      "headline": "Ex-DSP’s son found dead under mysterious circumstances at Congress MP Tariq Anwar’s Patna guest house - The Times of India",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "politics",
-        "crime"
-      ],
-      "sources": [
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUFdERVpnMnFTTnN2VjdFczNUNzJQeU0tQUV6S2toZFNtMG4tckd1YlZkanFmMVRwZWxIdEFUeWxjYzZxeUFmVnM4b3NPZkdWaHpER2FoTU1TUmdiNFZxd092RzdfZkdPUDB6bmJINHJNT1k2dEUtQVNUTllFN3JmMzlJQkdGSDJpb21qYm9GVG9CYVI2aHo3Nl9yeU5xc29Mb0xGTlhwWHp3cnAxTXR1WXh3YkppRThDSlFPNUlyNm8yZ2VsNlVWbVNOX3FQSk4zanFudXFHQUXSAd8BQVVfeXFMUDFqYlhIa1NpLVFOdmFBeUVsVWJ2N2J0Wk9naml6TXlnU2VSNHdtTS1VcG5yQjFDcXladkxrSklTaHVVb0ZnaUpkNEZxbXZaUmNXcGh2WmxFR1l3X240U0U4aEg3YzJVeHpaanRuMmlHSU5XWGliek1kdHZ0X2hPeE0zM0NyenZ2TjdUZFRhakpWamVZUlZDNGhyS09fVGdVOTJoMG8wUmdUcEp6cWk4WFgyejdSMVB5QmExTkNrcGItdGp2eFpNX0JsVm01bHVWd0ZmNlhDdWdEdVRiZW9haw?oc=5"
-        },
-        {
-          "outlet": "India Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdUJFT28wVDhUMU5COVNld2Q4N2dhU1V5VzdLZl9oQWZDd21JYzZ2bFl3QnlWeVZCMkNYXzJtS1hiLUpqWnFFdHVfWDlkVS1zWFdlNGpwbkdsTEtyWkVmbFlCZ0VRYVdiblpodkwxM2NLd3FiN1pZZjhlTEVKMWR1aEN4WTlaRVZ1aURoaDd3dmNjUWRLNlJuLW9LQUtPcUJITmxvaDJoU01SUVVxUkJDRlVfSndUVkw4ckdUNk55Y19tYjZZTmt1ZXpoT3hRX0hNVEE3SjhnWGs3RHlKY3FJ0gHkAUFVX3lxTE1NM0RndHdCczU3Y1ZHeXFFaF9iMU1oRFZ0LVBlaDVqWWR5Q1lfVTBKdGJDaG9JcTBqN3hkZVM2TGhyUjZGN1BES05xNG84Z3paaHlDV3NURWp6RXNJdEVGZ05zaDhzWDVhTWJWc3pfdXFuYTNPdnJHTjE5bFlsTHhHd1ljQTNGUC1CRW1HdzlVMTdhaC1PM0drWU1jTkZLenFFZUZQZm5QQ0djTG9VU3N2d1BvSkVDajZGNlU3d01HcHl6WTJnbjJwZkNCWEcxREMwRkJFTE9jVWl0Ty1Ud1ZQWlg5Vw?oc=5"
-        },
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUkdKNVdWblR4VmdhblRvYUdUZ2NFSTlhT3VjbG5WUVFRdllRa3RzSmNNOGVudXNnVjlEQlBBb1NmQUJNZzhZaE5qVG0yZkIxQ3lfc1AyOS1TVUtaMk1xa0pTcFZyejVuQjZZb1dscTFidERaWmdZWDMzZzhzdEh4S1lFQVdaTFpBQUEzbWIxSFlGMVU3RVlsUkthUjByMjVZbEFKdjVrd3hla2dxQzJ2eElaSjlsQmJjMXBxYmR6ck04T0FKMmpWQzcwOUdGQUnSAdwBQVVfeXFMUHpobVZmWlRIMnJLcWE3dnU3WnZyRGdzdnBiS3NSVmRCd25saE91ang5T0dIand6NTlpZkdFX0tRbGppSC10MFdIZjhFZW4xd3daWFF5VUZpTDhLNGExdUVyT0NjQUx6NlJmZmJlZWZQUjFJeGIxWHhHOFEwWVI3RldGcUhTbVVjTnduVFo0ckFVSXpyblhjUHd0SEZvaWhNak9EZFBTV3d5dUhBZVZYeEVfNXBNZEZ0WlNvYWtMZFhpbklUbXItOWZuZmk5eFpBWEQ3ZlNacmhMQVpOeA?oc=5"
-        },
-        {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdE1UOGtmQUpGWXZWVEg3Z2podzZPdkI0RnZhVlM5bUJxcHQ3aFBRVERjNm1tLS1vNVhJY1ExZ0phM0w2UUc3cXQyMm9JQ1ZkS3hTcy13VjlIQkxVUzVnWHlZRDVJQk51VmVWX3ozWGlNZTAxNmZ5ZmpGRDVoc2UwV1FvMzctU2ZIS2NDVkV0Um55cFVaNC1Qd0V3ZVZJQmVJWGlJTlZId1M2QjIxUmQyM0N1LUxjeG5HbEFiVWpCRDFHOEJsd2fSAcYBQVVfeXFMUHRNVDhrZkFKRll2VlRIN2dqaHc2T3ZCNEZ2YVZTOW1CcXB0N2hQUVREYzZtbS0tbzVYSWNRMWdKYTNMNlFHN3F0MjJvSUNWZEt4U3Mtd1Y5SEJMVVM1Z1h5WUQ1SUJOdVZlVl96M1hpTWUwMTZmeWZqRkQ1aHNlMFdRbzM3LVNmSEtjQ1ZFdFJueXBVWjQtUHdFd2VWSUJlSVhpSU5WSHdTNkIyMVJkMjNDdS1MY3huR2xBYlVqQkQxRzhCbHdn?oc=5"
-        },
-        {
-          "outlet": "The Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPXzNIcnh6M2F4bjVaSUdWMWw3NTVhY29VUkg2MFF4dC1TaWlXbHl5MWNpUk9lTEdjQUgxNVhtQTRqYmxyb3RjdEdPRjZoWFRSTVJwalFyM3FXUkRNR2lFSXp6RTFwQTlrSVBUV2ZUM0dYUm9CRVpjaGRxVkl0TTdHR0ZDdDFZRmw5UlJEWFpqc2NydXd5Qm9nOHFtczVVRENNTjVmWEY1TTBEcUpjR1gwMXF4YXBGczFEOFlyZTJHVjlpMDZZVVduTmVXREFsa25vZnZzR3FLVm1Zd9IB3wFBVV95cUxQMWpiWEhrU2ktUU52YUF5RWxVYnY3YnRaT2dqaXpNeWdTZVI0d21NLVVwbnJCMUNxeVp2TGtKSVNodVVvRmdpSmQ0RnFtdlpSY1dwaHZabEVHWXdfbjRTRThoSDdjMlV4elpqdG4yaUdJTldYaWJ6TWR0dnRfaE94TTMzQ3J6dnZON1RkVGFqSlZqZVlSVkM0aHJLT19UZ1U5MmgwbzBSZ1RwSnpxaThYWDJ6N1IxUHlCYTFOQ2twYi10anZ4Wk1fQmxWbTVsdVZ3RmY2WEN1Z0R1VGJlb2Fr?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUGRyTi1pZVotZTJ1NnhDU2tvaVg2UXhQV01rbGNUSWhIVVVodTZhMElpb29Iajlwek1IaEVPdVZlNHA4M2Jlcnh2R2wxTW9JMGpPUzI0V3F0RnhXdlNyNl80cjRTaVlPLXRLNnVzZjdVMkJJeG1MSkhOU21tdTQ5YjN2MjRVR0NhSDJ5YUFqWUttQVFkTXVRNnZtc21qNTZuRGxVSVNyUUlCMzNrcXVuRDV5RVdiWm5nYXdYQlU3U1B0WEJxR19LLXdELWx3WC1nc0diWnhDcVNycmdkTTBWdUlqTHNHeU9SaFQ2UFdjLUZqTnRlWVlhR2ZmWdIBgAJBVV95cUxOcTNtYm5mLUMwUFJjZzNKeG9qQzZyQU5qNDVRMVNROGs3QW01OVpoZGM0aTBER29zOWkxMTRfQTR5RW50RjhjSGZ1ZDlMUnlMdzJwY19weHl3Q1EwNk1xNWQyU3ZOT3E4Ym5oanZoUFRrU2xGQnVuTnFGSjVMMmtodmZDME1WeFNNWTlyRHhOeDNhNnEtZ3BjWktHTDU0bGdsY0tQN3JsTjZzSmU5ajkxYkxfUVJZejRnV09nNmZUS2k0SzdKNlg3UndzZGlyLTFSem5VbVM3T3hWalZqQVI5d0JLckR3M0RBWG9mSktoVWNEalBJMENPckJ0bmRyMncz?oc=5"
-        },
-        {
-          "outlet": "NKTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0JiSHFNaXZ5YmVFMVFGcW9hbVpJME5mSWJOeHdBaURYanBYZWlSX2NQZERyMnptOUJtYWhObmQwWkNNQlJqWm1pUUozbmxzRFAtcWlKOE9mdnBfVnNhVXA1Ykt6bmtaOGxSREZZVHFLSVdOQVJuYVVzT1NtOTJTTldXOS1Vemc0M1JMRDIyLXJWUk1sdGg0X2xROURRSFR2WERVbmR5SFJiZGs4d3FaOXJVOUhHQUU5S0RueA?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObW5ra3BVbnkwNXhTOTgwU2l2TVhuS2ZyRC1SLTVmcG8xV19ZdXpIeHlFMlZua3l6cG9UdFdhM001OUF6Wl9FVzVjXzQ5WW80Rmt1UWY4Y3l0WWM4UkQwZ29HV0NtdWI5a0pvVjVTXzlnbXVtdGQ1QWRNUTZNREUzdlowQ3g4NGpoejV2LVdiMlNJMlUyVF93WWNiN1RJRVdaMjBUZzNDWWZPUTlHNmdtS005NUhfdkxXT0dBZzQ5RmpkT0t1TFhkZDJrZDRyLVhLTFJiQVVn0gHbAUFVX3lxTE1JR0xfdUNtTE8tWmdtQWMybGlUdDZRdXpLUjZTS3puTEdReHkwdG9yZFRfc21ka3FLT0Q2ZTlRTEYxNjB1Q0I4c3U2WVV2WGM5ek4zeFg5WVlnODl5ajgyN1JkY1JOam9HSFlfSnVxRnVWNV8xWkQ0Z2IyanV4TVRBMThOaFNoTHFsY0QwTGZQS1ZuZlZVVmJXS2txTFhRUXR4ZmtSSDIxQ0c1UWZfcGN3TzlFSUpXOWJkbEswNTRVaE1uSkFIM0trTGhLVWt3bHpZSjJTZzNSbG5Waw?oc=5"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRlhRQWdXdHRfZDZCalRHSWVHTVNqcVlpR1RSVkFWS21HT1JNMUtGNHF3SnlfT29tTXFFblFOYjFldHo0eDNZU1ozMDZQZlEzeUMxTlI2Y1Z1b0JxN3RCMVNLS1dzVkxyV3lkU2tveUtiVVhPdnROMmtkR0ZpNF9qVnRaVWtYLUJEVHlvTllUTWd5RkE1SEZMZVdrdnF2M2w4OE1sQzVxdlI2U2RRODZkajhCbm9wNHFoQ1loNkdMbkFQei01dnpmTzNZcjduZjRp0gHWAUFVX3lxTFA1bTFYeURVYkJ2OTloVFVUYzAtOTBGZmgwRFh4QThBQzlWTEctNWlGMFRqRHJvWm85bFc5aXpYWHBoZHYxXzVwcVRJd1ljZjNxRHB4SVJOZ1hJei1UX0RJOExaV1U0cXRXUEZ2UVlfbDA3RmtiS3djbEVESjVEdC04SFU0T1FGOXVNMTdXYTduS3BTLXNIbkhEU1lsQ2JJNHktWjdzYlExYUx1d3plZ3dWQlJYM3JfZ2gyM3ZEMnJ0UzFveFU1UWR6ZHdxNmlEV2FOUElEMVE?oc=5"
-        },
-        {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3FqVUV4QW04Mi1VX1dqV0pPTTJ2Q19ULWFsMG90Rk9FTm1yYjEwdDdIX1V2RWU4dnZXbFB1WGdac0dJYUtpTjlqSzBzUWxrZUNkZkxRby0xejkydWNjZ01kc2FSS2d5ZlB5WjJENC1GR0U0aVBwY3c4WjFmMGVaRF9hSi1wNlhHMmlWUHZwVnFVUl9INUVwV0hreHNoX0QzYXFobnFMTWh5SDNydmhQWU9wNFpDWTJLRzRKTHNsVDLSAcYBQVVfeXFMUHRNVDhrZkFKRll2VlRIN2dqaHc2T3ZCNEZ2YVZTOW1CcXB0N2hQUVREYzZtbS0tbzVYSWNRMWdKYTNMNlFHN3F0MjJvSUNWZEt4U3Mtd1Y5SEJMVVM1Z1h5WUQ1SUJOdVZlVl96M1hpTWUwMTZmeWZqRkQ1aHNlMFdRbzM3LVNmSEtjQ1ZFdFJueXBVWjQtUHdFd2VWSUJlSVhpSU5WSHdTNkIyMVJkMjNDdS1MY3huR2xBYlVqQkQxRzhCbHdn?oc=5"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUdlT2xTM1JCYk9nakwyckRSalFpTGFwOWRBSFRVU1cwaGRMTFd5Tm5xYy15UHhsMXEwY1FGZDNteGs4aUt5X0s3V3JwaVFwX2RLbkQ2aEpLM19TQ3lpVGFrb1F4eW9wN2hqRml4aUJibEUwMDlhZTJOelZaWjBoSWIxaEdOZV9NQTgzeUlZVE1sNW04TW5OT2Z1UlN2SDlDTlpoSTcyRW5oRDJnZlBNbjBrZmx5LXBXQ2tEazA1ZF9SNmZVZFdVRDlJQXk2ejTSAdcBQVVfeXFMUFF3SGJqZ0tCZzVYVUQyV0psd1lGeHdHeC1uZi1SRVNzTThvZk5rYUc4NW5HTjQ1WXppZ1ZTMG5iNlFEVF9vb1hxU3pmTmxFSklYOExFcWlZczQzWmg2Wm1WMUl6N1Z2dkRSajlyY3J1ekZNZ19yV0lNYThHZ3FYdlgtTERzZURSN1o4TU1wdllOZVVaekVEa2cwamo5Q3lOTHpLLTVTWHVveGphdEZiVXJmMUViaWgwdm5rRnlCQ0h2SVJUcGZlNGdvaEhwZG12a2MtQ2xSTms?oc=5"
-        }
-      ],
-      "source_count": 9,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-19 19:55 IST",
-      "brief": "Ex-DSP’s son found dead under mysterious circumstances at Congress MP Tariq Anwar’s Patna guest house. A politics-related story. Covered by 9 outlets, including The Indian Express and India Today.",
-      "image": "images/ex-dsp-s-son-found-dead-under-mysterious-circumstances-at-co.jpg",
-      "image_kind": "photo"
-    },
     {
       "id": "13-55-18-mou-jagran",
       "headline": "बिहार में 13 हजार करोड़ का निवेश, 55 हजार लोगों को रोजगार की उम्मीद; मुंबई में 18 MoU पर बनी सहमति - Jagran",
@@ -293,17 +52,27 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHU4OE45RGRBZVZrX3ZaRlMzel9zU01lQkNxUW1UR29aWnN4V2JUdkhKNHFnX01ZXzFQLS1xMXdkOFF0cGJwSTJiSlkzbjM1aFVoNXZDUHdWYUJhQjYzcmlha2tfb0w5MFkzM3g2T3JIZXJFY0ZGVk9CX3EtOVpEWXRWQXlaVjZUSVdBZ256MjBETGfSAZgBQVVfeXFMTUtTZnR6X0JwenNnWDhkbC1tVG5FV1duR2szWUg2OVRIRkhSLWpmTFQyWll5OUpLRXhOWVNUSnJpSTZKSUdVVk5td2ExNFUyMVJFcW9UZ0RTWHVFanlXblRYQjFSdmIxZXRFZGJ4WDktc2ctSE5PUThDTDBEaDBkcGJ0SjhlQ2xYREN4Z2hiOEtoZHV0a3FpVWg?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMl9uUmY2MVZ6Y0dCMzJFNExmZ3RyY25RQkxZcHd6LXVEQ3lubk1rTHJiVEp5d3YydklwZmZlaXl0MFg2cEtMZXNlTThBV2JFcFZaejhhUVBTQjVOdXhNYm1aT3hGbm1NVkVXb1hyMmcwbTZNZllYZk0zNDN6TmRPMTNWZk1sRXlNbmtoY0Q0SzB0MHNT0gGaAUFVX3lxTE5ZTXh5NllfMzU2WlhMaktlTDV2bmQ2bTRoQTc3cDNIRUJpZHF5MXVhcGR0MGhJblNKM1RyZTlUNnRlVjh6WjlzWjlZdUJEUUhHaVNyUTlselFRQ2RCQmQwUHJFallIYm9PQV8zeWZCOEE0WlpCbDFTS0JSa0M1OUh0a3pUNHluOFgxUWhxX3RmR3lVWFd0VWlpdXc?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0dPOWNCdDZvQnp6RDBNRHNCbVNoZVh3Zm1iYVhPZEtiYXg2RGE1Si00dkNfQ3lJZnJpdktMRE5TN0U5M2lxdjZDTjN3SHdlQWFSRTFOUVJid3h3Wm5IVGx0OXFTYTdWMUZVNjBtb3ZSTFpIUDVjbURhR04zNGNCMGZ0RzI5TmJoYUN1RGs3eC01cXprVnVWTm43SXVHYkgyR3BaazBPMGRtWjBleXhPdVpFWk3SAboBQVVfeXFMTkFjclliZjZuMEtfV2Z2YlFJZng5cmkwYVQydWszTnEtd3JRUTRhWHpSQXI0TGFVcFUxdHVyQ0ZicEdaVFVlbTRKNnd6YmFabUNXdDdPeTdjWjlQQU9CTUlrYzBTazM5UlNoMXhWVFlDRHBnVWFwcTI2X1hkNVFJbjVoT0FuMGtuRTVDWnV6aXBiaDFFNnExQThxV0N1QjViY2pkYnoweHdqbGpsNC0wUnhpY0FxYXpSNmpB?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUt6V0xidndoUEtpRkYtYV9JSEZYZVZRODhSTkdGWWc0UVUxcHlWeXlaR2EtV2JGNEhtYTlXRGh2Uk9tVEFpUnltVVYtUjU3eWE1Mzh0N1hIekEyRDhxX3QxTnJOeEprbk12bjg3S3FrTHktb2lPSU5mcFY5bFh3T3d3NzJ3UmdZZk51bXZ6M3dDMFZLc3hXdmJYV3lWRUxOV3p5Z2ZOWFNNa2NyYmNrcW5CMXRDSHBiUlHSAb8BQVVfeXFMTk83QXFGck9HSngyVWhkaUNXdTVyRE1aRzNBTVdTVk1uUjNCSjBVT1RnVE1uRWZpWWVvVVBjRDhKOXhWdHltdUlfeGlPUWdILU1LOWtILWlaQWhHSzFiQ2h3dS1xeldveFN5ME05UHQzTkZjQVJjWWY0TUY2ZjhZZFJLSnJ5UmZoMENSYXpBc3BoV0JFekNlRXh1WlRtTkY3cF9DR0Y5ZkpJSjNIZnd1cVVXR05INm5fQXB5b2x4MEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLTNCRDB6U2hkNnZwbzFNMEJQUEhRNUlWel9RbnBOMHR4bnkyV0UyNmg2Ulh2dENNMUtXa1VYQ21KNFFtbE1aRWpoY1g0YWhTVTRIWlNmdHNHRS12dWZlVzNCSGF0QjBQaHRyQ1hEXzVjU01RbFRBSnBlTENPZVAzT1JqQW1LVm5ueVphZjA2Q0pTbTRaVTFHVDlHSDNqZkloTEV2WG9HRWQ0Rjl2dEhmUzd0czZCQnNPSkxv0gHAAUFVX3lxTFBQemw0SWtXYU9GRjBKdkQ0WXBpSTVYVkJCcUxvOHhYd09Pc0VPRGdOV29mT2lHR2t2Sk1Lci04SmNRWm9kRFNwOUVzS0pGd0doZmxhQkdXQl9vWGlmbGVLWU93ajN5R3gxX3VGTWN6blRfZ1gzSjJRRUhhMkF5ZDcteUtWWXphbTRCS3Vja0ZjTEszaGdBckpaZGRkNzZkZmJyakV0MDQ1eWd6R28wbVBFUDFnVzJhUXJVTVhnenVjRA?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLTNCRDB6U2hkNnZwbzFNMEJQUEhRNUlWel9RbnBOMHR4bnkyV0UyNmg2Ulh2dENNMUtXa1VYQ21KNFFtbE1aRWpoY1g0YWhTVTRIWlNmdHNHRS12dWZlVzNCSGF0QjBQaHRyQ1hEXzVjU01RbFRBSnBlTENPZVAzT1JqQW1LVm5ueVphZjA2Q0pTbTRaVTFHVDlHSDNqZkloTEV2WG9HRWQ0Rjl2dEhmUzd0czZCQnNPSkxv0gHAAUFVX3lxTFBQemw0SWtXYU9GRjBKdkQ0WXBpSTVYVkJCcUxvOHhYd09Pc0VPRGdOV29mT2lHR2t2Sk1Lci04SmNRWm9kRFNwOUVzS0pGd0doZmxhQkdXQl9vWGlmbGVLWU93ajN5R3gxX3VGTWN6blRfZ1gzSjJRRUhhMkF5ZDcteUtWWXphbTRCS3Vja0ZjTEszaGdBckpaZGRkNzZkZmJyakV0MDQ1eWd6R28wbVBFUDFnVzJhUXJVTVhnenVjRA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUt6V0xidndoUEtpRkYtYV9JSEZYZVZRODhSTkdGWWc0UVUxcHlWeXlaR2EtV2JGNEhtYTlXRGh2Uk9tVEFpUnltVVYtUjU3eWE1Mzh0N1hIekEyRDhxX3QxTnJOeEprbk12bjg3S3FrTHktb2lPSU5mcFY5bFh3T3d3NzJ3UmdZZk51bXZ6M3dDMFZLc3hXdmJYV3lWRUxOV3p5Z2ZOWFNNa2NyYmNrcW5CMXRDSHBiUlHSAb8BQVVfeXFMTk83QXFGck9HSngyVWhkaUNXdTVyRE1aRzNBTVdTVk1uUjNCSjBVT1RnVE1uRWZpWWVvVVBjRDhKOXhWdHltdUlfeGlPUWdILU1LOWtILWlaQWhHSzFiQ2h3dS1xeldveFN5ME05UHQzTkZjQVJjWWY0TUY2ZjhZZFJLSnJ5UmZoMENSYXpBc3BoV0JFekNlRXh1WlRtTkY3cF9DR0Y5ZkpJSjNIZnd1cVVXR05INm5fQXB5b2x4MEE?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -354,9 +123,287 @@
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-19 19:46 IST",
+      "latest_published_ist": "2026-12-19 21:08 IST",
       "brief": "बिहार में 13 हजार करोड़ का निवेश, 55 हजार लोगों को रोजगार की उम्मीद; मुंबई में 18 MoU पर बनी सहमति। अपराध से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Hindustan शामिल हैं।",
       "image": "images/13-55-18-mou-jagran.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "ex-dsp-s-son-found-dead-under-mysterious-circumstances-at-co",
+      "headline": "Ex-DSP’s son found dead under mysterious circumstances at Congress MP Tariq Anwar’s Patna guest house - The Times of India",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUFdERVpnMnFTTnN2VjdFczNUNzJQeU0tQUV6S2toZFNtMG4tckd1YlZkanFmMVRwZWxIdEFUeWxjYzZxeUFmVnM4b3NPZkdWaHpER2FoTU1TUmdiNFZxd092RzdfZkdPUDB6bmJINHJNT1k2dEUtQVNUTllFN3JmMzlJQkdGSDJpb21qYm9GVG9CYVI2aHo3Nl9yeU5xc29Mb0xGTlhwWHp3cnAxTXR1WXh3YkppRThDSlFPNUlyNm8yZ2VsNlVWbVNOX3FQSk4zanFudXFHQUXSAd8BQVVfeXFMUDFqYlhIa1NpLVFOdmFBeUVsVWJ2N2J0Wk9naml6TXlnU2VSNHdtTS1VcG5yQjFDcXladkxrSklTaHVVb0ZnaUpkNEZxbXZaUmNXcGh2WmxFR1l3X240U0U4aEg3YzJVeHpaanRuMmlHSU5XWGliek1kdHZ0X2hPeE0zM0NyenZ2TjdUZFRhakpWamVZUlZDNGhyS09fVGdVOTJoMG8wUmdUcEp6cWk4WFgyejdSMVB5QmExTkNrcGItdGp2eFpNX0JsVm01bHVWd0ZmNlhDdWdEdVRiZW9haw?oc=5"
+        },
+        {
+          "outlet": "India Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdUJFT28wVDhUMU5COVNld2Q4N2dhU1V5VzdLZl9oQWZDd21JYzZ2bFl3QnlWeVZCMkNYXzJtS1hiLUpqWnFFdHVfWDlkVS1zWFdlNGpwbkdsTEtyWkVmbFlCZ0VRYVdiblpodkwxM2NLd3FiN1pZZjhlTEVKMWR1aEN4WTlaRVZ1aURoaDd3dmNjUWRLNlJuLW9LQUtPcUJITmxvaDJoU01SUVVxUkJDRlVfSndUVkw4ckdUNk55Y19tYjZZTmt1ZXpoT3hRX0hNVEE3SjhnWGs3RHlKY3FJ0gHkAUFVX3lxTE1NM0RndHdCczU3Y1ZHeXFFaF9iMU1oRFZ0LVBlaDVqWWR5Q1lfVTBKdGJDaG9JcTBqN3hkZVM2TGhyUjZGN1BES05xNG84Z3paaHlDV3NURWp6RXNJdEVGZ05zaDhzWDVhTWJWc3pfdXFuYTNPdnJHTjE5bFlsTHhHd1ljQTNGUC1CRW1HdzlVMTdhaC1PM0drWU1jTkZLenFFZUZQZm5QQ0djTG9VU3N2d1BvSkVDajZGNlU3d01HcHl6WTJnbjJwZkNCWEcxREMwRkJFTE9jVWl0Ty1Ud1ZQWlg5Vw?oc=5"
+        },
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUkdKNVdWblR4VmdhblRvYUdUZ2NFSTlhT3VjbG5WUVFRdllRa3RzSmNNOGVudXNnVjlEQlBBb1NmQUJNZzhZaE5qVG0yZkIxQ3lfc1AyOS1TVUtaMk1xa0pTcFZyejVuQjZZb1dscTFidERaWmdZWDMzZzhzdEh4S1lFQVdaTFpBQUEzbWIxSFlGMVU3RVlsUkthUjByMjVZbEFKdjVrd3hla2dxQzJ2eElaSjlsQmJjMXBxYmR6ck04T0FKMmpWQzcwOUdGQUnSAdwBQVVfeXFMUHpobVZmWlRIMnJLcWE3dnU3WnZyRGdzdnBiS3NSVmRCd25saE91ang5T0dIand6NTlpZkdFX0tRbGppSC10MFdIZjhFZW4xd3daWFF5VUZpTDhLNGExdUVyT0NjQUx6NlJmZmJlZWZQUjFJeGIxWHhHOFEwWVI3RldGcUhTbVVjTnduVFo0ckFVSXpyblhjUHd0SEZvaWhNak9EZFBTV3d5dUhBZVZYeEVfNXBNZEZ0WlNvYWtMZFhpbklUbXItOWZuZmk5eFpBWEQ3ZlNacmhMQVpOeA?oc=5"
+        },
+        {
+          "outlet": "News18",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdE1UOGtmQUpGWXZWVEg3Z2podzZPdkI0RnZhVlM5bUJxcHQ3aFBRVERjNm1tLS1vNVhJY1ExZ0phM0w2UUc3cXQyMm9JQ1ZkS3hTcy13VjlIQkxVUzVnWHlZRDVJQk51VmVWX3ozWGlNZTAxNmZ5ZmpGRDVoc2UwV1FvMzctU2ZIS2NDVkV0Um55cFVaNC1Qd0V3ZVZJQmVJWGlJTlZId1M2QjIxUmQyM0N1LUxjeG5HbEFiVWpCRDFHOEJsd2fSAcYBQVVfeXFMUHRNVDhrZkFKRll2VlRIN2dqaHc2T3ZCNEZ2YVZTOW1CcXB0N2hQUVREYzZtbS0tbzVYSWNRMWdKYTNMNlFHN3F0MjJvSUNWZEt4U3Mtd1Y5SEJMVVM1Z1h5WUQ1SUJOdVZlVl96M1hpTWUwMTZmeWZqRkQ1aHNlMFdRbzM3LVNmSEtjQ1ZFdFJueXBVWjQtUHdFd2VWSUJlSVhpSU5WSHdTNkIyMVJkMjNDdS1MY3huR2xBYlVqQkQxRzhCbHdn?oc=5"
+        },
+        {
+          "outlet": "The Pioneer",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNDJ5UEZRQl9nenVEbFZtYkZ2V1RRb2JEMG8xVTFPWmRPV2l4M3otVTF1UmdqV256dGxDQXIzZ1p2MzF1ZmcyQVRxYk9CNWk3aXVuc1QybVRULUQ1VEFVWHJZd0ZyYUVOa01QMDB5azhPUkZjcUdjUlU1WndGcjl4TzdFMUhhanJKUjVBaEhxeXdTMzF3X2pfanNYUkxmZC1XMnUtRHgyY9IBtAFBVV95cUxOLUMxajFyMEp3UzVOWlJyeVlPbjFBQUthRFdmUEZUWF9FbkFwMWZBTE14RC16STBSbWxpZDFzZDc5ek9YOURPVzRxSkZtUWdzOVZUbXpjbVNyUVFOUVY1bEZLMGJzMjg3OTZLZUwxTW1sdVBENUh4a0lnTlRVT2Q4SlowY1FpNy1qWnhxdndIUjJZS3dPWlJNUlNBWnA3NTdZdVlGcVM2SGVPMy1FSjItam9lc1E?oc=5"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRlhRQWdXdHRfZDZCalRHSWVHTVNqcVlpR1RSVkFWS21HT1JNMUtGNHF3SnlfT29tTXFFblFOYjFldHo0eDNZU1ozMDZQZlEzeUMxTlI2Y1Z1b0JxN3RCMVNLS1dzVkxyV3lkU2tveUtiVVhPdnROMmtkR0ZpNF9qVnRaVWtYLUJEVHlvTllUTWd5RkE1SEZMZVdrdnF2M2w4OE1sQzVxdlI2U2RRODZkajhCbm9wNHFoQ1loNkdMbkFQei01dnpmTzNZcjduZjRp0gHWAUFVX3lxTFA1bTFYeURVYkJ2OTloVFVUYzAtOTBGZmgwRFh4QThBQzlWTEctNWlGMFRqRHJvWm85bFc5aXpYWHBoZHYxXzVwcVRJd1ljZjNxRHB4SVJOZ1hJei1UX0RJOExaV1U0cXRXUEZ2UVlfbDA3RmtiS3djbEVESjVEdC04SFU0T1FGOXVNMTdXYTduS3BTLXNIbkhEU1lsQ2JJNHktWjdzYlExYUx1d3plZ3dWQlJYM3JfZ2gyM3ZEMnJ0UzFveFU1UWR6ZHdxNmlEV2FOUElEMVE?oc=5"
+        },
+        {
+          "outlet": "The Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZHBpaXUwZXVLVnNraVZ6MEY1cTU5ZFVRRUJKZ1hwUTRTMTJpLUtRWDNtb3B3aEx2eXFHWXZaeFc0RGRLMTFkdGZCRHNGVXN2T3lsRmxsbkwwVVlhSVFyZUFNRWJxUnZSdDRQbnMtTHdSVzlyV2c4WFNWT0d1a2Q1dFA1WFZqcmQwaUs1NXBxZ2FQanh1RzQ1eG1jaUlhTG1lalRuN2xUdTRIN2JVZ3F1WUdGUFUxSjZTWkFUY3p5QWVmWGxaWURYMGFLYnotSjgzSUhQc2N6T29tUdIB3wFBVV95cUxQMWpiWEhrU2ktUU52YUF5RWxVYnY3YnRaT2dqaXpNeWdTZVI0d21NLVVwbnJCMUNxeVp2TGtKSVNodVVvRmdpSmQ0RnFtdlpSY1dwaHZabEVHWXdfbjRTRThoSDdjMlV4elpqdG4yaUdJTldYaWJ6TWR0dnRfaE94TTMzQ3J6dnZON1RkVGFqSlZqZVlSVkM0aHJLT19UZ1U5MmgwbzBSZ1RwSnpxaThYWDJ6N1IxUHlCYTFOQ2twYi10anZ4Wk1fQmxWbTVsdVZ3RmY2WEN1Z0R1VGJlb2Fr?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUGRyTi1pZVotZTJ1NnhDU2tvaVg2UXhQV01rbGNUSWhIVVVodTZhMElpb29Iajlwek1IaEVPdVZlNHA4M2Jlcnh2R2wxTW9JMGpPUzI0V3F0RnhXdlNyNl80cjRTaVlPLXRLNnVzZjdVMkJJeG1MSkhOU21tdTQ5YjN2MjRVR0NhSDJ5YUFqWUttQVFkTXVRNnZtc21qNTZuRGxVSVNyUUlCMzNrcXVuRDV5RVdiWm5nYXdYQlU3U1B0WEJxR19LLXdELWx3WC1nc0diWnhDcVNycmdkTTBWdUlqTHNHeU9SaFQ2UFdjLUZqTnRlWVlhR2ZmWdIBgAJBVV95cUxOcTNtYm5mLUMwUFJjZzNKeG9qQzZyQU5qNDVRMVNROGs3QW01OVpoZGM0aTBER29zOWkxMTRfQTR5RW50RjhjSGZ1ZDlMUnlMdzJwY19weHl3Q1EwNk1xNWQyU3ZOT3E4Ym5oanZoUFRrU2xGQnVuTnFGSjVMMmtodmZDME1WeFNNWTlyRHhOeDNhNnEtZ3BjWktHTDU0bGdsY0tQN3JsTjZzSmU5ajkxYkxfUVJZejRnV09nNmZUS2k0SzdKNlg3UndzZGlyLTFSem5VbVM3T3hWalZqQVI5d0JLckR3M0RBWG9mSktoVWNEalBJMENPckJ0bmRyMncz?oc=5"
+        },
+        {
+          "outlet": "NKTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0JiSHFNaXZ5YmVFMVFGcW9hbVpJME5mSWJOeHdBaURYanBYZWlSX2NQZERyMnptOUJtYWhObmQwWkNNQlJqWm1pUUozbmxzRFAtcWlKOE9mdnBfVnNhVXA1Ykt6bmtaOGxSREZZVHFLSVdOQVJuYVVzT1NtOTJTTldXOS1Vemc0M1JMRDIyLXJWUk1sdGg0X2xROURRSFR2WERVbmR5SFJiZGs4d3FaOXJVOUhHQUU5S0RueA?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObW5ra3BVbnkwNXhTOTgwU2l2TVhuS2ZyRC1SLTVmcG8xV19ZdXpIeHlFMlZua3l6cG9UdFdhM001OUF6Wl9FVzVjXzQ5WW80Rmt1UWY4Y3l0WWM4UkQwZ29HV0NtdWI5a0pvVjVTXzlnbXVtdGQ1QWRNUTZNREUzdlowQ3g4NGpoejV2LVdiMlNJMlUyVF93WWNiN1RJRVdaMjBUZzNDWWZPUTlHNmdtS005NUhfdkxXT0dBZzQ5RmpkT0t1TFhkZDJrZDRyLVhLTFJiQVVn0gHbAUFVX3lxTE1JR0xfdUNtTE8tWmdtQWMybGlUdDZRdXpLUjZTS3puTEdReHkwdG9yZFRfc21ka3FLT0Q2ZTlRTEYxNjB1Q0I4c3U2WVV2WGM5ek4zeFg5WVlnODl5ajgyN1JkY1JOam9HSFlfSnVxRnVWNV8xWkQ0Z2IyanV4TVRBMThOaFNoTHFsY0QwTGZQS1ZuZlZVVmJXS2txTFhRUXR4ZmtSSDIxQ0c1UWZfcGN3TzlFSUpXOWJkbEswNTRVaE1uSkFIM0trTGhLVWt3bHpZSjJTZzNSbG5Waw?oc=5"
+        }
+      ],
+      "source_count": 9,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-19 20:57 IST",
+      "brief": "Ex-DSP’s son found dead under mysterious circumstances at Congress MP Tariq Anwar’s Patna guest house. A politics-related story. Covered by 9 outlets, including The Indian Express and India Today.",
+      "image": "images/ex-dsp-s-son-found-dead-under-mysterious-circumstances-at-co.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "dsp-ndtv-india",
+      "headline": "पटना में कांग्रेस सांसद तारिक अनवर के आवास पर युवक ने की आत्महत्या, DSP का बेटा बताया जा रहा मृतक - NDTV India",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ThePrint Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcW91NU50MTBSSmhDT1VGQlJYYUw3NV90dWpWTGNZZkltejN3ejZWejBhT2huZlNjR0k0VE5zWkx0NWVzbklxNkxDRDFlbTFFNWJnX2JfUHlXMzdHUk51VTI3dGlobzczM3RhVkJfWWJXa2s1TGhVWHc2S1J4TFNTSnRXcDVXaG5ZV1FybmxJX1gxZ2xzXzh5NFRKemJ2TzNkZUVtamxGQWpMaHA0bkQ4cVlFUURvbjlNcWtB0gHAAUFVX3lxTE9qWkZURWRhWi1VVEt2YVVjNEtabkxyM2xUX2E1eW40b0lpaldDcGRRbXpFR0ZEV1FQLTlZZDlmWUpEZkFnWjhNSFYySUFtQzR0ejlmTFdLMGF5Tk1sMFNLdkxrdl9ZblBHODFGVUdYY0VkSFVzMHZhalZGYjVpV2VpZVJiS1ZIU29lQmdWcmp5X3VkMVE3Z2ZqS2lwUmZUSnBTeXhNbzFkS0VvV3JIR2pEUThxaWJtZEllYXc1RThJcw?oc=5"
+        },
+        {
+          "outlet": "Jansatta",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONk5kTXJKNHZBUjJ3M0lmRjFSNk9qMTFCNWxxVktOaFRoQUU5aDBQS0UzbUdKWmJ2SG15MEdoS0VldU5xOUlNdnNLOU5DTDRqMlNtRGhtU1N6R1lYc1FGNjZRdGtVeHZsUUdrd1JmZlZBVnhtTE9sM0VKWmkzVE1FVkZDbU5lQ0hPQVdBNFVvWHVodkpKdGV0Z1l3RUtTdmx3bkZaeGRLcVVkOTFHS3RVSllScHZBMDZpSXlLNnZNUm1MdWlBRklTUURPcGN2S2RsZkhnSm1QSVJlNjB3dEdSQnNaWEk5WVY0UXQweXBIenTSAfcBQVVfeXFMUEVlWFRDN0xOWFNHR2t4bUZPck5SNHBaMGZPLTJybURkRXhvYlBDQlpsbW00UFpMLUE0QzN2Y1NZemNiRlluMzhTOFdDeUdodlo2LVNpQVBZYksxci1KSlhiWFJtdDhUT3pSOGJCaDZOM0pwTklOTWIzZzNnaFJyMlZ2ZThqRWpQX3pxWjFyWjU3aDdmeHNuWkdqNDR0SC1XUGtZOFRDT3JHaE40ckZzYndSXzJIbUlHUklLLVZnclRKaHJrQ0FENncxUDM1d2Q4LXh5NEFjaDVqM1VaZVZ1aXZhSmhnN1l1QzlFU1ZDeW5EeURVb2gydw?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlFlb0dpMU1VOENwZTFNQ3Z0clNPV3hraDB3TEZGZnViQjBnM0w2UmRCTGMzcVZYYzNLbmdxLVhJQjNkcGcxMWRZRU5rQ3BoS1dkOGNiODk5QWxZZWl2RDRhRUY3SkRZS0VSVkw2MlNPNEZyNDl5QUp4UUVxR2VIcFNNeXFwQmFqOWo3X3dvWEZpOUFTeGNCN2hpTWhzUFBXZzI1bllIQ0hWdmVjcWFBWGJjMnpkOWRMYXZ4SkVCVVRtUEd0N3dmSlozZ1BhblRRWnRDNUYyU2NnR3ZPQnhjRNIB5gFBVV95cUxPQVJsTXpWdGVLTlNXc2xBeUNrWHNaQ1Njc0xqc3pEbHAxeTdPRWN2SWdUMVJSdVRSaGU5VEFkV0dZTFEyUThpS3RtaHdkbmFPMVV3YXhTNVdLVDBEM0Z1UUE2UWhUOXJ0Z1J5Rm81NS1Ja2R4OHlId3FwSmlqY2pWWWRIMjUzVTFsQWVaVXMtUWR1U1FRZUh2NzY2UmpUSXpOMWxFUU41NGY4cm0xbTdjTFhYcGRzTDVHdEFKN0R6MHdEVElJRk1ELWIzSTBqU041bEtiUVZjdkxHdWZiMW9nWXU4MEFVZw?oc=5"
+        },
+        {
+          "outlet": "NDTV India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjNSRlhaV3d0QzBPNERqMmFYWGNnclg2NkNfNTVVR2FqMHFRTGgyek5nZ2dNT3FoaDhMWkY2SERIZHFzXzdoMW1CMU83anpfNWdHNFVhenM5bmI0LTNNV0ZfcGZvbGdibW9fY0lHSVozUHVJekE5STdPVE9fRmxwczFrdno1dmdhUWlpb0VxZDE3WVc3ZmJiempSU01sbmpuVWZRYXRYU3UtQQ?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/bihar-suspicious-death-of-a-doctor-in-the-guest-house-of-mp-tariq-anwar-in-patna-dead-body-found-in-room-2026-12-19"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-19 20:21 IST",
+      "brief": "पटना में कांग्रेस सांसद तारिक अनवर के आवास पर युवक ने की आत्महत्या, DSP का बेटा बताया जा रहा मृतक। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें ThePrint Hindi और Jansatta शामिल हैं।",
+      "image": "images/dsp-ndtv-india.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "video-caught-on-camera-truck-plunges-into-river-after-tyre-b",
+      "headline": "Video | Caught On Camera: Truck Plunges Into River After Tyre Burst In Bihar, Driver Killed - NDTV",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "civic"
+      ],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamU0elN3S2Q4NGwyeEJOdVdzSWlZeUp5VG0yS2RacWY3Tm40NmdBZ2thTmFYdnVfc2p5XzRCMG0zVm51cGt1QlN5MnN1a196ek1veFNOTVc3WHM1OTFuTF9zYkNsTndOeDZuZEdEYWpJMU1GbDNNUDliNmFwMng4TlRDV1hvUEpLeGVOUFBjSy0yVkdzUG9HaE01Z0QtWjVLMm5uX0phSTBIYUtkMUxF?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeDdYN2ZDOFFVQXlYX3hNbmUwVVI4SXUxM2FpSFQzZElLUnF4a0NuS0hHWjZZX1F6V3NXT2ZJcDd6ZEFfMTQ0VXFYNVFyeHlGeXhobFpPVmZ2ZUFQaEtZaVpHdF9TdmlVZzlkSGgtWXY2a0Zod2dTaEdVakh6NXRjQk9nT3lnRE1vVmpvQlhtNUpwbWhQMjZTeDBGcE9sQW5KLVkyUVJ2dDd4amxHOTVoMGFQMU8taUI5Smw2cFNGczVPdWdtUVJxVlctZUJzbUlnX3VHUVY4endCTmPSAeABQVVfeXFMUFpWX3FtUGY4dGxhNmpDYjVFVjFWTS1JWllfZ3R2LXcxelRMX3oydXVxY1d1RUJDdENUNGpKM2lsM0tXOHJOVWJ0WGlFbkNTOXVoTlhYdXM1dnBLRU5ybXl3T1pvWUo5LWdPampsdFJCOU5HdGJRblNFNV85RGdOUkhHY09JNHEzRENaVnpwU016ckFuazhEbFZSUjJaR1NCakdSNllMMlV1MWhtQW00VFpGQTRuUlMxS2g4R2xBcHNuaHIyT3RhaElQYmt0VDNrOUFfZkZfSVkyRVJ2SzBSc1U?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSmVKUWsyTEFDaDhIblMxdUh6b3RVdGJtMWhUSkFqb1F1bE5EZWVPUlVRNnRDNjJlYkptZHVQTGE2enh1LV9xNDNvckhrd2dwckRudkIxdkFfeTNEeUZuSVFaX0ZVS3lqTU9lZDQzV2pteXR1UGVUeTl5R1lnMUNra1BIOF85RWJNYUlTc0ozLWFFYzA1cm9naEcyemVwQjlZLWpIeDhBcHMxeVRCSl9mN3BTRWNkdFZVS0ZjUTFsTzdJdXFxXy1TajFYcmtmRFJRQ29sSm1JTWZ3RktR?oc=5"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1dXdm1WcUdsMjNCb1V2dFZWRldwMndCMjRUTzFValFTSHg0Z1RjOENUdExmVkl5b1BhZGRibGl1SHAzd01IWGxOVmtDb0sycDdaVWxuZjZETDEzOGp0UmdQeE0tQU9lZjhOZXpESEx3WmNCcTRkcDB5cTFaZHhvOXhxemt2X01sN3NncDNLTjhjSmwwVWtOS01rcThCUmtYcDMxZmJvNUlDZl9LMHFhckk4dF9BdUE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-19 20:20 IST",
+      "brief": "Video. A civic-infrastructure story. Covered by NDTV and The Times of India.",
+      "image": "images/video-caught-on-camera-truck-plunges-into-river-after-tyre-b.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "clat-2027-120-112-75-19-dainik-bhaskar",
+      "headline": "CLAT 2027 में पटना की शौर्यांशी बिहार टॉपर: 120 में से 112.75 अंक मिले, देश में 19वीं रैंक, नॉर्थ-ईस्ट जोन ... - Dainik Bhaskar",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXh4VmVuRnZSdU01YThQeFBNOHFFaVdXQ2pOSDFBX3ZiSm04cnB6bWdkeXlQd29ZZVdKU1FRV0hhOC1vRXZBeVBhQzFXei1NWE5WdTU1c2d5SDRVNWhnRzByWklIZ1AxblFjdDdXRmZBa3Y0SWs5a1Q4TUY2dlN3TXcxOURGWWZEYl9yZnp4Q3lWcjQ1YnRWN3diRUJ0bVFQRkdFdERTWGtiNVdndEow?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVG5QMkczbG45T3JnYWtlcjJ5X1M0dXFzZ1JnT0Y0YXRZSXlPMkNTRFlzdHdnZEFpUi1QZENBZlRKRVotX1BmTmRQY1dfTnkzRTZsaXN4bFhrQ3Jjc1BRbmFxMUM2UEFpM3RmR3pqTHFmQ3lWd1JHUzBLdU40MFRKaWVPbUFmV3c2N01IeEtqM0JiUWVYQ2xNUnJuVlRwTjlEQWl3b2oxN2ZnUENXZzJtbzV6ekZpSmtlQTc40gHAAUFVX3lxTE4wMll3Wi1jZlVUX0NDdlFwQjRrNGdPelMzRnRxVGlzbnMxUV9MWDRXTWdfSUVGdlVDb3ZMX0ZlNlNFVkxra0QzQ0N6ZnBUSjUtaTZzcnRJc090QzFCTWppLVZOb3Q5ZmpFQjVpajJ5bFFOQWZkOHN2UnBmcm9jNDNIWDBqQVl0SGtvUVJzMlozTmNQSEQ5U1hjMDRGVDZhMV84ekw5RXh1NFBrY1hZOWR2U2VGQlFnMDdBc3dibGM1Nw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-19 20:11 IST",
+      "brief": "CLAT 2027 में पटना की शौर्यांशी बिहार टॉपर: 120 में से 112.75 अंक मिले, देश में 19वीं रैंक, नॉर्थ-ईस्ट जोन ... इसे Jagran और Dainik Bhaskar ने रिपोर्ट किया है।",
+      "image": "images/clat-2027-120-112-75-19-dainik-bhaskar.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "patna-school-closed-today-19-8-dm-jagran-josh",
+      "headline": "Patna School Closed Today (19 दिसंबर): पटना में प्री-स्कूल, आंगनबाड़ी और 8वीं तक के स्कूल बंद, DM का आदेश जारी - Jagran Josh",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran Josh",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVhJVURkYnNjYm5xdUdINXprdS1vSlB0Nkc4R3VBbF9DNGd2U05vZHdocnNERVprTTEySUY1ZHdqd1RTR0MxZkJlc2lIeEUxQVdxTHh6eEF5M05sNlNMeEdfWDRzV0tVQkdoQVV5dERNQTBuTG9rX2ZFQWc0NEpVZmxReHpmWERBdTdyRWM2ejZMM0ZYTjFqbXpQbWZoYkIzX0RobUg4b1VydEd0LVZBVnQtMVlGTV9Lc05OcnFoYjdwUUJkS2l3NFdERmxOM01lN2h2bdIB2wFBVV95cUxNbzBNaTZxd2xHTC1WWEdjVkFoS0RDWFBEQjNjZDBZSU9FRlQ0a1MtLUZrYUZ2aU0xcEh5WkJ3TzVWWWRzblZVOE5qcWNmR1BPQXE1OGc5SXgzTTFCS3Q4elRPNkVDRGpRTVE0aGg2MndTS3FrTXNlbWZmWE9lSnhlRFA3LXFRNkoyMV9HSjVYTlV1U1B1VFI0dUIwM3J6UGNJWU04VWN1OEtWblM2ck9RY25rNmZVUDFUVXJiQjllOU1iSThMMnMyZHdpX2ljWk1SWWJnRnpTSGFpNmc?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0hKVmhzWTNIZDlmN1NWX0pqVU9TcEtHcWdwMy1scmYtN3VhclVHM1RiXzAwZnB1R1ZaQTd6dTVWSmt0RzFYZXBxeTVnLXpiVG9nZTBkbERKWjlVdy1xa3hnTllkYzZ6bDJ4XzJaZlduYkVPRkgwNW9qZzU0bmJfODJReU9iM0NrTl92ZDBoRzREekg4UmRuakxPckZZYUQ1dWNpR3BRQ2E2YThfOFoxTnRKdDE?oc=5"
+        },
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWjVBQWwyejJMMVoyWjQ1T2JDUzc2NnBHd1NfcWNuRW45UnBUMkZWaFRXTktWNE5OMk43cWRJSmFkR25HUFFFVHgwdUhOcDQ0WU5aRFpDMFh3NUdoekFYc1Iwd1Q1eTRwdmcya1AtRTRSTV9WSDZUNkU2VmlXZTVaeXNLaDJ5NFNwREg1a3htMmFuSnBJZFBXRjJyeHdGb0R4akZ6c0pucWd5cmtqZ0xUN3hkdVdIQzFvaXB4ZFAtTXBmRTJMUzdZetIBzgFBVV95cUxPM3hiWEM3cTkzWG9xSVhYMnNQSUI5a2Q0TXJvUUE4eFBpbjVEUV90OTZqaEMxUERBb2VWUkFkS2FYekM2WExlS0hvczV2a1dsRzNIeE03c1hZS1d2ZGdCRnNWVWZDS0x1MldkdFJUNC13OGFBd25VRU8xSFRmTXNpVG9zVjBKTjJrdV9Jc2czS241NXdSM21IbWhUUXFac2xFOVl2Z2I1cG8weWJYT3llMGlWYzJid1hxc1BIYlRtZXNqMkUwODFRYWlfYS1PQQ?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS284Z3BYSlpiMllsMkJmeVFja3dmc1lUN3M4eDBfY3J5Q2QtaFZ2THZfWGNhZTVZQlB1VEdFN3p0eWhaQ0s1emxuX2lmd3NBS3ZoREhZUkNQRTY0VWZKMHdnTk9aS3dIVDJPblAxc3BISDRYSTE4Zy1ZZmgtSkJRMjNjV282enZqU3ktMDBIcURFZVhoanpYVHdCZUZsdnZqZlZoLTB5cUg1VG1DQW13NlZUaklBV3ZIdmlzTEVR0gHDAUFVX3lxTE5TVU9NMVVCMlhSWWNTcEVRUmc1VTVubFlWY3ZtbFp1RUQ2U052dlkza0t2b2R2SnRxMmphVmdtNE80VmZBWmluRE9YaGV6U0tpeUJBZWgxaEdlY0ZvUk53M29ZUnNJajVmS0U0S2NyLTJYMnpUZmpnUmRNbzZ1U0xqdEZVVEUxNlRTcDl5dEZEdzlQTFVramNhNnUwcVM4cS1qdHAyOFJjcmVRWWNLYlRjUUl2aEJtSGszV245bkpyX2tEYw?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZl80aDZWa0JMdHhiU2M4SFF4ZllvQXkzbDN0VnRnZ1hNSHJvR1hseDBaUFk4ZW9INVNzbXlCczJvMGk2cnhFWVZfTmlJV2xQVU95b0NaWms5dXJYZkxzbWV1NFNjX3VFa3RYZldqTllFaWEwLVNOZjdnUmE2T2ZJODRxV3BJbkh3OEtUdGtyb25IcUtMbUtJVGYyWVIzWEY3YlFvUHpUWTdyZ2_SAbABQVVfeXFMTk1Kcll2aDZpQUowbElPZjBUUGVmaHhhTnBXNU1nbnExWVMxOFVLZ2NPVUNyX0xSSUtuaEltUm10OE1GczJxWFpENjFVRWI0dXRxRl9zczJQX0x3Q1kxNjdBemJQTUFKeTZ1YTE2T0gtYjlFUmVKUmNnODNvZ2NVN0d1RE12aGRvUTltek1QRFNMTnYxZ3hUSGJfVTAtRElXTjBhRHlaa0JkbXVfV3ZHV3Y?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/patna-dm-orders-closure-of-schools-up-to-class-8-on-december-19-due-to-severe-cold-wave-3229015"
+        },
+        {
+          "outlet": "India TV Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTW56OXg5VFRDbTVZeUgwd1BJOElaWUJMb0E0QWZtTEFOYXc2bUFpV3cxZURVWkNJaDY5Y255YnNPdXFVb1l6MzRGaldlUXphQklpbGtVeXRubE1UNnRxUVdTWlJsbGNTSTc1OGE5NDBOb3g2RlNVTGZZSllPYkVWa05pTXBPaVpKOUl2YlNWTzYxRGZUVmxNYnhpWDlpZzUwZFo5NHBXUUdqbm93dVprTUJkVHU2aUlUbHJlMEtOQWpIMzRTY3oxUnczNnZwQ1RkNXRn0gHYAUFVX3lxTE82OExyMDc4WXNBS3JhVjhMU1ozR0JsbzJVcjdHZ2pTUnZrVEUyS3NzRnl4SGpmUXlyYnNydWdTRE50RnVSNVRnZnhpR1pwVURXX1E1ZjZrb1gtVzA0Y2VwZnAzNGp0bmhMVlpYMHdLVTROVTZtanlTS0xDeUV5RzBFbHRsd3k5Y1BmSW9xRXVuTmhOQUNPdno2QUN4Q1ItOFRQYkg2Ylk2WE5qZGsxZnZsVVNrSnhCTWV6eE5zYko5aGs2cUZmR2kyTFVJYW9fYXhYR2w4cVlPRg?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUnIzTXhXZWZiR2hsQlY3MW15UE5EZWY3NHphZzIyRVhkM3ZqSnNvdWNfMmE3ZzE1RHFPcFFOMUF1Ymo3T3h2N2RJbjV4OEx0bnBrSldLTnNvU1YtbktWamhzOG1yelNEX3ZUS1dheDcxdTVDWHhLUDViYlVsUnVSTHY3b0ZjR256RnNmV1lXSmk1MTVwX0UtTFVraXFjMTFGdUxKQXhxa0hudWZ4aGF1VUxXUjZaNVJLZjlmQkZGc2s5SzVZV0wwZ0QzWEfSAdIBQVVfeXFMUFc0M3hhQWw5QnlYRVRnZ3dsLU5ZblY5VndVY01sbDd2OExHaUE2SWowRDlnSXlzMzZkdTBoY2FJNW1uMklFNkNlbWFTOEQwM1dLM0dqVGpCVWVVOWJ1OU5kOWkzb3dfdUhSVlpZR3pyUXV0ZmxhNXVXWGpzU3hWcDNtS19LbXRranZBUi1HZDBza09XSEFlS1VqNEQwRzJfT0liQ3dFM0Fjckl1SnFPU2FpQXpHN3R1QzJZdG56R0FObDRCYml2ZkM4SkZvLUU2cTFB?oc=5"
+        }
+      ],
+      "source_count": 7,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-19 20:10 IST",
+      "brief": "Patna School Closed Today (19 दिसंबर): पटना में प्री-स्कूल, आंगनबाड़ी और 8वीं तक के स्कूल बंद, DM का आदेश जारी। शिक्षा से जुड़ी ख़बर। इसे 7 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran Josh और Jagran शामिल हैं।",
+      "image": "images/patna-school-closed-today-19-8-dm-jagran-josh.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "gold-rate-today-in-patna-december-18-check-24k-22k-and-18k-g",
+      "headline": "Gold Rate Today In Patna, December 18: Check 24K, 22K And 18K Gold Prices In Gaya And Other Top Bihar Cities - NDTV Profit",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Kotak Neo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xaVF1LWp5Tl9BWHh3VWJabU03dGZpd00wYndKN3hERHozTVZfVGM2NEtjcGI4OFBvaEYzMzZHaEFkamtIakdlMDNJcURvMWhwWXI1VEx3Mkp3T181aHRMU1A4SXRjV1BUUU1uXzFHQmhfbTg?oc=5"
+        },
+        {
+          "outlet": "Kotak Neo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1MlBCSmdMTTFlY2tvaFZjQWtKWlRFdzNRc1EtYkZKYU5RVDFFcnNrZjRvOTVNZlZ5c0Y0dXpZQkhyeXpmamcwb3hsWEl6R0U5Q21DUXhhbE9EVWkwU09EVFpfeWF2ZEhKLWQtQURB?oc=5"
+        },
+        {
+          "outlet": "Kotak Neo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJaHJUNmhjSzF1TG02LVY4UUtaN01ibWhWNWtaS2lNaDFMT3pYeEtYTG9IQXlsSHExbDYwX2JRWlpvYXZxVHRCQmtRTjR2TmJKZ3Q1Y1RhMWpEQWVZOFdIdDhOZkU2TkZKaXdqZlNB?oc=5"
+        },
+        {
+          "outlet": "NDTV Profit",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOanc0ZE9SY2Y1YkozcVk5d2lDLWJBa1VPNFROTU4wakhjLWFGMGEtRXJYU0VBQWVvOWVaOXlQX1FfRDJhekNkTWJwYUVCZk5uMVdkSW0ybVd5b0wybk1lNngwZnRIcFdkR0tOUjZTbVlyZG9vZjlLdkt0X2NoYVMwaDh5RXZROFpQTlUtUmIwLVJLNnB5eU5teHdwXzNNbXEyNHNLNHQwSHBDVW1YLXN1ZTI1MHdkY1k4Mnhwa01GNHB0MGpGT1M0Nmp30gHSAUFVX3lxTE1LOFJ2LWpLOEVYamV2UVEtTTRQMjVFTlVzalN0SHdzZkNsbms4T3F4bHBGcGQ2aW1oU1VKVXo5VTg5dk5IYzkzNzh1TmZUd3g1MWVBZ19MSlhhUnpfRG1lM212VTUwMU1kd0xUekVneUg4ZVZvdWxIVW1IdlJzN0lvMHpyY1hDVDRkN1Fjbk5uYm15TUY1bTg0eXgzSHZiQm1ScllWeE1PZUc2RXREckVOcUM4UzNlMFh5ZnpOMVhMWHBGeTV4ZTk3dlRqVlhTcklUZw?oc=5"
+        },
+        {
+          "outlet": "NDTV Profit",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcVJJYmR6bmRRSWMtNjcxSE1FMUpTVGhvY0hWYlZTSUtrUlJoN1VVWklycmd6cUlZOUZHWHhMU2J2aEo1TnpUbFdOeER1aC1jdXhRaW5JQWczcFBxRWxOT2VKR1dVWU9xTF9ibnIzT0RHSG1HUmVyWmstMVhsQ0N6U3ZTNEtvQjVqSjJzOHczX0tXV2dYUUhHT0Nmb0xOcml5VmZrZ2xybFA0NHI0RTBjbHhCZENYZDlYakVSdFRXYk9maC05WVFiR3Bn0gHSAUFVX3lxTE1TYWMyWTBkejVoUzdMLUVNYnZMazJZdnY4SWhQWmhlcU1tV2RoQ0hHLVE5WkNNdHp1cmRCUkpGTmUtb2s3eHNzLUZRaUswcEpXNEoxMzNSTVNzVmVVa0RVWUFITlNiOUY0NXlGVC1LSjdiRkY5Tms3NmtjTDR2OW95V3pGc0RaNy1SWnlSdE5jdWJudHdNdUhJMEs1UjQxV2ZBOVhLeF9JS29hVFRmQTVQYkh5WWt6azJfMEt1Q1Q1Q1dSZy1Oc1JGVkZXUE1sLTMtdw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-19 19:20 IST",
+      "brief": "Gold Rate Today In Patna, December 18: Check 24K, 22K And 18K Gold Prices In Gaya And Other Top Bihar Cities. Covered by Kotak Neo and NDTV Profit.",
+      "image": "images/gold-rate-today-in-patna-december-18-check-24k-22k-and-18k-g.jpg",
       "image_kind": "photo"
     },
     {
@@ -460,22 +507,65 @@
       ],
       "sources": [
         {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSXd1VXJpVVZQUVFWbUFYLVQzblV2OEppdWpXeGxucXFVM0c1WTFySi02SWFidE9ZZHNSTE02UXA3Yl92cUNmbHlLYmppd0Ixd2VqLW1TMVYxSXY3NlJZbEduQWpjRnhWU2NuX3RVUU9QOWxZNlFMdzlpTVVjdkxWUl9rYzg5Y1FBMGplaVRiSFFqMVFSbGtNNGNxa3gtNVk3U2doZjBPMTVzVVc1UG41R2gwS3l0amw5N3dUdE1UYTBSSFZJdmV2RTdOajN4SlBLQ1HSAdcBQVVfeXFMT1VqNER4djl2c0N3QklKUXNnYjk2VTl4LTk1bnNIaFpUZzBfQmFaTnZoOXBndzVQYVhxYUxLZUlhdFc5SmRmRTlhWGYweko1elk3TVk5YkRRbnlaVmFZR3RhZEtsREN1VHJ6R3lZaXVLRGtncjZjbmFjdHk2T1JXbDRUejZXVnBxS0NvRXNPWWZIOW5sQ0RlbWVjQ1N2SllFdmp0YmNJV04zTF9fbm1STzduWmFHVlR6VXByQnpwcWx3YWRSeEdKb1V0ZTJodVBqaUVCU1lwN00?oc=5"
-        },
-        {
           "outlet": "Outlook India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcV9DMktMYWNnRjhZOUNneWNfMllBNXo4TjdwNlpiSUZVb2c0aWg4bFFUOWN2dTFYaUNMd3JEdkRIZUx5RWowWHlaX21aMlRTeS01R2ZSeFY5OTFVS05LRjBDa3g2OGdQOVVaRGE4WlNER016S2h5MTZPVm9vUmJUQkpqUmd3WHBZNVFoQ0ExaVA2ck9CWUhPOVRXNUFSN1dLMkJkcUtyYTZoOXd1aFBJSWdFLTY1SW1vN3VlN3RBNGlldw?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSXd1VXJpVVZQUVFWbUFYLVQzblV2OEppdWpXeGxucXFVM0c1WTFySi02SWFidE9ZZHNSTE02UXA3Yl92cUNmbHlLYmppd0Ixd2VqLW1TMVYxSXY3NlJZbEduQWpjRnhWU2NuX3RVUU9QOWxZNlFMdzlpTVVjdkxWUl9rYzg5Y1FBMGplaVRiSFFqMVFSbGtNNGNxa3gtNVk3U2doZjBPMTVzVVc1UG41R2gwS3l0amw5N3dUdE1UYTBSSFZJdmV2RTdOajN4SlBLQ1HSAdcBQVVfeXFMT1VqNER4djl2c0N3QklKUXNnYjk2VTl4LTk1bnNIaFpUZzBfQmFaTnZoOXBndzVQYVhxYUxLZUlhdFc5SmRmRTlhWGYweko1elk3TVk5YkRRbnlaVmFZR3RhZEtsREN1VHJ6R3lZaXVLRGtncjZjbmFjdHk2T1JXbDRUejZXVnBxS0NvRXNPWWZIOW5sQ0RlbWVjQ1N2SllFdmp0YmNJV04zTF9fbm1STzduWmFHVlR6VXByQnpwcWx3YWRSeEdKb1V0ZTJodVBqaUVCU1lwN00?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-19 18:01 IST",
-      "brief": "From Patna To Bengaluru: LPT Students Shine In CLAT 2027 All Across India. An education-related story. Covered by The Times of India and Outlook India.",
+      "brief": "From Patna To Bengaluru: LPT Students Shine In CLAT 2027 All Across India. An education-related story. Covered by Outlook India and The Times of India.",
       "image": "images/from-patna-to-bengaluru-lpt-students-shine-in-clat-2027-all-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-youth-congress-targets-tejashwi-yadav-sends-rs-101-mon",
+      "headline": "Bihar Youth Congress targets Tejashwi Yadav, sends Rs 101 money orders over RJD's stand on delimitation Bill - Deccan Herald",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM1R5ZjNJdnoyQmc4a1hYTENJWm9JNGtJdGoyZkdscEt2WVdRSmNTdEtFcklCNHBXTkNLQXFfNEgwcmdLRkZrdGgzR3EzSE5qSmNiakJqYlloajBZQ01BQ3hXQXJ0NkFieW5IYk1TeHlVLUxCV1VUM3d4UFpvVmN2c2M0b2VReEVsU21wTlhyVjJmTkdzUGFLUUJ5eUQtNTF0SWtrQUNvN0hwM2RGbVJHZlFoclE2OEVQNnFQSmJNOUZZNXUxTUN6WklMd9IB0AFBVV95cUxNUjQ4Q21hMlhDcjlVYmFRanczNHBaVE1IajZFR2lkTm1NanhlSzlhRGNmYTMzcEx2ZTVIaUNoXzdVbS1Kc2c5SE5KeDd4bjlrS2hzS0l0RVR2aHFQVzk5ZUxocXpiajU1ZkxabjNlT05EWGREcUtjd3E3NXFRc1VmQ0dEdG9zeHFGd19qMlRxOXFuYjNSQ0dEVWdKTXF0Rm40ZmR4SXNDMFkzVFpWMXEwb0Q4UXpoTFNYOWw1SmEzSFl2SThoWHY0R3ZYTDRMMzhr?oc=5"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdmZESGoyVkFfUkhacXctRURlTzhfRnNGYmpFYVdUeW8yV2w2XzJDVDg0RGVxSzdWaFBrd3BSZGMzSnR1Z2o2emM3ZWh3YldhdjZDUGdtbENCRklvSkwwb0NDUDJTbWtONE5Db0lORldiNkZ1Qi1mbUYtV2hSTVE5ZHl5QTJvTmJqVWZvQmlsWno2SmhDVWhJN1FncV9qNVU1NFg5b25DdjROOHdwazJvcjktbUlaczNtb05ESUJrMmNJLWJobmxFRlNVblFjd05iQzBxTVhQcFNvVWJtbVlhd0ZrZUhYc2ZxcEdpVXJHZmplZjRt0gH7AUFVX3lxTE5uTkZyTHB1S21LNndEa21xZk5BN0ZIRWtHcmlXUHJJRGZ3TWN0WTlabl9kUFQyWVVCdEw4NV9ERUVlS3pqLS1pSV9nNGlPbF82aWs4Umd5enNVV05YNko3SlBaRUlsMUdWeHNIc0J2Rk94UjFzeEFrWkl0N241VEg5T082N1VVMGptLUItY0FFdWx2anpsRWtyeHB0WEdvWmVQRnVtT09PYnM0d2RrN1VtVlh0NDF4eXRRSUx2b0xKSTFoZDZFOHJfeDQzVkZXRzIzVTRsc2dWMWdPU1otVl9OX2pQNHpiY29vdHNkMVFsdGUtRExIUjd5ejVF?oc=5"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYXNjOEhLUXB3TUV6RlZBa1VJOFJGVURHM0o4UWFodVNDMGp3QlpFUE92czhxc3hSb3c5bjU1Y3FVMkZXV25kSEpMLXFKR2F0TU9wV3hmbkk3MzhTQ19wcHptWlBQc3NzRC1FOUZJQ3IyRTBzX0hlUVZyaldvaEhyd09nTGhUZVBoTk9ITHFYc2FOM2pPb3ZwY3hxWFNwZ3pKZm40TGtIZFJfa1NqNWJuUEFrT2R4ZlBEaS1rZzYzUTZuS2FBVk1FTEpMSGZ6N1BqSzZERms3YlE1a18tdHgwTVBFYUpTbUVyaGlB?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOOVhmSjBoZ25HV05pTjZ5Mm5XalI1NEFIZDB0ak1rYkczMVl6al9aaExQbnZ5N1dWdy1OVEZQZ2lmOFJCR3huM1Z1MC1jaFpvbjRLMUFZYWtxMW1QS29WbmQxSVZ4WDluclg3MndsZzRQTnM3bm50X0g2ZzdVbW9za201VGtLU2t4azI2SFdXUnVEM09Yd095RS1iWFJDcHJ1WlNLdHY5Tl9JeEVpTnJDbkZSLXliMnEtcTg0SEJRbGdXTWpFZUJfZTFxZWtHVk9HbHRNVEM5SGZyZ1FDVURvLXVJUlNtRFdkenVDUkdPRktNNmhNaVRjSzdWSm5HNUprU0ZrZ3lXMmN1S2hK0gGPAkFVX3lxTE1WTEhDSDZ1UlBGUWExblpZLXFCZ3RNZ0M2WkNJZWkzM2paaHBNYzVPckRSUDBMaWpXUERDTVJjZkt2UUo3WkdzMW04aXF4U21EZlQ3NWlBNmswM0F1SXJCNnhHZEs0cFFBU3pwZGJ3eGtjX2J2SC1oMl9MYkZ5eHdZVmtKZk9SdzNBbHM5bDl1TV9sT19CSTJIdjA2c2RQemstX21xblNPZElLTC1ibkVEdWtqRTZEaVRidTNVNFNUQ082UGpiaW5HR2c0Qi1id3dWdHZLcnl3Sl9RNzFBMmtfaW9ROUphbW82VzFMcXNMdEtQZ3BPbnY3czBOUV9XWEV1R0FYcjVXX3ZOZjlBRUU?oc=5"
+        },
+        {
+          "outlet": "The Hans India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQamlhcTM0aTBpMFRNOXVSUzlmN29ld0I2YWFkczdtRkZhNXBjaHl0N2ZEWEpkazM2VUtlcjVFeEY1NWRwcTlNN1dzZFN0YnpqZlZ0dUg5Nm9LWnZLdmstN19vRlNLN2Y3WWxjS2xoMGNfcV9ReWh4OEpmU2VUamhTTHRVd2pRWUMyQWJ5N2NLOWlGMWt1anl5aUhmR1dtR1NZTTZKX2lmZjM2Nkl0c2taUUVDdngtUXRJTXdLc2RidVhqNndpWmlnT2J4S1JJUzZQZVJYajZoQThQTk51VkhhZdIB5gFBVV95cUxPb1FITzlfaC1wbktibFNEX2d1SDlRNm5QcWtKeEVvc25MaU5wQkNVTjZXWFlabXhpenk1MHVNZU5BUkF5d19JMXYwV1ZubzNsNFJCRlM3djNNMjliMC1CWTA4UVZxY3FZMG52S1VXMk1OQzRTdWFIdmtMZ05BM0F1M2Jhck40UDU3SE5ycGIzc3A1WWV5eFJMQXdtNUJSOERFMVQtakxDenJsM1RmOWw0UFdfenM5TDVsMFVPSlptM3p0OXFrUjJRY0puTlNKeDExT1JYTHYteFI3MVJtMy0xOGhJUHl5UQ?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-19 17:39 IST",
+      "brief": "Bihar Youth Congress targets Tejashwi Yadav, sends Rs 101 money orders over RJD's stand on delimitation Bill. A politics-related story. Covered by 5 outlets, including ThePrint and The Hindu.",
+      "image": "images/bihar-youth-congress-targets-tejashwi-yadav-sends-rs-101-mon.jpg",
       "image_kind": "photo"
     },
     {
@@ -498,9 +588,9 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX1M2YjBEYlNqLVZnbC1icS1uV3VKOVpITko1LVJqNTQ2eWx0cXBPUWFlOThqUnJVUkF2RUEzY1Q3MUZDVmpueE9LQ1VtdUFsUk9PbHcwaVYxRW91RTVCdXY4RWJCYzFhanlLSVB4anZ5c0dhSHk3LVZnVnQtRGNVaVdfdVdnTVkwbDMyUUg4U2VCOWF1WkNES05MemlSM2VaaF91QThvMENfdk5PdUIwTndycngzbXcwcElBZmR4RUp5RThu0gHKAUFVX3lxTE81Tmd0X2hITEd4TU1rZ2l1ZkstbkVMRVpiWWdZcmJNM0NCVDJ6ZnRUMWo4UENCNENBbXVUUXMtcFFLZmdYZ3pfV3VBaTBfSTJTdzdJNjdhOFUya09mUUpwbHA4WVZyWnh2R2doN2lVR25mUFFQQmg2YW5TUDRhaDNoOTJjelh1SElOTlVud3JKSDctMmVUd00yMmlNUlF3WGZrdEE2U2MwZmVQLWFHNC0zY2VzbVppUFJvMFRWRWhETmFBZ3ZzQndCQ2c?oc=5"
         },
         {
-          "outlet": "The Hindu",
+          "outlet": "Rediff.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFJVWlRM0IxYWxZMnFvU3diQ0NYRHBTZnYxU0stY2JQcDRCUEI1ZFdheHcxaFNHeHJDVUJIRU1SZ0pDYmxuaE5sUEZEM2VoSVd4dWxHX0tiS25uY1h0UEd0Tm4wR3JhV1Y3ejNpdUQtMWZ0OUxZYnFyVF9KNFdnelBDbzM0MkJVUEhvOE96d202Nlp2QlExaXJNejRpY0hEWXlRX0dad3EtRUpNVDJNaVZkX1BMaVpjUVHSAcABQVVfeXFMUExSMFFpdlhqNFAtajhSVlVPUXJvNF9kQmJINndJUmhzTDdxbnViY19zLW1DYk44elVEa0Rfa2k0UjNHelZ1Z2hSYTl1eGR4VVhpcmZOUGlweWw1UHRUdmtxdEpXYkdDWnpGZGpTNXBvcnh6Q1JBVnFnRUIzcEQ0eVEtVnVYN292eUV6N3haWGNpN0E5RnlSUFNkbFN0bkdCOUcxZDBjUjN3MkpweXBxaGhOZlpkeXhXNDNMOXVIanZf?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczRmcEYtc0UzQ1lrcEFFejBTQWJzZ0d0dVFUMGhlVjBvUkxBRURfVUdjSXQ5eE1GQUF6R19WSFBuWE5Va1l1MGdKN2lUdExvT2lQMUhwSm9rNmU4X3VwVTR6NmxOenVIWXlRNnZBX0hEMXg1eWtWdnQzcmxUbE5jUExab1Y1amVWdDJXU082eS1Na1BiMm5samVUU1B2dkliRkVyUHFra0htMHU5TjlnUDFsMWtjdE83MzBSenpsanU5dFRValJKXy1VMzlVWVgzSUVvVUNZMThpS3A1bnEzc3RRdnd1c0dad0JaYXFoVQ?oc=5"
         },
         {
           "outlet": "ThePrint",
@@ -508,75 +598,32 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYkt3R080YjdSMU5EdEI5bFByV1owdU51QUlSM21hYmpJVHJIb1kwdE5tNlhGUlpkNG54cmNZaUhYblhEQXZkRGdfZWY2M0QwU0ZpcUk1Y0VkQzNxTVYzOS1WaDhrb0diRVVvTEJHaFc4Wjl0X0F0UDBVOVdoSEZ0d0daWGM1SDVCWDM5MGdOeFpKMzF5amZQVlJZM29XdXIwM2tSclVjRW1nNkJXY2ZrRFlMVDZOUUlBczVRbXIzMNIBxAFBVV95cUxOU2lEV1ZnMFRmQ1dsZ0FDQ3E4M195QnBxVXlta1p3SmZ2Yl9NaEFPZXkwcEFFUkN3SUhHaE9jNnl6MDlJSzJ6dVhyYzRueGpJVFpzVEV1VlpWZ19TS1dUT3RraGlTazRCN0VBaVJETUk0TlZESy01WVBTcms4NmQ4SXNpVURZNVhDdnBhN0ZIVXA3bnZhMDFLS2VpTGxzN0ZQVG51WF93ZjFfcmdPbC13YUVRTHl1eGdHTkxMMkV5SENmYi1J?oc=5"
         },
         {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaG1SQk8yVy1FM2V2aHE2TWdHbVRYUkpjMW4wZV9xajh4M1pUVlBiTjR3V0dDenNuRV9QSkVfU21YTjlPMzE1VDlYS1ZoeTN0VFVtYm1PN2tCQ0k2djNHMnltY3FXS1duM2FURnBVUl9DeEhfRHp1eHViR0tkZ3hjUnhTbGdYelg5TVZSZ0E4V1BTcHVIQlhJNm9CbXZ4U2hGY0FrV2diejNGbDDSAbMBQVVfeXFMTkdqSjVxOUR1dklPWDcyVWpOdko2SWZ5clRCUldwTUNmUEZiai14Z3lNdzkxNUZPUnlHV3NqM0ZFbGxmTUdzUG1VUTU2aUpSS1ZHQVU1ZF9qN05VSXpIMXgyTm1fdkQzTGlJOTRJOWxkQlV6MElxZ1o0cGdYVkVQSFhFUkFLMExDQ2tPUlVJaUZtTHpyN21xcmQ1NWF5Q1hZYXBlUEFVb0h5c1JpUThYUWs2Nkk?oc=5"
-        },
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOczRmcEYtc0UzQ1lrcEFFejBTQWJzZ0d0dVFUMGhlVjBvUkxBRURfVUdjSXQ5eE1GQUF6R19WSFBuWE5Va1l1MGdKN2lUdExvT2lQMUhwSm9rNmU4X3VwVTR6NmxOenVIWXlRNnZBX0hEMXg1eWtWdnQzcmxUbE5jUExab1Y1amVWdDJXU082eS1Na1BiMm5samVUU1B2dkliRkVyUHFra0htMHU5TjlnUDFsMWtjdE83MzBSenpsanU5dFRValJKXy1VMzlVWVgzSUVvVUNZMThpS3A1bnEzc3RRdnd1c0dad0JaYXFoVQ?oc=5"
-        },
-        {
           "outlet": "The New Indian Express",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkhkRDNhWFlrbnNVeDhpS3BlWkYyOTludzBuaWpEd3FybGNic0pYR3E1V1RYdWszYkYzNGxaMnpQaHRWLUtiSlJjdmE5MHdVeTE5U0NxaUQ0SkhTSlByQlFJMnFWbGJiWWoyeEszUzZGYUNtOU1mNWdXZkJWY25nZmZ1UUJRbE9xcU9OSVhqQU0taEpHX3VDYld3cUV1VXVCRjNTNUNhNW9MR0Q5bDlsT3dJaDBFUdIBwwFBVV95cUxOUUhoSTU3bTdNZXFGUUlkTXlPelhyQnJwaU5HS0JLWjFhYkZ0bjNqT3NuQ1dRSk5sY2s3YVBPMkQxdEYwTTZqSkVTQnRtOWxvZHVFWjltc3pYOU5WM0tGTHNya1ZTWFd2bzF4SE9FM3p6bUhlQ2c3S0NrZk9FWXhXMXdHV0luREFCRnlrNTZsY1JEdkxXU0ZTRU1FcXBvTExUaEpDRFVGTm5WVi11XzRZRTBENTF1VXY5T0FJSTlGeFFBTUU?oc=5"
         },
         {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVFJVWlRM0IxYWxZMnFvU3diQ0NYRHBTZnYxU0stY2JQcDRCUEI1ZFdheHcxaFNHeHJDVUJIRU1SZ0pDYmxuaE5sUEZEM2VoSVd4dWxHX0tiS25uY1h0UEd0Tm4wR3JhV1Y3ejNpdUQtMWZ0OUxZYnFyVF9KNFdnelBDbzM0MkJVUEhvOE96d202Nlp2QlExaXJNejRpY0hEWXlRX0dad3EtRUpNVDJNaVZkX1BMaVpjUVHSAcABQVVfeXFMUExSMFFpdlhqNFAtajhSVlVPUXJvNF9kQmJINndJUmhzTDdxbnViY19zLW1DYk44elVEa0Rfa2k0UjNHelZ1Z2hSYTl1eGR4VVhpcmZOUGlweWw1UHRUdmtxdEpXYkdDWnpGZGpTNXBvcnh6Q1JBVnFnRUIzcEQ0eVEtVnVYN292eUV6N3haWGNpN0E5RnlSUFNkbFN0bkdCOUcxZDBjUjN3MkpweXBxaGhOZlpkeXhXNDNMOXVIanZf?oc=5"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaG1SQk8yVy1FM2V2aHE2TWdHbVRYUkpjMW4wZV9xajh4M1pUVlBiTjR3V0dDenNuRV9QSkVfU21YTjlPMzE1VDlYS1ZoeTN0VFVtYm1PN2tCQ0k2djNHMnltY3FXS1duM2FURnBVUl9DeEhfRHp1eHViR0tkZ3hjUnhTbGdYelg5TVZSZ0E4V1BTcHVIQlhJNm9CbXZ4U2hGY0FrV2diejNGbDDSAbMBQVVfeXFMTkdqSjVxOUR1dklPWDcyVWpOdko2SWZ5clRCUldwTUNmUEZiai14Z3lNdzkxNUZPUnlHV3NqM0ZFbGxmTUdzUG1VUTU2aUpSS1ZHQVU1ZF9qN05VSXpIMXgyTm1fdkQzTGlJOTRJOWxkQlV6MElxZ1o0cGdYVkVQSFhFUkFLMExDQ2tPUlVJaUZtTHpyN21xcmQ1NWF5Q1hZYXBlUEFVb0h5c1JpUThYUWs2Nkk?oc=5"
+        },
+        {
           "outlet": "The Statesman",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOelNyTXdzbExKc3VGOWtiUFd0WUdXSW96NHpaZGlvbmt0Y3pFQm5nWXVHUEJ6VVhQTlhmMXBNRE5FMGJ0Y0JaTEpSd1JQZExnVG9pSHpObmFiZ3E0OTZUcVJRYWxNRDA4OGJvdE50NTJCcmpkVXdOZkNzLXRLRHYxR09vVm1wNTkzQTdVMTJEZG54cVphenFZLWx0cEMxaXFmb2YydEtkWk9fYjJQWnpOME91eEpueFlRYktzOFZZbG1TYUowVmVsd1NfbnRSN2th0gHWAUFVX3lxTE5HS0VCa291YzhucFpKSGU1NHpGbmpKZF9IbC1jM0hwbUFiemN1UUwxOGgzTkhJckxkdFNOR2xlLXpaVlFMS2J0WmlUNURzaVdlekJqQTNuZUJEejVXT1RhX3RxX0JJYkpBOU1FaHF0VmV3d3lkQ2xoVnFJVC1Xck1NTktqTjJVaVRJNXY5azJPR21GRTdZYl85ZWxXTS1CS2dGUUMzYloyYms2bURWcUJ1VFVGSW95ZVczUGIwbWJ3T0FkQjMzLWlwd1J3STF5X09QOWdTVEE?oc=5"
-        },
-        {
-          "outlet": "Mathrubhumi English",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdjZha3RQUUpBX1BFWldCQTFhbTlkQkRMeXpxd0ZIWW5YNnBsdThTWnJQVjY3WjBIVjlPTVJqdFcxNm9KYkdYekQzckx2dm1md1FHVTNoQU41UU1iMVNUeDkwdktRaVJCWTZWUVFocTJtczhMRG5XQzB0aE1NUlpfZzg1ZTFVMFRjRlJEVll2aDU5N3FKbDFhb1laTE0tN2N6RHV3atIBqgFBVV95cUxPbE1tLW5Ua2l3ck1qd1dWa0cwYjRwWGVDQmt0Qzk3U29od0lYWE51TGdRWkU5WEF4N1dRUE95NFBTZ2Y3M1ZvR1c4N2UzQl9zZTlzeXVCUjhjX09YcXZpNXJYZDl5c1E0dkc3dE5BeFp6UGtMaTU4eVdBa2xDU1p4bEtmWWY2b2NyNEJyczZKR1JHYmloeDhPaGh0Smt4NTd1RzF2b0FDcnR0Zw?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-19 17:38 IST",
-      "brief": "Three dead in Bihar’s Vaishali: What police have revealed about the suspected gang war. A crime-related story. Covered by 8 outlets, including The Times of India and The Hindu.",
+      "brief": "Three dead in Bihar’s Vaishali: What police have revealed about the suspected gang war. A crime-related story. Covered by 7 outlets, including The Times of India and Rediff.com.",
       "image": "images/three-dead-in-bihar-s-vaishali-what-police-have-revealed-abo.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-youth-congress-targets-tejashwi-yadav-sends-rs-101-mon",
-      "headline": "Bihar Youth Congress targets Tejashwi Yadav, sends Rs 101 money orders over RJD's stand on delimitation Bill - Deccan Herald",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "politics"
-      ],
-      "sources": [
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM1R5ZjNJdnoyQmc4a1hYTENJWm9JNGtJdGoyZkdscEt2WVdRSmNTdEtFcklCNHBXTkNLQXFfNEgwcmdLRkZrdGgzR3EzSE5qSmNiakJqYlloajBZQ01BQ3hXQXJ0NkFieW5IYk1TeHlVLUxCV1VUM3d4UFpvVmN2c2M0b2VReEVsU21wTlhyVjJmTkdzUGFLUUJ5eUQtNTF0SWtrQUNvN0hwM2RGbVJHZlFoclE2OEVQNnFQSmJNOUZZNXUxTUN6WklMd9IB0AFBVV95cUxNUjQ4Q21hMlhDcjlVYmFRanczNHBaVE1IajZFR2lkTm1NanhlSzlhRGNmYTMzcEx2ZTVIaUNoXzdVbS1Kc2c5SE5KeDd4bjlrS2hzS0l0RVR2aHFQVzk5ZUxocXpiajU1ZkxabjNlT05EWGREcUtjd3E3NXFRc1VmQ0dEdG9zeHFGd19qMlRxOXFuYjNSQ0dEVWdKTXF0Rm40ZmR4SXNDMFkzVFpWMXEwb0Q4UXpoTFNYOWw1SmEzSFl2SThoWHY0R3ZYTDRMMzhr?oc=5"
-        },
-        {
-          "outlet": "Deccan Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYXNjOEhLUXB3TUV6RlZBa1VJOFJGVURHM0o4UWFodVNDMGp3QlpFUE92czhxc3hSb3c5bjU1Y3FVMkZXV25kSEpMLXFKR2F0TU9wV3hmbkk3MzhTQ19wcHptWlBQc3NzRC1FOUZJQ3IyRTBzX0hlUVZyaldvaEhyd09nTGhUZVBoTk9ITHFYc2FOM2pPb3ZwY3hxWFNwZ3pKZm40TGtIZFJfa1NqNWJuUEFrT2R4ZlBEaS1rZzYzUTZuS2FBVk1FTEpMSGZ6N1BqSzZERms3YlE1a18tdHgwTVBFYUpTbUVyaGlB?oc=5"
-        },
-        {
-          "outlet": "The Hans India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQamlhcTM0aTBpMFRNOXVSUzlmN29ld0I2YWFkczdtRkZhNXBjaHl0N2ZEWEpkazM2VUtlcjVFeEY1NWRwcTlNN1dzZFN0YnpqZlZ0dUg5Nm9LWnZLdmstN19vRlNLN2Y3WWxjS2xoMGNfcV9ReWh4OEpmU2VUamhTTHRVd2pRWUMyQWJ5N2NLOWlGMWt1anl5aUhmR1dtR1NZTTZKX2lmZjM2Nkl0c2taUUVDdngtUXRJTXdLc2RidVhqNndpWmlnT2J4S1JJUzZQZVJYajZoQThQTk51VkhhZdIB5gFBVV95cUxPb1FITzlfaC1wbktibFNEX2d1SDlRNm5QcWtKeEVvc25MaU5wQkNVTjZXWFlabXhpenk1MHVNZU5BUkF5d19JMXYwV1ZubzNsNFJCRlM3djNNMjliMC1CWTA4UVZxY3FZMG52S1VXMk1OQzRTdWFIdmtMZ05BM0F1M2Jhck40UDU3SE5ycGIzc3A1WWV5eFJMQXdtNUJSOERFMVQtakxDenJsM1RmOWw0UFdfenM5TDVsMFVPSlptM3p0OXFrUjJRY0puTlNKeDExT1JYTHYteFI3MVJtMy0xOGhJUHl5UQ?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdmZESGoyVkFfUkhacXctRURlTzhfRnNGYmpFYVdUeW8yV2w2XzJDVDg0RGVxSzdWaFBrd3BSZGMzSnR1Z2o2emM3ZWh3YldhdjZDUGdtbENCRklvSkwwb0NDUDJTbWtONE5Db0lORldiNkZ1Qi1mbUYtV2hSTVE5ZHl5QTJvTmJqVWZvQmlsWno2SmhDVWhJN1FncV9qNVU1NFg5b25DdjROOHdwazJvcjktbUlaczNtb05ESUJrMmNJLWJobmxFRlNVblFjd05iQzBxTVhQcFNvVWJtbVlhd0ZrZUhYc2ZxcEdpVXJHZmplZjRt0gH7AUFVX3lxTE5uTkZyTHB1S21LNndEa21xZk5BN0ZIRWtHcmlXUHJJRGZ3TWN0WTlabl9kUFQyWVVCdEw4NV9ERUVlS3pqLS1pSV9nNGlPbF82aWs4Umd5enNVV05YNko3SlBaRUlsMUdWeHNIc0J2Rk94UjFzeEFrWkl0N241VEg5T082N1VVMGptLUItY0FFdWx2anpsRWtyeHB0WEdvWmVQRnVtT09PYnM0d2RrN1VtVlh0NDF4eXRRSUx2b0xKSTFoZDZFOHJfeDQzVkZXRzIzVTRsc2dWMWdPU1otVl9OX2pQNHpiY29vdHNkMVFsdGUtRExIUjd5ejVF?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-19 16:58 IST",
-      "brief": "Bihar Youth Congress targets Tejashwi Yadav, sends Rs 101 money orders over RJD's stand on delimitation Bill. A politics-related story. Covered by 4 outlets, including ThePrint and Deccan Herald.",
-      "image": "images/bihar-youth-congress-targets-tejashwi-yadav-sends-rs-101-mon.jpg",
       "image_kind": "photo"
     },
     {
@@ -724,18 +771,13 @@
           "outlet": "Education Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSlZrcmNvZ2sxMDVKbXJFYV9wMlhKUzdLTUFmVGJQYUl5XzY3QkhjUm8tc0JsR19JOTBQOW52LVdfOXlGWUMxRlBRT01SN0QtY0ZBWUNfMjdyR2xCYUpnS3NWMkx6Q1FCdXVOWHJvNWJXa1hTbjItQ2xIYWV1SVpCSThGYkgwU256cG5PT1lwQ05zdTFJMXlKQlo1Y1oxcGh6dV9uN01NWllFRHBRcTF0NjU2dlNJZjdIenBpX0J3ZE03eWZWdmpGSFZjQTd2MXJsRkJycDF2ZFhiSkRtbGt6MWVOOWJaRHc4VWRsTGdpV1NQVmxvb1o3a2RHeGNWbmc1VC1qTDBNc2c2bU1tNFRqbUZKMjRhTzc5MlpjVDVXYm8ycWdj0gGqAkFVX3lxTE1zYTNtMThlcEJNQ2FnSEJ2UF9SUTN3dl9zdVdfaXJtYWttaVZZMWsxMkUyRjVxQVpJMHFtenBsV2dZVXVMSEtKenJtRDNWWWt4VkhYa2VoTVNITzJrX2N3MmJPa1Z2T0VUUVpNdDFZM1hSQ2EydTF0T0JOdW93S0I4YkZfaTM1V1JGbkJ4MXV1WXR2bFRfX2RLeXpCWTViZkUtQm1GVlpCRDNleDVCTm9MbGZ4YkdsZFRUTWp5S1NFbDhiYlVSZ3RpczliWFNiZFMxOFVEVk1UYkNJNDROeElGU016QUM5bFZEdGtwRjRBMWVIM2t6QndVcWpDMElkN1IxSDNvTXhZWms4eGFScnlDTENIVnc4TGxkVjBweE9yVXU0dUgteUtnQ0E?oc=5"
-        },
-        {
-          "outlet": "The Economic Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOUVvSG9uY3llLVBvU2RlYUhQZDU5djN6Q2xVRnpFa0ZVMkZ5OHRXeDI3UENiM05WUWNXdUloUll0M1BRbE1EanZ1ZlV1XzdfWnI5djZWNzV5UzJDU2toWlhCMTZlSkJOaW1PN0tkZzVrU0ZfVHNhMm5SS2pjWjhuck1ieGg5Q1RiMkxua09vaWk1dXNhNnBQa21nTjdDa2wyaUNaSTRISnExSjZZMUJobFpuZ1gxYXRpRWhUeWptM0FrcjZSQkljR08yRGF1LUgwOHNSWHJLZ1ItMzIyTUxyMF8zSWJqM1ZwY0dtZlFzd1hOQTBXZ0c0M2pJRHhIWW1IWXFqQVV4ODl5TzFIOEZHZUxmSUtORUp6TE0wR21FZURqZ3VSRmk5N3Fn0gGvAkFVX3lxTE44NjRveTlzd3AyR2FiRFNHRy1IRnZ4U0EwMzlrMndSVWU2UmhoSW42ZGFmQ2ZqbXZjUUNBcjJUTDlSYzZnc2RVLW9MNW04QlAxOXZ3cWI5M3o4LXpsWDZkVmd3ZVlmcldlS1h0cGZ1TUZpVkFfVElWWXh5RFA0bXYtb2xlbDdPRmVnRjVnODdIdlIyZjREQjVGRWZLRkhZWHliS3BWa1BUd2psdUZpZnB1MllKZE1lclJNUm10OWt0VkhFeTVCci1uYzRlVG8tM2dNcHVuM1NYMG44Zk04MzJmSkJlU2Y0Z3hTbXN4dkNSOF9qQXM4M1Nqbi13ei1yNHRPWm1VTE9hRWJhM1I5V053VC1kTkR4dXl6dE9CQUdwZ3pGS1JoRUFlckl2cHNuaw?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-19 14:19 IST",
-      "brief": "BSEB free JEE, NEET coaching in Patna: Hostel, meals and monthly scholarship for students; Check centres, eligibility and selection exam date. Covered by 5 outlets, including India Today and NDTV.",
+      "brief": "BSEB free JEE, NEET coaching in Patna: Hostel, meals and monthly scholarship for students; Check centres, eligibility and selection exam date. Covered by 4 outlets, including India Today and NDTV.",
       "image": "images/bseb-free-jee-neet-coaching-in-patna-hostel-meals-and-monthl.jpg",
       "image_kind": "photo"
     },
@@ -776,34 +818,6 @@
       "latest_published_ist": "2026-12-19 14:09 IST",
       "brief": "Patna School Closed Today (19 December 2026): DM Orders Closure of Classes Up to 8, Anganwadi & Pre-Schools Due to Severe Cold. A civic-infrastructure story. Covered by Telegraph India and Jagran Josh.",
       "image": "images/patna-school-closed-today-19-december-2026-dm-orders-closure.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "dsp-mp-tariq-anwar-residence-dsp-doctor-son-death-police-mob",
-      "headline": "सांसद तारिक अनवर के आवास पर DSP के डॉक्टर बेटे की मौत, मोबाइल लोकेशन ट्रेस कर पहुंची पुलिस; दरवाजा तोड़कर बरामद हुआ शव - mp tariq anwar residence dsp doctor son death police mobile location tracking body recovered - Jagran",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "crime"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUVp6d0ZzU0J5RGtXenNBaDEzNjlCeEhtbXdWXzloV00wQkJkaDktMFd5c1BvWVlRYm04UGpzLWdTY2lvWWRhUVpTLU5VUndCWkNsOW9QalNsYW5GRVVlZ3AtQnhYcmFZZE9YVmI0RHhldDJJcFdCN2pfbjdoY1ZWSGFfRGFTemJxRDRPdUIyZVA4OTduWTcwcWZFbUJtYkVNcVV2MF9GSXFwR1g2dF9EUlVFNkJOak5seVRkelJIRGZDNms1LWs4MXBzdklZYnQwM1VNRFJuT19SZFNOVEkw?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG1qeVNWd2YtX2hXcTZqRDI4ZTFjT1NsR3d5ZlZiYm5pekdYTERaREJ0ZUhNVVBFSWotbi1mYWpQaDlOQzdSTF9ia1ZVcEFIV2VtZlNhM3RITXR3WVpQR19ySWt0Z3JfM29ua3RCTlpFSW1JbGV4Y2M5ZFAxU0VJcDB0ZmxsZFlCT2U0ZUloODFTQXp3RkhweG9wVmIwbGVHWUtLR2QxQ2FKQXYwYVFFeS1GOFlfTjlEMDBvbdIBwgFBVV95cUxQaS1qWHJ3R0pCSVdxR1JZMXA0OXQ4UkxLWHJjaHAxMmNCZi1Kd29SMkxHTTdIX0pNSDg4YmxoTFRESk1yTWRVWXk5ZVdFMmFVWl93VHF3b3lsV19taXFKa3ZvV0FvbWZiak1leThObUJFWmNrSGNQU3dHN2dBcVAtd19WWTVrRkpPOFpRUmVpMnRQU2loZWlTZW1ZcFRTWE1wbkZxX0d6aERocGRfYy1ObXB1UWxKLXVrS29HQ2UxaDVyQQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 13:23 IST",
-      "brief": "सांसद तारिक अनवर के आवास पर DSP के डॉक्टर बेटे की मौत, मोबाइल लोकेशन ट्रेस कर पहुंची पुलिस; दरवाजा तोड़कर बरामद हुआ शव - mp tariq anwar residence dsp doctor son death police mobile location tracking body recovered। इसे Jagran और Dainik Bhaskar ने रिपोर्ट किया है।",
-      "image": "images/dsp-mp-tariq-anwar-residence-dsp-doctor-son-death-police-mob.jpg",
       "image_kind": "photo"
     },
     {
@@ -904,13 +918,18 @@
     },
     {
       "id": "congress-spent-rs-40-cr-on-bihar-voter-yatra-rs-43-cr-on-pre",
-      "headline": "Congress spent Rs 40 cr on Bihar voter yatra, Rs 43 cr on pre-poll surveys in 2025-26 - ThePrint",
+      "headline": "Congress spent Rs 40 cr on Bihar voter yatra, Rs 43 cr on pre-poll surveys in 2025-26 - Deccan Herald",
       "summary": "",
       "date": "2026-12-19",
       "topics": [
         "politics"
       ],
       "sources": [
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUliVzRMMWVncW1xVDVhS01CZlMzWjdXREk2Y2FoaUJTQmxBNmRZbGFLZlU3RWtRTnlJOHdSR1ZYQy1JRzRxY1RWaFhJUC0xLTZ6ckZpbUZRQ3JRako0SWxodmNTNTdMVUZQNzVoMk5JVEk5SnMwZGNaQmVuT0NrR3hvNmJvTUh1MEZFUEhQNTRUaUpkOC1oWUJMVHBvNkpGcjR3c0R6bEZ6cEhUWUFHclgxelRjalFFck1HZGstWlBaR2lnVWc?oc=5"
+        },
         {
           "outlet": "ThePrint",
           "type": "news",
@@ -922,11 +941,11 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcnhIQllvczlPcHJiYXYxVS1GTFgyVUx5RWVyTmQxWXdNbjVzNW80RXZGQUNiZGJJR2g1TE1ZcjJSaC1VU3VkaHBJbUxyMEM2NzRlUTRlQkZuWXlMT2tGQ3RLVFJ0NGZERmYwejkzY3pNSVVZSlFMSGZXWmhVX1JMUlgtLVFGSTgyZ0VfVGItaHlDQU81QzI5Vy1icmpQX3pHcFJmNVZnc1BFTjRBN1VfUU5DQ3hNZFU2OTNoZF81UUVtUdIBxwFBVV95cUxNcnp3ZlM3b3FjU2xfbEwxQnlteVNKX1FGMC1lUDRLWjZNZzJCTF9IQ3FqZkNqbXNCbk1WaDZpbjl2aTE2Vk5IbjI4TmMtejA0UEtsaEp0SzBVY0pLalkwX2dYT1NFQV9EdWZ4MGtxcUJMUWFsRjNNMkRrTkZhSWU5aFhWaW1YNHh0bEFwWUFyVWJ1MDd6M1VYYXVrVVJiMHhwMk9WaDd4LTZXX1ozRGZGWXFsX1MyWnVtVmJKSE9WWEFuTFRyMWNJ?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-19 10:31 IST",
-      "brief": "Congress spent Rs 40 cr on Bihar voter yatra, Rs 43 cr on pre-poll surveys in 2025-26. A politics-related story. Covered by ThePrint and Deccan Chronicle.",
+      "brief": "Congress spent Rs 40 cr on Bihar voter yatra, Rs 43 cr on pre-poll surveys in 2025-26. A politics-related story. Covered by 3 outlets, including Deccan Herald and ThePrint.",
       "image": "images/congress-spent-rs-40-cr-on-bihar-voter-yatra-rs-43-cr-on-pre.jpg",
       "image_kind": "photo"
     },
@@ -1021,11 +1040,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZE1GNUxxRW1mVnRQVnNsV2pOUnFUZ0NEX2QxWDVOd0RiOHpaNkFzZHczQk4tVFI0cTloaXltY3hUY0hMeXBzOE1KRkVXRE9nUW80cGhKZ2l2S3paZHlpaXozbUhGZmNoR29XdjZpdzRSM3Jkb1FaOEx6SDJaVWVOQkgzcmFtX2lPcC1BWGxFTFpScXV6UGtuUTdkX2ctN3hBbmNEOTUyeUvSAa4BQVVfeXFMTTlUa2wzZXVuZUJOdGlwMUxDN3ZmRXRaXzNvNkh3N1I0T2dKRmZfMnprTVluTFFIOTNKSXczUTdOX3RndlZPVEVhdFRrMEVfaUpVVEwyMkpBTUItajBqMGhQMFVKbGN2eVJSc3hQOWtZVkp0MTRKaE9pZ3AxVGd0WDhJTVdFTFdnTkhVMDhlakd2X2tDQjVkUXMzeDhHbUdEdGpCekl6OVkyOUxSOWVn?oc=5"
         },
         {
-          "outlet": "ThePrint Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWI1bWNLRHFnZV9DSkNZUkZkT1BtZElqSUJOT29XMDRrb2NDUEdBck95VEVUbldVRTFIZ2FxN1FqbWc5UlBTNF90MmFETWJ5UmxZaThGZnVCUnN5eUtOZlB2NHk2U1ZSVnRjTzFXdUJBN1lXajFCYTNnNEVFOEg3cHNCN1UyTl9PS0VuTm96bEVKRlVCU3F3ZGU1Y3pmWXc2U2RUR1ZRbTRSUFo4NlZyeERGM2pYbVBXTHZNeHZKTFcxMFnSAcgBQVVfeXFMUE1lNnJuRktCb2VmNW1zcXZOVWF3UXNoSm8xSWk2bU43RzJuXzF6bUpDSjR4M3dlbEpsQ0x2X1BxUzRwMGZSbkNzWWFYOHIxOGh4cGRKaTlFMnl0MXhjRW9FdGhEUmtGdzRzZW5taXNaR2cwUzhaQmRGUC1pZ0h3ZXozdURTSG5CYm8zV3JrQzZjclMyR2FqZ1FCS18yM1BDWS1TWU1ZSGVNaHkyUXBYdHVpcGFDcEE3bEdVUXZac0hFTVRCUXNXbEM?oc=5"
-        },
-        {
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTGFXWTgwNVZ5Q1kzLTRLYWlWVnE5cmFKUXdKSFdKVUhuTmhwQklUY0g0MzVmWFpLdzVaaWd6bmJpd0pqUnRKdFdCckhUZFVQdGlFYTJoUnN5Y0dyaUxwQ3pQaGJienhjbUdWUDhTNktnejhzdm5kTTA4ZFlzVkJBdEduYUdxVzNCU0VsNjJyN2VoMGF0ckluQW4wdkx1SkYwS3VFbHVmc0NtcW9xVzFhNzVDTTBHS2VpNUVIM1dGLXJjUUxOLXNDNlNOR1d2ZDB6NDBfdzFLY01OTkpubWJIQmxoX1hqd1hOUGdGcnRHZEdMMWJ4T2Fvb3BucFVaT1drd1FzQ05B0gGLAkFVX3lxTE43R2NVcFBnTVdsRVdyWHJsbk5JRE9yRlpjQmNFVUM5d0lfMEVUTXlUWDkwNjdxaFVoQ29DRjB5bDlxX3NoQnozY3VyWFo1SEExMzNOZ2JpV1RwR2xETmwxU0ZuWFh2dzNnbndXcnJhUFRldk8tVHF5dVBLeFRwTnVWZjhraGdzUDBlVEZySXp1TU55V3d2TnZfanFKZTJlTk1uZzJlSWsyay1qX2tBWHNXcUgyMXJsTEgyN3hsbFppczdQdmxYdl9DODcxYW5TRnJGXzN0Rko2NTZ4UmVpZnFDQURwRHVWWENMX0duZWllczZ2UWVwSGQ4aGVSQzV4MktralZib09JeHU3Zw?oc=5"
@@ -1046,11 +1060,11 @@
           "url": "https://www.abplive.com/states/bihar/bihar-vaishali-hajipur-triple-murder-60-round-firing-ann-3228998"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-19 09:27 IST",
-      "brief": "बिहार के हाजीपुर में गैंगवार, 60 राउंड से ज्यादा चली गोलियां, मामा-भांजे समेत तीन लोगों की हत्या; घर में घु। इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और ETV Bharat शामिल हैं।",
+      "brief": "बिहार के हाजीपुर में गैंगवार, 60 राउंड से ज्यादा चली गोलियां, मामा-भांजे समेत तीन लोगों की हत्या; घर में घु। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और ETV Bharat शामिल हैं।",
       "image": "images/60-india-tv-hindi.jpg",
       "image_kind": "photo"
     },
@@ -1085,54 +1099,6 @@
       "latest_published_ist": "2026-12-19 09:20 IST",
       "brief": "पटना मेट्रो: फरवरी 2027 में उतरेगी TBM, शुरू होगी सुरंग की खोदाई; जू और जंक्शन स्टेशन का काम तेज। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
       "image": "images/2027-tbm-jagran.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "gold-rate-today-in-patna-december-17-check-24k-22k-and-18k-g",
-      "headline": "Gold Rate Today In Patna, December 17: Check 24K, 22K And 18K Gold Prices In Gaya, Muzaffarpur, Bhagalpur And Other Bihar Cities - NDTV Profit",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Kotak Neo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xaVF1LWp5Tl9BWHh3VWJabU03dGZpd00wYndKN3hERHozTVZfVGM2NEtjcGI4OFBvaEYzMzZHaEFkamtIakdlMDNJcURvMWhwWXI1VEx3Mkp3T181aHRMU1A4SXRjV1BUUU1uXzFHQmhfbTg?oc=5"
-        },
-        {
-          "outlet": "Kotak Neo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1MlBCSmdMTTFlY2tvaFZjQWtKWlRFdzNRc1EtYkZKYU5RVDFFcnNrZjRvOTVNZlZ5c0Y0dXpZQkhyeXpmamcwb3hsWEl6R0U5Q21DUXhhbE9EVWkwU09EVFpfeWF2ZEhKLWQtQURB?oc=5"
-        },
-        {
-          "outlet": "Kotak Neo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJaHJUNmhjSzF1TG02LVY4UUtaN01ibWhWNWtaS2lNaDFMT3pYeEtYTG9IQXlsSHExbDYwX2JRWlpvYXZxVHRCQmtRTjR2TmJKZ3Q1Y1RhMWpEQWVZOFdIdDhOZkU2TkZKaXdqZlNB?oc=5"
-        },
-        {
-          "outlet": "NDTV Profit",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOanc0ZE9SY2Y1YkozcVk5d2lDLWJBa1VPNFROTU4wakhjLWFGMGEtRXJYU0VBQWVvOWVaOXlQX1FfRDJhekNkTWJwYUVCZk5uMVdkSW0ybVd5b0wybk1lNngwZnRIcFdkR0tOUjZTbVlyZG9vZjlLdkt0X2NoYVMwaDh5RXZROFpQTlUtUmIwLVJLNnB5eU5teHdwXzNNbXEyNHNLNHQwSHBDVW1YLXN1ZTI1MHdkY1k4Mnhwa01GNHB0MGpGT1M0Nmp30gHSAUFVX3lxTE1LOFJ2LWpLOEVYamV2UVEtTTRQMjVFTlVzalN0SHdzZkNsbms4T3F4bHBGcGQ2aW1oU1VKVXo5VTg5dk5IYzkzNzh1TmZUd3g1MWVBZ19MSlhhUnpfRG1lM212VTUwMU1kd0xUekVneUg4ZVZvdWxIVW1IdlJzN0lvMHpyY1hDVDRkN1Fjbk5uYm15TUY1bTg0eXgzSHZiQm1ScllWeE1PZUc2RXREckVOcUM4UzNlMFh5ZnpOMVhMWHBGeTV4ZTk3dlRqVlhTcklUZw?oc=5"
-        },
-        {
-          "outlet": "NDTV Profit",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcVJJYmR6bmRRSWMtNjcxSE1FMUpTVGhvY0hWYlZTSUtrUlJoN1VVWklycmd6cUlZOUZHWHhMU2J2aEo1TnpUbFdOeER1aC1jdXhRaW5JQWczcFBxRWxOT2VKR1dVWU9xTF9ibnIzT0RHSG1HUmVyWmstMVhsQ0N6U3ZTNEtvQjVqSjJzOHczX0tXV2dYUUhHT0Nmb0xOcml5VmZrZ2xybFA0NHI0RTBjbHhCZENYZDlYakVSdFRXYk9maC05WVFiR3Bn0gHSAUFVX3lxTE1TYWMyWTBkejVoUzdMLUVNYnZMazJZdnY4SWhQWmhlcU1tV2RoQ0hHLVE5WkNNdHp1cmRCUkpGTmUtb2s3eHNzLUZRaUswcEpXNEoxMzNSTVNzVmVVa0RVWUFITlNiOUY0NXlGVC1LSjdiRkY5Tms3NmtjTDR2OW95V3pGc0RaNy1SWnlSdE5jdWJudHdNdUhJMEs1UjQxV2ZBOVhLeF9JS29hVFRmQTVQYkh5WWt6azJfMEt1Q1Q1Q1dSZy1Oc1JGVkZXUE1sLTMtdw?oc=5"
-        },
-        {
-          "outlet": "NDTV Profit",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ182N2sxejBMZkg3VVVWUkY3UURIcWtGWWtmenhwbkxuN3VScWxPYnVQOHU4LU9ZZDY0LVVJX202NW5PeVQ3SUZYeW94MVhVYm5JRWJ3Z3Nlb3VYakVXa2tOcVk5U2NPVV9VRi1MZHgtdUV1dXowTUxVS2o5TXE4WFNHRklHMmpGc3BwQUtCWUNBeUZIbEUxd3NzelFNMy1SYTFxSG81OXhsMnJYTkYzUUpJSlFyNHpXUzN1UXlrRXpxWGsydGdSUWJaS2VWOC16Q3ZVeHlJZ1J4QVRjUWFiVUhDNXUyYkF2czduZnFfVjNCN3hrUXhSZGtRVdIBgwJBVV95cUxNZkNvWEV2VWZ4TkpBdEhLMm5yc2RDVlFpM2JabnJtMjFYbVVDa2hKYnJHWDROTmpzcV9qYUxydWREZl9WM0tob0pONW96bW54OVg4d2JxQnpDRjBSTGd6b0dMWnpBLW5nM2NzLUgwTVVKSUNKTHZpSlg3enZEVmN0MU1DcFVabjBSei1xNFBVQkVkSUtLTkJ5dHRCbE0tX29URUl0cFlvQ3NzNG5uUExnSWpRenZkQ2Q0cVVTX0xmRWFXT3NYdmtRS2dWS3A3cXVfR1d4MVVWWWJsV2M2UkcyMDM1MFgwa1VmNnRxYUtUMmcwZHQzWjA4aTYxYVM3Sjgtb2Jz?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 08:36 IST",
-      "brief": "Gold Rate Today In Patna, December 17: Check 24K, 22K And 18K Gold Prices In Gaya, Muzaffarpur, Bhagalpur And Other Bihar Cities. Covered by Kotak Neo and NDTV Profit.",
-      "image": "images/gold-rate-today-in-patna-december-17-check-24k-22k-and-18k-g.jpg",
       "image_kind": "photo"
     },
     {
@@ -1198,6 +1164,49 @@
       "image_kind": "photo"
     },
     {
+      "id": "bihar-dy-cm-bijendra-yadav-hints-at-generational-change-amid",
+      "headline": "Bihar Dy CM Bijendra Yadav hints at generational change amid speculation over Nishant's elevation - The New Indian Express",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "The Statesman",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQengwRTR0NWtkeEZ6NktvSHRUbE1DaVI3Uklvek1YXzVPcnd6TkNpRlNMMHRqWUx5aXlneTdINEc1MkNEMks1ckVUQzM1MkdtM0Q1UktCcTdRNVRKeGgydGlLQUF0cVZHSWFYYWR1OHo1VF85NXBzajEyUWVVRlhEQWpaRmRmcF8zcUdyLW5fc3IxZktIdTUtaEdiQmEzTlRvRy1QLUlvUHQtelFBNVlWMURLMF8zdzdaUlHSAb8BQVVfeXFMTUhSZktTeXVNY0JqY0JkYWRNYUhsbXRKc0hKYWU2NDZpdHpYbkdWZ1lzb2tYaTNLcFFaS21tcVNfMlYxeEowZENwWmxLTFM4UmczcHVqOEJiTVI5WXlPNVNyUDlFcVBZVExVaDdndVNGOENCb0VBSkxvdE1URXFsU3pnT3dRM3pQYXptbVU1TXdfMEZtWVN4QUxISzh5X3NyYmYxaFhzaEFtMjZjTDJVaE8tREFkVE4wVk54VTR1NDQ?oc=5"
+        },
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVd2dnB0TnBEMmFEaFBzNFJlMW5rWHJzYUh0VnlrUlppZXVGTTFfSmRLdUhRRVF2WW1wRmdhaUdScjZkQy1vWkhUelY2NVg5b0VkeVFCU0ZFeEE4V3V3blFWR2YtMzBJWGJOYU16ZURva3RsNnhTcXlHOEpUNlFjSVA1TmZtNWxYSENWNGdHZjhhMkp4TDJnZGdDYzkyTEhjXzlFMlc1TGQzSFVrYTVMeURibDBMUdIBwwFBVV95cUxOam94ekdSRkpINXNtQXVWbUZPRHJ5Mlp4SWtLUzJGQzZPYmNtWjl3eVBEQWhfNVlYbWdpRmZqMmhpcW94djlQRmhCQW9lYlRmbUh1N2tuN2Y0ZWdReXFwdks3MVkxdWpYTkVKdkxCTmh0YlRaSFd5TGtiZ0FnRW8zYng5c2pwMi1qZ2trNXFIbUtMT0lGTHAtX2Q4NFVJYUVraHUydUJaLW9HWHRFMk1fTDdfNUlHQ2dhZnFiZWhEZFctUVE?oc=5"
+        },
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTVDa2RCRlhCX0FKWENNLUg5ekROcDBTWEFjdnNQNzRyUHBaeXN4RWtSbGd2cENXN2xhTGFRUEs2djlGWUI3eFlKeGljek1BcG9MWE5mcFcxX2hHeFBxSlYtbHRpRzAyX1dITVBuSTJjS2ttQ2x2V3BVRC1CU21tWXp6bjZoaHhjYUsxN1dLVkN5bVk3ZXNfcHNLVTBYX1l2aG9UVUsycUtWdTdDYXJSNzhpQVN1Z0x5X3V5SmRYZ2ZpcWwtSUHSAdMBQVVfeXFMT3lNSF84bmthWHEzUVREUnp2a0FEX0VSb3h5Nlg0RGh2SEVwWnpFM1FWRThSWUtGTUFhcEdaNjV0RnJCQ3lHY28zNlRiNFV1dEhNNTZSUW40QVBRMlI3WWY1dWVhRVdkTWRGMnQ4SUJfMzZLMjFldFdiX2NkMURXOTdKYmh2SmpxMkZaazBrQ0FrRU1TZHQxSFpJTzZLamVqM2g3YW1SUi1VLVQtX1p6cHp0NWZhbVJzS21pWVhKQi1jNTduc3NfZ3E2X1FrWmZQVkgzdw?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUFmRnlMczhwekpkcHp0WlZLWVdxcG82c09oWFdTSXRzLXRpYTFjcVNvYlU3dlhVa0JzNTk4UE4tdW45R3JwWkxyV2lsYnR2LVkwRUdtZjFBUGVuY19wMTZPdG1QVVJVQ1lxYVJkZU5QdVZtSEZJYndpOVZhdFpiSUZFV05GRnM5VUdiN1ItSHY1V1JqWUQ3M0JQM25qcDFvRjB2Rm5Ha3Jqdjl5MUM3UVln0gG0AUFVX3lxTE1MYW50Sjlqc2tad3VSYlc4Rm5fTXlMS2UwQldzdnl4dDJENjJrQk10aDBxRS1XMmhDRlNhcllUSlJJT0JucW1tTGpDT3IxdEtTRks1N2M5bElzVEItTUsyMkNZMmZ1VnpUVE1ZbnlKR0pTNkNMQlljZE1MR0c5c1dWNjRDSkpPeElFV3pVTGJfT0psOHZWVS1WbWVaLXNaS0xZMlJrZERocEVHLTZPYkNFekhtQw?oc=5"
+        },
+        {
+          "outlet": "The Week",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUmNTaHdJUmlwWEVhZkJKNjI0SWY4MVJCd3hRa282UGd3ZmgxRzhSZTBOS0pGVUQycW1ZSzE4Z0Faa2lrWmdEVHlBYTE3X0RPOF9tVW52QnpIX3g5YlFlZmpvUkMyZE5mUkpjUDl4MXNORzNEQm5BY0NIRFZuTTJSdWJuNVVTMkRpbkJhb3o4ZHFlQmFLdF9iZ2stS004RFhpNXB4VEFuVmFCa0d6a2ViaExRbWtmUlZjZ29wMWhIQUgwYXhZTVJsazJvRmlNNEc1SFc4b3BXNTJlOXl0a2hj0gHkAUFVX3lxTE12RHF1cUhWVGlDZXltSVF3R3d6TlRlbEVpRlY1QU43SW1DblZjcHVLcnpwd0lDTUl6QzhPRVdCZ3BBVFVaUUxLWDZ2ZlgzbjdDUnpPQnJ6N0xrTmp4MmZOc2VWZ0lCWDBfSVZRM0E1eXBaNHRvRXp5ekZ2ZWl3QkFWSGlaMWpuUWZ2eXJnU3kwS19SNjRTRXNBTUtsNndva1R6NUtaNHV5V2YzbHBabEZwUUFTWDE4ZElOQzNYMkRQemVROGd3UlIxOWFCUkRRN09hdlRQVUhFZ3JVZlduNGdTR3lDZw?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-18 22:22 IST",
+      "brief": "Bihar Dy CM Bijendra Yadav hints at generational change amid speculation over Nishant's elevation. Covered by 4 outlets, including The Statesman and The New Indian Express.",
+      "image": "images/bihar-dy-cm-bijendra-yadav-hints-at-generational-change-amid.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "80-amar-ujala",
       "headline": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी - Amar Ujala",
       "summary": "",
@@ -1256,39 +1265,6 @@
       "latest_published_ist": "2026-12-18 13:53 IST",
       "brief": "नए साल में 5 रूट पर वंदे भारत स्लीपर ट्रेनें चलाने की तैयारी, दिल्ली-मुंबई, दिल्ली-पटना समेत इन रूटों का रेलवे का प्लान। इसे Nai Dunia और NDTV India ने रिपोर्ट किया है।",
       "image": "images/5-ndtv-india.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-dy-cm-bijendra-yadav-hints-at-generational-change-amid",
-      "headline": "Bihar Dy CM Bijendra Yadav hints at generational change amid speculation over Nishant's elevation - The New Indian Express",
-      "summary": "",
-      "date": "2026-12-18",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVd2dnB0TnBEMmFEaFBzNFJlMW5rWHJzYUh0VnlrUlppZXVGTTFfSmRLdUhRRVF2WW1wRmdhaUdScjZkQy1vWkhUelY2NVg5b0VkeVFCU0ZFeEE4V3V3blFWR2YtMzBJWGJOYU16ZURva3RsNnhTcXlHOEpUNlFjSVA1TmZtNWxYSENWNGdHZjhhMkp4TDJnZGdDYzkyTEhjXzlFMlc1TGQzSFVrYTVMeURibDBMUdIBwwFBVV95cUxOam94ekdSRkpINXNtQXVWbUZPRHJ5Mlp4SWtLUzJGQzZPYmNtWjl3eVBEQWhfNVlYbWdpRmZqMmhpcW94djlQRmhCQW9lYlRmbUh1N2tuN2Y0ZWdReXFwdks3MVkxdWpYTkVKdkxCTmh0YlRaSFd5TGtiZ0FnRW8zYng5c2pwMi1qZ2trNXFIbUtMT0lGTHAtX2Q4NFVJYUVraHUydUJaLW9HWHRFMk1fTDdfNUlHQ2dhZnFiZWhEZFctUVE?oc=5"
-        },
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTVDa2RCRlhCX0FKWENNLUg5ekROcDBTWEFjdnNQNzRyUHBaeXN4RWtSbGd2cENXN2xhTGFRUEs2djlGWUI3eFlKeGljek1BcG9MWE5mcFcxX2hHeFBxSlYtbHRpRzAyX1dITVBuSTJjS2ttQ2x2V3BVRC1CU21tWXp6bjZoaHhjYUsxN1dLVkN5bVk3ZXNfcHNLVTBYX1l2aG9UVUsycUtWdTdDYXJSNzhpQVN1Z0x5X3V5SmRYZ2ZpcWwtSUHSAdMBQVVfeXFMT3lNSF84bmthWHEzUVREUnp2a0FEX0VSb3h5Nlg0RGh2SEVwWnpFM1FWRThSWUtGTUFhcEdaNjV0RnJCQ3lHY28zNlRiNFV1dEhNNTZSUW40QVBRMlI3WWY1dWVhRVdkTWRGMnQ4SUJfMzZLMjFldFdiX2NkMURXOTdKYmh2SmpxMkZaazBrQ0FrRU1TZHQxSFpJTzZLamVqM2g3YW1SUi1VLVQtX1p6cHp0NWZhbVJzS21pWVhKQi1jNTduc3NfZ3E2X1FrWmZQVkgzdw?oc=5"
-        },
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUFmRnlMczhwekpkcHp0WlZLWVdxcG82c09oWFdTSXRzLXRpYTFjcVNvYlU3dlhVa0JzNTk4UE4tdW45R3JwWkxyV2lsYnR2LVkwRUdtZjFBUGVuY19wMTZPdG1QVVJVQ1lxYVJkZU5QdVZtSEZJYndpOVZhdFpiSUZFV05GRnM5VUdiN1ItSHY1V1JqWUQ3M0JQM25qcDFvRjB2Rm5Ha3Jqdjl5MUM3UVln0gG0AUFVX3lxTE1MYW50Sjlqc2tad3VSYlc4Rm5fTXlMS2UwQldzdnl4dDJENjJrQk10aDBxRS1XMmhDRlNhcllUSlJJT0JucW1tTGpDT3IxdEtTRks1N2M5bElzVEItTUsyMkNZMmZ1VnpUVE1ZbnlKR0pTNkNMQlljZE1MR0c5c1dWNjRDSkpPeElFV3pVTGJfT0psOHZWVS1WbWVaLXNaS0xZMlJrZERocEVHLTZPYkNFekhtQw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-18 13:48 IST",
-      "brief": "Bihar Dy CM Bijendra Yadav hints at generational change amid speculation over Nishant's elevation. Covered by The New Indian Express and Rediff.com.",
-      "image": "images/bihar-dy-cm-bijendra-yadav-hints-at-generational-change-amid.jpg",
       "image_kind": "photo"
     },
     {
