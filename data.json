@@ -1,90 +1,69 @@
 {
-  "generated_at": "2026-12-19 04:24 UTC",
-  "generated_at_ist": "19 Dec 2026, 09:54 AM IST",
+  "generated_at": "2026-12-19 04:54 UTC",
+  "generated_at_ist": "19 Dec 2026, 10:24 AM IST",
   "story_count": 64,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
-      "id": "19-amar-ujala",
-      "headline": "बिहार: आज 19 जिलों में घने कोहरे का अलर्ट, पटना में आठवीं तक स्कूल कब तक बंद; जानिए मौसम का हाल - Amar Ujala",
+      "id": "bihar-weather-update-19-5-1-jagran",
+      "headline": "Bihar Weather Update: बिहार के 19 जिलों में कोहरा और कोल्ड डे का येलो अलर्ट, औरंगाबाद में पारा 5.1 डिग्री तक लुढ़का - Jagran",
       "summary": "",
       "date": "2026-12-19",
       "topics": [
-        "general"
+        "weather"
       ],
       "sources": [
         {
-          "outlet": "Amar Ujala",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQjA0YWdoR1NoVXZjT3lpRlFsemZXU0Y2a19LTHFadFpQWUNtVU1Rblg4bk5NbHZIWjRiY0pvRHZMOEtKTjBLZkNLZERBWkhJMjlSQWhEVmVNZ1VKa1NWeU9nMVVMWmtpeFlvQWh6Wk5VekNwYzczM0FrYWFSaWgyNXJON1JKMHhBNnNHcHZjRk5WdXJ6Q013Wmo1T1N0Z1YwV190MXgxNnh6YWptVnBrbTBRU3ByX3p1TVR5cjYyZWtwb001QV9UZFQzYnNlbUZKZzFVbm5kd9IB3AFBVV95cUxNVFlackpHM3o2Sm9uUFdSUDlGZTRPMEkzMFZSLXhvcmdiTDlZWEpYQ041ZkI2eFh5SGJseGM5bW5wSkYyRHpGeENWNnRkd3NTOURveWdGYWNKeEFyTHJkTjExWmNPd3FJSUpDemlTSUZKakRQSTVzVmdoZ0dWNXpKSnVvSE02c0xIZ1lQcXJZOFM1RDNEeDhwaFQzSHdTUmlldUdQazVtSVp0dnNQYkF2YlhFR2RTN1FtOXhEdkFxWjhxbnNsbm9FYTd5Q2Qwd1lqWXhTOVdYRElyTDJC?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEV3UTZ2dktmVUpadDNFQ2ZLQkt1M3RIVXlKSkwwWFgyTmVLem5zUFdkOFB2TlJsTGFIZTFvRDJKNnJYWkR2aG9nZ09kdmp4UlRMUHU5d1hnbHJUNHNsQkJtb09USUlQeF9RTWlUUlhkelNKeVF4VnhtdnM4RktYa0M4VDlRMDFPMU9DTGpQeVZfS3pNclpyT3BCVTlLZk5HTWZuSXFMN1lONGhUVEE?oc=5"
         },
         {
-          "outlet": "Amar Ujala",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVUo5NHVjRzdqRFdhUS1sakNRVnpvdlRJdVoxc1VGaXdHSmlKaFBpSkpXTWNpNzNvNzNLdG5PVnVxU3pZSmlmM09DcFQtZWdYNmRheXY1clRsSXlDUTNFbU5EOEhhOFB5T3AwV1NqZ3UyaHlqVFloUHBseVczZUg2NndIODZ3VlhaZkhpSnRrd01aMDBsek51clV1S1QxcWJEME4yczZ2NVh6NGxBTnIzOTREVnNPT180ZUk3T3p6LTEtZDdfcnNWYjNkcTZSb3BVdGhjZFB0ZmZ1ZGhH0gHiAUFVX3lxTE5wSWJwcnRfZ243eTRyWG9qYmxzOWludzZsQ3RKc21kMEgtZXUtRGxzb3MyM2N3ZWdVNTdpLVYwSGF2c3dZa05xVXRGN3dmc01aZGN4dGtYV0Y0cldFLXVzY1FMdUFCOFoycDNzaW9xZGpuaXUxUkJBSXdyVHJvSE9lUWJGYXI1WmtHLTA3b0tVNW5zNy1LOU1ISFRlakwySVFSRUN4cVpaLUV1dTdmSXlDSVNLU2kzLUZwQW0yZk1WLWZZWEstQTJCMlFBSnlPR3c2MHpnbU9kR2tudUJidG9EV1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZGVLMDhRcENNZ2R6cXFjdk9TaVBiVllUNHY5ZmUwa0F3S1JkTVBPa09WUEdlZ3J2VXhubVNvdm5TcWdwOGZOMDdLd3djYkZtRkNvTktiYm5VTXBRZzNPbnFQRTFIMzhnMVFFT1RXMzRkMlFxOEJWTDBDM2p5QTFHLThoVTd5V1lRbnlsVHJrVDEweVdwTVZncEpkdTlCQlJUQ0lBb1RHU1AyQVpaUjJRMUxPYzRiTXBXTnAtLWM3VWdrQTVNblE?oc=5"
         },
         {
-          "outlet": "Amar Ujala",
+          "outlet": "ETV Bharat",
           "type": "news",
-          "url": "https://www.amarujala.com/bihar/patna/bihar-weather-alert-dense-fog-warning-in-19-districts-schools-up-to-class-8-closed-in-patna-2026-12-19"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR044LU9CWXpQS2c5MXI3cEo0RExxZFBrb01ZUXo5RXlLWTNnVlRfWVBqR0lGLU5pZFQzNkdJTnM3bUg3aGJ3YzFzcmJkSlUtT1ZmbzZtNW82YjRlQ3o0Wk0xSzJ4UWF3RVluU2xtVDFFUnA3eGk2RVpxUGNnZWF2OWc2OC1YOUh5NVJPcG04ZlRNNnJsRktwN1ZDalZ0LUlIZTV6SmE2TnU2cDRwcTEzeGZUT3J3UlFDTzJIRNIBwgFBVV95cUxOd0JneU5ReFQ3a24xNlVsQzVwYTI5MVd5dHYwa05Hd1NCNXpMd1BNZFNEeWl6d19acE9STHhsMDF2aVptWjQ5N0FqNzBfbUN1UVh4Qm1xZlVYcm1fMkViYUU4VVF6M3JaaFU0c3R0R2N2ZVFfQkdQYlpHSXdPYjMycWo4UlhTZ3MxYkFsbGE2NjJHNXhrMldBc0RaQjVILXk4M3hQbzBZQTQzSDZISmluRFJqZGtTQm50cXJNclZORmdSdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEVCNzgzV0NITjRUUjlRTWNGLTd0c3NDQnFlbDcyQi1FQ3prUW14dVZ3VTVwWXRQZUZ2ZDBLcmQyQkxvcTZwLUlyNFhjWDF0ZGQwb0xTd0J2Tmh1SHlDdFhfVWh0QVg5cDdNb3pCNU1jYW0yNm8wM1NIdEpqcUZBcngyU1VjQmhsdkdqNjFWWmtLSHVjWXJ3bzJTX0RlQWtwUlkxQ0p4TzJiSjFxd0FubU43cmYzdDJSWG9NcGoyRmJNTVJXM3N2SGV2ONIB0AFBVV95cUxPU1lrZ19IOUNhd1BCY3lVVWFSQTlBNENzb0lCUmVSam96UG95VzIydkJhRWRQdmYyOU05M0VPUk5iajZWVWJyWVpXZDRTbzduMjd5RnYwMS1NRlMyekdySG45SzVQc0FPVU4zSU5aVkU4TnNDVEo5SXZYWl9KYnlVQTVyLVVoclBfWVlGbENLXzRPa3RYVnBJbkJFUGFVclNfQXlhbE5qWnlhcmZvVWg4eTdsMEw1VUhFaWpvaklKVkZwNjJkZFIwWVFDM2tlR0l3?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 09:35 IST",
-      "brief": "बिहार: आज 19 जिलों में घने कोहरे का अलर्ट, पटना में आठवीं तक स्कूल कब तक बंद; जानिए मौसम का हाल। इसे Amar Ujala और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image_credit": "Amar Ujala",
-      "image": "images/19-amar-ujala.jpg",
+      "latest_published_ist": "2026-12-19 10:01 IST",
+      "brief": "Bihar Weather Update: बिहार के 19 जिलों में कोहरा और कोल्ड डे का येलो अलर्ट, औरंगाबाद में पारा 5.1 डिग्री तक लुढ़का। मौसम से जुड़ी ख़बर। इसे Jagran और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/bihar-weather-update-19-5-1-jagran.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "3-50-tv9-hindi",
-      "headline": "बिहार के वैशाली में ट्रिपल मर्डर से हड़कंप, मामा-भांजा समेत 3 को गोलियों से भूना; घर पर 50 राउंड से ज्यादा फायरिंग - TV9 Hindi",
+      "id": "congress-spent-rs-40-cr-on-bihar-voter-yatra-rs-43-cr-on-pre",
+      "headline": "Congress spent Rs 40 cr on Bihar voter yatra, Rs 43 cr on pre-poll surveys in 2025-26 - Deccan Herald",
       "summary": "",
       "date": "2026-12-19",
       "topics": [
-        "general"
+        "politics"
       ],
       "sources": [
         {
-          "outlet": "TV9 Hindi",
+          "outlet": "ThePrint",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRjh6QVVBZ1lKUDQ5ZjA4WUVYS25GeVduVFRuMkZnY3hGOE5YcVNMMkloay1xaUo2S3Y2Q3BEM0FHZDNhSUdVNF95T3hLeFJCUjkxenJ2NlYtZ1FqblFVY0lOVFg2UEQ0Nlowc1d4LTZpOVA1MTFFeXhSS20xaHdITzI0SHJYdEFaaVZ2aWNZbExidUtFV2Y0R3QycXpfV2ZMTUdkY1c1T0ROY3BiZkpaSkJOX1FWNnNyRmpSSUxqUHV3NHBvUFN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTFhvcTRTRlpQMlZ4OXFPbmdEM3BOY3BaM0dlUUlkZjVnQlFSdDZWRDkwUGNyZ1RQM1IxdmhxQzFETUpjaWJTYVN6S3ZzX29KQWJSSXZyX1pGTGRxaGFmSndCa01Hc0dLam1PTU8xU09QXzl0dEVfSlhXY3ltVjFJbjdxZks4bV9VR1BXd1lpQXNNc19CNVlsMzlzS3NyZGJoSG9CUjZLUVdkalNidHo5cnFOeXJlWFkxa0xZ0gHAAUFVX3lxTE5KZ2FHenJ1bUZ3emd1VFA5WDFpVTRsTExac3JTN2IwdEtxUUttWGllREFFUl81N1p2SzR4ellGLUt0VWQ2dFNyUXV5UENaZlB6Mmg0X2ZDU19aYlh6dVJJZjBPR2xPTDQ2TUNLN091dDJBYk8xcUtzYXVjNUp2Ym52QWlNZl9lNDA5MFdvbUxwaVluQmgtZmt6M3R5Z1RJX1g1cnZ6bU9GMDFaY0UwTlZaYWZwYlJVYXFDbU9iSE1ycA?oc=5"
         },
         {
-          "outlet": "Amar Ujala",
+          "outlet": "Deccan Herald",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNSlFJNTRtcmowSUtCbEk4VXUxNmxmWFpnMEotajBESk5kNXJoRlUzZ2RZZ1VyYWVQM2RZdmlBM3JaWW40bXBUX0QxS014WGoxdUtsaV9VMEl3VzBidm5nUjhRVElqcWpzTFdCS0xpVW1HMTY2TDAyQ2xzdjNGTTkwUnNXR2VSQjctdWZrbGxMRFpvYUFqTmxDUmlYN2M0VWVnU0lnNWdMa3Q0VHNGZ1U3cHRBYkp4QU1PZEUyN3BqdEdsc2RlVGFmekw2SlV2ZGFpVXF2MDlHdzYxamRreTNHX09Bd003dFhfdE5nVzZZVThaUzE1eF92cWYxRHVVdkd5QlNKVHNzaUEzVjFWYTdxbjRvSHoxdncwbEhESVNB0gGjAkFVX3lxTE5YTFJqVlJ1Qk1vb21jUFlQVFQ3aDk2T2EydVJRQWJRejFsaGJVYXBOcTZMYUlEVG1fOWlmdTg2d1p4UXd3bjUzTVphZndEenNpRnQ0MU5rWGh2SEFsdFN0TUdUclpxek5NWXhvOUpHWlV5czR3ajRTby1UUmZXdWNYUFdrZXhuRTZHTHNLMzg2OXhlTUFXcHREcUN2TUQzT19HWGFpdmtVd3lZUDZ6YW9GVmFKYmZISkx1c09lei1yOHQwYXpTcVg2eFFCaWJ5Q0FfdW03WG8yMnFXeHVXcjItcEdCVnRDTFZ2eEFQelB1Wkx1R3MwS3IzMXp2ZWJmM2xFSVYybXpjaWJ3N2I2VDNhODdIZ2hKcGdFMmxrUTRYRUZCMA?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTGFXWTgwNVZ5Q1kzLTRLYWlWVnE5cmFKUXdKSFdKVUhuTmhwQklUY0g0MzVmWFpLdzVaaWd6bmJpd0pqUnRKdFdCckhUZFVQdGlFYTJoUnN5Y0dyaUxwQ3pQaGJienhjbUdWUDhTNktnejhzdm5kTTA4ZFlzVkJBdEduYUdxVzNCU0VsNjJyN2VoMGF0ckluQW4wdkx1SkYwS3VFbHVmc0NtcW9xVzFhNzVDTTBHS2VpNUVIM1dGLXJjUUxOLXNDNlNOR1d2ZDB6NDBfdzFLY01OTkpubWJIQmxoX1hqd1hOUGdGcnRHZEdMMWJ4T2Fvb3BucFVaT1drd1FzQ05B0gGLAkFVX3lxTE43R2NVcFBnTVdsRVdyWHJsbk5JRE9yRlpjQmNFVUM5d0lfMEVUTXlUWDkwNjdxaFVoQ29DRjB5bDlxX3NoQnozY3VyWFo1SEExMzNOZ2JpV1RwR2xETmwxU0ZuWFh2dzNnbndXcnJhUFRldk8tVHF5dVBLeFRwTnVWZjhraGdzUDBlVEZySXp1TU55V3d2TnZfanFKZTJlTk1uZzJlSWsyay1qX2tBWHNXcUgyMXJsTEgyN3hsbFppczdQdmxYdl9DODcxYW5TRnJGXzN0Rko2NTZ4UmVpZnFDQURwRHVWWENMX0duZWllczZ2UWVwSGQ4aGVSQzV4MktralZib09JeHU3Zw?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-triple-murder-facebook-challenge-chhotu-rana-gang-44-round-firing-vaishali-news-muzaffarpur-news-c-1-1-noi1236-5049570-2026-12-19"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-bhagwanpur-firing-contractor-three-murdered-vaishali-news-hajipur-news-muzaffarpur-news-c-1-1-noi1236-5049030-2026-12-18"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUliVzRMMWVncW1xVDVhS01CZlMzWjdXREk2Y2FoaUJTQmxBNmRZbGFLZlU3RWtRTnlJOHdSR1ZYQy1JRzRxY1RWaFhJUC0xLTZ6ckZpbUZRQ3JRako0SWxodmNTNTdMVUZQNzVoMk5JVEk5SnMwZGNaQmVuT0NrR3hvNmJvTUh1MEZFUEhQNTRUaUpkOC1oWUJMVHBvNkpGcjR3c0R6bEZ6cEhUWUFHclgxelRjalFFck1HZGstWlBaR2lnVWc?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 09:27 IST",
-      "brief": "बिहार के वैशाली में ट्रिपल मर्डर से हड़कंप, मामा-भांजा समेत 3 को गोलियों से भूना; घर पर 50 राउंड से ज्यादा फायरिंग - TV9 Hindi। इसे TV9 Hindi और Amar Ujala ने रिपोर्ट किया है।",
-      "image": "images/3-50-tv9-hindi.jpg",
-      "image_kind": "photo"
+      "latest_published_ist": "2026-12-19 10:00 IST",
+      "brief": "Congress spent Rs 40 cr on Bihar voter yatra, Rs 43 cr on pre-poll surveys in 2025-26. A politics-related story. Covered by ThePrint and Deccan Herald.",
+      "image": "images/congress-spent-rs-40-cr-on-bihar-voter-yatra-rs-43-cr-on-pre.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "bihar-3-killed-in-suspected-gang-war-over-dominance-in-vaish",
@@ -99,11 +78,6 @@
           "outlet": "The Times of India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdkhoU1F6cmEyQm11X2lobmg2UzZuelJ3aldieXE5N1F0OXBRWEN5YV9ESGI4MzVhdlVTYlhxR3hpbEFFZEdlZFZaa2YyYTVJdFk3c2dqY19oT0FlZTRkQXRfeWIzaGhKZkd4bG5GTV8xNGxXeGtqODBYVW9jSExkUFhUY2ZJTDVnY0hmQWJfMjRuVjg5eXVEb2prT2xKSWZCWnVwd3ozNHdtMTJOb1JGM3M4TUR4VGY2dlRzWS1jTmgwV3PSAcgBQVVfeXFMUGJVdXZuRXNhYlZjT2NJcFl6NmdoOWZmeTBzRHRpYmY1T2NycnA0NzNzemE3Sk81ZWtqSE9oTTUzeWJ1Q19UYWJ0bmRId3pnTllPaFpwdmFUaHI4X1ZvdzRjUmZybkV3RmtwUC0waXNhVmMtb0UydENNdWJFRVVPMllJSW5leWFUNGVRMkNheWtJQjVlbHBpOFhURWZqZW5fM2dLa0xwbEJPRlJ1TWRzVDZTYl9ycUNpRE1Pb2pkaEJnSU41dnlNbl8?oc=5"
-        },
-        {
-          "outlet": "NewsBytes",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3lqOEI0MHdKcUdxM3VxWk1MQWRqTFB5Ym1fbklaLWtTd1V6WnQ5ZEZZTmMtU3FUR2U3TlZ1RFhHRTN6aWQ4WF9pOGZhUE1Yb2NONjQwR24tMk9xSF9aVXNvRnpyMmdhSGQ0NUVfQnF6a3NOSWVYYWd2TUpldE1wQk1hU1FPWVM2VEY2dDJKNFdOdGdIN3ZPeExXbHl0emM?oc=5"
         },
         {
           "outlet": "The Hindu",
@@ -136,6 +110,11 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVU5ZakVmaWxHRXdSa3BWTS1KUjZOWEJZeVJ6ZFNFYThHS3pXbmlRSHRNTDRTQzV5cFRRM0ZFZW5xcGRsNTNCVVU4X2dmc3h4RlU1R01MZ3YtNzY0ZW9ac3o2LU5STWlNVnJLUUl3UmdqYkhqa1pmcEFvRW01QWZqZkdsOUU2LWVkLTVOa2xDRndTMFN0R2g1VFpOU0J3WVpNRnNGM3Vmb2RhMVFUQ3B4VUl5S0o4eWZ3dmpHX2E3SnhITnVSV1VORnROMXVncHUzYWJ3RllhVzA1dw?oc=5"
         },
         {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLTBpVFIzUk8yYTcxMEhZeFA0eWwwYld2WnFEbGhiSmRjeHBLWjNWbWE5eWRmMUhHT1VKUXJfN2cwUVg5ZnZyWVRQY09kMjRmXzdTc0xFMnoweFVjZkNzZW9ndzR5XzFMRjRWQUQ0RzBFN0dGUnlPWk9HSU9td2ZzckRITGJRV0hsUUhJZlM0cmNWZVVhcWY1QTNscXVrdFBkTkZpTnM4YWFHeXljNFlOUUpwTUJFMklnWDFWSXZraWY5VnUxMW16ODJLcGjSAdIBQVVfeXFMT2lYWnJNSWk5OGJMOVBwTFAzWnpLMkhQNE43VTZ1Nm9mcTNWWTl6cUxMTG1zMmhCMWNqamFtVm5ZUjVpNm1LQV84Qk5sbDA5QUF0Qkg5M1NITm1mS3A2WFB6NXQ0RFI5QUNUVEotMEMyeHk4M1ZUX0sxTldkd0Y1b09ENzNJOHhBbnpJcm1pMWtkWWhVOTF5SF9nbGFZQXVnaGNzUW5VQ0U2V0N0UnJUS0owVUh0TUVVdzFtRWlCcmthMnlKZFZ2X3VGcVE2MWkyTU9R?oc=5"
+        },
+        {
           "outlet": "The News Mill",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3pSZjJOUk0zc2kxU0Zud1l6ZHJLNms4VzZieU15elVoeTBNSHc3S2tkdTNNQmxPUmN2U1BLUnJSQm84bmZ6cFNjWWtRTnltZV9uN1gzZUNVYXBpMEVKS2thU3FFajlWQjBHMGNja1dWb3FEV2diNXFxTXNGV1J6bUhSNGxNU2ZaY2gzdjVwaw?oc=5"
@@ -154,9 +133,100 @@
       "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-19 09:24 IST",
-      "brief": "Bihar: 3 killed in suspected gang war over dominance in Vaishali; over 40 cartridges recovered. A crime-related story. Covered by 9 outlets, including The Times of India and NewsBytes.",
+      "latest_published_ist": "2026-12-19 09:54 IST",
+      "brief": "Bihar: 3 killed in suspected gang war over dominance in Vaishali; over 40 cartridges recovered. A crime-related story. Covered by 9 outlets, including The Times of India and The Hindu.",
       "image": "images/bihar-3-killed-in-suspected-gang-war-over-dominance-in-vaish.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "19-amar-ujala",
+      "headline": "बिहार: आज 19 जिलों में घने कोहरे का अलर्ट, पटना में आठवीं तक स्कूल कब तक बंद; जानिए मौसम का हाल - Amar Ujala",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQjA0YWdoR1NoVXZjT3lpRlFsemZXU0Y2a19LTHFadFpQWUNtVU1Rblg4bk5NbHZIWjRiY0pvRHZMOEtKTjBLZkNLZERBWkhJMjlSQWhEVmVNZ1VKa1NWeU9nMVVMWmtpeFlvQWh6Wk5VekNwYzczM0FrYWFSaWgyNXJON1JKMHhBNnNHcHZjRk5WdXJ6Q013Wmo1T1N0Z1YwV190MXgxNnh6YWptVnBrbTBRU3ByX3p1TVR5cjYyZWtwb001QV9UZFQzYnNlbUZKZzFVbm5kd9IB3AFBVV95cUxNVFlackpHM3o2Sm9uUFdSUDlGZTRPMEkzMFZSLXhvcmdiTDlZWEpYQ041ZkI2eFh5SGJseGM5bW5wSkYyRHpGeENWNnRkd3NTOURveWdGYWNKeEFyTHJkTjExWmNPd3FJSUpDemlTSUZKakRQSTVzVmdoZ0dWNXpKSnVvSE02c0xIZ1lQcXJZOFM1RDNEeDhwaFQzSHdTUmlldUdQazVtSVp0dnNQYkF2YlhFR2RTN1FtOXhEdkFxWjhxbnNsbm9FYTd5Q2Qwd1lqWXhTOVdYRElyTDJC?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/patna/bihar-weather-alert-dense-fog-warning-in-19-districts-schools-up-to-class-8-closed-in-patna-2026-12-19"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR044LU9CWXpQS2c5MXI3cEo0RExxZFBrb01ZUXo5RXlLWTNnVlRfWVBqR0lGLU5pZFQzNkdJTnM3bUg3aGJ3YzFzcmJkSlUtT1ZmbzZtNW82YjRlQ3o0Wk0xSzJ4UWF3RVluU2xtVDFFUnA3eGk2RVpxUGNnZWF2OWc2OC1YOUh5NVJPcG04ZlRNNnJsRktwN1ZDalZ0LUlIZTV6SmE2TnU2cDRwcTEzeGZUT3J3UlFDTzJIRNIBwgFBVV95cUxOd0JneU5ReFQ3a24xNlVsQzVwYTI5MVd5dHYwa05Hd1NCNXpMd1BNZFNEeWl6d19acE9STHhsMDF2aVptWjQ5N0FqNzBfbUN1UVh4Qm1xZlVYcm1fMkViYUU4VVF6M3JaaFU0c3R0R2N2ZVFfQkdQYlpHSXdPYjMycWo4UlhTZ3MxYkFsbGE2NjJHNXhrMldBc0RaQjVILXk4M3hQbzBZQTQzSDZISmluRFJqZGtTQm50cXJNclZORmdSdw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-19 09:35 IST",
+      "brief": "बिहार: आज 19 जिलों में घने कोहरे का अलर्ट, पटना में आठवीं तक स्कूल कब तक बंद; जानिए मौसम का हाल। इसे Amar Ujala और Prabhat Khabar ने रिपोर्ट किया है।",
+      "image": "images/19-amar-ujala.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "3-50-tv9-hindi",
+      "headline": "बिहार के वैशाली में ट्रिपल मर्डर से हड़कंप, मामा-भांजा समेत 3 को गोलियों से भूना; घर पर 50 राउंड से ज्यादा फायरिंग - TV9 Hindi",
+      "summary": "",
+      "date": "2026-12-19",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "India TV Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFUxRTY0UXF1V3pBbUhTSGxSVzA3ZVcwT2lCN05mVEZqRmxZTTI0MjFqNWNRb0pUc3RGSVptQnpZNXFseFNPX0N3YlpNRmFvSVF6RDFNWXNBNGNsc0pBVlVDRFkxYnRBREE1VWY2Z2xoX0RMd0JiQ2FqczJyVmpUOFVqSTJ0SzIydE5RaUtwR2FpY1FuX21SVFNrRGxGQldsRG1kUWdn0gGrAUFVX3lxTE5VYkZXS3Z0QU9TbEtaOTBlckxOOHpiQXBFT1lxNnp6dllCektqLUtnWEUxUVJ3S3RHX3ZUeGJTSmRSVWRWc2ZBVkxwajBxcjhKUHdrMjdudWxmTUJhckVhblFtU0lvMUpEYk1oeEZBWnF2bTQzVU45OFNrdWVqTTZzNVV3cHNWdzNoVXhxajVKdDc1czNGeTRQMlhyNi1ocXpLS3l1aFBTRWtRMA?oc=5"
+        },
+        {
+          "outlet": "ThePrint Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWI1bWNLRHFnZV9DSkNZUkZkT1BtZElqSUJOT29XMDRrb2NDUEdBck95VEVUbldVRTFIZ2FxN1FqbWc5UlBTNF90MmFETWJ5UmxZaThGZnVCUnN5eUtOZlB2NHk2U1ZSVnRjTzFXdUJBN1lXajFCYTNnNEVFOEg3cHNCN1UyTl9PS0VuTm96bEVKRlVCU3F3ZGU1Y3pmWXc2U2RUR1ZRbTRSUFo4NlZyeERGM2pYbVBXTHZNeHZKTFcxMFnSAcgBQVVfeXFMUE1lNnJuRktCb2VmNW1zcXZOVWF3UXNoSm8xSWk2bU43RzJuXzF6bUpDSjR4M3dlbEpsQ0x2X1BxUzRwMGZSbkNzWWFYOHIxOGh4cGRKaTlFMnl0MXhjRW9FdGhEUmtGdzRzZW5taXNaR2cwUzhaQmRGUC1pZ0h3ZXozdURTSG5CYm8zV3JrQzZjclMyR2FqZ1FCS18yM1BDWS1TWU1ZSGVNaHkyUXBYdHVpcGFDcEE3bEdVUXZac0hFTVRCUXNXbEM?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/bihar-vaishali-hajipur-triple-murder-60-round-firing-ann-3228998"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNSlFJNTRtcmowSUtCbEk4VXUxNmxmWFpnMEotajBESk5kNXJoRlUzZ2RZZ1VyYWVQM2RZdmlBM3JaWW40bXBUX0QxS014WGoxdUtsaV9VMEl3VzBidm5nUjhRVElqcWpzTFdCS0xpVW1HMTY2TDAyQ2xzdjNGTTkwUnNXR2VSQjctdWZrbGxMRFpvYUFqTmxDUmlYN2M0VWVnU0lnNWdMa3Q0VHNGZ1U3cHRBYkp4QU1PZEUyN3BqdEdsc2RlVGFmekw2SlV2ZGFpVXF2MDlHdzYxamRreTNHX09Bd003dFhfdE5nVzZZVThaUzE1eF92cWYxRHVVdkd5QlNKVHNzaUEzVjFWYTdxbjRvSHoxdncwbEhESVNB0gGjAkFVX3lxTE5YTFJqVlJ1Qk1vb21jUFlQVFQ3aDk2T2EydVJRQWJRejFsaGJVYXBOcTZMYUlEVG1fOWlmdTg2d1p4UXd3bjUzTVphZndEenNpRnQ0MU5rWGh2SEFsdFN0TUdUclpxek5NWXhvOUpHWlV5czR3ajRTby1UUmZXdWNYUFdrZXhuRTZHTHNLMzg2OXhlTUFXcHREcUN2TUQzT19HWGFpdmtVd3lZUDZ6YW9GVmFKYmZISkx1c09lei1yOHQwYXpTcVg2eFFCaWJ5Q0FfdW03WG8yMnFXeHVXcjItcEdCVnRDTFZ2eEFQelB1Wkx1R3MwS3IzMXp2ZWJmM2xFSVYybXpjaWJ3N2I2VDNhODdIZ2hKcGdFMmxrUTRYRUZCMA?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-triple-murder-facebook-challenge-chhotu-rana-gang-44-round-firing-vaishali-news-muzaffarpur-news-c-1-1-noi1236-5049570-2026-12-19"
+        },
+        {
+          "outlet": "TV9 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRjh6QVVBZ1lKUDQ5ZjA4WUVYS25GeVduVFRuMkZnY3hGOE5YcVNMMkloay1xaUo2S3Y2Q3BEM0FHZDNhSUdVNF95T3hLeFJCUjkxenJ2NlYtZ1FqblFVY0lOVFg2UEQ0Nlowc1d4LTZpOVA1MTFFeXhSS20xaHdITzI0SHJYdEFaaVZ2aWNZbExidUtFV2Y0R3QycXpfV2ZMTUdkY1c1T0ROY3BiZkpaSkJOX1FWNnNyRmpSSUxqUHV3NHBvUFN3?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTGFXWTgwNVZ5Q1kzLTRLYWlWVnE5cmFKUXdKSFdKVUhuTmhwQklUY0g0MzVmWFpLdzVaaWd6bmJpd0pqUnRKdFdCckhUZFVQdGlFYTJoUnN5Y0dyaUxwQ3pQaGJienhjbUdWUDhTNktnejhzdm5kTTA4ZFlzVkJBdEduYUdxVzNCU0VsNjJyN2VoMGF0ckluQW4wdkx1SkYwS3VFbHVmc0NtcW9xVzFhNzVDTTBHS2VpNUVIM1dGLXJjUUxOLXNDNlNOR1d2ZDB6NDBfdzFLY01OTkpubWJIQmxoX1hqd1hOUGdGcnRHZEdMMWJ4T2Fvb3BucFVaT1drd1FzQ05B0gGLAkFVX3lxTE43R2NVcFBnTVdsRVdyWHJsbk5JRE9yRlpjQmNFVUM5d0lfMEVUTXlUWDkwNjdxaFVoQ29DRjB5bDlxX3NoQnozY3VyWFo1SEExMzNOZ2JpV1RwR2xETmwxU0ZuWFh2dzNnbndXcnJhUFRldk8tVHF5dVBLeFRwTnVWZjhraGdzUDBlVEZySXp1TU55V3d2TnZfanFKZTJlTk1uZzJlSWsyay1qX2tBWHNXcUgyMXJsTEgyN3hsbFppczdQdmxYdl9DODcxYW5TRnJGXzN0Rko2NTZ4UmVpZnFDQURwRHVWWENMX0duZWllczZ2UWVwSGQ4aGVSQzV4MktralZib09JeHU3Zw?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-bhagwanpur-firing-contractor-three-murdered-vaishali-news-hajipur-news-muzaffarpur-news-c-1-1-noi1236-5049030-2026-12-18"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-19 09:27 IST",
+      "brief": "बिहार के वैशाली में ट्रिपल मर्डर से हड़कंप, मामा-भांजा समेत 3 को गोलियों से भूना; घर पर 50 राउंड से ज्यादा फायरिंग - TV9 Hindi। इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और ThePrint Hindi शामिल हैं।",
+      "image": "images/3-50-tv9-hindi.jpg",
       "image_kind": "photo"
     },
     {
@@ -212,11 +282,6 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0hKVmhzWTNIZDlmN1NWX0pqVU9TcEtHcWdwMy1scmYtN3VhclVHM1RiXzAwZnB1R1ZaQTd6dTVWSmt0RzFYZXBxeTVnLXpiVG9nZTBkbERKWjlVdy1xa3hnTllkYzZ6bDJ4XzJaZlduYkVPRkgwNW9qZzU0bmJfODJReU9iM0NrTl92ZDBoRzREekg4UmRuakxPckZZYUQ1dWNpR3BRQ2E2YThfOFoxTnRKdDE?oc=5"
         },
         {
-          "outlet": "India TV Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTW56OXg5VFRDbTVZeUgwd1BJOElaWUJMb0E0QWZtTEFOYXc2bUFpV3cxZURVWkNJaDY5Y255YnNPdXFVb1l6MzRGaldlUXphQklpbGtVeXRubE1UNnRxUVdTWlJsbGNTSTc1OGE5NDBOb3g2RlNVTGZZSllPYkVWa05pTXBPaVpKOUl2YlNWTzYxRGZUVmxNYnhpWDlpZzUwZFo5NHBXUUdqbm93dVprTUJkVHU2aUlUbHJlMEtOQWpIMzRTY3oxUnczNnZwQ1RkNXRn0gHYAUFVX3lxTE82OExyMDc4WXNBS3JhVjhMU1ozR0JsbzJVcjdHZ2pTUnZrVEUyS3NzRnl4SGpmUXlyYnNydWdTRE50RnVSNVRnZnhpR1pwVURXX1E1ZjZrb1gtVzA0Y2VwZnAzNGp0bmhMVlpYMHdLVTROVTZtanlTS0xDeUV5RzBFbHRsd3k5Y1BmSW9xRXVuTmhOQUNPdno2QUN4Q1ItOFRQYkg2Ylk2WE5qZGsxZnZsVVNrSnhCTWV6eE5zYko5aGs2cUZmR2kyTFVJYW9fYXhYR2w4cVlPRg?oc=5"
-        },
-        {
           "outlet": "News18 Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWjVBQWwyejJMMVoyWjQ1T2JDUzc2NnBHd1NfcWNuRW45UnBUMkZWaFRXTktWNE5OMk43cWRJSmFkR25HUFFFVHgwdUhOcDQ0WU5aRFpDMFh3NUdoekFYc1Iwd1Q1eTRwdmcya1AtRTRSTV9WSDZUNkU2VmlXZTVaeXNLaDJ5NFNwREg1a3htMmFuSnBJZFBXRjJyeHdGb0R4akZ6c0pucWd5cmtqZ0xUN3hkdVdIQzFvaXB4ZFAtTXBmRTJMUzdZetIBzgFBVV95cUxPM3hiWEM3cTkzWG9xSVhYMnNQSUI5a2Q0TXJvUUE4eFBpbjVEUV90OTZqaEMxUERBb2VWUkFkS2FYekM2WExlS0hvczV2a1dsRzNIeE03c1hZS1d2ZGdCRnNWVWZDS0x1MldkdFJUNC13OGFBd25VRU8xSFRmTXNpVG9zVjBKTjJrdV9Jc2czS241NXdSM21IbWhUUXFac2xFOVl2Z2I1cG8weWJYT3llMGlWYzJid1hxc1BIYlRtZXNqMkUwODFRYWlfYS1PQQ?oc=5"
@@ -230,43 +295,25 @@
           "outlet": "ETV Bharat",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTFlISHg0Ym9kTjdDMTBha0ZaX1NCTXNfX28wMkFHNmwtRUJCTmh4MDNoQWVCUkVTQWJxMEFkbHBrZnpmcWc1WHFoVi1nRTFnbFZheHB6TFFMYjBNQkp6NWhzNlltTDlwVDZJUFJvM1VObUJKa28yVTd4NDN5YzFMS09Ba25uMTZoTk1oWnJnOVR6YmdGM0VnS0ZjWnZtVjZCbG1UUHltMWNmTk150gGyAUFVX3lxTE14MGpDWThhLVVfTkxyM3d1bUR5aG55aHpETXNqeGlScGxlLUlPRG04SkxaeV92TnBTYW55ZTJybVB4UFRZNU1tbGt2enF3UWlrOHM2UEd6TWZxdmhQSFFIemFHUHlZRjg1bTMzZkdJdm5iamN1WDM4TVFFM01uc1ZmMVpKRWU1ZERPVzZjUnRFYkZpeHFpOHBRelp1ZnotcTd6d0czVmJRdW9CVEdmVjM1VUE?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/patna-dm-orders-closure-of-schools-up-to-class-8-on-december-19-due-to-severe-cold-wave-3229015"
+        },
+        {
+          "outlet": "India TV Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTW56OXg5VFRDbTVZeUgwd1BJOElaWUJMb0E0QWZtTEFOYXc2bUFpV3cxZURVWkNJaDY5Y255YnNPdXFVb1l6MzRGaldlUXphQklpbGtVeXRubE1UNnRxUVdTWlJsbGNTSTc1OGE5NDBOb3g2RlNVTGZZSllPYkVWa05pTXBPaVpKOUl2YlNWTzYxRGZUVmxNYnhpWDlpZzUwZFo5NHBXUUdqbm93dVprTUJkVHU2aUlUbHJlMEtOQWpIMzRTY3oxUnczNnZwQ1RkNXRn0gHYAUFVX3lxTE82OExyMDc4WXNBS3JhVjhMU1ozR0JsbzJVcjdHZ2pTUnZrVEUyS3NzRnl4SGpmUXlyYnNydWdTRE50RnVSNVRnZnhpR1pwVURXX1E1ZjZrb1gtVzA0Y2VwZnAzNGp0bmhMVlpYMHdLVTROVTZtanlTS0xDeUV5RzBFbHRsd3k5Y1BmSW9xRXVuTmhOQUNPdno2QUN4Q1ItOFRQYkg2Ylk2WE5qZGsxZnZsVVNrSnhCTWV6eE5zYko5aGs2cUZmR2kyTFVJYW9fYXhYR2w4cVlPRg?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-19 09:16 IST",
-      "brief": "Patna School Closed Today (19 दिसंबर): पटना में प्री-स्कूल, आंगनबाड़ी और 8वीं तक के स्कूल बंद, DM का आदेश जारी। शिक्षा से जुड़ी ख़बर। इसे 6 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran Josh और Jagran शामिल हैं।",
+      "brief": "Patna School Closed Today (19 दिसंबर): पटना में प्री-स्कूल, आंगनबाड़ी और 8वीं तक के स्कूल बंद, DM का आदेश जारी। शिक्षा से जुड़ी ख़बर। इसे 7 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran Josh और Jagran शामिल हैं।",
       "image": "images/patna-school-closed-today-19-8-dm-jagran-josh.jpg",
       "image_kind": "photo"
-    },
-    {
-      "id": "40-hindustan",
-      "headline": "उद्योग को रफ्तार देने का सम्राट चौधरी प्लान, बिहार में स्थापित यूनिट के 40% उत्पाद सरकार खरीदेगी - Hindustan",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Hindustan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNDJHaVM2UUVYdld5TkVuY3l3M2JCQUJIbzV5TGdTRU4yMjRHVFh5cFNPbUhodTkzcy1WaHR4TzFwNng0LTYwSDZFTXV0eTlrT1g0M3RBdHViejRRVXVpMFVrUWU2N0hnQkZDUHdrdTlocnVfcHJWdERkRFNjU2JpU3NZYlZMSTcxXzBsOFRfZnMwZXRNWldEMkpQbzhrWl9Jak83VUhOUDNuelpzWDZtWlBjdzdId29RLTIzd1ZSZDhCYy10aFhsamF3eFhtOWRoMzFFV2dSZW5zZFNoMHBlQ09EZE9GQ3VlX2NTU3JWbXhESkRHVFpUWHA0WGJUcG9jR29KNtIBigJBVV95cUxNdmVfZDhxTkV5NThsM1BzVTlZWGZ5Q0Vadm9SX1VQU0dpMENnNERUUWREZWpsSG1lUjhxTVJSSy1ILVFjRHRDWmxKcFhwYmNQazZKNlFsOFMtV0oxby1TeDUyRDd1NWV4ZDVmRTk5XzhRN3NRdUN0bWpERTZJQU5ocm9kcHFJckFlV3dhN3dQTnpCQkVUOGs5YkR4cTI4dVdyRXZZQllPWjEtbWozbUt6cWQ5Z2hvQjJxSXJnRjRaMUF3RzItaF9fc09QdHdiY253QzBabFJ4bURoN0VRYVhnd25GMFhDbVlkYnpab3FCOW82QTVVVTRSLVVuQ29NYkJDazludkN6YmtoUQ?oc=5"
-        },
-        {
-          "outlet": "Inshorts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTW40RHUxbkFjZ3pFcTA2UjU0eGNtdkVyYi04SUpqeWt2ZDZZaHRHdnk5c3FWQ1JIV0hObFgtS1ZwZnVUaXA0d01PNjJwRkQ1Y19QNUVaMVpZd3FwQzJBTnZWXzhVYTlNdlhGY2xSUmJpUC16MGJZS0Z6LWRGbjdiWURBM0YyUWtvNHNJeEhpVW9ucjlZQXJZbUthcFVUbDg5MGVKZ25PVjdINmt3bng0VWpsMV96THU4dFF5VzdZVmo4VVhBbC1UNnN5YkJ1M01KMC1qWV9GbVVzNXBxbmt5YkNMYXB1MnFXdWZzOVpyUlZFdjdrSHNMLXlYSWNINE92cmhoMHNrU20xQ09RbFpFakZxVFNyMFRMVUp1TDJrd0NOcVFLaGw1ZDcwc2JqYkppd1gwY3ZXVUhJNDgyUXoxdGdIVlotVGs0bVk1NU0ydWJ1X3E2eUJvcjg2ZElOWlgtaGxrY1lJRDJBRWI4QmxUVHkyd0pTYzhfakUwT2E0WmRGV0Y2TUpaaVpBZ250RHFoSk9HUGU5SkhqdEVxYnc2R2FZUjM1Qjh1allGQU9EbElhZnk0dGdaQVdYQVBjT293RVhVS3pNRXdhS3ZBRFZsOdIB1gNBVV95cUxPOFBmX2tpQjJSeklqeUl6TkIwUll0ZXVmTEthMUo5QU5EN0hLTzZwelBwOE0tNDdjdGEzWUttQnFPckVSRzlHaEg2UzJYVm9hVE9ScTZsWjRjdDh1OTJ4Y0h1Q2RwTHVUNUJoQ3dGN1BOWmRHaHRINHVPOFZYMUJ3T3BzeFBKUlMycEhSWllnSG1TZDFWRXItLUJFdTVmUXMxQ2VCWWFGUlNlN0lndW9BT21tR2xMUDJHYjJOc21hWS12QnRFMjkwUkgwc2dfQkNtZEVZNXpVRGpVSlFzMzdEczVFWUlDb25PVEhBOGQzaTV6WUY1X3loSkh0RTJ1ZnpvZXYtLUNGSXlNMWNnd1JCR1BqN2lwa1h4SXVTbU9yV3BUckhIcmlmczZneEM0RVlNR3ljRmdoQWdDN3QyMTVZQjVhRHRFS0V0NmdGUWg3YUZzdW9wcjVXSXdaWGZtNUQxaDhReWlCQkVZV3NKX2tYM1RYREYyamN1ZTRGRHZDZnozWllfQmJMYkVfa2xKeHh2ZHpZY0t2ZzRKbGUxTlRpTjBUWFEyY1BSbEd4amdkNDF4TXI1dC10M3pqTXFUbEVacWZXajBkeWFQYVZ6WTVLbl9MMWRFZw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 09:04 IST",
-      "brief": "उद्योग को रफ्तार देने का सम्राट चौधरी प्लान, बिहार में स्थापित यूनिट के 40% उत्पाद सरकार खरीदेगी। इसे Hindustan और Inshorts ने रिपोर्ट किया है।",
-      "image": "images/40-hindustan.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "hc-seeks-govt-reply-on-khan-sir-s-plea-for-police-security-t",
@@ -439,54 +486,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "7-20-6-dainik-bhaskar",
-      "headline": "बिहार के 7 जिलों में घने कोहरे का अलर्ट: 20 दिसंबर के बाद बदल सकता मौसम, औरंगाबाद का पारा 6 डिग्री सेल्लिसय... - Dainik Bhaskar",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "weather"
-      ],
-      "sources": [
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdVVVenNRWjFMSDNkQ2tZS1FROVdOTmQ5MXZnU3hqdEFBUmFFOGVlWFBKMnhJOE5YcUdEbkZLTjloQURSMW14Nmk0Z3pZWnZrNXZlTW41RTVsajVwMUZ4cGk2cmxUTWRfSVBqZ1FIVVBqYkJhbE9zaFNoTUVieGxOSmg2NUdpc1JwOFM3b3NaelgxN1BzcUMwRWctSzJzMWFhMXBta0NJRkFWWjDSAbABQVVfeXFMTlo1UXA1UFhNMGF1Z19SM0YtSm1YaEpBREdpbExyM2paSHplUnAyMGpMTUZKMHVEZUVMRUJTVVlzbmhWYzk5TU5yNDRGZnNDMWV6ZTU1WVNYc0xoMFFOaG1nX1VyV2gtRnRUallzUVBoXzJMOUpYLWFpWnlfRGljVWp4bVQ3UW5XdHhkV1YzQzRxTmRfVXBOMENqWDVySkpIX0NtejJ4bFhlRW9HQnJIdGg?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZGVLMDhRcENNZ2R6cXFjdk9TaVBiVllUNHY5ZmUwa0F3S1JkTVBPa09WUEdlZ3J2VXhubVNvdm5TcWdwOGZOMDdLd3djYkZtRkNvTktiYm5VTXBRZzNPbnFQRTFIMzhnMVFFT1RXMzRkMlFxOEJWTDBDM2p5QTFHLThoVTd5V1lRbnlsVHJrVDEweVdwTVZncEpkdTlCQlJUQ0lBb1RHU1AyQVpaUjJRMUxPYzRiTXBXTnAtLWM3VWdrQTVNblE?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb29SZzZhZ29QYjM0TEFtbm5kalNsSEJOMGhxNi13NU1DTmFEaGNCOGxIV3lfR1JOZXJJVlVkRkV4T2VnaUxmTFFXclV5ZE85bkVEVWhRanN4UnZBM3kwWGxIRUNQbE9waldON25kMTU3dmFVUE1vY2w4X1M0dFZQd0JDaUI5SWM4VU55c1RhUFVZRGFlc3dJbERMc3lnUzd6eFN3aEk2QW5ibXg4LTJVTWJ4RmQyMmNLYllIZVp6MFppTy1qT2VJbUln0gHPAUFVX3lxTE5WMWlleE5FdjJuaFRrU29UbFRLdktXcExDazg1a292WUZzbVd1bVZnVmhza3N2TWJ0bkY3ZFBQcDFkUDBEcjR0WDM2R1FaZ0pEdGpfaTFXZ2J5U01SZGw1NWJWaGpTLUVBNG1zVTEwcHc5dmdQVjhPZ24tay1TeWNNT2lTT1NOYXhiN29ma0N1TnJnQ2QtMGVtUTlvaUNuMlhsejZVWC1SVkwyQ21lMTVFZW55N2J6azNSaXl5NzhvVXJwaVNfTnhNUWVCMUxIYw?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ210bTJiRnVZUlpSUkpBczRxbzVOdlN4eThoUUZLdkNUVUZxSUpURFUwV1dBNXNrRkRYU25kTjRyREtOVVpyRVRtYkhKZkFVWnBCLThTVGRuZjJFYzBEbVV4eDZWWW10QXc1cS1vaUJZQmhETVlIY1QtVGlFeVhmandNTHNvUHVhVC0yb3k1bUZEM0pLdGRuNmRFVVZvSWtOZDczeG9hNU0wTEllWnd4em94dTVRdXRRM1pB0gHAAUFVX3lxTE1ISHFRbGZac0VjUDBEYWJxblpNQjJCWjFfS0pDaU50SHpGdF9RS3hqYnBXaDE2TWhxWU5JMk5KWmh5QWFkS3AyOTBhU3pseEQ5T1hQNVgybm9hOVRVSHAyY19sMGljRkNnbi1qanBQMXJDcEk5aWNPcEJyVmJxRGdDeFZ5R3otWEdCRS01cm5PZlNtZ2pZM25TcDB2dlJ2LUdaQUZpNUs3LVZDYWc3QUZEc0dJU3c0RE14cEJXa3pXWQ?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEV3UTZ2dktmVUpadDNFQ2ZLQkt1M3RIVXlKSkwwWFgyTmVLem5zUFdkOFB2TlJsTGFIZTFvRDJKNnJYWkR2aG9nZ09kdmp4UlRMUHU5d1hnbHJUNHNsQkJtb09USUlQeF9RTWlUUlhkelNKeVF4VnhtdnM4RktYa0M4VDlRMDFPMU9DTGpQeVZfS3pNclpyT3BCVTlLZk5HTWZuSXFMN1lONGhUVEE?oc=5"
-        },
-        {
-          "outlet": "Hindustan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTDgwbzRMTUhXQTh5ckRmenZaV3c4WkxXSXRYZkFqNmpsN051Tzd4WkZ1dHQySzdxTGQ1YTRyZmwteVdPLWhMTDlfakFxSHFnRTZpM0Q5NUc0MkRuOXMtX0p4d3lWcDZWTXZwbTlRd195cWRVSDlmNHNZdnZvSk5UR2hNVmlTbUtwcUJnYklZMlFINDV5X0k4cFY3d0NaR2xrMHRjTmozYVdLSWJOX1FHQzM2M0FEMXVOWG0tYjYwdUs0UlhETHhKM1F6ejNFTTV6QVp1dFhjdEZJbTk5WFgwUHJwMXJDbnoxWUhCQ9IB8gFBVV95cUxONnpzX295blhfUThudFR6cEtrNml0eG11R0ZkVmRjQWVSTXE1UnFsdWMwY18wektJWC00WWFiS2FEX0oxTUx3cm9DUnBlSU9JVGN6RktSMWo0dnBIcEYwQ25xdmFtYklzMDlRY0FaZFh1NFhaUFNxTjhXaXZQcWFCcFVxVHN0V0JFQjdTMmluN1BzTUJBSkRXbzg0YWVzUzRubWRiYjU1NVhJNGEwbXUyek4wQ2hHS25pclNTYnZMUXVHcTU3U184RFl4bHV1Tmx5cVdoblk4bnRSTFFfLS1SSWNSMGg1MTl0Ym9PaWkwdDhvUQ?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-19 07:12 IST",
-      "brief": "बिहार के 7 जिलों में घने कोहरे का अलर्ट: 20 दिसंबर के बाद बदल सकता मौसम, औरंगाबाद का पारा 6 डिग्री सेल्लिसय... मौसम से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और Jagran शामिल हैं।",
-      "image": "images/7-20-6-dainik-bhaskar.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "1-467-3-5-548-1-08-dainik-bhaskar",
       "headline": "बिहार- 1,467 सरकारी, किराये की गाड़ियों के चालान कटे: 3 दिन में 5,548 वाहनों की जांच, 1.08 करोड़ का जुर्मान... - Dainik Bhaskar",
       "summary": "",
@@ -565,34 +564,6 @@
       "latest_published_ist": "2026-12-19 05:30 IST",
       "brief": "गृह विभाग ने जारी की अधिसूचना: बिहार पुलिस के 31 अफसरों को प्रमोशन, 17 बने स्टाफ ऑफिसर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और AajTak शामिल हैं।",
       "image": "images/31-17-dainik-bhaskar.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "2027-212",
-      "headline": "क्लैट 2027 में लॉ प्रेप बिहार का दबदबा, 212 विद्यार्थियों ने हासिल की सफलता - दैनिक भास्कर हिन्दी",
-      "summary": "",
-      "date": "2026-12-19",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "दैनिक भास्कर हिन्दी",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN3lxOHZTdEcxdVI1ZnJWUFZZTnJrRkZ5YmdQUi13bnlXTFVLVnhxelFnME4ycEowZXo2OHZ4aGozN24wQnNHNUJSMUFKbjhvT285YmhvUGZEbEo4bGxVSEZ4UWtiaE4yMmViczlIZkpQbGl3ejI1YkIyS2JlTDQ3YVI5SElGamJubDNLNUY1YnNWYkpzcEdvUzlabklUdmllZjhyWWUycnFBY3hQeURzMUsydXU3VXdHcE9DZQ?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlAxZjBrdFlFVERGUWVrOWhVcVB4US1OaU5tZXlaeUxtcTRrdVlGcXo5T1hqX014YmVXWERNY0F0akJ0dHJWRTNLWEIzM29WVnV4b1RZSTZsaHExS3o5eHZCQzU3TWNocGdEaUd1SzVqN2dBVzY0WUNCcHI5NHdPdmp3Q0VvTGx4SlBMUHo0QzB1RXlna19rRXZYVlk5RlEtMjVtc05OeTJrdzU1MDgzbTFwWUZzdEXSAbwBQVVfeXFMUHJsNEZhSjlZd0dUeVBUZHBFbThobjl6VEx2eVpFSktFNVNLbzkzS1c4U1JhZ2ltbmdMQmRzSElzT3hsV2xmb25Jb0hpNW4yZ0s4Q2pjaUsyT1NaTWczUWpFcGM4MmdRbzZuZlRuaWVaVFhFb0htODJNOGJoRloyMjR1cnBuUTQydUZlMzk4N2RCSm8wN1d3OFRIS3dHQkh0VkV6QkFEMDNmZWFRcVV5V1BNbkF3YW5TWE9Oa3M?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-19 05:30 IST",
-      "brief": "क्लैट 2027 में लॉ प्रेप बिहार का दबदबा, 212 विद्यार्थियों ने हासिल की सफलता - दैनिक भास्कर हिन्दी। इसे दैनिक भास्कर हिन्दी और Dainik Bhaskar ने रिपोर्ट किया है।",
-      "image": "images/2027-212.jpg",
       "image_kind": "photo"
     },
     {
@@ -676,18 +647,13 @@
           "outlet": "NDTV",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVlkYmVmQ1B0X2J2bVJlRXZlbm5RU0xIUjJIMWt2YnpibmwtLWZ4S0tvdU0wQXpQckU2ZjF3eUhOVEt4LWRLNVRDYi1oYlhoQmptXzNDZHVsOGo4UTgyQmI4ZVd4MHgxMHFadDBpbm85UE5rX3pxc1FmMXBGaWNCM28wWkI5aDM3azQwVkZpanMyMUltWG01RVpUNndTWXFZOFNsa2NzTUlKdWNiWEo2TFNBc2lFdw?oc=5"
-        },
-        {
-          "outlet": "Moneycontrol.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdVZXdi1wV19RRmc2NU52NExyaXpncGpmdmJTTDJrNHRiak9NOTBlTEhya19VaDVLVTFaWWtxV3BiQTl5ZGZVYTVKZW11dF9hXzdya1pzalRfeU9GMWZsclZMOVF6aHRpMUo2ZVdwV19wRzh0amU5NjZQU01UNW9XUmxVeGxzUENLWmlfamdvRU1CYUhXT3ZWU1o0Z20xNG9raUtieG1hUWk0RjlBS19Eek1FQmdyUWxvMGpJSDJwUGZjVjhmVUdsMVpiRXFHZUwtRXR4TmtMdENCUdIB3wFBVV95cUxPQUhnYUlSOWlGTWxMNFNxXzJYVjFYazFHUlNLblBJbzBRS0ZZOUJraFRPRDJmM0FCVkxySW9Id1hha3hzTUtCclV4eDU3YjhaTVZ1emhHS2lpazNpbjVVUXhwWDl5amR5ZWZnTVFtWU1DbWlyYWFKMFdfaVRKWVRUelBGRFJ6WkJwR1h4ZHV0Z3NNdHNfTzIwYllrOUJNOHh0QlR1R2hLM0pHV0FLc1FCZnE1aF9FS3pQUDNoekJHVU02OHJUQTktRmVmQkhkX01aSFJDQTdsa1JzTHUyY01F?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-19 01:00 IST",
-      "brief": "Bihar man arrested for smuggling 96 liquor bottles on Vande Bharat Express; 16 found taped to body. A crime-related story. Covered by 3 outlets, including The Statesman and NDTV.",
+      "brief": "Bihar man arrested for smuggling 96 liquor bottles on Vande Bharat Express; 16 found taped to body. A crime-related story. Covered by The Statesman and NDTV.",
       "image": "images/bihar-man-arrested-for-smuggling-96-liquor-bottles-on-vande-.jpg",
       "image_kind": "photo"
     },
@@ -718,6 +684,34 @@
       "latest_published_ist": "2026-12-18 23:08 IST",
       "brief": "Over 1,000 ambulances fined Rs 87 lakh for safety violations across Bihar. A civic-infrastructure story. Covered by The Times of India and ET Auto.",
       "image": "images/over-1-000-ambulances-fined-rs-87-lakh-for-safety-violations.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-rlm-seeks-disqualification-of-three-rebel-mlas-under-t",
+      "headline": "बिहार उपेंद्र कुशवाहा की पार्टी आरएलएम में घमासान, तीन विधायकों की सदस्यता रद्द करने की मांग | Bihar: RLM seeks disqualification of three rebel MLAs under the anti-defection law (Photo: @RLMofIndia/X) - bhaskarhindi.com",
+      "summary": "",
+      "date": "2026-12-18",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hans India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcW9pREJCcEs0X1hQYlFWQlVFMFZ4eks1Sl9kVUZNVFZfRGFXTlQzZE9OOTVhYnB4ckFCbnVtOWhlRVREajhwbHAyWkRsUUpmRG5ocnZSeFRDbTFfSWJhOWJxY01VQTFRQUdqcUdEZmJnc2Nld0hxOGlET1lwQ3JLR2NvUUU3dWFVSllIRkVETWVDRnpybkhoQnRPc2t6aEk3N090WjVuMFJuOGpvT2NyRlhGMHJvd1JFeThYMVRmRUg5ZkdpeUZrc0J2STDSAdIBQVVfeXFMTnl1OUpSclo4dG9XVmdQSm8yN3dDTC12QWNTVUx2OUxub01iNWFyNXQ5bm5EajdtTi01bWQySDNSTVA5aFcxb3VPN3ZoejNFZHpkbGgtdXpTcGlabjJibEYzN0tSeV9rbUdwSUllUkE5dHNDZzEwVE9ocWxKVlVIYTdDbTNJWnBoQWZCZUZacmhsZ21mNEU0dnJ0VTEtWE82UWU0X09hTkZRLUFHYy14NWNmcG8zcXpoS2hVRml6RnVHUGpVdmNJTHFfVzRIUGFxTlR3?oc=5"
+        },
+        {
+          "outlet": "bhaskarhindi.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa3EtSzFjZUhBSzFqU0FHN0NuTF80Wk83ZDc0WlBDRVgxazAtOUFSLTRDR3pZcy1RX3FWby1Gdy1PX043Uk80WmVNZlNJUkZITVkzX0p4NmZTdElTYkJhYTVsOTVTR29VQWJPRGFqT1N2bnNRM1BHUVYtcmVWbzAzZTJhcV9fcF8zYW16TnlFYUJ5Vl82Y21aV0pCUnFldUxFeXIteVY0MmxIYTFkUURldF81aVFyZFBjMXdwaHM3M0QwVGV5V3pRNGE4Z29LR2JhYjNVd2puRkpqVHV1YlUtLWJ0OGRXMHZzTTFtOVNhbC1LN2ZNeGZJX214dkp4VXE5Qi13TXA4aF94T0RXM19r?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-18 22:41 IST",
+      "brief": "बिहार उपेंद्र कुशवाहा की पार्टी आरएलएम में घमासान, तीन विधायकों की सदस्यता रद्द करने की मांग। राजनीति से जुड़ी ख़बर। इसे The Hans India और bhaskarhindi.com ने रिपोर्ट किया है।",
+      "image": "images/bihar-rlm-seeks-disqualification-of-three-rebel-mlas-under-t.jpg",
       "image_kind": "photo"
     },
     {
@@ -768,14 +762,9 @@
       ],
       "sources": [
         {
-          "outlet": "Jagran",
+          "outlet": "AajTak",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUo3RTM0ZGFfd0g2cVFIYVBOLUlyODd3cW1yS054ZVR1STlsampoZVBQamZZclJtbFRUZFlrRE5aYTU3dG1vVElMd2FRdjNmSHd1YVpaYWcwYmo2b0xpdGdBUEM3NUJ4WEkzaF9fczZWdWhJVThkX3RQU3B6RC1WX25vcnBlc2Y0LXhsSzFweTRzVEJIQWw3bTNDTXpZcTBkYTgyOUN3YnZ4aElMZmNDUGRUVS1ZMUNL?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWRGaGktaWkwU1RPLU9jTHBFRkVSX1FJcE1uc2JnVnEzQkdKYnZVTERCZERHX0tZblAzWnhBVTB6djIxeE1TSHo3T285N3lqYk1JUlcwdGpFdlMySFpRSUpFYjZaWF9XdkgzOUtrV3dWejBiSU5EcndrVE02VmRROFhKNDFHUFBMYnpsZXhrZ1hjXzRpNE84VTlSLUo4WHJUZkhESElCbjhwNDjSAbABQVVfeXFMTkFUR3RIRzBpVXpTMDJwNGhQVzB2S3F2MlZ3Z2xpdmwzbGVpaGRtWjB6MzVNdU9FQVFfOTYtYlZPdGUzZGtJdnAxWDhfaXhkcGZIMUFDZ1IxbTJhQWxFQzdVNEFUWUNzbml2MHdGcUZEcTduZElSRUxYSFdzQmdIWTdjLV9QekVqVEp4S1lrZGtNWG1ZZmlsLUxNa3F4d3JxcG5IaV9WQ1VoRXlSQ0Jmd0M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcFJfOFZXeElrTTF0eXV6elVkeXFkZWxrZFN3alVGd252TDFFRUVMY1c3ak5MV2o1RUg0eEZZMzFNT0Q3T0s1YnlDeW1VS0tqdWRmM0tYekFFWkhGSEtPcGMyWTdzSm8wSC1sSDhaTUJUZkRscWxfRWRCalV5X0g5WGJrSjZzUVQ1ZFZyVU5CQ1ctOGtVaW14MFBzNU5JLWdUdnlJVUlxOGdiZExYbnU5ajFmX3dtNm10a2owWXk1QktFQzIyZU9nVtIBzgFBVV95cUxPVl9FWEU5eHU1RkVmT2ZxZGxyZDlFUHpHV01QeXZES1FEMTV2VXJEX1ZVOTJzYm0wRnM3X28xTjZTMWRMWHBuT1hNRzdkVUVjYUFYNlZGbE0zYkpraFl0eldXN2VYSTAxR0VFXzVrSS1wUlJ6QmJGOXhwTEZhdll6Wm1GM3M4Ry1pZHpZMmdORjFXX1VKQ2FWNWM4cHhnS2JfRmhmY0JZV1pidTBqcURHUHVRRElwM0JqZk1yNnBKUkFudEgwQ3MzWlQyVlhXdw?oc=5"
         },
         {
           "outlet": "AajTak",
@@ -785,19 +774,24 @@
         {
           "outlet": "Amar Ujala",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWRGaGktaWkwU1RPLU9jTHBFRkVSX1FJcE1uc2JnVnEzQkdKYnZVTERCZERHX0tZblAzWnhBVTB6djIxeE1TSHo3T285N3lqYk1JUlcwdGpFdlMySFpRSUpFYjZaWF9XdkgzOUtrV3dWejBiSU5EcndrVE02VmRROFhKNDFHUFBMYnpsZXhrZ1hjXzRpNE84VTlSLUo4WHJUZkhESElCbjhwNDjSAbABQVVfeXFMTkFUR3RIRzBpVXpTMDJwNGhQVzB2S3F2MlZ3Z2xpdmwzbGVpaGRtWjB6MzVNdU9FQVFfOTYtYlZPdGUzZGtJdnAxWDhfaXhkcGZIMUFDZ1IxbTJhQWxFQzdVNEFUWUNzbml2MHdGcUZEcTduZElSRUxYSFdzQmdIWTdjLV9QekVqVEp4S1lrZGtNWG1ZZmlsLUxNa3F4d3JxcG5IaV9WQ1VoRXlSQ0Jmd0M?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
           "url": "https://www.amarujala.com/bihar/patna/nishant-kumar-deputy-cm-bihar-bijendra-yadav-jdu-statement-2026-12-18"
         },
         {
-          "outlet": "ABP Live",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://www.abplive.com/states/bihar/nishant-kumar-will-be-deputy-cm-bihar-bijendra-prasad-yadav-statement-jdu-3228771"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUo3RTM0ZGFfd0g2cVFIYVBOLUlyODd3cW1yS054ZVR1STlsampoZVBQamZZclJtbFRUZFlrRE5aYTU3dG1vVElMd2FRdjNmSHd1YVpaYWcwYmo2b0xpdGdBUEM3NUJ4WEkzaF9fczZWdWhJVThkX3RQU3B6RC1WX25vcnBlc2Y0LXhsSzFweTRzVEJIQWw3bTNDTXpZcTBkYTgyOUN3YnZ4aElMZmNDUGRUVS1ZMUNL?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-18 19:19 IST",
-      "brief": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Amar Ujala शामिल हैं।",
+      "brief": "बिहार न्यूज: निशांत कुमार बनेंगे डिप्टी सीएम? बिजेंद्र यादव बोले- 80 साल के हो गए हम, अब नई पीढ़ी की बारी। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और Amar Ujala शामिल हैं।",
       "image": "images/80-amar-ujala.jpg",
       "image_kind": "photo"
     },
@@ -914,31 +908,31 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-to-set-up-road-safety-cell-to-reduce-accident-deaths-h",
-      "headline": "Bihar to set up road safety cell to reduce accident deaths - Hindustan Times",
+      "id": "bihar-bans-private-coaching-classes-during-school-hours-gove",
+      "headline": "Bihar bans private coaching classes during school hours; government plans stricter school monitoring - The Times of India",
       "summary": "",
       "date": "2026-12-18",
       "topics": [
-        "civic"
+        "education"
       ],
       "sources": [
         {
-          "outlet": "ThePrint",
+          "outlet": "EdexLive",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2g1MjVmRmZyS0xZWWFCRFFxTGxpeHFhWnIxMWp6WjQ4ODRBSURiZ1BRb1loenNWTmJXSmlHYl83NlJvR3hwN2hJeUpEcm1tS1hLSXE3M2h5bkN3c0VmMzFKekZDTnpRSG5UWnBVcVpkbzg2R3VRVmhqWTl2dVpJSEpOT1BFZzZDWG05WnhiWDg2Vi1WODZRSNIBngFBVV95cUxQQ1RrZ2tUcm9COGdHRE41cUxEVnhLdDBOOFpoSkM5dG84OWNYSG9kb0g5aGlKT2ZqMmc0X2dyVUlTeXZjX3laMWstbG1obkxzdVZwRU1PZmtQM05mbU9ybXEtX2M3di1NaE5vSVpmSFNTY0FSWG9JcU4tQ3NEOW1MOVZZcU1KTllLSnVzdkpoN1lWWlZRU3FucE1vQkJoZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3VheTA0Y1hPNy1Xb19oUGxGVnNSaURQR2VpRDFjb3FqVUM4OU51N3Voc2ZCRVNkdzJidXR3a3JoU0ptX3NoQzNhSFhiQlVXQlFKV1o2dUowamo3X2pGVTRWR05xWTdFdjZNY0xzZUtNLTVlMWk2dmZqN3Y3dGVjRGtGOENFX1owd0ZFd0pXQU5hUFN2SlRaTUh3Z07SAaoBQVVfeXFMT0NtbUcySWZhNjlsTm5PblVVUXZWc2tvUjRUU0VkOGE0YjQxdjZXbWo2cEc5Q3JHS1F0c0ZpZGk3bTFTTS15czkyNF95d1ltV1AtSURpUXhSbEozQUZLUmlYb2V6MVdfN3FseHlROUl1UUs5LTZPbEozNVJqZ2dqQ0dFNERjMGlGajg3cmRPVjE1LWdtOXoydlNWZEJyWkEyVHRHT2twUi11S0E?oc=5"
         },
         {
-          "outlet": "Hindustan Times",
+          "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcWw1THd3eVBBbVFBUkNqa3lzZlNGLVlVSzQ1ZENMOXp6OVRuR054VVhwUWJxOVdzTEQwWVpxd0xxREhyZWVSTVE2Z0VGX3BvdFRobVNVZVhtVk9EbkI2YTF6SzhES2RuTHhQLWcxYnYxeWVXY3RlMWcyaTE3a3M1b2lUeUtpWDdvRG96ZXkwUXZBUTdkTXAxVDZ3dFZFZ1JuWU5pZDc2aVFPYmdMQTZ5bllDMXFKQXFCWTRPOXRfRmFJWGpTWWhZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ1VqZnh2TTlNaWdDUFpBUFN4R1JZdlpwWWNnam93U1ZJQVNETV9SSktGcE1YWFVZNnJVQ2JTelhqSWpYbkt1MGlJX05DWjcxWGhtb21mMzJhRkt6SkRMRlJxa3htUE9kWkh3MUV2ay1oUFk1Qjg2TkVPOVVqd2JLXzI5UlFqOThqWXl6Y2hUdFZjUkYya3oydWlEMnFSNmtGbU5OblpCOHYtTFduNm9xdndJX3BuMnJfRXZZN1BmOFN5TEdTNmpDRDdaQ1J3TWZnNlBULWhhYWNzVVVLQzFNaDZUQldBUUJPSUtjQkw2Y0hCLTdnRlVLWGpLT1FhdTlZVG9wMWpyRdIBjAJBVV95cUxQQ2s2UWdDNDd1U0w0a1FNN3pIS1RzZndqMlNZeXJZNjNjSnJ3N2dZVl9QcU1JaTRteU81VGhwZFNlTElXcENlWjFkN084LUhESVNnQ25heUpjMFlXeERhcy15NFNqZnY0dFZwdTRPSVN1MGxqZ21qN1FLcWVtVXV4S3lYZFBfWVc0dVVRVnZtUG5XdWFXX205RmNDeHN6SmhNWVYxYlJMZFdqNEtzZVZHS2w2NndrZWFMVkNOdXQzYjJEOTlNd1FWcExOSTBtMElXSURmMnV3cjZobUtBRXpxSDZQNUhZeW5VcUEzMU9CYUN5dTNQZDJMMWR4WjktUEJEMTVfeWd5UXZreFQ1?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-18 13:44 IST",
-      "brief": "Bihar to set up road safety cell to reduce accident deaths. A civic-infrastructure story. Covered by ThePrint and Hindustan Times.",
-      "image": "images/bihar-to-set-up-road-safety-cell-to-reduce-accident-deaths-h.jpg",
+      "latest_published_ist": "2026-12-18 13:51 IST",
+      "brief": "Bihar bans private coaching classes during school hours; government plans stricter school monitoring. An education-related story. Covered by EdexLive and The Times of India.",
+      "image": "images/bihar-bans-private-coaching-classes-during-school-hours-gove.jpg",
       "image_kind": "photo"
     },
     {
