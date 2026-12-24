@@ -1,9 +1,37 @@
 {
-  "generated_at": "2026-12-24 13:54 UTC",
-  "generated_at_ist": "24 Dec 2026, 07:24 PM IST",
-  "story_count": 63,
+  "generated_at": "2026-12-24 14:24 UTC",
+  "generated_at_ist": "24 Dec 2026, 07:54 PM IST",
+  "story_count": 67,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "jagran",
+      "headline": "पटना के अटल पथ पर हादसे में झारखंड के कारोबारी की मौत, रैपिडो बाइक में कार ने मारी टक्कर - Jagran",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM3ZWellJT3hwVmxEcjZ2clBTWVUyWlVFX0hPdzZQU3RJWHZhNlJHNnRKNldiTkFBdXdROU5DbjJtb0RVRk9MQldyX1hnR2ZqOEhzUXRkNkZnSUNPOGtKRHdLQ3A1UzNZWG1BUk9uYWRrYkNYd3JhaWZ1d0FmRWdiU0Z0T3VIazMzV0x0YVdITmJjaDF1VXUzR241X1N1VmZSbmVlaFJjNVZGeXZzbW9ISkNWV3NsUmVzb0E?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVMSDlUb09ZNHJQdi1DU1J4MlJmYmFIbWI5TE1PNUlsZEE1X3pMdnk0RFFqcmxaX0k2UXoxMW16UVdmeEFEUm1ybnRwYzhzLUxmbEdBVGlHVXF4dmh6enlUY3Jwdk00c0tqa3BsWGNRRlN4MjdTV3RLa19FVENuUzRHcjU2alp5NVBuYlJZZGNaUlJn0gGaAUFVX3lxTE5OclVzQUlyUWpsdjJMQUlMRXF5Zk1fN3RxSVA2V0Yyc3B4Wjk1RFJ5LVNIYnhDUnVINXlnWEw0NTV0WUJFYmhuREdiVnJtX01Jb0ZYczJqZzN1SzFHeDJEdzlsTlhEbkgySE55WkxKaENVSEktdGNTdmsyZmtKWnBka0o5Mi1KeGhEVWZvdlQ4TS0xeHdsU1ZzbkE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-24 19:28 IST",
+      "brief": "पटना के अटल पथ पर हादसे में झारखंड के कारोबारी की मौत, रैपिडो बाइक में कार ने मारी टक्कर। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
+      "image": "images/jagran.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "patna-high-court-directs-authorities-to-maintain-status-quo-",
       "headline": "Patna High Court Directs Authorities to Maintain Status Quo on Proposed Bahuara Toll Plaza in Vaishali - The Bar Bulletin",
@@ -30,7 +58,7 @@
       "latest_published_ist": "2026-12-24 19:17 IST",
       "brief": "Patna High Court Directs Authorities to Maintain Status Quo on Proposed Bahuara Toll Plaza in Vaishali. Covered by LawBeat and The Bar Bulletin.",
       "image": "images/patna-high-court-directs-authorities-to-maintain-status-quo-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "amar-ujala",
@@ -80,33 +108,61 @@
       ],
       "sources": [
         {
-          "outlet": "Hindustan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOHZLbTE5WDFrVWZJS0xmeUllT2tMN09EWmFBSEpEX1R5clI4SEYzZFVONmFMeEV6RVJJM1c2ejdRVFRLMlUtNzVlZ0tKYUNXVlctRVVJQmMwQmxNZmJfcWk4ZkNFemNnM1BsQ0tGQlgxSVZoai1Gb2Z3SW1EVGZfamhwQUxDeG9yV19YZy1oME5pazhFM0VQZDEtcm01RUp6TGJGTmNpQXBoTGhEUXRHTmI5eEcyMDRYSnY3SlAxNU3SAcYBQVVfeXFMTkFXN3B1bWNhbk96c2x0OEE5cDhFRHcwMHpnMVBDNTFxUUdwQmhyQzBhWXNzcjNkSjdKVTctb1pkUHhlWi1iWDQxRWxVZTMyVThxZ1lfdzNnTU92WVpYZWxObVdBQTF4d3hoYUlpdVBwQ3FjN2V3VlI4eTktT3JqQlRPUnMyYUQ4QnlhNW5IZ1ZWcnV1RW5lMXJNQ18zWnVDNWdUVW1JSVpfNl9JYnlqUTNGYjBPVEZtRERpN2s4cXN4cUJzVUlR?oc=5"
-        },
-        {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVNHazRnZ1VQTTBydGVTYkNaQW9tQXEyUS1aYnVhMXo3UmcyMWxCMlpKWG1iXzYxRm1GZFcwUldGTGprMUVkUENxOUl3Rm1wOGd0NG5jem1qZTVsVHJuR0RTZE5STXExT0lxYlBsSi1KRG1DRmNfNnp6alhWeEdJQzhvc1hlV0p4VFRuYXl3SnkwWlRxVWppVUFOcDdfMzN6bVVteGt6Ujl1Mzh1N3ZzWNIBtgFBVV95cUxNVWtobzV5ZDNTX3NXMGdUR2ZaUDRQeVNZQ0hBZERjaGZ2MUZFQkFENTRKellvOGVrSmJPeUhXU1NacmliVXhkSE8ycjFKRThsYmZZQzZVWk5PeDEyQUc0bndLbEhrTWRyYV9jX21kTXM2RzdrWEF1VmFBeWtXNzJIY0RMd0VSX1k5ZjVhSUNhRVpjVGNWaUt1amFTM1RtTmE0SlhENjczV2ZhdlVnZHhPNEpOVHFvdw?oc=5"
         },
         {
-          "outlet": "NDTV India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnRRczJ4TW5DMDZoNVhBczRldl9UaFZDU0xheWxPQjdCQTZJcTRUSk1RbVJxOVFicXlmak9YTFI3eFh5aC1aMDB3YmI0bXczRXdLZ2JQakdfQ3c1RFNXbTNPRHNTNi1aTVdzX2s4WFQzLXc1dG5KWkdsSWc3YnVQWU1OS1pUQm9obXV1bG5KUHprbUtKUkJWOS1UQXBobU40eHBTT29SVm9hTjFr?oc=5"
-        },
-        {
           "outlet": "AajTak",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNODlhUGxlSEdMdE40amdDS2lwU0h1UGppS3JISXd6N0V6YV8yUDN0aEluME9BUkpwU21JWnNIQnp4eUpjYkVjVWZNTm42cXZ2YlBhQUIzcllxSldUVTZ3RWdCMGRpbkJhZGlPR0xlRkNaVjFYTnZJSUpPWUgwbXdUYmh5Sk5obzBoZ0FUZk51RE1jTEg2bDVsTUNzSG5QNV9BajdzQkh5ZWdwRnZFdU1RdjNNSlQtX2NBeDYxbXh2TmtRT250SWswT1ptVHdlbU9qR01rb0pB0gHbAUFVX3lxTE5IOHFNQUtGVjFLZENRdUNLM2dsSG1EQzU2dEtodkFTM3Q4eExlXzhvaE5uSzR3VHJvNTQ5WEo2Z2liLTZYZkJCUVZ5T1k3aXR5ZDdNdDVWRFl2d3psbjVSX3JqMzVNcUxSZHlyZ0Q5d2FmdmxnSWoxaHl3OXRUeEVKR0hGZXFvM2RBUXlSMm01ZHE0c0F3RjF5TUMyakFvbThuTUVzdXBUdDNkMnJqTkxFbFNsN2hFMjJCU0J4VzhPc00wUWMzMTlrQ3JHOFVWMTBxX0x3aWFqOG5wYw?oc=5"
+        },
+        {
+          "outlet": "Hindustan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOHZLbTE5WDFrVWZJS0xmeUllT2tMN09EWmFBSEpEX1R5clI4SEYzZFVONmFMeEV6RVJJM1c2ejdRVFRLMlUtNzVlZ0tKYUNXVlctRVVJQmMwQmxNZmJfcWk4ZkNFemNnM1BsQ0tGQlgxSVZoai1Gb2Z3SW1EVGZfamhwQUxDeG9yV19YZy1oME5pazhFM0VQZDEtcm01RUp6TGJGTmNpQXBoTGhEUXRHTmI5eEcyMDRYSnY3SlAxNU3SAcYBQVVfeXFMTkFXN3B1bWNhbk96c2x0OEE5cDhFRHcwMHpnMVBDNTFxUUdwQmhyQzBhWXNzcjNkSjdKVTctb1pkUHhlWi1iWDQxRWxVZTMyVThxZ1lfdzNnTU92WVpYZWxObVdBQTF4d3hoYUlpdVBwQ3FjN2V3VlI4eTktT3JqQlRPUnMyYUQ4QnlhNW5IZ1ZWcnV1RW5lMXJNQ18zWnVDNWdUVW1JSVpfNl9JYnlqUTNGYjBPVEZtRERpN2s4cXN4cUJzVUlR?oc=5"
+        },
+        {
+          "outlet": "NDTV India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnRRczJ4TW5DMDZoNVhBczRldl9UaFZDU0xheWxPQjdCQTZJcTRUSk1RbVJxOVFicXlmak9YTFI3eFh5aC1aMDB3YmI0bXczRXdLZ2JQakdfQ3c1RFNXbTNPRHNTNi1aTVdzX2s4WFQzLXc1dG5KWkdsSWc3YnVQWU1OS1pUQm9obXV1bG5KUHprbUtKUkJWOS1UQXBobU40eHBTT29SVm9hTjFr?oc=5"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-24 19:08 IST",
-      "brief": "पटना NEET छात्रा मौत मामले में CBI की क्लोजर रिपोर्ट खारिज, कोर्ट ने कहा- कई सवालों के जवाब बाकी। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Hindustan और Prabhat Khabar शामिल हैं।",
+      "brief": "पटना NEET छात्रा मौत मामले में CBI की क्लोजर रिपोर्ट खारिज, कोर्ट ने कहा- कई सवालों के जवाब बाकी। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और AajTak शामिल हैं।",
       "image": "images/neet-cbi-ndtv-india.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
+    },
+    {
+      "id": "news18-hindi",
+      "headline": "कुत्ते के साथ आया युवक, लालू यादव की बेटी की गाड़ी पर दे मारा मुक्का; पटना एयरपोर्ट पर रागिनी के अजीब हरकत - News18 Hindi",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2w4ZDBZN1RFZk9PSVExb2Q2Q0N1Tkh6VTJkdk4tS2FyalJlNHd6d19nVmtJWkdUUkM3X1hPb0tJX2J1UmRkZjJld0loc3ZFLUVTbmZUOHY0SVVjM3JaS0dmLXYwR1FHVFlmeXNqRTBrU2dtNjlDZWlNQXBYWXk4TFEyb3l5YzlzeGdiMUJfdlFrR3BLYVA5dW05Y2RGdlR4NnZmQXVENnNlRzkzYzFOdlg1dVVJaV93Ml9CY0NhRjNVbm9yc09JNE5aeEgyeFc20gHQAUFVX3lxTE9XbDhkMFk3VEVmT09JUTFvZDZDQ3VOSHpVMmR2Ti1LYXJqUmU0d3p3X2dWa0laR1RSQzdfWE9vS0lfYnVSZGRmMmV3SWhzdkUtRVNuZlQ4djRJVWMzclpLR2YtdjBHUUdUWWZ5c2pFMGtTZ202OUNlaU1BcFhZeThMUTJveXljOXN4Z2IxQl92UWtHcEthUDl1bTljZEZ2VHg2dmZBdUQ2c2VHOTNjMU52WDV1VUlpX3cyX0JjQ2FGM1Vub3JzT0k0Tlp4SDJ4VzY?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHZNZk4tdm9aWnFUYnBxaHVaXzljUTJpYXY4eGJhNUtFTU9VQy1sUlZVeEwzSjVpZUc5VDI0Tk9fbU1tanhlYWtOMzU5ZV9qSGU0TUtGT015ZVVYYnBIVEZZMk9pakJuQ1FOZkxnTDI2MDBqYUFUWlRBNmRVYnBFVndtekZBQzJmaUZDcGVMeUxsWldIemxKN3dqcS1wWGJYM1loR0pYMmdKX0RUZ0J5bERyYTFkS0hMcno3Z9IBwgFBVV95cUxPRmpXNy1XYW9pbkVQRnRPUnRUZGZua1NhNXBlRnFPRlFtUDV3cVNUOFBMWUJhYjBQMThoTkhpQ0YtaEp2aDhaSjhiR1dpS3NWQ0czRUp6Qm16Z2pKRGxtRXNxQ0JZa3RlbnFaWXY3WHRMVk5tRkt1OFdGckVPODdHUkJYOUI4OVdUbHN6dHBBUWdGOXA0TWJ1Z0t4d284cFlfVnhIV2lnUWNoQURRZ1M3Qmdid2xYdFAzMW9Yd3JSVlhLUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-24 19:05 IST",
+      "brief": "कुत्ते के साथ आया युवक, लालू यादव की बेटी की गाड़ी पर दे मारा मुक्का; पटना एयरपोर्ट पर रागिनी के अजीब हरकत - News18 Hindi। इसे News18 Hindi और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/news18-hindi.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "bihar-s-bathua-mango-malbhog-rice-get-gi-tags-heartfelt-cong",
@@ -149,6 +205,34 @@
       "latest_published_ist": "2026-12-24 19:01 IST",
       "brief": "Bihar's Bathua Mango, Malbhog Rice get GI tags | Heartfelt congratulations to all the farmers: CM. Covered by 5 outlets, including The Times of India and Inshorts.",
       "image": "images/bihar-s-bathua-mango-malbhog-rice-get-gi-tags-heartfelt-cong.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "33-3035-2-26-jagran",
+      "headline": "बिहार में हटने लगे हूटर-सायरन, पटना में 33 गाड़ियों समेत 3035 व्हीकल का चालान; वसूला ₹2.26 करोड़ जुर्माना - Jagran",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3ZONFIwSTFfVEZPVXdwc3RZbDFRa0hNeTVRLTQxanJuOXRORWRPelNPc0UxX3p2SVhPb2VOdGd0cTF4UjBObnVJT1NIR2x5UHNuT1p0eGduRTdLVzV1Zkw0dnJGSk5WMlVaX3RELUNXcklDNUozVm1CcENSVmZJRmNOaUZLSGxDZnFqSmFjdTFYY0FXRzlMell2b3RINVg3dDI3ZmY5UnowUjhlNDJGT3A1aVFMZkE?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUzJNRXRWTlJtemhoVHZwUE9OeVNwbXZBYnBOUjk1dTlDcDRIc3NDbXNJWjgwbGdCN0pwU0JuZC1sR0dEWFBFR0VGY1JBazJRUl84cnhWN0Nib29tUy1lZk9wcE0zZUl6cW95WmNfcFZuVDB4bDJNVlhHLXd2SFZfX285UnNOMDhJOXJxSXV6bVRJTXQwSUdVZ2dDQlRkR3FPc1ZyX2diR3JYcWlBREHSAbMBQVVfeXFMTnFqamJWZTBuZFBwTjVGWFFsT0pLMVFJb2ZJVUJQQlFDMjJ0VjJ4anc3dGloQjhDUWloU2J3aF81cEh6dFFqZ0JZaTR3SFRSZ1IzUlFrX2VxOVdpWkVXeC1zN3hoQlZmRTVWVzNZejJlYThKeEx5ZFZRbDlxVnlPQWVrYWFjVDZ0VnZPZ1pqcms1bHZZUnNwWThBM2J3MGx2cDFBSVlCU1hSWUpVQW5EZ21DQUk?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-24 18:50 IST",
+      "brief": "बिहार में हटने लगे हूटर-सायरन, पटना में 33 गाड़ियों समेत 3035 व्हीकल का चालान; वसूला ₹2.26 करोड़ जुर्माना। इसे Jagran और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/33-3035-2-26-jagran.jpg",
       "image_kind": "photo"
     },
     {
@@ -278,6 +362,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "2018-4200-jagran",
+      "headline": "संविदाकर्मियों की बड़ी जीत, पटना हाई कोर्ट ने रद किया 2018 का आदेश; अब मिलेगा 4200 ग्रेड पे और बकाया - Jagran",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Kashish News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xT0pKNjZURXlYZkhwUnJ5ak5ydlpqblZCR2dGT3RKa084bjZjREpHUy1yT20zTm5KUVA4R1RjcWtIcUQ0ZTJWUXV0VFR5TVFURlhRUUZiUdIBXEFVX3lxTE4xRlNFWldyMUVmb1NtQzBpWmZoVndJRUJXc2xJUE9yaDA1a0VEMHBCekxORXdOZUZYZVpuam5VSzE0MnE1MmFTRG5QQVpNOWFKcERBVENndzhNQ0gy?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcy1PbFBhcU1QbVBhNGlHWlJOOUFfS1YxU2pPQTZZNldoeDZIX2t5NWcxV19nRGJfQVIzTDlRT3pxeVBabzBrOURCMm5EbE03WWZwLWQ3bmlYOUdBbW1xdDNmM2Q5cThBb0xfUUpIQktNaWZ5WnMxZWkyUVRMTWp6TVB5U005My1OTGJ3YUFjSFd3aFFjRS1kUkpNblVNeXVSODlDclg5RGxkMHBFYm5zdXZidnlTZw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-24 16:18 IST",
+      "brief": "संविदाकर्मियों की बड़ी जीत, पटना हाई कोर्ट ने रद किया 2018 का आदेश; अब मिलेगा 4200 ग्रेड पे और बकाया। इसे Kashish News और Jagran ने रिपोर्ट किया है।",
+      "image": "images/2018-4200-jagran.jpg",
+      "image_kind": "placeholder"
+    },
+    {
       "id": "6-9-dainik-bhaskar",
       "headline": "बिहार के 6 जिलों में कोहरे का यलो अलर्ट: रोहतास 9 डिग्री के साथ सबसे ठंडा; पटना समेत बिहार के पांच शहरों की... - Dainik Bhaskar",
       "summary": "",
@@ -294,11 +406,6 @@
         {
           "outlet": "Dainik Bhaskar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNclVtZ2t6eFlFdVlDcG9DdFJXOEc5cEFURkNJNU9xT1ZEWHFfRk1HX3BNcFV6cG1HUjRicW5jdWJjYVV1QzV6SHZYcTJ4YjhoNXREeTdlNlRDVkphOE5MSzVabWdmTzVvTVctV1R1dHZvT0pZWTdfRG80OFlQNUFrLWNua1g0NkVDUXloT1NTb25CenRpSG5DOGNkQ2JRdE5VUW9JTWRJZ29jVWswcHctS1ZCUEdKbjdaOUV5bGxiVU9VSkVnS3J1UDE5eFZKRlZVeFhPLVNncjhyRWxHU1lYM3lPLU9aQ0ZSQUx2ajQwWU5lOGExdERaSk01elpRZjZjVG9SWC1hTdIBjAJBVV95cUxQRmw2dXRySWJfbFFITVlWc2RLMFZyb1VQR1A1ck12TUtqRkppbjJPRWtKRkhCWnQ2dnB5XzNGMjRyOVh4VmFOa1BLZk1KaHlQenY1X080RThoSDBMMTZRZDVLTmRkbzFDOU5kYUNUc0lNeXJiLTFmMVFfTUh3amRKOFQxd19WaFo5R3FqZWlmNXpMTHhrSVlCS21hbmw5Y2RieTBwVW5RRVZ1YXNZbHZrRS1ZOHNUbHhKc09tLW50ZnkxOU9aMUxNYlhPZ2Foc0w1d0kwdjFXM1pZLXJSWmNZSjlSbFZudWlhcHJhQnp0UFlDdmt1cDkzUklhOWcyUnhBeHdSRTQtb2htQktC?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaGd6SjVoQVJ2SG1nckRSNFpIamFrUUpIcklYWVBBazlZQTlHbnY4WkJENTd4RG40UW5nMkMyM1U1SE14LUFkREt1VnhPUGl6VWsxMUV6VjhZMVNiQk5Vck5yMGVsOWRjMVVvZF9vSU1TZkRVXzJPekRIOEYtbkNlMXNNem81TW5TdUM1NXdOa0JCelFhOVRhMWotMmlLSkRDMW1oZkpkR3lvbFh6eXd2VXFGLTUySWIwRUpJMjZ2el9VQdIBxwFBVV95cUxPbHF2YzdjWW1kdE9haDVsTldvdVROd01pbG5oQkhBR0E2T1l0em9BTnN1eEw0QVVTOTk2eDhnU05tM3Y0bVJoOGtpazNKMUtsWXNILTRCam9wZzBFS2haQThjMm1jbXFpSFF3ckVTejl5M3A3TWozLUlRN1BqRlFNWlRlUDFCZkJockNtM2J5aDdRMEF2VE5KN3pCa0NVXzJsaklSSHdpek90OUZtMGJjWkNNdEpyWDA1NjBMdXh6b3RlcW9OZmJ3?oc=5"
         },
         {
@@ -307,19 +414,9 @@
           "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZXBJZXpJMW5RUkplaE14aE9NeFVOX1JxdzZRZWp5R0FTNVRQbFExWkF6c3Z5YWJKYjdqMV9uUDF2Ukw0aE8tU2VKNWZFdV95LVVybHBnU05JV3pRYjZTTl9uR0lodmpOVGJXR2pncHlkQUQ4d19DTkZkZ1ZHWDByZnoxblZpRWZHY3lnb0Qya3Y5VVZaUkM1SGFQbklEd1BRR1BwSE5IRVhWdG1nNEpXWVJ1SklwWndlV3ZlcDc0eTZxMEM2bldoczdzYy1zb3hPcURROE1jMlJYdUc5MzF0YlB0NFRFLS1pQXBkMWVodnZITU5WR2xQNTVIYXdCX3JTd0F6MW8zcmd0UTVqODlF0gGUAkFVX3lxTE9ubjhjRmtMZ0s4cGNsYkNrUTBZbmRzSFJsb3NSZG9OLUszOG5BVDg5S25FMkUtYnhxelI2R0NDb1FobW04TmpKUWNUWVI2N2pGY0Nmc0R2cXdMdVlkOHpneXdqdGlGRUZNbkM5cGhlNU9ZMW5KSmw3UXpTUTAzTW9uaVkxU1JOaGtQNW9aWGpicjlVYlZxVHhudGJwQmw0VXMxZnE3SVFDb0I3NzJIbzhPZ0VVakJpbnRVWnd0Q2FkOXAxVnB2Rl9rZmxuMDQxMEZ3SkpOVmhOU01tSHBfLW0xd3dPdXREQVMwYmJOaGphaF9YWkl5b2ExNnNjODlMeGJHMzk3c1ZpaVRFLU1CVFNYZ0ZNcg?oc=5"
         },
         {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYXkteW1PWUxTS3Z5OVBrVGhxSGJFMnlqanFObmM5VE55ckxld3ZEb1BaRE5ROUFQZDJCNmdXTVBaR2tSMFJoM0J5c21XQnppMTMyWERkTk1yMTRJRUF6RmpRTXc4VVJLdDVZTmw5akJrVlNrb2NZQWNVRHQ5OXU1OGYtQzdVRXVrRjBDLWVBa2kxM0Nac0pmR09hTUNCeHpnWGNieTlia3Q0eG5aSUp2OUZ4SXV2U0szLWQ5UHFn0gHDAUFVX3lxTE1kb3R0MVlsSGtXYl9hVkxYQ3dJczZhOF9icXNHS19kT0JqdmxWUHZKMktKVG1BUldlZlozeF9NVXhDRWV6dkVQT1dydDFXSFROR2h0NmJvMGJRdkVZTU05amhiWUZvaHZ3MHV6T3lpQ3lzel92V3ZEYzRndi1aQ3ZsNmVINXJqTU5nczhOUDI3VDlsSUt2QUlVQ3pkbGdUbkpydDd3bkVLdWJ5X1lRbURTV2xOYmtzZnFhQzktUUkzemZwQQ?oc=5"
-        },
-        {
           "outlet": "ETV Bharat",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDdiMk9ucGxYN3ZGcEJkM2NLUjdRVmMySkEwdTlqV1lLQ1ptVmd3ZDd4Tl9OMm54cUgzN25HVGo3YndNTjA0djE0a0lGbGJwLUNURXNCeGFwTnMycHJldjJ0ejB5bWZNQWVwbkMyZFFqQ3kwTGZ1eFNWcG5xbmdadGZvbGNqV0xrRXU5Vmk3YzBodWFLLXlGSXRnLTluOTd6R1dlU0tkdG5EMzNlcXZ3bDRYSk12dTJIbU10WlR0ZDZrU0J2TC1CMUNQcXFYWDdlVFBZadIB2gFBVV95cUxQc3ktM1RnRkdXZWFjR2FFNzk1VEU3UEMtZVE2THF0LUR6QlBiTVJqQmtqRERxSW03c0pBekJIZDNsbndXZDRBSFI4MDVGZVctV3d6UHVvbXBpT19qNUgzMXJEdk0xZ2VseEJfZjNxNWZkZHMtODVkSmNtclp6TkxfUkVGZHVlREQyMFB6NjVzMUZpeUNfSk5OSkRuSlJKUDl4MHp2ZkFBR1YzRC1ERXAxbS1TY0xDNDRkQjBKTHZ2eDZxWjQtVERNQ0NCWUp3cElPeFNjeklpZGhfdw?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0NMRFFRelhDODJzeExXRmdVRmlBcEVHUS1jVFlDTEtJSFBDTHJ5b3ZtVWFZaUp0bGtuWmxEaWRManZNRUZGMFVNUktVenlFS3hPbDA1NUlnNWVVOVBEbVhXNzdDVnBCREdVZWViYUxrV2w1WW9JNE9aVU40d3c1OWF2NG1sbVpOcWh0NDZQWmZjWktPSDhBUUZaTDhzc25wcjZ3dWJBS21Hd0dZSFc5clNQYnHSAboBQVVfeXFMUHduZWFjdTBaYWo4eDA3eGViOWU3WDh3b3FwdW96UDd5cTFmSFRyMk9walFWQllFdHpsaHNDN1ZCUmFob2JINEthRlY0R19WYThkNHI5QWRudnEyaDMtMFlWQ193dFMwY0Qyd1Z5Tm1mcEpoSWgwM2ZLbUVROUtqalcxWFpYY2ZNbWJjZEIyOXNMUEVfTTZtQi1vSGVYbUlCYXFFTjJEYUFZY2p0U05wUjZMU05qbDd0MjV3?oc=5"
         },
         {
           "outlet": "News18 Hindi",
@@ -454,18 +551,13 @@
           "outlet": "ABP News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1BDTFBTbld1Um1yRFJueXNZWG14Q0EzeUdWWGE4NHhOeng4bHNYeXZ5OWg0eWJpVi1YRW1tTENsc09wcU8zZk1kYXR1dUJUMjZxOGMwQWtqQTBDSEtJdFU2ZnVWTXZsT1lnUVhMWmdnYk5RMEtqZDQyYTk4UGx0R1dxa0EwbTBNU3dRdUtLeVJQZEFsREJLZVNPcmZQalVXdzdIcndVMTJpbXlUbFJfTVlWQV96a0lmYjJOUE4tbVFIb05tYjdwdmtB0gHPAUFVX3lxTE9CM1FXUHU3anJrTVpXU3FSdjJhSXdvbFpBZU5qT1VkemZ6SU1abDhfYVRDaTd4OXVXZTNTSTBZZmVpR0NCU1lHWVhUZUNZbmcyZmdEYjJKYmZYdTVWMVFuZWRuTGROaFJlT2ZYMVZoRWVSeUhtQVpMMTR3a29Nc2x2UVpBUThnUkUzN0I0OGdwSzY2NmpJZk9jYzQ2eFVJc3liY2UxMlBXZ014UFVFT2NEVDBoZU0wNEV3YXZja2liam9tNkI4eXVyWUVMYnMwcw?oc=5"
-        },
-        {
-          "outlet": "News18 Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGUzZlJZelN6c1RKRmwxZ2ZYQXp4SjMzNHprTExydjNza0ZSZ1FVNjhmLTBGT2VndmJjTEc3eXFveDRBbjhPdndMMzVXc0k3aF9SazdLZ2tRWlpOOTZYWV9UZDhwZU1uV2FHOUtORHVqdWpvNm1NSUo4N2p6S3VTbUFuNlM5Q3NwU2VLN0RIdXR1VkdYeEJjWkt2bkR5OC1PV1JsaXZ2M1lOX2syU2dIYldvTkVLUzNfSGhiV3dCUHNjZjRBeUhnTExRVFFYQm8zeDRBTF930gHbAUFVX3lxTE81YTNKVXE0OW1iWkJQTjFITHRJSkItdXdjWVgtRk45a1NnMmI2WVl6V3JEVi0wWlF5UXE3eDJxMEhoM0RzaWZqcEVtNkxreHV0ZG1KY2lUWmM0dDFvam5Ga1lhaVBRTEJUM25BSmd6Yno2NzJsdjk0T1hMYTltOXF0eTIxVDBPSXQ4VWpwbmVzbHppcUp3TFRfdGJfR1k4UHRXSEpSblluR0ExRXBNR04tMDBUcVRaZjIwUVJqRVdZWUlXNnVjUFEzQkNxblNMbTk0TEhwZ29aRHkydw?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-24 14:20 IST",
-      "brief": "BSEB New Rule: बिहार बोर्ड मैट्रिक-इंटर एग्जाम में जूते-मोजे बैन, क्या चप्पल पहनकर ही मिलेगी एंट्री? जानें नया नियम। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran Josh और ABP News शामिल हैं।",
+      "brief": "BSEB New Rule: बिहार बोर्ड मैट्रिक-इंटर एग्जाम में जूते-मोजे बैन, क्या चप्पल पहनकर ही मिलेगी एंट्री? जानें नया नियम। इसे Jagran Josh और ABP News ने रिपोर्ट किया है।",
       "image": "images/bseb-new-rule-jagran-josh.jpg",
       "image_kind": "photo"
     },
@@ -512,21 +604,21 @@
       ],
       "sources": [
         {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRlFZZldpV0wzVmlZZWVTQUIwbEVyMWZrR3hnM1ZQVXVfcVQ5VW4zcW1PZTJ4ZEJEUkItU0U4VVJEZWhmcWY5Z0lDeVVmRHd0aFhURWxDbUVrLW8xaW5QZzdWYlNfbE82Vi05Q1BiOXFiOGlEMWNGYldXaFMzOTAzZlEzLXZ2T3JzM0tjTEtLbUl0cVZDU0xsaDdRLWdQdW8xR0FHUTlHME5EU0txb3RVRW8wNl9WdkhnRUhBTm1sdGoxeEXSAcoBQVVfeXFMTkhlZmJZUlUwS01RQ0trckpndDluakdVMWFoZkx3UUxyUFBsNVMyU0JzSHA5V1VDQ1FuVGtsQkhMY0RYWU5fSTJReU5EcnZTRjRtMHFoLU5EeGdyQUN6anJ0elRlcUFyX0hwYjlKR2JqZmVRR0ZfMlZBbGplSzRPM0RmZHNPYUVjdzdxdG41TEdtRzdFc2M5SDBsOVZhUi0tXzlfSmlVZklTTEhMOXNmU3NZaDUtTXFUbU5LT3d3TEZRZGhXVEpoU2ZsZw?oc=5"
-        },
-        {
           "outlet": "The Siasat Daily",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb0JoQ3hxVkM5Q1ZiVHNVTk5UQ0ZMMFYtVjhkV081X25Fd2ZEZFI1U3hmUExvVmlNU3d6WE90UzlXalBBVktGRUpvWXpfeTltS2FEUGEySzhoOVpydVlxUUNCZXl2Q2N4U3J3NVFicDhYd1lYUnNCRThtckJ0MnR5c1Z0RE5zREJMSWFPLVJKdEpONkNqOFV30gGcAUFVX3lxTFBMdnpnbk1FaVdJSmFMYm8xcFItU1c5N2dYRjFndWlVeDJpcHU2cFJsZWdHWDRHa25DaWhxclk3a2U4OVRmc3I3NjdpTjVSdkJTVzRrc3pzd2ZsQ2RMOWNGTmFEaDBuZFRBNTFKSXB0SXpZOHR3VkMzVXZxTHY2MElVNnBNbWlPcGpUWEd3bmJoOGVXOUZDbFg0c2tQbw?oc=5"
+        },
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRlFZZldpV0wzVmlZZWVTQUIwbEVyMWZrR3hnM1ZQVXVfcVQ5VW4zcW1PZTJ4ZEJEUkItU0U4VVJEZWhmcWY5Z0lDeVVmRHd0aFhURWxDbUVrLW8xaW5QZzdWYlNfbE82Vi05Q1BiOXFiOGlEMWNGYldXaFMzOTAzZlEzLXZ2T3JzM0tjTEtLbUl0cVZDU0xsaDdRLWdQdW8xR0FHUTlHME5EU0txb3RVRW8wNl9WdkhnRUhBTm1sdGoxeEXSAcoBQVVfeXFMTkhlZmJZUlUwS01RQ0trckpndDluakdVMWFoZkx3UUxyUFBsNVMyU0JzSHA5V1VDQ1FuVGtsQkhMY0RYWU5fSTJReU5EcnZTRjRtMHFoLU5EeGdyQUN6anJ0elRlcUFyX0hwYjlKR2JqZmVRR0ZfMlZBbGplSzRPM0RmZHNPYUVjdzdxdG41TEdtRzdFc2M5SDBsOVZhUi0tXzlfSmlVZklTTEhMOXNmU3NZaDUtTXFUbU5LT3d3TEZRZGhXVEpoU2ZsZw?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-24 13:38 IST",
-      "brief": "Got a new life, looking forward to resuming teaching: Khan Sir. Covered by The Hindu and The Siasat Daily.",
+      "brief": "Got a new life, looking forward to resuming teaching: Khan Sir. Covered by The Siasat Daily and The Hindu.",
       "image": "images/got-a-new-life-looking-forward-to-resuming-teaching-khan-sir.jpg",
       "image_kind": "photo"
     },
@@ -579,7 +671,7 @@
       "image_kind": "photo"
     },
     {
-      "id": "news18-hindi",
+      "id": "news18-hindi-a87b48",
       "headline": "खान सर फ्लाइट से क्यों नहीं कर रहे सफर? ट्रेन से पहुंचे पटना, जानें वजह - News18 Hindi",
       "summary": "",
       "date": "2026-12-24",
@@ -603,8 +695,8 @@
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-24 13:08 IST",
       "brief": "खान सर फ्लाइट से क्यों नहीं कर रहे सफर? ट्रेन से पहुंचे पटना, जानें वजह - News18 Hindi। इसे News18 Hindi और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/news18-hindi.jpg",
-      "image_kind": "photo"
+      "image": "images/news18-hindi-a87b48.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "how-forensic-science-is-strengthening-criminal-justice-in-bi",
@@ -831,6 +923,16 @@
         {
           "outlet": "Amar Ujala",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVGdVQkpIYnZXR28yaUhHbWMyZVc3VUF5a19tcjM1VnpFbE5zRllXZFJYYXl2WTBUTmNKU1RldEFCdGpxYmRVM2M1VnZpZ083dUJfdmozV2ZPV3plV0JFeHJfakFHajJrdnBpU01yX0NtNFM1T0syTFNwb294Z1FQQ1NPbTNUYjlnT1I2aU5ZZlpaMTJhb3gtN3J3WFhDeGRONWxOMVZQSzNqNTdwLXZWTXN5X0o4RWRjYUYwVEQ0OE9rbVNWZWhr0gHMAUFVX3lxTE9vX1g1TThSbkZQSWpDcmNUZUZkUXgtdXdLT0NXQlFzbGlIRDdUNFQ1Z3pyS1FUQzRFajlZd09idEVqVkpSaVVnTEdfMmxzcTRzYzVlS3VFaG5CdldiY0x4czBrWFNNSmtNU0NRY1ZmX1VQQWJwcFJ2RU02Q05GUzhPaVNlNUJVam5QNFlBSzJJRm1SN3RFLTNCenNvNmRPcWtMbUx1M1hsT2RkN3l2bGdEekJvT1JpQWRHU085SF84eVlzZG41Z2Z1a3FIeg?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/video/bihar/dense-fog-in-6-districts-including-patna-meteorological-department-issues-alert-2026-12-24"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
           "url": "https://www.amarujala.com/bihar/bihar-weather-alert-for-dense-fog-in-six-districts-today-rain-expected-amidst-the-cold-patna-weather-update-2026-12-24"
         },
         {
@@ -842,11 +944,6 @@
           "outlet": "Navbharat Live",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHlWWVdnUHV1LXBzMVI4S2k3WXV5aXdSTGQyWC1rWE5IeGJfRHB5WHZ0X3ZGa2sxUUNfYjNOZGVCMURNZUFyN2JoQ0Y3MkIxbXVLb2Z6M2w5eFI2blhyd21vY1NROEkxX1lFNFplcmNpWFFoLUg4Z3pxbmNsYWhfMEk2WmtLcVVrU09VcEhiSUxoREhieHByY2NsOEJaa1VOaml2aEtzMnpBVG13UHIxQlZXVjdqQdIBwwFBVV95cUxOQXZ4aC14cVZQa0lnOU1DN3BXT0RwVlJ1cWlnbGtKMDl5TlZvbXJWZlFHdk1Cc1F2a3oyZk95THR2dUd2NjZrQUc5Yi1Zb0NQRVpKQ0RvZ3hmcUtVLTJXeU85NHJPTEQzdWk1OHo4THFpczI2QXN5MXBNdTdkWkhWMGxudmRlbjlDazZqaUpzQUxDNVo0RW5LQ2tGS3poWlFhemtCZHJNLXJmb1kzdGZBVEkzVWpRam9BNXdoek9QSVg4bUE?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/video/bihar/dense-fog-in-6-districts-including-patna-meteorological-department-issues-alert-2026-12-24"
         }
       ],
       "source_count": 2,
@@ -887,7 +984,6 @@
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-24 08:15 IST",
       "brief": "बिहार: समस्तीपुर के बथुआ आम और भागलपुर के मालभोग चावल को मिला जीआई टैग, अब तक कितने उत्पादों को मिली यह पहचान? इसे Jagran और Amar Ujala ने रिपोर्ट किया है।",
-      "image_credit": "Amar Ujala",
       "image": "images/amar-ujala-1cbec8.jpg",
       "image_kind": "photo"
     },
