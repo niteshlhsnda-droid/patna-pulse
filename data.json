@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25 18:54 UTC",
-  "generated_at_ist": "26 Dec 2026, 12:24 AM IST",
-  "story_count": 59,
+  "generated_at": "2026-12-25 19:24 UTC",
+  "generated_at_ist": "26 Dec 2026, 12:54 AM IST",
+  "story_count": 60,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -13,6 +13,21 @@
         "general"
       ],
       "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem5BMXNHY3pxLUYteFFhQnlhYkluUTZISGdVVkNiLXVVOWJLWHBiWWxhalliUFBUbk15aGRBcmkxSFdxWXBBYUhMamh0NFFkbFowTzlqaG1SbTBQSGJleTh6R2ZOSjB0Rld6bXBGRXFjQ1REMzRSRldvaGNSRllpQmFTdFFsR1JJNVlHTmF4QTRoT2dwNmNxOEJSV3ZUR0h0U2JzNnhoNzNCcy1VRURTNWd0cW5NX3AzMnBV0gHAAUFVX3lxTE9aZFIzenIxM1RGdEllSnVWck95U0ZRVjF0MU5LVW0zYVczVWVfeUpZRGMzeGdjN3RCd0UyeUpGNlg0aDYxS1ZVNFpQVk5sUVJhdE01UXpOdnR4Z2dFMEVidzhvMEF4aE1GMzBLVjM5R3FZQkxHam1MbFJKRG91M1ZpNWN3aDhPQ3FobkpSNmFYVW1MRTdBRHFYYWw2R1ItMkV0bjYwOXNYaWRTX3VHcmZyaENXMkl2eEhxV0pMRzdvXw?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2IwXzdYV2F1YjdpOTJoWWxRWE02amYzdlp4blMwaXh4cmFfeHo2Z2c5V1hiUnhtV29vNDVfLXJXUTJuRUd0VVVtelNkbm1qb19ISWVSZ2pOcmI2blc2Y3RlWG9HdDgtZDJMaHd4NFFmenRqRXh0LTF4dHlJNFJEMDdYV1djMTg2UGZFV2VJU3VtT2RWajFCRjU4YXRvb1NqOVlpeUpvTllJX05nZG9XTTRrN1BlUGFz0gG-AUFVX3lxTFA5em9QUXdTTG44a2Fyai1aazFDNGNVMzdMUElPOFJhSC12Nk9BNmR5NW5qSC1mYS0xdERhNnR6THVpVG1YSjN2SXoyNVRsS0k3WXpYeUVhZlRMaHZzX1FLdnBjekVDNEpUWmdIYTZUQ01LN0ZKX1RVTFB0NWp4cktTR2NuMERGLTlDRjUtb21rUnRfRkZmYmVsbHE3YzRMa2JTUW11eUQ5d3NpdzBrVy02czdCTk1WRE1JOGpUSHc?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0d1UE5Ud090MmRaS0lsNUVIMGw1LXE3aUJONjVzM1VEbjhFa053cnhxa0xMMUZJYWJSNkFWMmlsU0dHUVBXQ0ZYX0hsRFNLTlZ2d2g2dGtmYlFOM0VHRUF6T3VQOGtMeHJXa0JjTmpaemU2SnpwUUtkbzhuZ0RsM3FWLXpMdmJNV2xPb1pnNGljekc0TnBFLXJSQmtaQldEeUozb01hbDRfcDFjTW9vRmJTdDI3RFMy0gG-AUFVX3lxTE5nMkpjOHpnQlgxR2tPZFlQM1Z4NTFMMkk3TnIyTE1Wb3F2OE0zSHQ3TVRHYjY1NFc2clNyU1BqU2NJeUdObm1GdHBpRWRGSXJrcWRZSEZhLXRhV01qTGg0SFlEc2RSYUJNbjNYN043T1JyZEVpcC04ZTBYTXhqSUkzYzZ2Y1ZuemRCcU51dEYzbkNrd09PWXQ2My0xTUlCWG9HZzVKeGxaVzhTeDQxT0FhUjdnR3EwYkd6amFpVFE?oc=5"
+        },
         {
           "outlet": "Jagran",
           "type": "news",
@@ -29,19 +44,9 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkg5SkF6RmluRUllbW9LcUtmRkpQU1hUa01BcFlzZFNlRHVacFNwNTZNM0d1Wm96azNMamdMVWJNNUVvS1B2SWFtR2R1UkdFdU5fRFJzRkcwMWg3LXJmdkJsWmlWa2VNc0dZUHNUaG9PZFltVW8yRGFiOWNhSjY1Y0dFY9IBiAFBVV95cUxPUHdkZjROek1ZM2E1LXZrUXowUGYzX0l3bndmTnlBNm15YlZvYVhqSnkyUGl3S3hIZFF1dDUwMEYxNzR1dHFpQlJYR0o0WjZVcWJPdFlNQmMyS296M09reVVJU1EwZWFUMW1lVEFVUFFEN1Q1bklrUGVWSmNKSGNLVXA4VWFIek9E?oc=5"
         },
         {
-          "outlet": "Dainik Bhaskar",
+          "outlet": "News18 Hindi",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2IwXzdYV2F1YjdpOTJoWWxRWE02amYzdlp4blMwaXh4cmFfeHo2Z2c5V1hiUnhtV29vNDVfLXJXUTJuRUd0VVVtelNkbm1qb19ISWVSZ2pOcmI2blc2Y3RlWG9HdDgtZDJMaHd4NFFmenRqRXh0LTF4dHlJNFJEMDdYV1djMTg2UGZFV2VJU3VtT2RWajFCRjU4YXRvb1NqOVlpeUpvTllJX05nZG9XTTRrN1BlUGFz0gG-AUFVX3lxTFA5em9QUXdTTG44a2Fyai1aazFDNGNVMzdMUElPOFJhSC12Nk9BNmR5NW5qSC1mYS0xdERhNnR6THVpVG1YSjN2SXoyNVRsS0k3WXpYeUVhZlRMaHZzX1FLdnBjekVDNEpUWmdIYTZUQ01LN0ZKX1RVTFB0NWp4cktTR2NuMERGLTlDRjUtb21rUnRfRkZmYmVsbHE3YzRMa2JTUW11eUQ5d3NpdzBrVy02czdCTk1WRE1JOGpUSHc?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem5BMXNHY3pxLUYteFFhQnlhYkluUTZISGdVVkNiLXVVOWJLWHBiWWxhalliUFBUbk15aGRBcmkxSFdxWXBBYUhMamh0NFFkbFowTzlqaG1SbTBQSGJleTh6R2ZOSjB0Rld6bXBGRXFjQ1REMzRSRldvaGNSRllpQmFTdFFsR1JJNVlHTmF4QTRoT2dwNmNxOEJSV3ZUR0h0U2JzNnhoNzNCcy1VRURTNWd0cW5NX3AzMnBV0gHAAUFVX3lxTE9aZFIzenIxM1RGdEllSnVWck95U0ZRVjF0MU5LVW0zYVczVWVfeUpZRGMzeGdjN3RCd0UyeUpGNlg0aDYxS1ZVNFpQVk5sUVJhdE01UXpOdnR4Z2dFMEVidzhvMEF4aE1GMzBLVjM5R3FZQkxHam1MbFJKRG91M1ZpNWN3aDhPQ3FobkpSNmFYVW1MRTdBRHFYYWw2R1ItMkV0bjYwOXNYaWRTX3VHcmZyaENXMkl2eEhxV0pMRzdvXw?oc=5"
-        },
-        {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0d1UE5Ud090MmRaS0lsNUVIMGw1LXE3aUJONjVzM1VEbjhFa053cnhxa0xMMUZJYWJSNkFWMmlsU0dHUVBXQ0ZYX0hsRFNLTlZ2d2g2dGtmYlFOM0VHRUF6T3VQOGtMeHJXa0JjTmpaemU2SnpwUUtkbzhuZ0RsM3FWLXpMdmJNV2xPb1pnNGljekc0TnBFLXJSQmtaQldEeUozb01hbDRfcDFjTW9vRmJTdDI3RFMy0gG-AUFVX3lxTE5nMkpjOHpnQlgxR2tPZFlQM1Z4NTFMMkk3TnIyTE1Wb3F2OE0zSHQ3TVRHYjY1NFc2clNyU1BqU2NJeUdObm1GdHBpRWRGSXJrcWRZSEZhLXRhV01qTGg0SFlEc2RSYUJNbjNYN043T1JyZEVpcC04ZTBYTXhqSUkzYzZ2Y1ZuemRCcU51dEYzbkNrd09PWXQ2My0xTUlCWG9HZzVKeGxaVzhTeDQxT0FhUjdnR3EwYkd6amFpVFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWmhhNEppWjZRMkhGVzBNNXJCbUZKYVNfbXZ3N2tBLWlJdmdBWHRVa2ZXb3c5cjY5X3pTMzBiM2dIRWJDa0gxcHlkNTV0QXpMOTR1OEdTRFVMdWY5NUpqTmVJNkJzSHN1RkJzTTdHTHVrTk1uM1VZTTJweE9QU2JkS0lRVXRSM0lWcmVXenZiWGlMOHFfdzUwUnI2aEdVQTJmS1ZrOGwtcmQ0UjdHNlBmS3JSbnkyUURHb1hHYS10dnpwOUdIME9yNzhyWHRWY1luMUNiUVJkZWhBcWIyYXBha1RUdEFxQy0x0gHuAUFVX3lxTE1iNTZ1cXRHa3YzaFNHVXpveUpaOGN2aElPN0h0TUwyT1pGSDNnQ3VWTmJNdHN6TTBBOHd6NXhDZXR6RjZwRmJndHFLS0YtNG03aWVod2lDcWkyV2dQQm1KYVFvNndBbkRJRnBkV2pxeDEwc0xkdUt6alhBWFJXVllMU1o1eVhtSWlmWWlYcTg3LTR1TTZWU0JabzRub1hidkZCUVhjbnlzSWFFVDdoRnU2OGlRU240dkpQaXQwXzJBMEFqV29SX1BTYndQZk83ZHJVRnlSUy1XN1prSnBhU2MxbjhJN2FkOTVEeXRNLVE?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -49,11 +54,11 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXdwbGZSc2Z6czMzd3J3ZjF0aXFMQzd2NS13cDdFSkltVHdaNDQzaUdtMlY4ZWdXbzFFcV9uekprS1pZWUZKZHV6el9JTFVsX0NES1hmNW9lS1E3UUwxX01NZEJnMHpPczZXRldrVXVFSzVwWFM5RXYxbXdKLWpZYjljdVdrdlE0ZmJwblBwN1FDOEVjb2hCMFFsdndxaF9UMHNPNdIBqgFBVV95cUxNcW40SllBWTBMTUxITGJ3dHF2YmpUN0s0a3JhTHl4a3lIZ3BBTWpSdG94bEp0eUFyTmM3bGNMY2dtaTlnT1AyVHhad3p2U0dXMVFWb0hmYVVqMFVKOGJ1dXZzLVRGQVBGNWdhU2hraFNPZUJ4Qm5GenhxZXpyQWdhckpaZTlMTFA5S2gtV3Z3SE84TnVYb2Jkc0R1Y2NLRGM5NFRZUGpjSlgyUQ?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-25 23:30 IST",
-      "brief": "पटना में पेट्रोल पंप पर नोजल कर्मी को मारी गोली: युवक के जबड़े में लगी बुलेट, अस्पताल में चल रहा इलाज; बाइक... इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Prabhat Khabar शामिल हैं।",
+      "latest_published_ist": "2026-12-26 00:21 IST",
+      "brief": "पटना में पेट्रोल पंप पर नोजल कर्मी को मारी गोली: युवक के जबड़े में लगी बुलेट, अस्पताल में चल रहा इलाज; बाइक... इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और ABP News शामिल हैं।",
       "image": "images/dainik-bhaskar-8e555c.jpg",
       "image_kind": "photo"
     },
@@ -515,9 +520,9 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNy1KcWdaNWZMSWxOc3VIN0l5bXRBYmh1anByWHRmeWlaZEtIWkMwSGpQaGVoSElKY3E4dDUtWURDbGpDdWVZUG5nbWYxZkloWl9wY2lzby1GQ1J6Q1oteW5ZWXJCMEFFekVIVnRIdm1jel9mY3FnUGp4THF0T3g5Y2g5N0RjVnpEclpjU01OMEMzeV9KaHR1RUdUTUY5eTNaRFBVSlI0MHkyMFN2V29NWmQ0OFNHUDdyWWxBQVBtUHlpMnJNVHJRMWNB0gHQAUFVX3lxTE5QMkp0Z19xZVptQ3g0Nm1sOFpMd2ZJdGo1cTd4OW9iTXl6UDlVdk5oZHZ6bFRjSlF5WlZYOVVBRmlQOW5halI2dW5HZktldmxNWjdaWFRxclhaZmhSXzJYTWdNRktRN3o0d0t0anE4ZGwwSDVGN2F5cjBnamtRR0IxV0tBeWdPWldOMUtBZEdPMFo0OVp2ZWtjbFBfMTNOeVF5cTRPNHNCSld0U0lOQ1hYR0dsWEhXb3RhakRKMUtyZ1prMGJVUDlXXzhqUzBPRnk?oc=5"
         },
         {
-          "outlet": "SSBCrack",
+          "outlet": "Rediff.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZoN2VYekZsQ1lSaWVoRW5DejI3c3Q1S3hNajloeU8tQ3Q4Z2xvaFFuOF96QmRRTGRUdm1kcGpxaXc5aWFNVEJEQlZjcV9QOUxURUl3clFqSUpQLVZ5UWxJQ1hmVkgydG5zMUVkWmFCazVOdHg1Qmw5aC1JRXdyam9jRnVHQWl3bmlINjhXeTVxZE5RMGZqbEdEVEQ3dU1ZaVl1VQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjNMenNpdDJyTVhwcUZqYS1ncHpiSjRrMFc4TGpuTFg2N0c3Z3RfVFZkWnRIUExoVkJmYmM5clZ1TDJjNmdrU1JRMnR4eWJwWWNsUUplUThVdHBKdFVSWjdoTmxQR1JXaTJCRE1Tb2dUencxU0JzX0ZWblE5cGFCeWNuQzdwS3dFc0Rka2k1eU93RkM1bkFuQnhmNG1ncjBpZmfSAaQBQVVfeXFMUDNBSFZwZnlrMW85ZFhOLWFuU0tUXzhIZzhMXzFLTWNFLTVBWEJBSXNaN3VzNTZEYzB6TVVUVUxyemM3OWtzT29kM0RTd0gxdGJHUURSTUsybk9IbThEZEhURmFGMDJTbmNPZndzWko3aWc1RXNKZjFuN190NWRFM0R0TDFMcVhIemhsNVN1VFlzVjRHZElQRW5PWU9nSHdxdTJIRDk?oc=5"
         },
         {
           "outlet": "The Hindu",
@@ -528,6 +533,11 @@
           "outlet": "NDTV",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWtrUkdMOC1OUWM3Z2JXRUdSYThzOXVJY1ctelhwVTFkWmNwUVJpYWNDdDVPMngyeHE2MmYwbHJrbTVadnFxLXVxTUZzT2R4X0ViNzN6aTBJMS1rN09pbVJuWXU4Rlg2VUtRTXhQWnFpdmUtUHVzSGtrMV90QWFuaG1neFNwd2Z5elNxb1laVWVocTE0QXJQM0hfOVNOMjVlVW5vdktvYTJSTkoyemdzdG93?oc=5"
+        },
+        {
+          "outlet": "SSBCrack",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZoN2VYekZsQ1lSaWVoRW5DejI3c3Q1S3hNajloeU8tQ3Q4Z2xvaFFuOF96QmRRTGRUdm1kcGpxaXc5aWFNVEJEQlZjcV9QOUxURUl3clFqSUpQLVZ5UWxJQ1hmVkgydG5zMUVkWmFCazVOdHg1Qmw5aC1JRXdyam9jRnVHQWl3bmlINjhXeTVxZE5RMGZqbEdEVEQ3dU1ZaVl1VQ?oc=5"
         },
         {
           "outlet": "Rediff.com",
@@ -649,37 +659,7 @@
         {
           "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWEVpVS11NHBGQUIzaU5RRlFwTFd0Q2QzNW9yci1fSUFMS1BzWk5NY3JCT2NtcVcyaUpTcnMzWDhtcjdELWtmaWJnMTk4S3gybE5mSnZtM0hNUUhBQXZmdmFtdFpRWDd0dUNoNVNwclpfZmpRbWNTNVZDb0ZVbk1BWEp6bmh2Rk9WYXJjZUFyYWVLRHl1dmtaUW93VWFRcVlKNmg3VUdjZ2NkQUEtXzRrUzc2ME01UHJMSlkzdGVjbk1LR3FPVGozb05Vc0dVV2ZoRDIyU9IB2gFBVV95cUxPY284M01nNHVQXzRXY0Qxd0pxOWFZRFhRMkZleHZVd3VQcHFFelh1c1pldDN2SGFJUEx4YV9aSU9qWmp4WEQtNVpOQnppOVRWcUdVemtMOWhZU3ZjYjc2V1ZBTldLUHhYV25NWVRXMWxVXy1vUlkwN1NFZkVFell4YVZhLS03WFN4eGxlRTVjQU5OVHFtc21nelR2cWRtLUw4b1JZZkdzZFFmZEJrQjhTeDFOZko1dFNIMHZRSG1pRnlSMHRfVEg0Y0pzcTV1Ul92Yi05eVpfWDZMQQ?oc=5"
-        },
-        {
-          "outlet": "The Hans India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWdtMkszTjUyU3E0cnRMSVJFY0VwT1Y4NGtkZEV0SVQ2bkVnWlk0WVMxb3hsZGhtN0o1TEZXano2NlF0dTlxdUxTQUpqQVQ3YmtwLVd4ZER0bEFuRmVaalhfVWh0NTBmUGhXdDNvRzFFOUtKek1KckZPRjhYTjA0RGlsMHBVN1BNd0o4SHA3dHNoRFU5cjlsUHZmX3MzZ2F5cWfSAacBQVVfeXFMT1FpSG5lLVZjWjFFVEdoSmNRcThWQ1hncGYtVDdTcFNtdWN0cTlTcXEyMTd3LUhiMC1LVUZQYUc3YnlZUFJXRVRxVnM4bUlIaFNwZHZtMF9ZSEpxR1Z0UDk4OE0yczV3ZTc2LXZfMlJaZnpkMWRBS0NHSGs2QnFyeDdicXR6Rk52LXhGcEhSLVk5N0RzdU5oLU8yNlZKck1pZGhtWlhrZ1U?oc=5"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkQ3UkRfdEFkRl9VUXpYcnI3WkQtX243RkZJYVJqY1VCbVR1UUo5bncyRU1aRzU2WUZmb0cwa09WYW1tQXpSVFJycU9oV0l0R3k1N2hWVmZ3UzE0R2V4cXBfSzB4RE01SlY5MnBCRk5SUVZzUGF0a0NSQnI1V1NVcmloQWRDMXp3OFNwLXRPRHZ1cWRjZGpLUzFDaEwtSjhCOXJPNk00bGNFRXM?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPalRjdHRJLW00UnRXN3V1MFM0MkQ1cF8wdWJXdzZSNnYwa1VfTGZsZVQxNDZMampjYlRQbkFob3FOMGZrOWhTVjhlMkNEc1VCUExycllyN3Bkak54OWE4NzBpcWxNekFVQkpuWVBuTGduNTYtN0V6emt0X1gzSWtnQmh5bzU2b2VjdGNab2haUE41Uk83ZkpQS0hjcVdZOHhpaGVuYllzR0IyMDhaNTRzQ3VIQm1vSWlLSWpqOVJUbU5xSmtsVnFYcDAzVW1uRmRaZFZyYXNKNy02ZjhNRDNTZDNFdUh3VkRjcHFEV25JRzJmUEp2aE9GSDBndWVsRDF4M2dyTm9RYjRRNXRhdnNiTEhvOTFLLXdwM1pz0gGgAkFVX3lxTE84S1lIYXBGY1M4V0gwajNVeE9vVmx4M2JpMkYxOEd3LTN3WTg1cWtqTEpMMmpEaUFCOFhETGJzbXNQaXlhcTBFdFVvQUdja094MmNhaXpMYXBORWVHS0dOVmtlcEJLZUJrdG5DcVFpWUFmY24zUzIyMWo5cFFfVFcxQWNUQnVGUGw1cUVpUTZJa010ck1JNC1LY2gtX1kxa3RsTURvTm5FRGZSN292ZW03ZUZhczY2U1hPQjFDZGlkaElOdUZ3ZmpmczJVY0VTNGx4N3hiR0U3aVE3RU9CSUtKYjk2S1lVYTFUWlFMaXcxckdFMlFJaXhZT2pBS01jN1l1WmFONkNYZ2NINUxEN0loUFB6QnhtRWU5SkQwTE9DOA?oc=5"
-        },
-        {
-          "outlet": "Telangana Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUd2T2VYYW5ISVhVTDBqMmtYd1FPc3NCVmpEdzRNWUR1d2xFa0JvYlVpRWlpZEs3bThfOGVyTWRHUG1QQ3JuSnFUU21VWDZ2ZlhXZ2tKVC1PbTdfdGZ4dWhvWUtXc3ZLS0c2NVY2eUJZUldYREFhOTVpLXVxdDdYUzZyQ0VQU1RCV2c?oc=5"
-        },
-        {
-          "outlet": "The Statesman",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbS16M1lJVWs1d0ZPUTdleW4wZVFQOWNNbGxieUxrbGNhTzVoWklCbkM5N2QxWHJkbDA0bnBoeFYtQk81NWp3S0NpNlpqYVFveTh5Y3NJT210TzJLS253cnpDTEdjWE1SU0VSMzA0RkxoTW5kNFRQajQ0SkRyMDJmNGhtYXFlb2VORnltN3FnM2F3ckEzdmRqOWRaMTMwTnFTdFVONjdqMTdEMnVhOXltOG1TTzg5dHBBNkZQR0FjZkNjdW9ZR3gwd1Q5Vm1nRDVRR3VCVFpBSmNSUG1wZ3EwTWRENGc3RUZUVWfSAe8BQVVfeXFMTk9aNFhzMjFhWXd6dGluaDhHenQtNk9yRU9hakYtYTNyd1RkWGFXNkh0bUJiQk1ocjlEa1Y4blZXU3dLSW10ZFVwV1ltRHdieVJrbUpQaDRwMTRYM2JtNWVrZnlTNnVITlNOX3dFdm9DYnhrQ1RQZmF6dFliMUlva2FOUDkzR0ZRaUdRekFJWFg2TXVVaFkxTGhjTkpwcFVIdHZrUlg3TnpSUDlLQzB4NWVubHRyYmk2LXEyLW9CWGZFdVFBeFhtVjRQdy1IT1VwanZnbzRUeFJ1VktCbGZsQ1ZrdHR6UkdFa3Q1RDdIQ1E?oc=5"
-        },
-        {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUnBtci1ocjIydDRpWUVxVVVhamt3Nm9pTWdWWFdvdV9Yd1d6RU4zNllScTVuQmR3ZmpqTUxodWhfbmtjejBudk1iWkJNcG4xNXhPTEYwcWp0UzRRSWEyam5rMHhFdFhzZzhqc3NRdm5qaGRpZzE3cXJkMVhDZ3RJQnY3c0ltME1MS3hYWDhBdHRrY3I1RnVVdFJZcF96MklZM1BWRVZSenl2cDYxQ1ZrME5GVWtwTHF5M2l3UEJwcW1zc1ptQllQNmxFZGdadlRPbG5HV3FHRExGcTA2TFJ4SkFLNDZGTU1GOHNyRkZ6VWpwNHPSAfgBQVVfeXFMTlpGWGVMRFFVaDJaSXZsdlFYbWY4cVJRai1HeUFnX1FiUjJIRTl3UUJxeW1IZ0FLdldyUmh1Wm42WGZUWG5aN0RYWkhWekxtaWY5RXM4ZGprM0YycDlpTWZMWDJseU1GSmhaWVA4UTk0MXZ4RkhRcXEyLW9xV2ZubHMyaWJxZVNBNnlvYk52aG1QVzhmMmZCbU9MdkVscnZ5SU4wazQ2Y280R0dVWF9YX2s4WUd6NDdBSW1fVWU5UVk3WEFRaTBUblROZjRxLXM2VXpZQnQ2aUM0TGd2ZHFlQXBfYUVWQ0lmbUFXSFV5LWZpQklZdUdCU2w?oc=5"
         },
         {
           "outlet": "Moneycontrol.com",
@@ -692,9 +672,14 @@
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXNaQzRZSDVxRHdHakR6V1hhSHhNV2VHZkZtRWtfeUhiRV9zOS1Ua0hJMUxob0ZJamtCSzVNY3FER2JFUEFDcGcxa1Z3UFRMWWU2cGFBSENSOFcxR2kxWnNWVXNZdG9veVdSQXFvTHpWZGk2cU5Ya3k0bk5kTElxSmJkaV9ua3pEcTBBaUd1Q28yYlZuRU5HSUNyeVpVYVNTN3RKLW1VUWdGdGZTbUUxQWtPZEFjQ3NCNDltMjJpY3owWERvRFlReG1vVnYzUUNQelVwcllORlNYaXhBelHSAeMBQVVfeXFMT1hkYjg5eHVTTnFzNFJsMFpBaE82ZWI0Qm5ZRnRqODlJUkpFazAwZ0hOX1A5QXdaOW95clhlMDZ1QmZ2QUQwRU9SaTIyYlhlNW1ha1ZrajFtZW4ydlBkcW9qdmFSQ25fcGhWbjZBdkVTM2tPQzVvUnFQSzlSdE82T0dIVFM5RklSQVlyaS0wWFhhU0hBMks0V1hxMTlQb3ZOd21GdFZFTTZTMWVfd0d3Z3Y5RklDdXRBLW05NkFhZGJSYk8tbDhkal9nd2U0WDdLbWdwZkVKV0t0NGJKNTgweWNNNHc?oc=5"
         },
         {
-          "outlet": "NDTV",
+          "outlet": "The Hans India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWS1pajNrUDU2YnlIMW53WWh0UkRTTUl2QnpsMk5RQUV2NVFRMU5qY21TX1ItcFNidXM0WWd6MWMwRjVZYjFHb29HRXNjUVI4RzY2ZkdVUWdaeE9sS1VxSlAtdUJnU3lqSllab3Q5QXYyUHdreDhoQkp0c0tGZzVvN3F3UkM1RFlMaGcxaG1jS25yZ1RkN3o4TGZyd3dsVS1xWWRVT0QzVlIwN3c1UlBrMzV6OEN0bHZ1NGtoYTVR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWdtMkszTjUyU3E0cnRMSVJFY0VwT1Y4NGtkZEV0SVQ2bkVnWlk0WVMxb3hsZGhtN0o1TEZXano2NlF0dTlxdUxTQUpqQVQ3YmtwLVd4ZER0bEFuRmVaalhfVWh0NTBmUGhXdDNvRzFFOUtKek1KckZPRjhYTjA0RGlsMHBVN1BNd0o4SHA3dHNoRFU5cjlsUHZmX3MzZ2F5cWfSAacBQVVfeXFMT1FpSG5lLVZjWjFFVEdoSmNRcThWQ1hncGYtVDdTcFNtdWN0cTlTcXEyMTd3LUhiMC1LVUZQYUc3YnlZUFJXRVRxVnM4bUlIaFNwZHZtMF9ZSEpxR1Z0UDk4OE0yczV3ZTc2LXZfMlJaZnpkMWRBS0NHSGs2QnFyeDdicXR6Rk52LXhGcEhSLVk5N0RzdU5oLU8yNlZKck1pZGhtWlhrZ1U?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWEVpVS11NHBGQUIzaU5RRlFwTFd0Q2QzNW9yci1fSUFMS1BzWk5NY3JCT2NtcVcyaUpTcnMzWDhtcjdELWtmaWJnMTk4S3gybE5mSnZtM0hNUUhBQXZmdmFtdFpRWDd0dUNoNVNwclpfZmpRbWNTNVZDb0ZVbk1BWEp6bmh2Rk9WYXJjZUFyYWVLRHl1dmtaUW93VWFRcVlKNmg3VUdjZ2NkQUEtXzRrUzc2ME01UHJMSlkzdGVjbk1LR3FPVGozb05Vc0dVV2ZoRDIyU9IB2gFBVV95cUxPY284M01nNHVQXzRXY0Qxd0pxOWFZRFhRMkZleHZVd3VQcHFFelh1c1pldDN2SGFJUEx4YV9aSU9qWmp4WEQtNVpOQnppOVRWcUdVemtMOWhZU3ZjYjc2V1ZBTldLUHhYV25NWVRXMWxVXy1vUlkwN1NFZkVFell4YVZhLS03WFN4eGxlRTVjQU5OVHFtc21nelR2cWRtLUw4b1JZZkdzZFFmZEJrQjhTeDFOZko1dFNIMHZRSG1pRnlSMHRfVEg0Y0pzcTV1Ul92Yi05eVpfWDZMQQ?oc=5"
         },
         {
           "outlet": "Hindustan Times",
@@ -702,16 +687,36 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRDh2eHMxd2dTVlVlUzFBcXQ5WkpEWUpGYTZ6X1FpQlA2TGF2eUlvTlRMajZQVDRmczRlX3p3MWN2Q2V6Z3B3S3JSZjNOYlRwQW1MenNxM2hEQWV3dERULVZxQUlYRVFZT1hIb0I4cmRYZTBkQjhfVFljakJ2cHlweTYxczlOQlBRdlZ0RjNwRlg2YVdXR1MtXzNCM0dJTmtZclZHRW1wbkdLMURDX2JYQXBIbWtCcXpkYTZma1lueUN3MVhuUWlUc3V1N3VqdFc1cW00dGw5VDVCTTZPZHRqNlRsVdIB6AFBVV95cUxQTnBpZktzWVBkUFJtSGVla2Rya0hzTWdEVEEyMlAwb0JFRGZWNFB0OGhuWm9ZUVJtQVktVl9mLVV2dFQ2ekRqbUJUTjRCSDNKMlIzRmU4RU5jQmFQd0VvMnpkdlZLckRzMFJNNTFDVFpHV1hVTjdnT3VvdEJHTHE4aEQxeDFidG1idTdyd0g5NTlxeWVKTy1BSDgycTlOOWZGSGJubVNWUE41N09mZ0NwcnAyNTI5R0s2Z2JRRWxvR240c3N2UGlnZ0ZfNUxDb1hzX3JLUHM4a3JqdERfbjJucE83NURrUEhm?oc=5"
         },
         {
+          "outlet": "Telangana Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUd2T2VYYW5ISVhVTDBqMmtYd1FPc3NCVmpEdzRNWUR1d2xFa0JvYlVpRWlpZEs3bThfOGVyTWRHUG1QQ3JuSnFUU21VWDZ2ZlhXZ2tKVC1PbTdfdGZ4dWhvWUtXc3ZLS0c2NVY2eUJZUldYREFhOTVpLXVxdDdYUzZyQ0VQU1RCV2c?oc=5"
+        },
+        {
           "outlet": "Public TV English",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1dmUHVQaHprbVE4ZEpoMFBkR1RRSTRJWTJWcHhnc2plN2NMTjIzbW1pVmQtX09taEIxcVFfQkRnSFQ1ZmF1UWViTEg4SENYSl9XVVMtTG5NZV91enh0c0JtdnMyM29CcG94ajFuWGxoeVNnRXo5TkdyZzJyWVAzMjc0VFN6OXVUZ0JLQ3JYS2pqS1k1T1ItR0xuRFVUNG9iX3RvaDI4dEpiNjNnTnh5eGdCeWwyV3BONzA1U3dmS2dMUQ?oc=5"
+        },
+        {
+          "outlet": "News18",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUnBtci1ocjIydDRpWUVxVVVhamt3Nm9pTWdWWFdvdV9Yd1d6RU4zNllScTVuQmR3ZmpqTUxodWhfbmtjejBudk1iWkJNcG4xNXhPTEYwcWp0UzRRSWEyam5rMHhFdFhzZzhqc3NRdm5qaGRpZzE3cXJkMVhDZ3RJQnY3c0ltME1MS3hYWDhBdHRrY3I1RnVVdFJZcF96MklZM1BWRVZSenl2cDYxQ1ZrME5GVWtwTHF5M2l3UEJwcW1zc1ptQllQNmxFZGdadlRPbG5HV3FHRExGcTA2TFJ4SkFLNDZGTU1GOHNyRkZ6VWpwNHPSAfgBQVVfeXFMTlpGWGVMRFFVaDJaSXZsdlFYbWY4cVJRai1HeUFnX1FiUjJIRTl3UUJxeW1IZ0FLdldyUmh1Wm42WGZUWG5aN0RYWkhWekxtaWY5RXM4ZGprM0YycDlpTWZMWDJseU1GSmhaWVA4UTk0MXZ4RkhRcXEyLW9xV2ZubHMyaWJxZVNBNnlvYk52aG1QVzhmMmZCbU9MdkVscnZ5SU4wazQ2Y280R0dVWF9YX2s4WUd6NDdBSW1fVWU5UVk3WEFRaTBUblROZjRxLXM2VXpZQnQ2aUM0TGd2ZHFlQXBfYUVWQ0lmbUFXSFV5LWZpQklZdUdCU2w?oc=5"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkQ3UkRfdEFkRl9VUXpYcnI3WkQtX243RkZJYVJqY1VCbVR1UUo5bncyRU1aRzU2WUZmb0cwa09WYW1tQXpSVFJycU9oV0l0R3k1N2hWVmZ3UzE0R2V4cXBfSzB4RE01SlY5MnBCRk5SUVZzUGF0a0NSQnI1V1NVcmloQWRDMXp3OFNwLXRPRHZ1cWRjZGpLUzFDaEwtSjhCOXJPNk00bGNFRXM?oc=5"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWS1pajNrUDU2YnlIMW53WWh0UkRTTUl2QnpsMk5RQUV2NVFRMU5qY21TX1ItcFNidXM0WWd6MWMwRjVZYjFHb29HRXNjUVI4RzY2ZkdVUWdaeE9sS1VxSlAtdUJnU3lqSllab3Q5QXYyUHdreDhoQkp0c0tGZzVvN3F3UkM1RFlMaGcxaG1jS25yZ1RkN3o4TGZyd3dsVS1xWWRVT0QzVlIwN3c1UlBrMzV6OEN0bHZ1NGtoYTVR?oc=5"
         }
       ],
-      "source_count": 10,
+      "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-25 03:16 IST",
-      "brief": "'This life will be dedicated to society': Khan Sir visits Patna temple after recovering from accident, th. A civic-infrastructure story. Covered by 10 outlets, including The Times of India and The Hans India.",
+      "brief": "'This life will be dedicated to society': Khan Sir visits Patna temple after recovering from accident, th. A civic-infrastructure story. Covered by 9 outlets, including The Times of India and Moneycontrol.com.",
       "image": "images/this-life-will-be-dedicated-to-society-khan-sir-visits-patna.jpg",
       "image_kind": "photo"
     },
@@ -725,14 +730,14 @@
       ],
       "sources": [
         {
-          "outlet": "AajTak",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNODlhUGxlSEdMdE40amdDS2lwU0h1UGppS3JISXd6N0V6YV8yUDN0aEluME9BUkpwU21JWnNIQnp4eUpjYkVjVWZNTm42cXZ2YlBhQUIzcllxSldUVTZ3RWdCMGRpbkJhZGlPR0xlRkNaVjFYTnZJSUpPWUgwbXdUYmh5Sk5obzBoZ0FUZk51RE1jTEg2bDVsTUNzSG5QNV9BajdzQkh5ZWdwRnZFdU1RdjNNSlQtX2NBeDYxbXh2TmtRT250SWswT1ptVHdlbU9qR01rb0pB0gHbAUFVX3lxTE5IOHFNQUtGVjFLZENRdUNLM2dsSG1EQzU2dEtodkFTM3Q4eExlXzhvaE5uSzR3VHJvNTQ5WEo2Z2liLTZYZkJCUVZ5T1k3aXR5ZDdNdDVWRFl2d3psbjVSX3JqMzVNcUxSZHlyZ0Q5d2FmdmxnSWoxaHl3OXRUeEVKR0hGZXFvM2RBUXlSMm01ZHE0c0F3RjF5TUMyakFvbThuTUVzdXBUdDNkMnJqTkxFbFNsN2hFMjJCU0J4VzhPc00wUWMzMTlrQ3JHOFVWMTBxX0x3aWFqOG5wYw?oc=5"
-        },
-        {
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRTVEQkl0aGdUZGdMYkpjZWNRWTdDT1hJY0s1UDJKeXBIODRkYjVYYnFUX0h0a0xLR29DWFJ6SVA5aldVVFZRT01EejYwQ0FpSHFSYllqUDJiSkpsWXNqejVHUmp5b09EalFHQmdGc0hmbUdpTER2ZlpYS2VJZkdMV3VlRFEyYjdqVll3YmVlaTA1UW1fa0dnSG84aE1BZ1lLRENYc25Jb1h1d1VoR3JvTFpR?oc=5"
+        },
+        {
+          "outlet": "AajTak",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNODlhUGxlSEdMdE40amdDS2lwU0h1UGppS3JISXd6N0V6YV8yUDN0aEluME9BUkpwU21JWnNIQnp4eUpjYkVjVWZNTm42cXZ2YlBhQUIzcllxSldUVTZ3RWdCMGRpbkJhZGlPR0xlRkNaVjFYTnZJSUpPWUgwbXdUYmh5Sk5obzBoZ0FUZk51RE1jTEg2bDVsTUNzSG5QNV9BajdzQkh5ZWdwRnZFdU1RdjNNSlQtX2NBeDYxbXh2TmtRT250SWswT1ptVHdlbU9qR01rb0pB0gHbAUFVX3lxTE5IOHFNQUtGVjFLZENRdUNLM2dsSG1EQzU2dEtodkFTM3Q4eExlXzhvaE5uSzR3VHJvNTQ5WEo2Z2liLTZYZkJCUVZ5T1k3aXR5ZDdNdDVWRFl2d3psbjVSX3JqMzVNcUxSZHlyZ0Q5d2FmdmxnSWoxaHl3OXRUeEVKR0hGZXFvM2RBUXlSMm01ZHE0c0F3RjF5TUMyakFvbThuTUVzdXBUdDNkMnJqTkxFbFNsN2hFMjJCU0J4VzhPc00wUWMzMTlrQ3JHOFVWMTBxX0x3aWFqOG5wYw?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -744,7 +749,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-24 23:34 IST",
-      "brief": "नीट छात्रा मौत मामला: CBI को झटका, POCSO कोर्ट ने क्लोजर रिपोर्ट की खारिज; अब चलेगा मुकदमा। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और Jagran शामिल हैं।",
+      "brief": "नीट छात्रा मौत मामला: CBI को झटका, POCSO कोर्ट ने क्लोजर रिपोर्ट की खारिज; अब चलेगा मुकदमा। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और AajTak शामिल हैं।",
       "image": "images/cbi-pocso-jagran.jpg",
       "image_kind": "photo"
     },
@@ -972,6 +977,11 @@
           "outlet": "Rediff.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTNEei0yMHhqbmdZQzFFX1hQb3ZXNTBiRlllMmhNSFhIYS16SEE0X0xXeUMteG02ZTFvWVdCekNqOEk3T1Y4MXRQZXlrQVo5cUZiRkpHbDRweV9VVkFYaWswcVlLWXlfVmhENFpNa2RsZVRvWHBxQ0UteVA4T2hFNWROWlBvODl0UXJVVE8tckVDMHVheXZhOGRUc2VWWnBEbjNGaGVBcGxabFHSAa4BQVVfeXFMTkhINGpxQ1NWSVgzWEd2dHJTWG9ZR3N0S29DUFU0UlZSQVJaNkROcUhxMDZVY0JsQWg4OU1ZSXdTczYxQ0RWcU9IQkdmMk9MNXpHZ1F2bDhfcGpVbVYzZnotMERnY0p5NFUzbnVpRUs3WFFCM3hzM0RFSnBzMWc2eFd5cDA0Yzk3LWl1NGxTNG5yVmV4bGUzM3V3a1VUTWlNZVVTbDBKVVFQVUduU0xR?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWEhrTlR0bFMwWmV2ajNLNGp2Zk0waEJjaXNoMzVHckhrU2tvVzR0dzNJWXZWOGc1Rl94MEpJb1p3TXpKQmo0NWVTN0VyaE81SnhjbFFyWEpQYzJlb05JblJwNU9lWlFDS1hudDRuckNrYzJuNmI2TV8tWlN2Z3U4Q1VWVm9HVmRWak5JT0R5NllocmVIYlVqN3BFX3lFYmFNa0dZaXdOeGtJSW9MSS1ndndLQU9JUzZtTmt5cmlmcEtaTkoxOEZITmVvaHFIcmUwNllvQ0psdw?oc=5"
         }
       ],
       "source_count": 2,
@@ -980,6 +990,34 @@
       "latest_published_ist": "2026-12-23 21:20 IST",
       "brief": "Rahul too has hinted that alliance with RJD over: Bihar Cong chief. A politics-related story. Covered by ThePrint and Rediff.com.",
       "image": "images/rahul-too-has-hinted-that-alliance-with-rjd-over-bihar-cong-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "there-should-not-be-any-confusion-that-alliance-with-rjd-has",
+      "headline": "There should not be any confusion that alliance with RJD has ended: Bihar Congress Chief Rajesh Ram - The Hindu",
+      "summary": "",
+      "date": "2026-12-23",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNM0d6dF9XRjZuMjNGTnVwcTd5M2dNSmlXRGxZeDJVNThWaFJwS2hIdmZlNkFDV1dYc2lwNi02eWEyOVJvZXVQQmVwYnZtS180U0tTNm5QUm10XzZfci02YTcxa0UybEU5WmpDVUJUVTBWZGFvZE5hN3puZGJJV091UUxhQ19uRlR6X2NvaHBCdEVnaG9WWGpNMFY3VTNOLV85aHN1TlJiLThFbGxRU19OQWRUbXRuNmNpUGgtTmhRZ3cxUUtFangwbnhxZk5ySE12RnVjaHFlaXFhMEJLLTR0eVZ2TFRFR1J4YnZ4T0lDUjlTWU1iR3fSAfwBQVVfeXFMTmN3UHpHVFkyUG1rUTR6ZUdGWlBwbGlNaHpMNllsQ1VhMlZVdmV4a2N3NGVVNnUwQUlmWUxpc2ZkZHdTdktEU1FuSzlfeTlpQWJWUzA5b09Za1VtVG9wOGl0bVRtdnkwZ2tqcWZHam5XR1Z2VEJrWW8tbGtvcHJNNk9NYTluSnBrMlQ5M0hXX2RfWEw1U0RaT3R3OTBtZDNBQ0hOV1FUUEdIdUZFVVVkTGpNRXVoNXl5ZUR0T1lYb2pOS1NaSjJjMDdNOGRaOXNya0dLS0xYd3ZQcFN3d1RybE5IQzhQTEpIZVBRVFY0RlNESlJNdDQ5RWM1NGZ3?oc=5"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZE9EN0NfSTlKb2dZamZab0o4d2FHbVZWbzVTTUhEVVhORjBKdzVkTkNxczVCODFDbzIwLWhJM1p4S0hHdTA4ZmN4Tm1XaTVBenRmUUMtTTV1amdaQXNGaGlVaWt4TkZZYURRY3JWMVprWWY1U1lKdFRmU3pURDl1cXJteHNiVWZFeTFNWlRsNE13N2s0MV9QVW1Gc1MxMldtWE95aWVrR1Rfd1FxSmxSNEJMU1BVdnJwRGgycEt1WHluOUc0aC13M0dPZkMyUdIB0wFBVV95cUxOdDFRZy1aRXItc04wYkk5dzRLYUVnWnhYejVlTWRkeDZrdjMyM0pxcFpRcVJENGVTeW1lTlZwSEc4RUVFQWN4NnV5ZXNIVm5obzFwWTlSN3NxWm9XbmxmcU9jQXp0dmJvUWwwUzRwMXNzcFRDNG9SVElwQlhubVRCN1RpRVV4QVdEdVIzbjBhY1lOSFZfMUI0elJ1bm42VGdiN05fdmdTWXVqX21kMGR6UHhHUEFrMDZqUG1QMzZ3cE1oQmRRUndETWhsVElYeU9aSnI0?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-23 20:44 IST",
+      "brief": "There should not be any confusion that alliance with RJD has ended: Bihar Congress Chief Rajesh Ram. A politics-related story. Covered by The Hindu and Hindustan Times.",
+      "image": "images/there-should-not-be-any-confusion-that-alliance-with-rjd-has.jpg",
       "image_kind": "photo"
     },
     {
@@ -1022,7 +1060,7 @@
         {
           "outlet": "Jagran Josh",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUHlRRDdDd1VoY1BtMWRLbFF5VGo3VWliX3puVV9NeTgwbEpvWGwxX2hndEJnUDdsNmc2a3A3TU9RR290U0k3VGFIalVXWXllLU5rbE9LUXRibG5OOFlUcHItMWRlenR5UTRsVjJubzloMENtV0daUS01T3NBb1hob0g2cHNfVzJsMXZfTlNRTnFjSnlXc1BkQWZ6LWEwUnNia2hWSTdSZmR0MHQ5SEM3aGVlendTcVJNZklKOExLS2RrOWlfZ0RqbFYxTjd3M05EVkFlc2JB0gHWAUFVX3lxTFBQeVFEN0N3VWhjUG0xZEtsUXlUajdVaWJfem5VX015ODBsSm9YbDFfaGd0QmdQN2w2ZzZrcDdNT1FHb3RTSTdUYUhqVVdZeWUtTmtsT0tRdGJsbk44WVRwci0xZGV6dHlRNGxWMm5vOWgwQ21XR1pRLTVPc0FvWGhvSDZwc19XMmwxdl9OU1FOcWNKeVdzUGRBZnotYTBSc2JraFZJN1JmZHQwdDlIQzdoZWV6d1NxUk1mSUo4TEtLZGs5aV9nRGpsVjFON3czTkRWQWVzYkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbHdLQ3A5WjRDSmlBeGhmb1g5QktUQURNMngzQzBZZFpJem85OEZhc3pac1hweVp6ODE5OUJoZVM3Wjc5cWVwalJJT3VxY2hEeHdRVDFIX3FiRlBwQ1VLYWotUVpkUHB1YXlySDVDNVU0aV8xUzJUSjhUZ1BrcWNxQ0RIWndRd2lhX19VaTc3RFpVNG52Qm9vaHFMUWtpRWxaOEJOOFJaV2k2bkx1MkhGREpWMllMbEZKQ3ZFX0hIS2xjMzhwRFdDZHFfQ0hTaVHSAdYBQVVfeXFMUFB5UUQ3Q3dVaGNQbTFkS2xReVRqN1VpYl96blVfTXk4MGxKb1hsMV9oZ3RCZ1A3bDZnNmtwN01PUUdvdFNJN1RhSGpVV1l5ZS1Oa2xPS1F0YmxuTjhZVHByLTFkZXp0eVE0bFYybm85aDBDbVdHWlEtNU9zQW9YaG9INnBzX1cybDF2X05TUU5xY0p5V3NQZEFmei1hMFJzYmtoVkk3UmZkdDB0OUhDN2hlZXp3U3FSTWZJSjhMS0tkazlpX2dEamxWMU43dzNORFZBZXNiQQ?oc=5"
         },
         {
           "outlet": "Adda247",
