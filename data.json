@@ -1,9 +1,48 @@
 {
-  "generated_at": "2026-12-26 00:54 UTC",
-  "generated_at_ist": "26 Dec 2026, 06:24 AM IST",
-  "story_count": 58,
+  "generated_at": "2026-12-26 01:24 UTC",
+  "generated_at_ist": "26 Dec 2026, 06:54 AM IST",
+  "story_count": 56,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "28-29-news18-hindi",
+      "headline": "बिहार में बदला मौसम, आज पटना समेत सभी जिलों में खिलेगी धूप, पर 28-29 दिसंबर को बारिश के आसार, जनवरी से बढ़े... - News18 Hindi",
+      "summary": "",
+      "date": "2026-12-26",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWV5V1lVa2lzUUZTVnJXNUxLWnp3RFFkRVg4T3FFVjJySFhZTzNjZll6Q3FibHZKN0ZXMl9lMmM5QlhhWllNdEVxRUdJSzhFcXcyT1E0N1FMTldlOFlKdDdvM05YSEU2QUltS3I5TW1MZHVmS0VvbmxuSHlFcHB0cTFBS290NFdOTDc1b2dHdjZSUEtqdU41SWppaGlMUVl1SmR2N0h6UFhlQmxsbWNOOFZha1V0TXp3dTZtRWpfU2Z3TFVZ0gHKAUFVX3lxTE1UMmUwZWNOdkhWOHJYbFo0ZC12cFFrOVJDbWxyWjloY2VBcXVkbkJrVVdxeFZKX3BBMHFCLXVJekFKVmlyQlMwTXFkY2pyTWNiUGNhN2drUWRRMklPZWd0dTlpNjlwcDl6YTNhMnBrbUxFVVVJajBNbVJhV3V3QlBPYVVKSVVCWTNqbWZpMExWeTVqZkktQnZjcHJnUE52UFJIZTlHbmxpT0d2bXN5LVQ4MUZPR2RnN1dUN1VXUkVOQl9lbldLVThaeUE?oc=5"
+        },
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZnVlcEJCNmJXTGYxTVpLUjVlZ3FBYmFWSFVEeThaQ3JYaGhtQU5ldG1XRkFYQzNSRkl2S0g0azhZVW03dk9HR0t6UFdvSVRqS2lQRXZQUmZKbV9jXzdyRDRacWcxUmJnV01lcEFXdWVEWV9iWU5uT2tlSlB5RFFrdGllR0FyTnRQUDlQUGs1VW05NERIbUxMem9XYUQ5eVhUYzU5cXhlaHZUVmI5UnoxUlN1SUotUHBuZlJfWTAzZ1dMcHNFeGYzODhQQVJWSFE4djVXSWhBNGg1WHJ5UDBaM251TXRzdUpOdmF1TDRQaGdJV0RQVUdYNHItRFgxR1k2aGfSAYcCQVVfeXFMUFNfZkZRM1EzTk1jR0t6cUFWcm5ieW9nWi1BSkNWVnhwUzlDV2x2ajJUQjNGdGxER29CWTMyM3F5WnY3X0VuUkVuc0k3MUhiUlF6d1ZiR05ORXRvR0cwY3o1M0I3NmxYUWpCbV9TOE1mOVVVUGVZSG1jbWRjRF8yd0MxXzM1UGRpWV9vbXZTeE1kcmQ3S2dQNXFwYTdwVUdsLTVQamFLYW5KR0dsSzZJN1N2dElkN3VDbFE5MHF1MFp1QUhOM1FBcHdxYzN4SlRZSkVIeEJBTVFqRFVtQ296c2pSSlRFVENGR091Qkw5R0J2MDFldXRXbjFYUVVsVXhYUmpEWEk2cU0?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/weather-update-dense-fog-alert-for-northern-and-southeastern-districts-for-two-days-2026-12-25"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSEFlZnZTbFVycHlDRUpUTTJ6dWFhSmVXQ2NNSHFzVWdiVXJPdlA5MVpUWmZDWm8xRDlnNEdtRm1SMVF0T3lwSlBlaklLZnpyT0VCVG8tdTJuMEVuRUZQLTB4UE9PS05MRHVYY0JtUmFlSzVMVkJaZmFKZlhMVHo5Ym1MeEZHVGdOdE9razZ1bFRodVRGQkVLMHJGSzR6RjJtRmhrQnZCc2NKUk0zZEladC1mOWY4VWw1WjZDQUVET0fSAcYBQVVfeXFMUE96NFdyeFVGc1A0YUp0WkhtTmtRbHhOSGhXMDRUZVFZRHhRa1AzLU5mYWtEVE5OSUZGSDgzQTB4WkZ0X21seHlGNlAtZHVpNGJMcXJLNlAyUHFZTExKN3lQUDRfV3VQbGlXRmVLTXQxcGExeno2cE94WGlwbFJvMC0zSmJLSWRGU2ZDRFoxRVZrM2tiVVY3UmZMc3dtYnZQaWIydkEwSV9XY0lSQWt1Y0xVd1BwYV9hdkl3TEJXcndDUWtPMlB3?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-26 06:25 IST",
+      "brief": "बिहार में बदला मौसम, आज पटना समेत सभी जिलों में खिलेगी धूप, पर 28-29 दिसंबर को बारिश के आसार, जनवरी से बढ़े... - News18 Hindi। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Amar Ujala और News18 Hindi शामिल हैं।",
+      "image_credit": "Amar Ujala",
+      "image": "images/28-29-news18-hindi.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "3-300-dainik-bhaskar",
       "headline": "पटना में युवक की 3 गोली मारकर हत्या: थाने से 300 मीटर दूर वारदात, कार साफ करते वक्त किया शूट; पैदल आया था ब... - Dainik Bhaskar",
@@ -39,16 +78,21 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXdwbGZSc2Z6czMzd3J3ZjF0aXFMQzd2NS13cDdFSkltVHdaNDQzaUdtMlY4ZWdXbzFFcV9uekprS1pZWUZKZHV6el9JTFVsX0NES1hmNW9lS1E3UUwxX01NZEJnMHpPczZXRldrVXVFSzVwWFM5RXYxbXdKLWpZYjljdVdrdlE0ZmJwblBwN1FDOEVjb2hCMFFsdndxaF9UMHNPNdIBqgFBVV95cUxNcW40SllBWTBMTUxITGJ3dHF2YmpUN0s0a3JhTHl4a3lIZ3BBTWpSdG94bEp0eUFyTmM3bGNMY2dtaTlnT1AyVHhad3p2U0dXMVFWb0hmYVVqMFVKOGJ1dXZzLVRGQVBGNWdhU2hraFNPZUJ4Qm5GenhxZXpyQWdhckpaZTlMTFA5S2gtV3Z3SE84TnVYb2Jkc0R1Y2NLRGM5NFRZUGpjSlgyUQ?oc=5"
         },
         {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXZucU1mUWNFQjNvbzJ4ckRuUDlqT2pSaVVaZjN5YXdDWlVaSmlaZmRGM0p4MWRzdzM5NVpXZVg4SkplM2FKMEVpUHhZQ2IzRkJwYk1IME92dHJEdklmbDVEc095VTN1STA4dVMxWkdQcGtsOWEyeGVfSXVkZ0JZZFpJQ04wUjJZS2d4RklTSzVXV3F4c0NLWFZQYkZhVm9fWHFRTVhpSUlYU3N1YXc1VjQ0cUsybll4cWRKeWF5ckR2NHhIN01fb3l6WWVZYkw4endyeNIB2gFBVV95cUxQM2N4ZzFFZ0FsbW5nc0h4ZDZ6MEJzNWszMnVsODBVQk9rNkt1anlGSFJtYkJDUVFzV3E2NXNkcEtZZHQzZ1JSalNyRVdHTkc2djQtR1dNU2ZCdFgyWHNBdVl0WHhBc21vNHJhSUw5cFMzWTJvUDRIY2hjYXFKZUhhX1FzaUJUV19RRERiU2dXWVgza1NKcUZvQUx0bFRHUFc2b1VjZUtXTzd2Rkc5bzlrLWtoWndZT051SDJpa1M2UFFXQUJVTVoyMUhUREtndzJ1MDNiQVQyZHlBQQ?oc=5"
+        },
+        {
           "outlet": "Lokmat News Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2dmUmxMWUpodGl4WW02MzRqcGlfcUZvZkNmdWU2YTBoZzVZQmZEMy1JM0UxRGx1QmowTDFfVE9qQTUzbThYd3BsMTk3Ty0yaTBsMXBMSmRRaEJiZnZxSWVjU3ZYMGpEbUVMZ2ZSa0g3THZ5TGE2VldFb1lRRUVwUDJXaTdYaTNDWDNiamVQdE9iRVZVQXB3YUVIVjhIdWY5R2tRREdjZFZmc21ubUlyZnpiQkzSAboBQVVfeXFMUEFyYWlmb2FVY0F5QUt5d0dESVZLWVNqczM3VXdsaktkeDU3SzVIOFMzeFZja2R5aG5ISWFiSm5OazlPTmUxZnBSdEJBWG1vMi1jT05xTmw5ajMza3pMSFZRc3VEeFhjZG5YbTllSHB6dF9tMzA2WU16Z01OMlpxVFVYMnV4cm4yVzdfUkZXWFpHNWw2NDE2bnBhM0lFOHRIeDdnMnZYOXhlMWdVelVGSk02RmRiRDJwcWJR?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-26 04:20 IST",
-      "brief": "पटना में युवक की 3 गोली मारकर हत्या: थाने से 300 मीटर दूर वारदात, कार साफ करते वक्त किया शूट; पैदल आया था ब... इसे 6 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और ABP News शामिल हैं।",
+      "brief": "पटना में युवक की 3 गोली मारकर हत्या: थाने से 300 मीटर दूर वारदात, कार साफ करते वक्त किया शूट; पैदल आया था ब... इसे 7 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और ABP News शामिल हैं।",
       "image": "images/3-300-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
@@ -255,75 +299,22 @@
       ],
       "sources": [
         {
-          "outlet": "Navbharat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZUFVOW9RdEF4RkF5bHdOR3FaRVp5Vi14Z3RCVFh6YzR4OU4xVy1aLTFyZFRvRUJabkU3VGtXOGJ1b3B3SXZwdG1WUGZDMlIyU0ZLMXNoa2N2N0RQaUdEM3FqOXMzWlp6RXJMcmZvS1Y1RGdhT0UzSkdYby1fZ01CLXFmcmVJVWoyNmdiektpSUhLTjZTOUx2T1ZibFQ4WW1OQ3FfcnNLSGwyazBnRkpONlFMLUhQSUJlX3Zyd2xSYWhEVmhDMGxlZTg4aGV3UjJkTlVwUEhxN2xPN2lDbUR1YmFKM0t0bmZtQjQtUTJPQVU2d2w0bEw1LXVpTmNHMVZ1STdOb1VyRk5BM2JibWstOWxtRWwtZmNRaW9sTjF5UXZqUdIBpwJBVV95cUxPb2lOSXM2TktGWmFocGEwR0VfSnNDTE1PVjNHQjNIMFZUejhaMm91RlJJMzA1cFlwWWYyOVRHM1J1V0htaklvZVBOZ0hTTXZkb2F6NUhUTnlNaHE3RkkyWENqS3dNMm5tdldSNGtyUzNqUWtqM2FXeW91ZlBNMmJTaVM1cDZQQ0QzSUpuckZjV2gwSXJNRHBDcV9TMWR1dkxVQkpPMzlCaE5BWjBXVm1HOUNXUkN0SGxBY294ME85MFZPUWthNzRFTVBTalNKLXhsZzVkdnJGRUtfU2pqU245S2piYTBJa0RadGdPLVE2V3VoaHR1QzhWaWw2UHBkelEzWGlVRXBsRDBnTF9BRTd1Wkl6MmNEdzE5c0t6YlFHN3NBbHlKVWRJ?oc=5"
-        },
-        {
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZGtVZFh5UTcxTGk2b3c4bzF2M3ZlRURkQVktNUFZTEJYanVqOWo5Y3Q3LWNhWG54QUxMdy13SlhHTGtRaFlLcDB1Wm5Ncmg2eWNlNUdEM2swY1R5blZFdGlHaVBpRTI2Z1hZYVNOVEVBZ0JJeGFLblFZY3dUQlBiWUFfRUZxcl9ZM3cxVUZuU19vVzdHcmRkWDFVV0doa3JMV0F4X1VKdDlzbEZrTGxZZDNrTFB3eEhQSG5PckFLVnRwNEVycVhTUDBJYUlyZw?oc=5"
+        },
+        {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZUFVOW9RdEF4RkF5bHdOR3FaRVp5Vi14Z3RCVFh6YzR4OU4xVy1aLTFyZFRvRUJabkU3VGtXOGJ1b3B3SXZwdG1WUGZDMlIyU0ZLMXNoa2N2N0RQaUdEM3FqOXMzWlp6RXJMcmZvS1Y1RGdhT0UzSkdYby1fZ01CLXFmcmVJVWoyNmdiektpSUhLTjZTOUx2T1ZibFQ4WW1OQ3FfcnNLSGwyazBnRkpONlFMLUhQSUJlX3Zyd2xSYWhEVmhDMGxlZTg4aGV3UjJkTlVwUEhxN2xPN2lDbUR1YmFKM0t0bmZtQjQtUTJPQVU2d2w0bEw1LXVpTmNHMVZ1STdOb1VyRk5BM2JibWstOWxtRWwtZmNRaW9sTjF5UXZqUdIBpwJBVV95cUxPb2lOSXM2TktGWmFocGEwR0VfSnNDTE1PVjNHQjNIMFZUejhaMm91RlJJMzA1cFlwWWYyOVRHM1J1V0htaklvZVBOZ0hTTXZkb2F6NUhUTnlNaHE3RkkyWENqS3dNMm5tdldSNGtyUzNqUWtqM2FXeW91ZlBNMmJTaVM1cDZQQ0QzSUpuckZjV2gwSXJNRHBDcV9TMWR1dkxVQkpPMzlCaE5BWjBXVm1HOUNXUkN0SGxBY294ME85MFZPUWthNzRFTVBTalNKLXhsZzVkdnJGRUtfU2pqU245S2piYTBJa0RadGdPLVE2V3VoaHR1QzhWaWw2UHBkelEzWGlVRXBsRDBnTF9BRTd1Wkl6MmNEdzE5c0t6YlFHN3NBbHlKVWRJ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-25 22:27 IST",
-      "brief": "यूपी से कार को घसीटते हुए बिहार लाया ट्रक! अंदर बैठे दो लोगों की मौत, अंदर झांकते ही फटी रह गई पुलिस की आंखें। इसे Navbharat Times और Jagran ने रिपोर्ट किया है।",
+      "brief": "यूपी से कार को घसीटते हुए बिहार लाया ट्रक! अंदर बैठे दो लोगों की मौत, अंदर झांकते ही फटी रह गई पुलिस की आंखें। इसे Jagran और Navbharat Times ने रिपोर्ट किया है।",
       "image": "images/navbharat-times.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "jagran",
-      "headline": "पटना के अटल पथ पर हादसे में झारखंड के कारोबारी की मौत, रैपिडो बाइक में कार ने मारी टक्कर - Jagran",
-      "summary": "",
-      "date": "2026-12-25",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM3ZWellJT3hwVmxEcjZ2clBTWVUyWlVFX0hPdzZQU3RJWHZhNlJHNnRKNldiTkFBdXdROU5DbjJtb0RVRk9MQldyX1hnR2ZqOEhzUXRkNkZnSUNPOGtKRHdLQ3A1UzNZWG1BUk9uYWRrYkNYd3JhaWZ1d0FmRWdiU0Z0T3VIazMzV0x0YVdITmJjaDF1VXUzR241X1N1VmZSbmVlaFJjNVZGeXZzbW9ISkNWV3NsUmVzb0E?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVMSDlUb09ZNHJQdi1DU1J4MlJmYmFIbWI5TE1PNUlsZEE1X3pMdnk0RFFqcmxaX0k2UXoxMW16UVdmeEFEUm1ybnRwYzhzLUxmbEdBVGlHVXF4dmh6enlUY3Jwdk00c0tqa3BsWGNRRlN4MjdTV3RLa19FVENuUzRHcjU2alp5NVBuYlJZZGNaUlJn0gGaAUFVX3lxTE5OclVzQUlyUWpsdjJMQUlMRXF5Zk1fN3RxSVA2V0Yyc3B4Wjk1RFJ5LVNIYnhDUnVINXlnWEw0NTV0WUJFYmhuREdiVnJtX01Jb0ZYczJqZzN1SzFHeDJEdzlsTlhEbkgySE55WkxKaENVSEktdGNTdmsyZmtKWnBka0o5Mi1KeGhEVWZvdlQ4TS0xeHdsU1ZzbkE?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQm9ZOElRMXFoZTk3Q05mOVItcm9HOUZyMkNjVC13ZlZlcXplVDVnTHdWM3Y1RU9nWEZhaHc1cVFfMmgxRi1uaWpRLVBSbEhTS3Fja09VS2syNVNCRXNEdVhCREpHOG5oRnhFUTBOQ2NBOXRXWUpkYmJRNWEtb1VidEVBYm1ZTk9n0gGOAUFVX3lxTFA3Q3FVMFZsQ2RpTUd5WjRUWlFLQXlxVEN6VFdGUGVBOWJOZ0NEUTBZenRuckZMLTNYTjJqWjVfYS1LNnJ3aVYwR2x2bFk3QWljVUI4NUt6eHdkVlpyNE9DZ2lQbmhydUtnOUFSY2JJNWNaLTY0WTd3S2JWVXhqWWowUFZNRzItY3ZSUUxZTEE?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS0pGNDVtb0xKWmRqUHJYN01ITDNaMGNsQU0zRjE1MEo3ZmZXNG1Cc1Z5SExIZEhwYkhuTXJEZ3c5T3pKWmttZFV1UE9iUk93RzNoNFhIdlNCc3pEUFQtZ1lHLURqOS1WYVBUWnQ5aHlwQlN4SjhZSmkzakdTVHhYZ01XMnB4cUpyQlZv0gGQAUFVX3lxTFBuQy0xdFFSU2xEVFlyUG9BUG1tWjZQeWFDS2xkMWthaVlTc0EwS3Izdl96UVFIN1J5a2w2WnExWWYwSHJYekl4M0hHRXRKcXNtYU43UE9lb2x6WnB4emhRMXFoeU5ocVEzWVZzek1HNWl2ajk1ejVGcEhXZ0Mzb3MzZWdnZ293dUtFc1h2NFd1ag?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0dfZU9xU0RTRGhRU2tKOC1DdFBfYk5uVjhmUHQteFZ5b2pMOXVqMndFZ09WQnFWSzNjc1hwUDBaTTIyME1JY0FZcExWQnJnVEJkck43bVlLSTJ3TUswdWdFRlhtZVpmbzljdUxZbzhmd3JnRU1TZmZHX3lIMjlQZlpjQlZBVXVOa3RrSU530gGTAUFVX3lxTE5fNGg1aEh5TTNNb1ZGWnBMU191NW40ckxNVklXZlN3MUMxbnlEOHcyMlpzV2Ffa0RhLWdaREhKdmZUWng5VzN3UjdPb0xFQlc5akpGZTNlLVJSSkM3S1FTZm82QUR4Wmg2T2RJZ18wMEdqOTEyMEJ4ZU5rUkRJNWxBSDh0bVJUcXRmSW9UOFdmQWpnOA?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMlMwd3dfUzNEajVQUFEtb1Vpd0JSN1MzRHk2cnZQYldYdjVhbDNKS0V6UlpNVGgwSVBqVDF1RXhsS3o5V1lISEc5NExhRUJLV2xkZXg5cWJsYkxSRTZjU25pUEpTelFHcVZrV0o5V1lKQVdfR0hOdHFkSF9CZVR4MU9tQ2xTWlU4el9wTDBuM2hTQ1dKcmcwb1FYLTlyVGlTR0xvTEpUSGMwME5kOFpfOG1xRzdGRERwQkl5bHNCSTlNMDZLYlRyMUJKY2HSAdIBQVVfeXFMT05WWjV5YjNiN3F6S3hiaDJ5NGd0YVBYRnNVcGtBWl9Za05JSTFLM2dEbkZ3cXhMZUFnWW52NG5hME1Za2xOX0Zjd2g3QnFYRzM5UGxxOFdpUUEzcmJvX2p6ZkRlbzF0UlJWUnJBM2lwSkVZQjlKcTBVTUszTnBqM2xwRnVGcl85SzhyaUdoQ29YaHVDQUozMXRLZDN1T2xMUnk3Sk1aR281R0E5ejVHVlI0SDZONHpETFMwU19oaGY2M21DdWh5REg4M0JLSzZvOXdB?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQmViV0FFcHRLb012OGtFeFNLc1BJVjhiWjU2NC16T0hKTkNnZlU0ZVJwaFVnRlJCRFRUV3lUS2RzbldKSjVzSFVnWXZRZktLamJSRUtaUGxTblVIb1FVZExScVAwU2NkQmE4S2QyZUswWm5iLVBzc0hGdlVHVUV0NDI0aWFqeHdrQVJUMnFhMNIBlAFBVV95cUxPS2o5cWpfaHNJWHNfckNXa2F4ekFFVmdXN05OMU16cHpVM2UxdXZBWFkxNnd6aV9WUjFVSmVsdFRVS0VDcEtWOXZNcUdwMG1iZEpYZUNsVEJMUFg0bk5PMUVpdFBaUi1sc29XWC0xUnZKT1U4WUVLWUZ3ckZWN1NiSERQaW9iNmMyRFlzT3B2dHpaYnlR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-25 21:53 IST",
-      "brief": "पटना के अटल पथ पर हादसे में झारखंड के कारोबारी की मौत, रैपिडो बाइक में कार ने मारी टक्कर। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/jagran.jpg",
       "image_kind": "photo"
     },
     {
@@ -371,22 +362,27 @@
         {
           "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaV8temNuRlhWdTNVaEVCWkpLb0MzMG9OUEJwSk9MQjY2Nk80OGRXUWYwMjJyZUpQWDdoTHgyaTlCNzJqSU0xeWViTURUemlGZGI5OXh0TUEtQUQxZzZSdi11SHkzVjl5NEFCNzdybmRtQ0xaUTdLcUd3YlVqYUF2ZDE3TV8tRlNwTXlMT3VlczVlejctdXhaeUdNN0hTTFgyT1dZcHNsRmxxQ29fbjFWMTdwS3BTOG9R0gG-AUFVX3lxTE1JeUQzUG5zLUJiVUNkbEZoelZZSWJwaEhTZy1Eb3dfanpTZXdHUk1qUDZvaWJJcTIwZVhiOFlnVlNFaklNaHNxNEp4eFFzNXZzc21Qcy1JempJSlFWRXB0bGdaNnJUbmJVejFJMk5DM09DUGkzT1pNcmFMbW1IQU5aZ3hUekMxWTNweGRIbW5TVnZCT0F2ZFZ0WnozUDZUcmdNMlZHdUdTSjdXYWgwVVFYcGtOZEdUWWNucDROS0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWU5ZME5NNjZMOVJxdV90WTltc2RNTXl1S3VSSkR4Ry1sbTVacnhyUTFXTlJUa1VsUEdjUXhDM01WT3FKcGxCLVJrVlN4MTJaWFVNMkhfRlZhZnkzVG12aFlXMGp0MUZmVXlJWDh0MlVpUEI2MlhmMTJybE42cGtPTjVUdmZMd2JPRndJRGlyWVc2RmtRX09HdmFpZXVEaUV1OWJPQWVITi1jUlBzcGZzZFFtLXIxOXRpeHR2bGVKSG7SAcYBQVVfeXFMUHBDY09sR2F0d2RtbmtZUkFIRFp3OVFOS1pvTE5uSXMzNnlGTGxNUXlaU3h1UXZVOWNyUUlwX2hnb3JkQzBmMlBqLUpCQkQ1UVVodzFvdzdmTGRoa1VLYkF2N19tbUhDbENvX0JKYUlPSnNCSkNSYzBUMzdFWnkyeGNKSlFPemJjWkV3c19HNURIMnFCdk1BT09aSkwtbDRCVzA5c21ENjdyQ2xnbzdHQmRvbVRZS1gydUpPbTZoci0xTjczMXJB?oc=5"
         },
         {
           "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNakVSTEE1SzNObFB0aWRNbVlZRjlUVFdTb2JzTEo1UFd5Zkc2TVZoT1J0Si1wMy1kRE9pbEJTc1YxZmNkcGJ2UHF2Q3U4eENfVVdkd1FsczduRXlwcEZNWEduSWUycTVIQlRJT3d4cDFQMlpIU2FpaVhyYXdCM0hzdENFTEtINjV0OUYxS3l4czA1aG5zR05JOUVlWGtKUDlDdEJUbGxKU0o1NVQ3OXFWUFBPWjdNZ2FSajJEbHZ3cU8tLWczVXfSAcsBQVVfeXFMTUFvVHpaaUFPalhfd3JPeEd3Q3d2VzVRei1zUlBVWkF2YlNkVUd6bzdSV2QwMWFFbVZvaGpEWDdTSXBNREExY0ltZE83UUJnOW9XNC1KaWFXbk02dlB1dGpId2xEVHVxenN3SWh4RFk0Y0ozQnlZUzEzMHVIY2tHWkk3dnVWVVZONkstVERJUUd1bGZDYlZpaEJFaFNUUFNIWmo0VGYtMDgzR3lBTW0zd19aZkNYZlJ4ZDRyUVpFc1cxcGxwMnFoNG9vU2M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMjZqR2RaX3BHOTRJRzFCRFl3dGZyeXVXYXBaXzc4djVkME1YWlZPQmRTaUJ3ZUxlWGJDRWFYQUtEcEFlNE5kYjZnak4yQ083N1RxSGswSVF6aTVVOGtESnpvU3dFRTdfaExyWXIwYkdUOWwyMk1YSWxJX3lOckY0bDVQdUdLTzZoMktZT01ZS2c2UkxkOW0wTW9UVFU3QUhSVk1lTmV0bjl4OXYzY0tzUVdwNy1TYlhWbWR0XzhkTC00SlFL0gHKAUFVX3lxTE1jcVo0RExVdGI1TEpuVTVpdEc0UTB1LTRoMm4yd2RGSDh0ZWdwcXFKVXE3WFdmTWo2M0pPVk5NU045QVpubjZVLS1fdVFTT2FjdXRHaEptbXQ1ZzZhczVuLS1vYTVQaXlyMFo1dTl2WFRTZ3ZFV29JNXNQSGJOdVVsWWRLZFZjbEczTThZUXBrZ1BocWpvLTNNQ1M3d0NoNmdoelUzTlNVTWtpbjFrdi1FcDJnbEVXMWczOGRXR3duUG56cGs2a0hIUGc?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUotRU5OOXVLb2VxcEFXZnVMWXRoWnI1dWdEOVNzQS1JbXJqbWtxQ2ExNmNwR3lVd2Q4cWw0RGVGVkNWUHF3NlZrdkg0VVZNYnJFUUZMZGt0SFcwYUdHaEJ2aTNnekpTMEhiLTN0YlcwRDY2T3RTbXZ0Q29NNFBDVUNJLXBZN1VaeU40Q0EtY1V2RUdTNVlfSW10d2VmZHRvMTFkNlF1VDF1cmNPdDNMMWtEbUYxdWvSAbwBQVVfeXFMT2F3RXRvU3MtOHREREF5Q1VjRWR1dVk3RnhtSW5JQUhzNGZJSkRITWdpbFV1WHZLdDFzcWJFN0c0aXJORUFIMEM0aUk2WmJ3YktVQzVpaUxLUGREMHZzb09TaGhYeHVKempVbTNZclVZWUdxcHZKNHVobGdYT0hkeTdLa256X3FySXJIM2dKcTRqeVR4THBJR0F1dHdNY2NudENaMEgzQmRUV2VnRjJEOWpWWTVMNVR5VkQ3ZHU?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaV8temNuRlhWdTNVaEVCWkpLb0MzMG9OUEJwSk9MQjY2Nk80OGRXUWYwMjJyZUpQWDdoTHgyaTlCNzJqSU0xeWViTURUemlGZGI5OXh0TUEtQUQxZzZSdi11SHkzVjl5NEFCNzdybmRtQ0xaUTdLcUd3YlVqYUF2ZDE3TV8tRlNwTXlMT3VlczVlejctdXhaeUdNN0hTTFgyT1dZcHNsRmxxQ29fbjFWMTdwS3BTOG9R0gG-AUFVX3lxTE1JeUQzUG5zLUJiVUNkbEZoelZZSWJwaEhTZy1Eb3dfanpTZXdHUk1qUDZvaWJJcTIwZVhiOFlnVlNFaklNaHNxNEp4eFFzNXZzc21Qcy1JempJSlFWRXB0bGdaNnJUbmJVejFJMk5DM09DUGkzT1pNcmFMbW1IQU5aZ3hUekMxWTNweGRIbW5TVnZCT0F2ZFZ0WnozUDZUcmdNMlZHdUdTSjdXYWgwVVFYcGtOZEdUWWNucDROS0E?oc=5"
         },
         {
           "outlet": "The Assam Tribune",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb1pkZU9FYlhSU2pER1RFbWQzMnR6bmF1SXVPNUVMcThRU3l2LVpFSWFqLXI1MlNvM1ZWcGlGNGRodlRuUEZCUzJ6cEhBYWZXOWRTV1pGTWVrbE83eW1kX2JVTi1hYnhkVHFmQnduSEoyUW5jMXNwUUVRaHAtZXdsV2d3dDNuZXgwRnVQYmRUVWFzYUlDa1p6WVln0gGfAUFVX3lxTE9wOVJuRnZEZUFuMDl0SHpfdkt0LXNqa002dDlCSVIwSWJxT3hnenFjVlQtbEt5RWVPN2YwRzdTV0ViLVlwRFRKTGRGMWZFWnhSWk1rbTQ5MDhKRmZzRFVxcjZUM3ctSzlDMVZoUVo3Qk9DQzNvc2J3WHhhYThHQXJVcUJUS3Z5b3ZsbXZrYlk3UzRsamRsSmZObThRRk9VRQ?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVIzamQ0emxGbkRzVWNaWTJQTjlZaDUzeHVfVkxtYzBXeWtoWV9DdG5ZcDVyZi1YaEhvZ2lRdTVwUWZBRS1fbFZtS0xrZWw3V0EwelFvQXBOWkFGZHpNV2hld3lIODNnYnJmS19sUV9RUUloSE5RTDJVc1FobDAyRFo3MUNMX3FUM2Z0YXZOQ1lXUzJNaEhjRXFvTUFGbHZVZ0UzdHk1cFhnbGVmS2FQNVI1eTBXY1d5aWfSAb8BQVVfeXFMUGRjWmFCb1BMcUlsaTJ4T0hGTWZZd2VVNVFGV1ExNmFacWR4dVFnQnFnVGc3d3k3S21rNWpaTGpiOWZaR3RyR1UzOWtvOHNaaWZGMU9IOFFEUWF2eHl1Vi1Cekt5eXBLWFJHby1YVU5sdjcyVjFuZFNiVnI2U3ZTM210Zkl3Vjh5cnJPTS11R3ExN09xMF9yMXJBaGhXSFJMUENOUnJWc3hNOU9OOVh6YVYtek13QnlPR2RQTUJNQzA?oc=5"
         },
         {
           "outlet": "ThePrint",
@@ -397,6 +393,16 @@
           "outlet": "The Hans India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXdzSTdwcnRaNFRiblgxQkdqWEN5bklVRU9KYXIzYmRKUldPalhmdm54RFdkUlpsbElGZ2NOS2lDeDBEc2k3bEtWYUVKczhHTUswb256VFB1OVNHTkJ4N1h4bHR4T2ZSSzBZckVoUWVWZmJhRDdPRkhVbWRMeUhqMzhoUjZ5ZEpOV3hxeTZJWXo1b3N2UXdoZjk3S2hBUUp4emh3U28xVURLeFltc2tr0gG0AUFVX3lxTE5oZ043dUg2NDZOem9QMXFTb3lsZ0lRWC1BYUpYMzFHTkhjUnpmaGt1dTByRlRTQ1NkNDBCMko1dlJkb0czQkRrR1B2SDlrdm9sOS1TRENaQ3NqeUJvdU1ud1czMF9BTnVXYWh0ZDRCclFyU1owUlJDLUZPU2Z5eG8zbWo3bDNzZkRZYUw4SUdieGJZaHdlR0l3WnVyRkotM3lJYWtTaF9sQ1NBbUNFMnY0bVZPXw?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNakVSTEE1SzNObFB0aWRNbVlZRjlUVFdTb2JzTEo1UFd5Zkc2TVZoT1J0Si1wMy1kRE9pbEJTc1YxZmNkcGJ2UHF2Q3U4eENfVVdkd1FsczduRXlwcEZNWEduSWUycTVIQlRJT3d4cDFQMlpIU2FpaVhyYXdCM0hzdENFTEtINjV0OUYxS3l4czA1aG5zR05JOUVlWGtKUDlDdEJUbGxKU0o1NVQ3OXFWUFBPWjdNZ2FSajJEbHZ3cU8tLWczVXfSAcsBQVVfeXFMTUFvVHpaaUFPalhfd3JPeEd3Q3d2VzVRei1zUlBVWkF2YlNkVUd6bzdSV2QwMWFFbVZvaGpEWDdTSXBNREExY0ltZE83UUJnOW9XNC1KaWFXbk02dlB1dGpId2xEVHVxenN3SWh4RFk0Y0ozQnlZUzEzMHVIY2tHWkk3dnVWVVZONkstVERJUUd1bGZDYlZpaEJFaFNUUFNIWmo0VGYtMDgzR3lBTW0zd19aZkNYZlJ4ZDRyUVpFc1cxcGxwMnFoNG9vU2M?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVIzamQ0emxGbkRzVWNaWTJQTjlZaDUzeHVfVkxtYzBXeWtoWV9DdG5ZcDVyZi1YaEhvZ2lRdTVwUWZBRS1fbFZtS0xrZWw3V0EwelFvQXBOWkFGZHpNV2hld3lIODNnYnJmS19sUV9RUUloSE5RTDJVc1FobDAyRFo3MUNMX3FUM2Z0YXZOQ1lXUzJNaEhjRXFvTUFGbHZVZ0UzdHk1cFhnbGVmS2FQNVI1eTBXY1d5aWfSAb8BQVVfeXFMUGRjWmFCb1BMcUlsaTJ4T0hGTWZZd2VVNVFGV1ExNmFacWR4dVFnQnFnVGc3d3k3S21rNWpaTGpiOWZaR3RyR1UzOWtvOHNaaWZGMU9IOFFEUWF2eHl1Vi1Cekt5eXBLWFJHby1YVU5sdjcyVjFuZFNiVnI2U3ZTM210Zkl3Vjh5cnJPTS11R3ExN09xMF9yMXJBaGhXSFJMUENOUnJWc3hNOU9OOVh6YVYtek13QnlPR2RQTUJNQzA?oc=5"
         }
       ],
       "source_count": 4,
@@ -625,34 +631,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-bans-hooters-sirens-pressure-horns-on-all-vehicles-tap",
-      "headline": "Bihar bans hooters, sirens & pressure horns on all vehicles | Tap to know more | Inshorts - Inshorts",
-      "summary": "",
-      "date": "2026-12-25",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Inshorts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmZVbXNuYjZLRlFDRU5UbmQxdVMyc2JJNEhSSGRlN2RnWDdGNzhrRjhYdTltWEt3ZFU2WVhzZzJFLWEtZk11NFByV0lqLW43N0Exc3JmNzdpeUdQdFJMLUlSQlM5SHl6MFA4MHpXUlZLLUFSWmVNVkhBbXZPR2EwZkF6QUE1Z2hLamZwVnNiemZyMVB2akh0SUFNdzh6THBKdEowbtIBqgFBVV95cUxQU1RDd3hzUUNUT3NRSzZhZUI1eXh5cEVyOGF5bnZCQ0VMLVc4N0RjOWxrWWFtdXhuMmVsay1UUUh0Sl9IMXBVRFR0OHJqV202MHNoUjI3SGhNa3pPOGJqUjBpaXhZb3RrVGpZSFc1ZkY5cEtqSXg3LUxKLU1OZjg5VVI4NkIzSm5wT1d4VXN5bU1CWmk1SWJ5dHBWUlZVclNCazdiRkY3WlRZdw?oc=5"
-        },
-        {
-          "outlet": "NewsBytes",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnRvcHBuUnAwa1FGcU9NdEdIMTVaY1NZR1E5MVkxWlRYSE9sbFQ3SUhCRVUtRFBvUjBVdEtpRkY4U2hrcGxYdXJ2SVdjYTlKYXR5bm15LWxjRzlEWTA5U2NGZml3aV9iWTRmaEJwUnFOdW1WRUY4MTg4ODB4UG10Sm5uTTBDOG1mUGZHM3kxbFI3U2lBbDZSOGRKMDBPOVNXd0pUZmdzMjc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-25 08:52 IST",
-      "brief": "Bihar bans hooters, sirens & pressure horns on all vehicles | Tap to know more. Covered by Inshorts and NewsBytes.",
-      "image": "images/bihar-bans-hooters-sirens-pressure-horns-on-all-vehicles-tap.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "this-life-will-be-dedicated-to-society-khan-sir-visits-patna",
       "headline": "'This life will be dedicated to society': Khan Sir visits Patna temple after recovering from accident, th - The Times of India",
       "summary": "",
@@ -692,11 +670,6 @@
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYVFmeU1ITGVLMzZiZHkwdWs4QmNyY190cktVQVdYOTZTRDIwYXQ2SjRRRWJWci1VbHFQY3ZTLThFZWNWTmtMcDhBeTRTU0FFVWNXaWdtR2RfaXpCRXhSYjlCdm1QbXdHU3cxMmxoMmFuOE5XRGJjVXFIUWxFM1JSdXhMTWRuck91eVFLdW1pRGRVTUN5VzdWWWE0aG9Ca3J1ZEJpOWk5dzQxWFZhbUNHRzc4cFAzcHVzcmZBU255MlR5UWo1YjRKMU9DR1pLSmhuWDlUWjJzd9IB3AFBVV95cUxOTk4xQTk4bDFlVTBWLWFRaHE3NkNUSGo2SktpRXl4SjRZYVJiMTRKX0d4eHJGWHJaTDhwa01Hb3hJYWZId2NKckJ3dmZMZVpna1FaangtN1p4OURSWWRHTDdGV0lhbVpUd0FfbGlGcmdrT2wxdXl6UnJYVnVMck1YYkxyYUI4LVllZ2hIWDJJR2pYYWQ2SnNmSlJkcGlDY0tuamRwUzNGaHlEYm9meDU1RWs0UDNfcDNXLXhSTmFSZVZHeGsyWmhhLWgyd2E5V1JaUHhzZEQ2c0RQSGwz?oc=5"
         },
         {
-          "outlet": "News18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUnBtci1ocjIydDRpWUVxVVVhamt3Nm9pTWdWWFdvdV9Yd1d6RU4zNllScTVuQmR3ZmpqTUxodWhfbmtjejBudk1iWkJNcG4xNXhPTEYwcWp0UzRRSWEyam5rMHhFdFhzZzhqc3NRdm5qaGRpZzE3cXJkMVhDZ3RJQnY3c0ltME1MS3hYWDhBdHRrY3I1RnVVdFJZcF96MklZM1BWRVZSenl2cDYxQ1ZrME5GVWtwTHF5M2l3UEJwcW1zc1ptQllQNmxFZGdadlRPbG5HV3FHRExGcTA2TFJ4SkFLNDZGTU1GOHNyRkZ6VWpwNHPSAfgBQVVfeXFMTlpGWGVMRFFVaDJaSXZsdlFYbWY4cVJRai1HeUFnX1FiUjJIRTl3UUJxeW1IZ0FLdldyUmh1Wm42WGZUWG5aN0RYWkhWekxtaWY5RXM4ZGprM0YycDlpTWZMWDJseU1GSmhaWVA4UTk0MXZ4RkhRcXEyLW9xV2ZubHMyaWJxZVNBNnlvYk52aG1QVzhmMmZCbU9MdkVscnZ5SU4wazQ2Y280R0dVWF9YX2s4WUd6NDdBSW1fVWU5UVk3WEFRaTBUblROZjRxLXM2VXpZQnQ2aUM0TGd2ZHFlQXBfYUVWQ0lmbUFXSFV5LWZpQklZdUdCU2w?oc=5"
-        },
-        {
           "outlet": "India TV News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXNaQzRZSDVxRHdHakR6V1hhSHhNV2VHZkZtRWtfeUhiRV9zOS1Ua0hJMUxob0ZJamtCSzVNY3FER2JFUEFDcGcxa1Z3UFRMWWU2cGFBSENSOFcxR2kxWnNWVXNZdG9veVdSQXFvTHpWZGk2cU5Ya3k0bk5kTElxSmJkaV9ua3pEcTBBaUd1Q28yYlZuRU5HSUNyeVpVYVNTN3RKLW1VUWdGdGZTbUUxQWtPZEFjQ3NCNDltMjJpY3owWERvRFlReG1vVnYzUUNQelVwcllORlNYaXhBelHSAeMBQVVfeXFMT1hkYjg5eHVTTnFzNFJsMFpBaE82ZWI0Qm5ZRnRqODlJUkpFazAwZ0hOX1A5QXdaOW95clhlMDZ1QmZ2QUQwRU9SaTIyYlhlNW1ha1ZrajFtZW4ydlBkcW9qdmFSQ25fcGhWbjZBdkVTM2tPQzVvUnFQSzlSdE82T0dIVFM5RklSQVlyaS0wWFhhU0hBMks0V1hxMTlQb3ZOd21GdFZFTTZTMWVfd0d3Z3Y5RklDdXRBLW05NkFhZGJSYk8tbDhkal9nd2U0WDdLbWdwZkVKV0t0NGJKNTgweWNNNHc?oc=5"
@@ -717,45 +690,12 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1dmUHVQaHprbVE4ZEpoMFBkR1RRSTRJWTJWcHhnc2plN2NMTjIzbW1pVmQtX09taEIxcVFfQkRnSFQ1ZmF1UWViTEg4SENYSl9XVVMtTG5NZV91enh0c0JtdnMyM29CcG94ajFuWGxoeVNnRXo5TkdyZzJyWVAzMjc0VFN6OXVUZ0JLQ3JYS2pqS1k1T1ItR0xuRFVUNG9iX3RvaDI4dEpiNjNnTnh5eGdCeWwyV3BONzA1U3dmS2dMUQ?oc=5"
         }
       ],
-      "source_count": 9,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-25 03:16 IST",
-      "brief": "'This life will be dedicated to society': Khan Sir visits Patna temple after recovering from accident, th. A civic-infrastructure story. Covered by 9 outlets, including The Times of India and The Hans India.",
+      "brief": "'This life will be dedicated to society': Khan Sir visits Patna temple after recovering from accident, th. A civic-infrastructure story. Covered by 8 outlets, including The Times of India and The Hans India.",
       "image": "images/this-life-will-be-dedicated-to-society-khan-sir-visits-patna.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "cbi-pocso-jagran",
-      "headline": "नीट छात्रा मौत मामला: CBI को झटका, POCSO कोर्ट ने क्लोजर रिपोर्ट की खारिज; अब चलेगा मुकदमा - Jagran",
-      "summary": "",
-      "date": "2026-12-24",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "AajTak",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNODlhUGxlSEdMdE40amdDS2lwU0h1UGppS3JISXd6N0V6YV8yUDN0aEluME9BUkpwU21JWnNIQnp4eUpjYkVjVWZNTm42cXZ2YlBhQUIzcllxSldUVTZ3RWdCMGRpbkJhZGlPR0xlRkNaVjFYTnZJSUpPWUgwbXdUYmh5Sk5obzBoZ0FUZk51RE1jTEg2bDVsTUNzSG5QNV9BajdzQkh5ZWdwRnZFdU1RdjNNSlQtX2NBeDYxbXh2TmtRT250SWswT1ptVHdlbU9qR01rb0pB0gHbAUFVX3lxTE5IOHFNQUtGVjFLZENRdUNLM2dsSG1EQzU2dEtodkFTM3Q4eExlXzhvaE5uSzR3VHJvNTQ5WEo2Z2liLTZYZkJCUVZ5T1k3aXR5ZDdNdDVWRFl2d3psbjVSX3JqMzVNcUxSZHlyZ0Q5d2FmdmxnSWoxaHl3OXRUeEVKR0hGZXFvM2RBUXlSMm01ZHE0c0F3RjF5TUMyakFvbThuTUVzdXBUdDNkMnJqTkxFbFNsN2hFMjJCU0J4VzhPc00wUWMzMTlrQ3JHOFVWMTBxX0x3aWFqOG5wYw?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRTVEQkl0aGdUZGdMYkpjZWNRWTdDT1hJY0s1UDJKeXBIODRkYjVYYnFUX0h0a0xLR29DWFJ6SVA5aldVVFZRT01EejYwQ0FpSHFSYllqUDJiSkpsWXNqejVHUmp5b09EalFHQmdGc0hmbUdpTER2ZlpYS2VJZkdMV3VlRFEyYjdqVll3YmVlaTA1UW1fa0dnSG84aE1BZ1lLRENYc25Jb1h1d1VoR3JvTFpR?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVNHazRnZ1VQTTBydGVTYkNaQW9tQXEyUS1aYnVhMXo3UmcyMWxCMlpKWG1iXzYxRm1GZFcwUldGTGprMUVkUENxOUl3Rm1wOGd0NG5jem1qZTVsVHJuR0RTZE5STXExT0lxYlBsSi1KRG1DRmNfNnp6alhWeEdJQzhvc1hlV0p4VFRuYXl3SnkwWlRxVWppVUFOcDdfMzN6bVVteGt6Ujl1Mzh1N3ZzWNIBtgFBVV95cUxNVWtobzV5ZDNTX3NXMGdUR2ZaUDRQeVNZQ0hBZERjaGZ2MUZFQkFENTRKellvOGVrSmJPeUhXU1NacmliVXhkSE8ycjFKRThsYmZZQzZVWk5PeDEyQUc0bndLbEhrTWRyYV9jX21kTXM2RzdrWEF1VmFBeWtXNzJIY0RMd0VSX1k5ZjVhSUNhRVpjVGNWaUt1amFTM1RtTmE0SlhENjczV2ZhdlVnZHhPNEpOVHFvdw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-24 23:34 IST",
-      "brief": "नीट छात्रा मौत मामला: CBI को झटका, POCSO कोर्ट ने क्लोजर रिपोर्ट की खारिज; अब चलेगा मुकदमा। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और Jagran शामिल हैं।",
-      "image": "images/cbi-pocso-jagran.jpg",
       "image_kind": "photo"
     },
     {
