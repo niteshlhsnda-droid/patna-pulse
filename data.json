@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26 14:24 UTC",
-  "generated_at_ist": "26 Dec 2026, 07:54 PM IST",
-  "story_count": 60,
+  "generated_at": "2026-12-26 14:54 UTC",
+  "generated_at_ist": "26 Dec 2026, 08:24 PM IST",
+  "story_count": 62,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "summary": "",
       "date": "2026-12-26",
       "topics": [
-        "general"
+        "weather"
       ],
       "sources": [
         {
@@ -46,16 +46,49 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1xX1VzbnIzeXlmTTVGejB3Y05OVElfRTE2Mk43eDBxc1F6TWlKT2RCbEYzb256MkRhQ0Y2Wk9oelUzTm53Vi0zRkJJOC1UU3lmNW9lTWxFLTdMbkt4TjM0aGNQQUE5VHBkbDNfZDgwXzhuVThrN1UyemdtblRURkFVdGY2cFBrQ21DUEs4TzQ1OHJwaXhDUDdpclJYYlpXejZmZXkzQ2Q3eGp6NFBtczdtMmhaMTRrdWhN0gHAAUFVX3lxTE01TGN6YzJNME9ScGNoaE9oNU13TzJ2WUdFYndxSmdnSnR4RWZZbUJ2SlhQdTZUdVYwckhiR29fZ2JDWFNsQVJFQzVna3c0c0d2bXNidmtIakxsVk5fMktaMk1FZk80dUE4cEpsUWVIRDZIR2J4UnZKTHp4NlJjdFhSSTdscEtfMEdVaTBFYVVxVjQxc0xVTzB3ZjNQTk84WHNGdUIydEh4UzFJZGwxQXljSjdUVVdjTjkyeXBWaE9xVA?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY1oyVVF4X2R1ZkRGZVFKbmw3WXRkSTdNel9BNEIzLV9SUnl0YjFBOWwyMGUxNWJ0eGhnNzRySjBZYmw4QzhyRHFpNURJMXd1R015Rk5hWjl0bi1JbjlZODNhajYzNVc2M0VwSWlGTkgtcmJLbzcxMDVuS2lSbmdPc3JBZUdqSlUzbFhGMXhnYUJCanRVRGJ2eWhzdlM3TUxiYVNQcHJJR3E4MUl2dWtNVzZoZlVXN2RSbURNOFRydE5HVW1MYnRwaWowb9IB0AFBVV95cUxPMEs1TkdoM2lKMTFqZHNfTzVnREhmVkF5VUNvSUJrYlNEWkdEemdibmJGV2h6ZDEwN2RfVHlSWVFsZXNHRl9RenZjWTdBSUdyNDJPYXF4WGhJdTJYcFZCYzluQ2w4bXctSzNLeUtIVFlYdTRjVUNMQ1FIbFhUczZFbHhyMUpKaU5GRi1MRUIwTUFadVBFQVpMd2NBbC1JVWJtR0wwYXFMMFdqTEtRSVFMOEE0NDRWR01EZFdTU0NJdzkxNUdQbEJDWFlMRklUTzht?oc=5"
         }
       ],
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-26 18:35 IST",
-      "brief": "बिहार के 12 जिलों में कुहासा, गोपालगंज में छाए बादल: 28-29 दिसंबर को बारिश के आसार, जनवरी में और बढ़ेगी ठंड... इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Navbharat Live और India TV Hindi शामिल हैं।",
+      "latest_published_ist": "2026-12-26 19:56 IST",
+      "brief": "बिहार के 12 जिलों में कुहासा, गोपालगंज में छाए बादल: 28-29 दिसंबर को बारिश के आसार, जनवरी में और बढ़ेगी ठंड... मौसम से जुड़ी ख़बर। इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Navbharat Live और India TV Hindi शामिल हैं।",
       "image": "images/12-28-29-dainik-bhaskar.jpg",
       "image_kind": "photo"
+    },
+    {
+      "id": "1-rjd-patrika-news",
+      "headline": "बिहार में शराबबंदी खत्म करने की तैयारी पूरी! 1 मई से फिर बिकेगी शराब, RJD सांसद सुधाकर सिंह का बड़ा दावा - Patrika News",
+      "summary": "",
+      "date": "2026-12-26",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "Patrika News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZWhIbzJyS0Z5VkhoVWhCZEl5RkltbEZhZkp4THBCdW1vRUtfeE96Qzh3ejNhSUthekM2Z2EwMmYyZHlkX2UzX1BrQlM4TjB1X0k1UnB5YU5BVHlWVWF3RHJialFjTHM3V2hrOUludUNtLTRHLWJVdkVMOGF1LUpYYVhRX3publFDQmU5MF9pUi1kUy1ZUzBiMmNBUERNcXdGYlHSAacBQVVfeXFMT05xUExzU3Fqa2JBVzNfVnVORlZBVTNvaWc2eGxaNlVTb0ZlWkxqSkotOE9xenV5RFNNYzU1MHpyV3loV0VPSThmcHRlZHlPTmlQVXFhd3phVkJHUTFoakI2NFNUZ3lVamNhSS1qa0UyVXBka2VubE10NVd3TWM2Z09WWGM3cHhoM2hYMjBqQmpFd3htbkpwWXdjVXFfSF9jZ0hKN3NLNms?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcUlHM3pvb2RoQkFwT2lqaldXLWNZakV2SFFJSDE4ajBuVVQ0RXBScm50U3dFck16ZjQyNUFRWDBVWWdjREFpZmViT0ZOZHlYaFdzRC1FRzg1N2V4bW9tdWROTlE5Y0dQdGZqSDExME5iZWhuRDJLRnhGcHBXSVNGS1hBWGNMcEJTdnZvTnFiZnBMR3c0ck5hVUMyclZYdUNISDFhWTlsNzlqVVQ1TVpkTHNR0gG3AUFVX3lxTE1qYUVBYW85R2I1dDFrdkFsSnFIR01BMmhUbnRjM3ZLbmFuUmVpWW1mdjdDUWYzWWZMOVhpZTl6S044UnczbDhVM2ozNFBraGtuYVhpaERjSVJROU41NnVoem0zOXZuN3Z4Q3I2RXNmOWFRNzlYRF83WnpZVW41dWhTNVNoMElGVTQ2SXhTd1VDXzRkczNaM3haUzFGQ3VQdWdyS2M3YlhicXFiNFducDlFNUszSlhkaw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-26 18:57 IST",
+      "brief": "बिहार में शराबबंदी खत्म करने की तैयारी पूरी! 1 मई से फिर बिकेगी शराब, RJD सांसद सुधाकर सिंह का बड़ा दावा। राजनीति से जुड़ी ख़बर। इसे Patrika News और Prabhat Khabar ने रिपोर्ट किया है।",
+      "image": "images/1-rjd-patrika-news.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "patna-court-grants-ed-five-day-remand-of-rishu-shree-in-pmla",
@@ -223,21 +256,6 @@
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWQ0WHhnWGg1OTduaGpnWklFbjRiS3FpTk1CT0RLWjF6SlotYTVaSW1xeHowZ2NFaW5rQXhoVllTRzRwbWlIckxGcC1UUVQ1dXNKc1lRMGpsTEJ4SGozYU9HRXNqYW0xM2xGX3lTV09EN3c0NDRlRkdmSHFnNHFfQVBfRldNc0JrZm9RSkNyVlBOb2tBLXfSAZsBQVVfeXFMTXZPV0hDaTh4X3ZPNDJfbGxYZjhXLUxqM29pSHpLWU5URnhOTE4tY3hDbkJpVTkxc0Z4SVBYSFhNQ0YwNWVHVk03Y1dFYXhTeFhQMHJJTDJob2pYQUlGY2lnTWFIOFpaUXdfbGpBQlhqU2VWcklaQXA2aU95TjllakR4XzdhRXJYMVZuVlRRY0d5YzZXVHprVzY2azg?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWnpNbV9SeDI4TG1wS2pFb0RtMWZnbFdYNmZSN1U2MEhWUUZ6QUZUc3pvTFU4dl9LSUgxUXJ1c21fVzN1Z0ZNZkgzT19oMnlEaVR5dkUxcm56N25ZTGl5Ympld2hWUktWUDhpa1NNRmpFSHNxNWRaME01ZlhVLWI1YnpEVDZ1LW9vVUNzR3VjQS1pWS1QMk1leDVXOENhaXF5aDJheFhOaHJBU0dTUHZDU0phdE0xSkxYNVBR0gHAAUFVX3lxTE1GN2pjemdEYjIxc0tWUzdrT0VHQ3FXdy1scWlWRl80ek5nRXA3T25YcTZUbUdhM1ZsQ0t6dXRBZWthOTVqWUVBdk45S3Y3N2c3LVRSd3c2amg0MGhsTFUxMWVCNjU1WlVJYTgtQXlZeWwtaEM1Q3pJclFaVTFKNVlyOW1EVEZkdUV6dmVwM3ZKOW1OYUNiejVXbDBKbHRLZTdteUpGVVZZQlMwYXEwY3E0RDhmMWtxcXJIT3NXTkFVeg?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1BTanJTZms0a1htd05DYnJKWmF2OEhmLXA5VEp1SHVJNXZMZkRQcHE0algwekZiVmJESVgxUm00RzZPc1BqWFpKNHNLV20yYXZEWEQ4dmMyRUFMS0tldk5udzBDSGV1NUpzOGZpSWRaWGhpcGxLNXhkNVFoZC1jcFBfWU8waUZpZ2JvVXB5UXp3am5iMXNtN0tRZEljY2d5UlNpVTFjQndXVWlVcmJIcTRR0gG3AUFVX3lxTE52X2Y2ekdEdFBUOG5FWXp5dlU2a1dURkhVZ3BtUWNpNE1OLWlib0k2ZXdvVDJzWXcyZllNaWQxeGdPNUZMdlFtNWk5SDJVeVlGRDcxdXVoNHNxWnJlOXJ6UzMzcERmdE5KNVdRQlMyeG5uejJ1Q1NqS2lVc2lxc2hhM0pOQ29WMUJwZzVaeG8yQVBhU1dPOVR4VFYzOTdqZTBWdTdyVXpGSVppc3paZGE1YWJjN2o2UQ?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkdyNkw1TnB5V2dTMjJ4U0VZczU1SlNTSFczaVI4elZ0YnZJZ1BPRksyNjV6OE16MWVROHBNeXJ0MDB4Vmt2ZENYRDR2SFU4dFBKNG45LXExcGQ1WXUwZ05UOHBTTFJGZWVmWGdIdDNINjJ2dUdBTFVrM0h5SGt4ZEZUQjRnNmpReGRFQjFQc1JHNW5wVnZN0gGcAUFVX3lxTE00R2ZmSzV3cmR6ZkRYcU9HUUtGV0FleUxWQzV2WlFiTklxUHB5Yy1PNTNhS1lZbjZMSVZ6RkdNNE9vTUdRcnFMV1JkNkNpbklLZktDMUdUbi01ZHJqWXBpSHhxb0dHSkx2VF9QakNRRjFrUF93eVFlMkRzR1lWVkdENmQ4WkxXd2E3MGJYdTNEVm5IeVhhb0dEd1Fndg?oc=5"
         }
       ],
       "source_count": 4,
@@ -312,6 +330,39 @@
       "latest_published_ist": "2026-12-26 14:34 IST",
       "brief": "बिहार: लालू का एम-वाई समीकरण खतरे में? मुस्लिम वोट बैंक पर कांग्रेस, ओवैसी और प्रशांत किशोर की नजर। इसे AajTak और Amar Ujala ने रिपोर्ट किया है।",
       "image": "images/amar-ujala.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "abp-news",
+      "headline": "सरेंडर से पहले आनंद मोहन बोले- सरकार ने जेल से निकाला, सजा सरकार को हो - ABP News",
+      "summary": "",
+      "date": "2026-12-26",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHJRckwxbWtvT2M1S09NRTRzUnU0X2lsLUFGc01nNjgxLUQzQUhtb2NQY1B5RkFnekNlX3RnM0laeFgwdnFVRjJ4bFU4ZC1zY0dvMEZhTHJiOF9lS21Xd0NLLTlzVFpGeGxrQUVSemM3UGlkUGl1NFNzNkZEZFRzVklqM0o0dmptNFdwZ2FUVzAyNHlaWGkwVnpZUnpiREV2YWxmMVY2M0dzOHNMeXVV0gG0AUFVX3lxTE81b0JjdGdTamhEc3Z5MHBNbThpbHpac2JVUHVrSUkyMUxIeFVkV0hNUko1bldSV245UjNtcTdyb1NhNUJHdHpuX2QxNFdVYXpNcXZEbjQ4UXBRbS1FUXF3Xzk1T2hrUWFqSW5tb2VZTlFhZy1Cb2ZwQlFfSlpEcldNQV9reTd0Ym8xc3NVbXUtbldHdzdMdHZjcEhDRGdzb3o5VG1fcWRYOExncExqM01JQTJrVw?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/anand-mohan-says-before-surrender-government-should-be-punish-ann-3232017"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/anand-mohan-surrender-news-gives-big-statement-before-going-to-jail-3231806"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-26 14:20 IST",
+      "brief": "सरेंडर से पहले आनंद मोहन बोले- सरकार ने जेल से निकाला, सजा सरकार को हो। इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/abp-news.jpg",
       "image_kind": "photo"
     },
     {
@@ -790,11 +841,6 @@
       ],
       "sources": [
         {
-          "outlet": "SSBCrack",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZoN2VYekZsQ1lSaWVoRW5DejI3c3Q1S3hNajloeU8tQ3Q4Z2xvaFFuOF96QmRRTGRUdm1kcGpxaXc5aWFNVEJEQlZjcV9QOUxURUl3clFqSUpQLVZ5UWxJQ1hmVkgydG5zMUVkWmFCazVOdHg1Qmw5aC1JRXdyam9jRnVHQWl3bmlINjhXeTVxZE5RMGZqbEdEVEQ3dU1ZaVl1VQ?oc=5"
-        },
-        {
           "outlet": "NDTV",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbHRKRGxsSnFXY3NWQjJtNTdvM3BnVXNVU0pwWk9MRUFNZnFZcE5WcEFqVDhyV2hzMHRfamhmU1NOekZSNHNqZkxTX0hHOTdjYksxdUpQYlZjZzYzN3RSS1JmbzZZMnBYNTJzQnVhVjhWOTFESVhQWWlVVVVfSFF2WG93Vm1VblpoalVRSE5HSDV0cnU2ZUJobEphYmZXRlVZcEN2bVBJRm1Zd0pNOHVMeEtoT3fSAbwBQVVfeXFMTlZzMjhRNGIzTl9YN0VUaFV0bm5mVDN3MUtJOUx3QXljVUFvX0drN1Z6N1VrSmZjdXNJMHJVb2JlSk5CM3FSa3Z6QWpYbUhwTFBBYVdoZlRpZDRnMWFPVzRTS1lrYnpqYnNkc0lnX1lSdHJHRjN4MjhVbHIxMExBSThJU01qd0Q4RHJIQV83eklvTmdmUDJMdWtPMGlrMXRfcjVVVEZ6REFIcWp5b3FHeXhRNFV6QThBUUJvbEw?oc=5"
@@ -820,6 +866,11 @@
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmFIelNTRmdlbUlzRjBQODdUZE1QdW9fMGFnX3lIaEFRbWJGa25aelZlUF8zbW9rUHVJRnNrWTdBUVRRT3RBVTR4WnZZeGdGSjhuc3BuR2FUbzRxeFdNZDIwdjk5SWFZQXRHZDdmazhtRk9fSGFjcnl5dG5KenNBU1E3cmQzZ0M2Q2dNTjhxUngzek9JVzh2ZjlFeWdUb01SZVpmVHBDajhhOEdBcnBqQ3dBVXp5NGtfLWNhaW5wQTEwRU0yWW5uVzFyYU5FaTJ1WmhqLTNBb18?oc=5"
         },
         {
+          "outlet": "SSBCrack",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZoN2VYekZsQ1lSaWVoRW5DejI3c3Q1S3hNajloeU8tQ3Q4Z2xvaFFuOF96QmRRTGRUdm1kcGpxaXc5aWFNVEJEQlZjcV9QOUxURUl3clFqSUpQLVZ5UWxJQ1hmVkgydG5zMUVkWmFCazVOdHg1Qmw5aC1JRXdyam9jRnVHQWl3bmlINjhXeTVxZE5RMGZqbEdEVEQ3dU1ZaVl1VQ?oc=5"
+        },
+        {
           "outlet": "Moneycontrol.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa1k3SXFNTzcxNFk5ZHRSWkRJWXRWc2h3aUFxSV9NaVdVT09qLU1veTVfaG5VQjhLRHVLY0JPN0JRQUlUd3VBOEtIbFJnV0pDclhVMkpsd0ZfR2FZZFNHd2M1S3kyTHVCaXlLMHpwTlpYaWhGNVBHaXJ3MDlNeXg4dV9uaEt0RkNJeHBhaldoN25wUWF2cXAwcF9uZ2VTQ2NWX2xqQ2lkMV9UcHNvNlZqSktEcVAzTmQ0VXhZaHctY004RmVqa1FkMGptMHVGcjBXRDNveTFMVdIB3AFBVV95cUxOR2hBVkp0TUNiZ1Y2Y2RGWVFpYUZxUC00SENrYWtVQi1rUFo5QVZVSEtpeFdWNkdRQ1ZaaHZCeDd6VmgtSzhsZDFvLUQ0SkNpZzFfMlBHLXJWek5mZGhrdEpvZy10bUhOcHZBcGUwek9OSzdJaWd1RUJ0Nk9ja1JpQkJYdzNZdC0zbVZQZVJTQ0R1ZC1WOEppYjlNM043aTloWGRBZ3pPekJ2Y29LandPdEJaZnUtVm14c0paNVZrOVF6RmpSYUY3dFM5WnRCUGxtQ1RMOVpZY3o2aUlx?oc=5"
@@ -829,7 +880,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-25 10:58 IST",
-      "brief": "Army jawan on vacation stabbed to death in Bihar road rage incident; several detained. A civic-infrastructure story. Covered by 6 outlets, including SSBCrack and NDTV.",
+      "brief": "Army jawan on vacation stabbed to death in Bihar road rage incident; several detained. A civic-infrastructure story. Covered by 6 outlets, including NDTV and The Hindu.",
       "image": "images/army-jawan-on-vacation-stabbed-to-death-in-bihar-road-rage-i.jpg",
       "image_kind": "photo"
     },
@@ -890,8 +941,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "this-life-will-be-dedicated-to-society-khan-sir-visits-patna",
-      "headline": "'This life will be dedicated to society': Khan Sir visits Patna temple after recovering from accident, th - The Times of India",
+      "id": "khan-sir-visits-hanuman-temple-near-patna-junction-after-rec",
+      "headline": "Khan Sir visits Hanuman Temple near Patna Junction after recovery, dedicates 'new life' to society - https://www.indiagazette.com/",
       "summary": "",
       "date": "2026-12-24",
       "topics": [
@@ -909,27 +960,27 @@
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXNaQzRZSDVxRHdHakR6V1hhSHhNV2VHZkZtRWtfeUhiRV9zOS1Ua0hJMUxob0ZJamtCSzVNY3FER2JFUEFDcGcxa1Z3UFRMWWU2cGFBSENSOFcxR2kxWnNWVXNZdG9veVdSQXFvTHpWZGk2cU5Ya3k0bk5kTElxSmJkaV9ua3pEcTBBaUd1Q28yYlZuRU5HSUNyeVpVYVNTN3RKLW1VUWdGdGZTbUUxQWtPZEFjQ3NCNDltMjJpY3owWERvRFlReG1vVnYzUUNQelVwcllORlNYaXhBelHSAeMBQVVfeXFMT1hkYjg5eHVTTnFzNFJsMFpBaE82ZWI0Qm5ZRnRqODlJUkpFazAwZ0hOX1A5QXdaOW95clhlMDZ1QmZ2QUQwRU9SaTIyYlhlNW1ha1ZrajFtZW4ydlBkcW9qdmFSQ25fcGhWbjZBdkVTM2tPQzVvUnFQSzlSdE82T0dIVFM5RklSQVlyaS0wWFhhU0hBMks0V1hxMTlQb3ZOd21GdFZFTTZTMWVfd0d3Z3Y5RklDdXRBLW05NkFhZGJSYk8tbDhkal9nd2U0WDdLbWdwZkVKV0t0NGJKNTgweWNNNHc?oc=5"
         },
         {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRDh2eHMxd2dTVlVlUzFBcXQ5WkpEWUpGYTZ6X1FpQlA2TGF2eUlvTlRMajZQVDRmczRlX3p3MWN2Q2V6Z3B3S3JSZjNOYlRwQW1MenNxM2hEQWV3dERULVZxQUlYRVFZT1hIb0I4cmRYZTBkQjhfVFljakJ2cHlweTYxczlOQlBRdlZ0RjNwRlg2YVdXR1MtXzNCM0dJTmtZclZHRW1wbkdLMURDX2JYQXBIbWtCcXpkYTZma1lueUN3MVhuUWlUc3V1N3VqdFc1cW00dGw5VDVCTTZPZHRqNlRsVdIB6AFBVV95cUxQTnBpZktzWVBkUFJtSGVla2Rya0hzTWdEVEEyMlAwb0JFRGZWNFB0OGhuWm9ZUVJtQVktVl9mLVV2dFQ2ekRqbUJUTjRCSDNKMlIzRmU4RU5jQmFQd0VvMnpkdlZLckRzMFJNNTFDVFpHV1hVTjdnT3VvdEJHTHE4aEQxeDFidG1idTdyd0g5NTlxeWVKTy1BSDgycTlOOWZGSGJubVNWUE41N09mZ0NwcnAyNTI5R0s2Z2JRRWxvR240c3N2UGlnZ0ZfNUxDb1hzX3JLUHM4a3JqdERfbjJucE83NURrUEhm?oc=5"
-        },
-        {
           "outlet": "The Times of India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPalRjdHRJLW00UnRXN3V1MFM0MkQ1cF8wdWJXdzZSNnYwa1VfTGZsZVQxNDZMampjYlRQbkFob3FOMGZrOWhTVjhlMkNEc1VCUExycllyN3Bkak54OWE4NzBpcWxNekFVQkpuWVBuTGduNTYtN0V6emt0X1gzSWtnQmh5bzU2b2VjdGNab2haUE41Uk83ZkpQS0hjcVdZOHhpaGVuYllzR0IyMDhaNTRzQ3VIQm1vSWlLSWpqOVJUbU5xSmtsVnFYcDAzVW1uRmRaZFZyYXNKNy02ZjhNRDNTZDNFdUh3VkRjcHFEV25JRzJmUEp2aE9GSDBndWVsRDF4M2dyTm9RYjRRNXRhdnNiTEhvOTFLLXdwM1pz0gGgAkFVX3lxTE84S1lIYXBGY1M4V0gwajNVeE9vVmx4M2JpMkYxOEd3LTN3WTg1cWtqTEpMMmpEaUFCOFhETGJzbXNQaXlhcTBFdFVvQUdja094MmNhaXpMYXBORWVHS0dOVmtlcEJLZUJrdG5DcVFpWUFmY24zUzIyMWo5cFFfVFcxQWNUQnVGUGw1cUVpUTZJa010ck1JNC1LY2gtX1kxa3RsTURvTm5FRGZSN292ZW03ZUZhczY2U1hPQjFDZGlkaElOdUZ3ZmpmczJVY0VTNGx4N3hiR0U3aVE3RU9CSUtKYjk2S1lVYTFUWlFMaXcxckdFMlFJaXhZT2pBS01jN1l1WmFONkNYZ2NINUxEN0loUFB6QnhtRWU5SkQwTE9DOA?oc=5"
         },
         {
-          "outlet": "The Statesman",
+          "outlet": "Hindustan Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbS16M1lJVWs1d0ZPUTdleW4wZVFQOWNNbGxieUxrbGNhTzVoWklCbkM5N2QxWHJkbDA0bnBoeFYtQk81NWp3S0NpNlpqYVFveTh5Y3NJT210TzJLS253cnpDTEdjWE1SU0VSMzA0RkxoTW5kNFRQajQ0SkRyMDJmNGhtYXFlb2VORnltN3FnM2F3ckEzdmRqOWRaMTMwTnFTdFVONjdqMTdEMnVhOXltOG1TTzg5dHBBNkZQR0FjZkNjdW9ZR3gwd1Q5Vm1nRDVRR3VCVFpBSmNSUG1wZ3EwTWRENGc3RUZUVWfSAe8BQVVfeXFMTk9aNFhzMjFhWXd6dGluaDhHenQtNk9yRU9hakYtYTNyd1RkWGFXNkh0bUJiQk1ocjlEa1Y4blZXU3dLSW10ZFVwV1ltRHdieVJrbUpQaDRwMTRYM2JtNWVrZnlTNnVITlNOX3dFdm9DYnhrQ1RQZmF6dFliMUlva2FOUDkzR0ZRaUdRekFJWFg2TXVVaFkxTGhjTkpwcFVIdHZrUlg3TnpSUDlLQzB4NWVubHRyYmk2LXEyLW9CWGZFdVFBeFhtVjRQdy1IT1VwanZnbzRUeFJ1VktCbGZsQ1ZrdHR6UkdFa3Q1RDdIQ1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRDh2eHMxd2dTVlVlUzFBcXQ5WkpEWUpGYTZ6X1FpQlA2TGF2eUlvTlRMajZQVDRmczRlX3p3MWN2Q2V6Z3B3S3JSZjNOYlRwQW1MenNxM2hEQWV3dERULVZxQUlYRVFZT1hIb0I4cmRYZTBkQjhfVFljakJ2cHlweTYxczlOQlBRdlZ0RjNwRlg2YVdXR1MtXzNCM0dJTmtZclZHRW1wbkdLMURDX2JYQXBIbWtCcXpkYTZma1lueUN3MVhuUWlUc3V1N3VqdFc1cW00dGw5VDVCTTZPZHRqNlRsVdIB6AFBVV95cUxQTnBpZktzWVBkUFJtSGVla2Rya0hzTWdEVEEyMlAwb0JFRGZWNFB0OGhuWm9ZUVJtQVktVl9mLVV2dFQ2ekRqbUJUTjRCSDNKMlIzRmU4RU5jQmFQd0VvMnpkdlZLckRzMFJNNTFDVFpHV1hVTjdnT3VvdEJHTHE4aEQxeDFidG1idTdyd0g5NTlxeWVKTy1BSDgycTlOOWZGSGJubVNWUE41N09mZ0NwcnAyNTI5R0s2Z2JRRWxvR240c3N2UGlnZ0ZfNUxDb1hzX3JLUHM4a3JqdERfbjJucE83NURrUEhm?oc=5"
+        },
+        {
+          "outlet": "https://www.indiagazette.com/",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVNHTk9feXl2eUJBNmpKTGtza21XRkJTalFIcVNKMnFKWlZKM1ExSU5Wc0xxeWo1NVNLeXVFUm45NV9RbUtpbWJmWGQ2S1VUSDBWanhfWFVJVWVqbERjMENwdjBQajFzb0dqY3lPdFJOekQ5ZW9Ec2RBbnh0M1o2aDA2TlJBdG1Ua3p2Njh3Y2REcUF3MU9KU2RiMmV0N2RqUlZ1TTNfZnBVdUpiUktrcTFyd2NMLWZXd01seXVWNFlkSnFHQ3lNZkZIQm54WG5zV2lnMTNn?oc=5"
         }
       ],
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-24 15:08 IST",
-      "brief": "'This life will be dedicated to society': Khan Sir visits Patna temple after recovering from accident, th. A civic-infrastructure story. Covered by 5 outlets, including Moneycontrol.com and India TV News.",
-      "image": "images/this-life-will-be-dedicated-to-society-khan-sir-visits-patna.jpg",
+      "latest_published_ist": "2026-12-24 14:35 IST",
+      "brief": "Khan Sir visits Hanuman Temple near Patna Junction after recovery, dedicates 'new life' to society - https://www.indiagazette.com/. A civic-infrastructure story. Covered by 5 outlets, including Moneycontrol.com and India TV News.",
+      "image": "images/khan-sir-visits-hanuman-temple-near-patna-junction-after-rec.jpg",
       "image_kind": "photo"
     },
     {
