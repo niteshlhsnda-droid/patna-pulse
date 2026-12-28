@@ -1,9 +1,38 @@
 {
-  "generated_at": "2026-12-28 00:24 UTC",
-  "generated_at_ist": "28 Dec 2026, 05:54 AM IST",
-  "story_count": 52,
+  "generated_at": "2026-12-28 00:54 UTC",
+  "generated_at_ist": "28 Dec 2026, 06:24 AM IST",
+  "story_count": 61,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "10-8",
+      "headline": "बिहार में शराब तस्करों पर पुलिस का शिकंजा, 10 लाख की खेप पकड़ी; 8 गिरफ्तार",
+      "summary": "",
+      "date": "2026-12-28",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVJBQnZxeEdtdDRwZExoUXZJZ250LWJuUllYQWI1MTR0d1pEWUhtZk5UZ01VUUdoRm1UWHYwT3B5SzEtNC16VnZCTjYxdXBYdmQ2OXZiUE4ySnJNM1V2cVlib1pGUGxXYjU0TkE4UlBGN2pBVlZlY3lOWDhJcklNYTg4V3oxWTFYSVRyZXN3dWtEUzQ3VEl4d0tueVVDYks5SF8tT0hMSWhqNlA1S0p5YzRzb1VFZnkyZW9HSDNVS0YwekFmbWM0QQ?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/motihari-news-liquor-smuggling-797-litres-liquor-seized-eight-arrested-ann-3232257"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-28 05:30 IST",
+      "brief": "बिहार में शराब तस्करों पर पुलिस का शिकंजा, 10 लाख की खेप पकड़ी; 8 गिरफ्तार। इसे Dainik Bhaskar और ABP Live ने रिपोर्ट किया है।",
+      "image_credit": "ABP Live",
+      "image": "images/10-8.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "yet-another-vote-chori-rahul-gandhi-alleges-bihar-voters-bei",
       "headline": "'Yet another vote chori': Rahul Gandhi alleges Bihar voters being registered in UP, accuses BJP-EC of collusion - The New Indian Express",
@@ -114,6 +143,69 @@
       "latest_published_ist": "2026-12-28 00:15 IST",
       "brief": "Bihar should have its own IPL team, Navy ship be named INS Patliputra: Governor. Covered by The Times of India and ThePrint.",
       "image": "images/bihar-should-have-its-own-ipl-team-navy-ship-be-named-ins-pa.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "main-accused-in-patna-s-paliganj-murder-case-injured-in-poli",
+      "headline": "Main accused in Patna’s Paliganj murder case injured in police encounter - The Shillong Times",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "crime"
+      ],
+      "sources": [
+        {
+          "outlet": "The Shillong Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUElPSW00YzJLRU9KWE9pNWNQdDhaUlFDbTFMbWxiNTR5X0RfdGc4dUxhY1ozOTYwVEU3UDlXZ3AxZW1KSkViTkZpUGh4ZmF2OWVCZWRIR3doWmRlb1d0NGNqdjFpdUUwQ0pjRURud1BXVndmb2JVUldaZ0VvVDRPQ1B4WGtwMUNOaVhXSkJmZjA1b2ZnUTdzQVE5QWZBMXczcm0yb19odGltZjJXaUp3cWxB?oc=5"
+        },
+        {
+          "outlet": "The Hans India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3gtZV9EQWtwSFh1aldWS00xVGFXT1pHTXJ5eHZZUG9abERhN2phT0RIdjNOTG9PRi1qblFERmRobzljU25iWll4VGFxN05GSmJYRFlGakR0QlMtdzlsSmhJWnZNajQ5OHVaZE84NldwRUl1dy1iM2pna1hKT3M0RTRJcUtaYzY4QmNPNHpZcDJaSjdJTnNxcHJVeWw1R29HalRaX1ZtcGhXZ9IBrwFBVV95cUxQMXlKZGREOVppS1VQS2hNclhoVHB1aTdsRnhvYzl2YUlxTW11Mzk2MzNEMjNwLUFSdXJoNmMxZS0tSTBoY2dEY0pGX1NDaFNqTUFuejlrMXI4ZFNLQ0ZmcHZtajFnRGg2UXNlMkszaWlzVXFyZElTcFA1TTJvOFE2YmctNkZWMklmQl85bm1aZEhMTlZDYkp5NXNxMmRnNTNianlHZHp3TlhjVzgxUlJN?oc=5"
+        },
+        {
+          "outlet": "Asianet Newsable",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZl9tc2lqaFZDWjhKR1hjWm9nY2JJUUg3MVdtZ2ExNWZicXpEaV82Z2pESVhEc1YxVFlqVmtsSDA5VTctQlU5RlRTM2xLYW93VkZwMnozWmZLQWJlUEZ3dGNzWXVQTjdiWU1Mb3BJZ0ZNSXQwYzRCNE1kU3RyYVVOeGZWWGd4U1VZU2E3LWxXbzR1UFZvSkU4ZVVQVU9qYUJTTzRfaktkcm05SnRmeDM0MkNWaC1PNG9QSVlhTmtXZ1pXaWfSAcgBQVVfeXFMUC1OblpQSGJSZnREZWYwRkFIRVNBMkx5Z1dSSHh6Y21yTlM5TGtpdEtjbWV6R1JZZEdpanVxLTdhb1hIYkQ2T01MVVpMMFZaZnZwQklNZnpqWTlQd0dRRmZXa1ljN2dGX0NkRC1pOUFPdVJsXzZ6aC1OUVN3Z01iRmtHa2N2SFVaWFRjdnUzZms0Z0tGNVNnTG9KbElWNDZZZlBnbjdfdUktME5Fa295RTdjQlU1dW52VUdHMGJncGZrODE1ZWdHTFQ?oc=5"
+        },
+        {
+          "outlet": "The Week",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWw1dFNYTzRpQXpDNjVwcElnaWJhcGJpWXJ1dEFWUDY1ZDNnYndTTFBSZXlfeVRPSjEteGY2YUVWd3BLWmR3QkZvNW9KYjRxSjJuNVhGTm1kcU5JOHFwTEs5T21FNWhPWXk2T0JiVVFBT1ZBczMzXzgxNS1ldU9FWjhpM2ZiakczUEN4R19idEVsdlFVZXNYS1pCVk5LMDhMWjY4aUNiR2ZVcFpkVXl1cGlpMzJUUmfSAbwBQVVfeXFMTmJkdlYtdFAtWktrUDNoMzZJT3l4VDI1amNob2xVREFfU2hZejJITUc1TGdNdVlnZVRRNTd3U3E4Q0dDck5MYWctUDlFV1dlTnUtdW5waHc0ckRqOW9aWGY1elJHZ1drS2Rhd2ptX05PcDl3UHE4LUgwSjNUaU83ZTh5OEdJWmpsckx0VHVLQWJUdGcweExTUlFkUnRKLUFOaWVhbUFIV25reDVlVlZLOGhTdU4xY3Znc19LWmc?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUxyc05sUXlfYmZkT0kyRDB1RFNvUFlpMXRZWXhOd3RzMEw2QV9vOWt2eExWc0tFRmxmc0Vid0x5WEFpVVVZZWRoeDd2c2lpbjk5S1NfUzNvM1JUbHo2VE9CdUcwZk5tUWhWN3I2TnNGdG84SmpELXd6LTg4bjNYMmJTMjRva2NyWURWY29rZWNObjRz0gGaAUFVX3lxTE1pMlVYT0VlenRyOG1rOGJfcHItVUpFUXh3WTRYb0tfcWp5aHQzc2ZQMmlrQWVCX045VU5WRWp4Q3dCMlRyNzdVWEJKd0FNTXlqQ3dHUmhaSG15eVV3U1pUSURNUjBPSHlsY1lsYTR5RFZoWEN0ck9NQmoyc2JTNUZDQzJROUtqbVBvdkZTMFdsdHhabHZlbDRTeXc?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdkh0ZHV0T1pSTXpOcUJxNGpBN09qV2tKVEZRV3dKdzRIam9zUkFzdGtuc3FlNFUyd25KUm9DLWkxMEJLdmhjZXlGNWF4VkdLVDNBalcwQ2xWMS1HUlZ5MkVMWDBvZHQ1Y0o0akw0cUQxMll2TXk3Wjl5blJHa2NuN1ozelh0Zm92RGpJaWdSNkdfdmhxVFlnci1HQjBrajFJby0tazFJbFNiSjZmNEdIRno1ZnI4WGVqMGtZZTE2Tlg3bVdDMG55dW52OGROQWFVdXBpc19n?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR2wzekwwWU1qb21TY2dfeHRiZUNobE5VX3ZKd2E0RE0xblFRM2h6N292SmVRZkJGa0RFVHBnNENkVFNfdXhVck5fc2g2RWZ4a1ZxQ0VPbllDRWM4a0NOdUVEUlhOeEdkbXpfOFRJeDZEakg2a3Q4cVdqd1ItTUJmNVdLWXVNV1hkU0xvTkRneXdfejdHUUpoZ2ZueVhUalR1TXJ3WWdod0VacXBaZmRiWDRKXzJDRUo0WFFZd2dZSmRmTFRLLVE?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUkJUcDBWUHFycGhrOVhiNENIZ0NKX2xhUzlxWUEydDBPMnVIdk9WRW5TaEhzZFpWLWtmOWtseE9SSjhXeEZzNldzeUpmdzVVSnRZSVdlbERNWEFKYmk1ZVF2anBaVzNxQkFCWDhzRnNLdHlMOVktRGJXVGFnaHk3aHc3N2ZaTFd5NWMya0VLM0FrbTlVMnNfcHQxQ185N3VBdVM5aHQtV09VRDVORGdycjBmb2EtU1o0Y1pHV2ZtZ9IBxAFBVV95cUxQRkxTNUk1X0xiZmNlWVd4cjFQUVg0c3RKU1JuUmc5Yk91R2swOE5XdkVwWHFYZ2JYNnRvaGlTWC1fMUt1dWlwb05yNDMzVjZRNWhQZWQ3VnFBYTg1RmhEV0EyRVA1UU1zLXlnWjc5a2ZrRWlISzJhdlJOUm9uTi1qYVpPU2E4N1RKWGFETFRjRWg3bTYtR1BkMWJ3YmEtRXdXdkhvNjlQMk9ZSFk5elZXOVV2ZXlUQ2pfZmF5bkdXRjBBd25a?oc=5"
+        },
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWdJMWF2VjFjdVpHZ1R1OGlkMVQ2SFVFTDBqbmp3VkdnN1QzMXFEWG0ySFpYTkJWU21GeFVfaUlqbHVibGtQSzloRWhCeXFISk5WUjRiZk5GdmlEVHVaTVdBMFZ2NE53cVYtZmlTNTVZYTBkWk1hXzlTRm5mUUUzVVNsakF1REVuQmp6UlppaG5Yd0QzSUtnRThBSWJuNUZRWGhZMm5ZMk1hcUJkeTFidG5lUTBWZzZ5aFdMaGVQenVnOXhkaEdMX0ZscFU1dw?oc=5"
+        }
+      ],
+      "source_count": 8,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-28 00:09 IST",
+      "brief": "Main accused in Patna’s Paliganj murder case injured in police encounter. A crime-related story. Covered by 8 outlets, including The Shillong Times and The Hans India.",
+      "image": "images/main-accused-in-patna-s-paliganj-murder-case-injured-in-poli.jpg",
       "image_kind": "photo"
     },
     {
@@ -249,6 +341,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "pm-400-jagran",
+      "headline": "गुरु गोविंद सिंह के प्रकाश पर्व पर पटना आएंगे PM मोदी और अमित शाह, 400 विदेशी-देशी सिख विद्वान भी जुटेंगे - Jagran",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVC1jZTU3UFJMSFVDYmpEaUFYX05jQTF0QTdaTGdyc0EyRDhsbzZrdFJicmgyLVFNQ3piYkFZbzhfNnc4TE0zTjBPQm1DTVhWTzJQRGV6dGJ0X3FvclZfa1doRXZzbkluSm55R0h1RjVWelIyVm0zMDc2bndEcEtSYkVFVktBUUg3VmJsOUU2eXV3RWlnWmZhYVhRTjBjWGZBQ2pBX1d2bWgweG1Yd3lvekQ0T1hKZnE3b1E?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDNrdVNmeW5lanU3Mkh4VkltZFFNWEM0dWxCOTV0akdzdk1nOTZ3SkQ5WFhvMHlYSzRpaDRIZDk3Zl84SHRvWHFkYWdWNW5SaVNOV2phTmo4d1JrQ3RfUURHeGI2Z1NBSERBcVN0LUNFdHFSRVpXdTJDTEw0QndyQ0xlUVhfQjlLQTJoS0NRR0QwaXJPR3dkSXFFOTdIcmtWWkNVamNFTDduZmk0MVlkMEQ0THFIQVnSAbwBQVVfeXFMTVcyNWZxTng4ZzhKRFBxVTJ5NFlMaGx4WkdLaDg5VUZwRzFvQjF3VXhfdzlxYmFZU29BenhsN2JiZlJxTXh1R25OWnNTb2h1Z2VGc2lIeGJROXBJTGs4UnkxdGM2cFA0YkdjZFgxNmlJOFhpbGhYYXhnTENqcnIzbFQ0OTF2SGxSQllEcDJZX2toT3JMQVAwaG9RdDVmRUtGWHZGdTNHSzRvMlV1MHZ4elJZN3RaT0V4czhXd0k?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-27 19:34 IST",
+      "brief": "गुरु गोविंद सिंह के प्रकाश पर्व पर पटना आएंगे PM मोदी और अमित शाह, 400 विदेशी-देशी सिख विद्वान भी जुटेंगे। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
+      "image": "images/pm-400-jagran.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "indo-bhutan-ncc-cycling-expedition-to-boost-bilateral-ties-b",
       "headline": "Indo-Bhutan NCC cycling expedition to boost bilateral ties: Bihar CM Samrat Choudhary - Deccan Herald",
       "summary": "",
@@ -315,6 +435,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "nda-mlc-prabhat-khabar",
+      "headline": "बिहार में शराबबंदी: सुधाकर सिंह के दावे पर NDA का पलटवार, माले MLC ने दी सड़क पर उतरने की चेतावनी - Prabhat Khabar",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUUtTzlCN3lSOGZ4c3otRl9wREZidTJDbFlLZFpkSl9sVkk4SGNlbWZUWHBBYlFPdzctWFlkYmdqTS16WURROGIwWFlzcGJFUE9zVm5RWmU1RXlqYzIyNDVkeW9DREU4Z3N1TFpfU0VZYmNSemFvOWRmRHVWX0pCb2V4MEIzbmNtZUNfU1BsYjVSdEw3NzlWSjYyODRkYUlSdTRyZmdxTENEOXFuUnhvYWZVc9IBuAFBVV95cUxOYjhfQ21BSDdzUC1tMHBFM2d1djF6UnVHckpuU3lINnRqaW5JSUNhVVdrSFlqaUFtVldHek1rWHhObFBmeG1wYVZJMzJOOGNxYUVZV2RtbmNRMElvcUZYRHNKeFhGcldEdlRRN1RraGlsdXMxbVJyTTY1WTllVlQ4dTRBQ0I0bzZ5RWxBVld1N2k2ejVocEJ4b044TnRTN0d4S01nOTF1SVBpVjFzRUlKWHdDU1N1bzRN?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/rajiv-ranjan-prasad-jdu-rejects-sudhakar-singh-claim-bihar-liquor-ban-3232344"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-27 18:12 IST",
+      "brief": "बिहार में शराबबंदी: सुधाकर सिंह के दावे पर NDA का पलटवार, माले MLC ने दी सड़क पर उतरने की चेतावनी। राजनीति से जुड़ी ख़बर। इसे Prabhat Khabar और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/nda-mlc-prabhat-khabar.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "bihar-school-holiday-2026-schools-closed-up-to-class-8-till-",
       "headline": "Bihar School Holiday 2026: Schools Closed Up to Class 8 Till December 31 Amid Severe Cold Wave, Check Districts - Jagran Josh",
       "summary": "",
@@ -351,6 +499,39 @@
       "latest_published_ist": "2026-12-27 17:36 IST",
       "brief": "Bihar School Holiday 2026: Schools Closed Up to Class 8 Till December 31 Amid Severe Cold Wave, Check Districts. A weather-related story. Covered by Jagran Josh and Patna Press.",
       "image": "images/bihar-school-holiday-2026-schools-closed-up-to-class-8-till-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "youth-shot-dead-in-patna-two-detained-for-questioning-thepri",
+      "headline": "Youth shot dead in Patna, two detained for questioning - ThePrint",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "crime"
+      ],
+      "sources": [
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEN3VEJlNUp0ZzNRLU1rbC1KdDBCMEFpamF0MWN6SWk4X0ZlMUhPeDItRW9lN1JIQmlMQ09peGlLZ0lfTmpmaDd3ajhPcUljUXYzeXZkT3Yxc1dTU3diZVdVbm5oM1lobHRRcHNsREZIZjJHTTQtbXlDZFlBZDdFZ3lHX2JpZm8tVjk3VWJyc0NDQdIBlwFBVV95cUxPR1o3RXdIMmVSSjcwYzAxVnhrQ1ZpaFdDMnlFUm5OOGNXVTNLM0VyUXpmSmNqR1pkTXp1SmUxbmQyaW55QlFrSkNCRnhjMGItYlh6NWMwaU5XcU5Va2ZxNGV2bGFCbnNLTnZRbDlHRjVHcGFCaDdVa3N4ZFR4VVdUd3g4Y0hjLVhRemJzaENzTnhMSGRrdmc0?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaENxLTROQUh2S1RrcURRdTNfZV9EWEQ4QUJEYUgwckdXZlZmamc5Mkt3bWJsNXhjSHBvSWlGa2Y0VV9Dc21mNXFVVG8wLS1Xb2R0bmVmZ0c4TXJlNnpSNnRSeFphdV9XY2hfMkJNblNnck9WTzJBWG1DN1NUZld2VUt1X2_SAYoBQVVfeXFMTkpWN1EwLVcwUTQwZkhBTjgtWTh1cWZZbE5tZ2lZd0tSZWNSQ0lkRUJTTFNLYnNQdTVuSjdwNEswZlBhTDRfQ3o5Y3U4Yi1HUS1Gd1lMYm5UQWVpQmlvcUhfYWw0SnBWWmV1aEJQb2hTdF9qQjIwQVRUdWZCbk4wZDNCa2JNTGlYcVhR?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenBkdDRQMENvMXY0V2JzdHN0VjZfbFh5ZVU3by1fUkh1d0FCck9sSnBEclpUckhtWE5laGQycmM3TDN5alJWR21jZlJBZks4djg2a3hnZkY2N0lCVS1ZRU1MRW5MRG1JcG10M2RqaVo1em1FRm9wOVl2b0JESGdjRWZaajd2b3hmbjUyam80bTIzWTRGS3fSAZgBQVVfeXFMTWEtc1QyS0lBN3lkTkFJZDlHVks4MkdpbEtNdk5VQU9fak5TRC01Q200LVA5OEFfV0RPa3dGUkRYdW1kcmVBRVNaa1ZaM3I2d0p5OFNHYlZ0XzVkbjZERFVhMC1QS19QZi00dk1ic21OYnl3ZjZ5ckxoSHVSSEQ3MzYtZ2JTQmFSYnNUa2k0OEt4QlU2dUUwSjI?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-27 17:17 IST",
+      "brief": "Youth shot dead in Patna, two detained for questioning. A crime-related story. Covered by ThePrint and Rediff.com.",
+      "image": "images/youth-shot-dead-in-patna-two-detained-for-questioning-thepri.jpg",
       "image_kind": "photo"
     },
     {
@@ -717,6 +898,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "man-shot-dead-in-patna-says-police-probe-underway-ani-news",
+      "headline": "Man shot dead in Patna, says police; probe underway - ANI News",
+      "summary": "",
+      "date": "2026-12-25",
+      "topics": [
+        "crime"
+      ],
+      "sources": [
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXZvN05IRy1Sb2s3ZlRObUFIZDJUYmlTazYxc1ZkSENzdlFrZGp2WW5xYUdwVTFDWUJtQnNIcVpaaU9GSkt6VkJjVkNLZzB5dV9iUWVJRXE2UTBHbzhVZ2lTRUlEeHZZUElpekJMOHVmSDFPU05pX2E3WlJIQ3E4YWwtWkLSAYwBQVVfeXFMTXRDa0RUTE5RUVBXTXA1TWtzaXM0NmlWY3pvOXJXRWdQMDljeDhPdUJtbUdyZE9yLWVwbHJpSW05Mm1qX0M5ckE2Nm95cVp2ZUNvZ0x3SkwydmxLVTdMbm1JdGtReURhLUR6Tzc0X19sd0s4R1I2RUM4SVJYT0RQbE4yaExZT3ZYMFc4ZmE?oc=5"
+        },
+        {
+          "outlet": "ANI News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdktjU25TamZlRmxqZjhKZFpwcW5QOUxGbkFpRUxGTXV3UWFYMHV4dlJkZklnemsxYUhqTUhDUzhfeEdPTU1DcFdSR00tdEJRLW8tcVVvOC1ZUTdJZVZnU0pKV05PRTVCb080a1pFSWhLU1NoSEZyNGNVZTZ0cm96NTBDQk5Gc1h1VGxXOVhPVUNUc0s3TFFQdFlYN21mbjNTX1NGVFJJMVFJRWk2S3M2RFpBdzY?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-26 04:32 IST",
+      "brief": "Man shot dead in Patna, says police; probe underway. A crime-related story. Covered by NDTV and ANI News.",
+      "image": "images/man-shot-dead-in-patna-says-police-probe-underway-ani-news.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "army-jawan-stabbed-to-death-after-road-dispute-in-bihar-s-bh",
       "headline": "Army Jawan Stabbed to Death After Road Dispute in Bihar’s Bhojpur - SSBCrack",
       "summary": "",
@@ -742,6 +951,100 @@
       "latest_published_ist": "2026-12-25 10:58 IST",
       "brief": "Army Jawan Stabbed to Death After Road Dispute in Bihar’s Bhojpur. A civic-infrastructure story. Covered by NDTV and SSBCrack.",
       "image": "images/army-jawan-stabbed-to-death-after-road-dispute-in-bihar-s-bh.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "khan-sir-returns-to-patna-after-surgery-says-beginning-a-new",
+      "headline": "Khan Sir returns to Patna after surgery, says beginning a new life - The Times of India",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWEVpVS11NHBGQUIzaU5RRlFwTFd0Q2QzNW9yci1fSUFMS1BzWk5NY3JCT2NtcVcyaUpTcnMzWDhtcjdELWtmaWJnMTk4S3gybE5mSnZtM0hNUUhBQXZmdmFtdFpRWDd0dUNoNVNwclpfZmpRbWNTNVZDb0ZVbk1BWEp6bmh2Rk9WYXJjZUFyYWVLRHl1dmtaUW93VWFRcVlKNmg3VUdjZ2NkQUEtXzRrUzc2ME01UHJMSlkzdGVjbk1LR3FPVGozb05Vc0dVV2ZoRDIyU9IB2gFBVV95cUxPY284M01nNHVQXzRXY0Qxd0pxOWFZRFhRMkZleHZVd3VQcHFFelh1c1pldDN2SGFJUEx4YV9aSU9qWmp4WEQtNVpOQnppOVRWcUdVemtMOWhZU3ZjYjc2V1ZBTldLUHhYV25NWVRXMWxVXy1vUlkwN1NFZkVFell4YVZhLS03WFN4eGxlRTVjQU5OVHFtc21nelR2cWRtLUw4b1JZZkdzZFFmZEJrQjhTeDFOZko1dFNIMHZRSG1pRnlSMHRfVEg0Y0pzcTV1Ul92Yi05eVpfWDZMQQ?oc=5"
+        },
+        {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkQ3UkRfdEFkRl9VUXpYcnI3WkQtX243RkZJYVJqY1VCbVR1UUo5bncyRU1aRzU2WUZmb0cwa09WYW1tQXpSVFJycU9oV0l0R3k1N2hWVmZ3UzE0R2V4cXBfSzB4RE01SlY5MnBCRk5SUVZzUGF0a0NSQnI1V1NVcmloQWRDMXp3OFNwLXRPRHZ1cWRjZGpLUzFDaEwtSjhCOXJPNk00bGNFRXM?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-24 21:21 IST",
+      "brief": "Khan Sir returns to Patna after surgery, says beginning a new life. Covered by The Times of India and NDTV.",
+      "image": "images/khan-sir-returns-to-patna-after-surgery-says-beginning-a-new.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "patna-high-court-directs-authorities-to-maintain-status-quo-",
+      "headline": "Patna High Court Directs Authorities to Maintain Status Quo on Proposed Bahuara Toll Plaza in Vaishali - The Bar Bulletin",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "LawBeat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFlPMWxteVBiOGRBaS1JS290UnFpZ19mV3hBSFBFUTZOSnR5TVpPS0E3RXEta3d0eUVnMVBOcVN3cHJlNVFzR3o0RVE1VXhoYmxYWXRYVldHVkpQMHFpZ0FPZDI0eHVJdmwwTkNfam5uY2VCMnR4QVl2OVBWWGo3OVhDenFnVDI4djVTSFpuTUo4SVdzQTYtaHFqaTUtZ290TDBUQU13SERjaDduT0xyNW9idzJILTRnRTZ4YTZpT0E4WG1IcXkw0gHMAUFVX3lxTE91c3Uxdk56b2JvNWl0S3ZhZm9DMlRiN1pIWWdKaHdKQTZpYzJpWEVPYTRwQ0dnSEhpVHpJOGVOX0VsRVFLR1F0ak1ybmxLVU5oaXZQMExaMFVyYlRaYkFaRUtqX2FRNjY1VmloRjh1Rkktb3RET0FpcEJEVzR6WnJVZjlkYXM3aXo5bXhFZ1dDMTNQR1AwNl8zWDhBZUExeDBxSTE2VXM3XzBWa3NESDBjLW5KSmprZGR2bldfWU9DVWwwV3V3NUNjQllCcA?oc=5"
+        },
+        {
+          "outlet": "The Bar Bulletin",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVRTVGVjVDAzS2U3eGs0UVQ5bVpXN1ViT2dNY0o5TnhtS3JmNnY0VFVfNjNRSDNscEpXOE9YQkY2QXJKRThiZS03RVIybk9PN3NieXpUNkFIM09YdzdwYk1LejZsZDBMdFIxTUxpZC16U0pXaUdpblVUazRVVklBeHE4Q0VqMVhZTV9Caw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-24 19:17 IST",
+      "brief": "Patna High Court Directs Authorities to Maintain Status Quo on Proposed Bahuara Toll Plaza in Vaishali. Covered by LawBeat and The Bar Bulletin.",
+      "image": "images/patna-high-court-directs-authorities-to-maintain-status-quo-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "this-life-is-dedicated-to-society-khan-sir-returns-to-patna-",
+      "headline": "‘This life is dedicated to society’: Khan Sir returns to Patna after accident, visits Hanuman temple, Dargah - The Statesman",
+      "summary": "",
+      "date": "2026-12-24",
+      "topics": [
+        "civic"
+      ],
+      "sources": [
+        {
+          "outlet": "Telangana Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUd2T2VYYW5ISVhVTDBqMmtYd1FPc3NCVmpEdzRNWUR1d2xFa0JvYlVpRWlpZEs3bThfOGVyTWRHUG1QQ3JuSnFUU21VWDZ2ZlhXZ2tKVC1PbTdfdGZ4dWhvWUtXc3ZLS0c2NVY2eUJZUldYREFhOTVpLXVxdDdYUzZyQ0VQU1RCV2c?oc=5"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRDh2eHMxd2dTVlVlUzFBcXQ5WkpEWUpGYTZ6X1FpQlA2TGF2eUlvTlRMajZQVDRmczRlX3p3MWN2Q2V6Z3B3S3JSZjNOYlRwQW1MenNxM2hEQWV3dERULVZxQUlYRVFZT1hIb0I4cmRYZTBkQjhfVFljakJ2cHlweTYxczlOQlBRdlZ0RjNwRlg2YVdXR1MtXzNCM0dJTmtZclZHRW1wbkdLMURDX2JYQXBIbWtCcXpkYTZma1lueUN3MVhuUWlUc3V1N3VqdFc1cW00dGw5VDVCTTZPZHRqNlRsVdIB6AFBVV95cUxQTnBpZktzWVBkUFJtSGVla2Rya0hzTWdEVEEyMlAwb0JFRGZWNFB0OGhuWm9ZUVJtQVktVl9mLVV2dFQ2ekRqbUJUTjRCSDNKMlIzRmU4RU5jQmFQd0VvMnpkdlZLckRzMFJNNTFDVFpHV1hVTjdnT3VvdEJHTHE4aEQxeDFidG1idTdyd0g5NTlxeWVKTy1BSDgycTlOOWZGSGJubVNWUE41N09mZ0NwcnAyNTI5R0s2Z2JRRWxvR240c3N2UGlnZ0ZfNUxDb1hzX3JLUHM4a3JqdERfbjJucE83NURrUEhm?oc=5"
+        },
+        {
+          "outlet": "The Statesman",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbS16M1lJVWs1d0ZPUTdleW4wZVFQOWNNbGxieUxrbGNhTzVoWklCbkM5N2QxWHJkbDA0bnBoeFYtQk81NWp3S0NpNlpqYVFveTh5Y3NJT210TzJLS253cnpDTEdjWE1SU0VSMzA0RkxoTW5kNFRQajQ0SkRyMDJmNGhtYXFlb2VORnltN3FnM2F3ckEzdmRqOWRaMTMwTnFTdFVONjdqMTdEMnVhOXltOG1TTzg5dHBBNkZQR0FjZkNjdW9ZR3gwd1Q5Vm1nRDVRR3VCVFpBSmNSUG1wZ3EwTWRENGc3RUZUVWfSAe8BQVVfeXFMTk9aNFhzMjFhWXd6dGluaDhHenQtNk9yRU9hakYtYTNyd1RkWGFXNkh0bUJiQk1ocjlEa1Y4blZXU3dLSW10ZFVwV1ltRHdieVJrbUpQaDRwMTRYM2JtNWVrZnlTNnVITlNOX3dFdm9DYnhrQ1RQZmF6dFliMUlva2FOUDkzR0ZRaUdRekFJWFg2TXVVaFkxTGhjTkpwcFVIdHZrUlg3TnpSUDlLQzB4NWVubHRyYmk2LXEyLW9CWGZFdVFBeFhtVjRQdy1IT1VwanZnbzRUeFJ1VktCbGZsQ1ZrdHR6UkdFa3Q1RDdIQ1E?oc=5"
+        },
+        {
+          "outlet": "Public TV English",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1dmUHVQaHprbVE4ZEpoMFBkR1RRSTRJWTJWcHhnc2plN2NMTjIzbW1pVmQtX09taEIxcVFfQkRnSFQ1ZmF1UWViTEg4SENYSl9XVVMtTG5NZV91enh0c0JtdnMyM29CcG94ajFuWGxoeVNnRXo5TkdyZzJyWVAzMjc0VFN6OXVUZ0JLQ3JYS2pqS1k1T1ItR0xuRFVUNG9iX3RvaDI4dEpiNjNnTnh5eGdCeWwyV3BONzA1U3dmS2dMUQ?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-24 15:08 IST",
+      "brief": "‘This life is dedicated to society’: Khan Sir returns to Patna after accident, visits Hanuman temple, Dargah. A civic-infrastructure story. Covered by 4 outlets, including Telangana Today and Hindustan Times.",
+      "image": "images/this-life-is-dedicated-to-society-khan-sir-returns-to-patna-.jpg",
       "image_kind": "photo"
     },
     {
