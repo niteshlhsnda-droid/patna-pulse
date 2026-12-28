@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28 01:24 UTC",
-  "generated_at_ist": "28 Dec 2026, 06:54 AM IST",
-  "story_count": 61,
+  "generated_at": "2026-12-28 01:54 UTC",
+  "generated_at_ist": "28 Dec 2026, 07:24 AM IST",
+  "story_count": 62,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
-      "id": "10-8",
-      "headline": "बिहार में शराब तस्करों पर पुलिस का शिकंजा, 10 लाख की खेप पकड़ी; 8 गिरफ्तार",
+      "id": "24-amar-ujala",
+      "headline": "बिहार: आज कई जिलों में नहीं निकली धूप, अगले 24 घंटें में कहां बारिश का अलर्ट? अपने इलाके के मौसम का हाल जानिए - Amar Ujala",
       "summary": "",
       "date": "2026-12-28",
       "topics": [
@@ -14,29 +14,49 @@
       ],
       "sources": [
         {
-          "outlet": "Dainik Bhaskar",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVJBQnZxeEdtdDRwZExoUXZJZ250LWJuUllYQWI1MTR0d1pEWUhtZk5UZ01VUUdoRm1UWHYwT3B5SzEtNC16VnZCTjYxdXBYdmQ2OXZiUE4ySnJNM1V2cVlib1pGUGxXYjU0TkE4UlBGN2pBVlZlY3lOWDhJcklNYTg4V3oxWTFYSVRyZXN3dWtEUzQ3VEl4d0tueVVDYks5SF8tT0hMSWhqNlA1S0p5YzRzb1VFZnkyZW9HSDNVS0YwekFmbWM0QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzBSeEFqYm9US3FBaDJYRmx3d3JCUjhDRjY2RndyTGpSOWNMczREX1lhVnVSYmRkcmtmWjgxbVpabkw4WFdCNnduWVpDNTJDSlE5N0NTWHpXc0hRU1BnWFpHZ002UHFjeVNBU2VYaWZlUnNhQmVCYTZHRG5ILU12Y2h2M0x6UUNjdVU5UVBMZ1VhcFBvaUR2VHFWRl95THZubGFB0gGoAUFVX3lxTFBIMV9yX2JUSC0xM3ozMWJkNUlBbzhpamEyMXF0bmFTOUY2NEMzVTlvRGtsTV82ZnNaM1JuYjg2RWdwZUwtdDZycGg0UTVqR2JiY2xkTTR0N2hDSDNKclQxUDd4ZWtCY28zUTVUZThZUlZSWGVGbi1MM0k5bTkwMDRIVmRUZHhoekU1RGdDQTRmb0JYSnBSVjFIRUZqUEtqWHRzYWtwYmNHQw?oc=5"
         },
         {
-          "outlet": "ABP Live",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://www.abplive.com/states/bihar/motihari-news-liquor-smuggling-797-litres-liquor-seized-eight-arrested-ann-3232257"
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdGJZemxnZ19HTFJ6cTlwc1d5SjJrbDl3eFJZbEVSZk1BMG1FNW5CVjh3cm83dGIydzlaa0VpalRsZ0w2Y0F0T2hEamI4bXFIZmlrUkJLMlN3QW80YWIySmJmTDcyUWpfSkNpdEl2NU1jRDR4VFIxbW1MMUgtQU13NnFLaWdvSFNYVTRyMHcwVThLeTBpYjZrck0tS3NlVy14X0pEN3dvblIxU2NSSG5QRUJ6T2p4Z2hMbWlYRnJ0dVRvQS16d2lTMW11MWozUjRheGttdNIB2gFBVV95cUxPY09ZYncxV0xGVVhJd1Q1dFY5Zk81Mkg4T3ZrSXUyWkVsTUk5WHU3M2hialRhMUVLc2J0NTNiLUxFbjFPWTZXVUpBWlhGNXphQ0tJbjNyWlNRNGVRTlNkT0p1XzVKVFRSQnFfOThndEhCalZiVUowNUpEY3NldHdBS3AtUzVxVjZRWUtyOVA5X25GQjh1bTF2ZHNMV1ktbTV5OEFMdHJHVE9LZW80WEF6aENreXF4NGF5TlFiZHJNb1o2Y2hZeGdDSkFEYV9nZFp4YzNZVjNtT2F2Zw?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZTdCNEVPb0hrLXVPV1o1MkxyOVo2TkFhT1pjWDdpZ194MEVaRXp6bENoNU9yY2hJd0gwN09SYzVONjVYZWhOZURHVlhVSFZLdThfdmNSRC1LVnVhMkktTHQxZ1BNUkp2ODRPY3NFNm9fUnMyQldHcDJOSTBrbENJLXNVN1h2VEVGd3lsb1pGT0NQTmlOUXlrZ1RpRmRIMjJuVWkzWHUtbXZXNHpwanRkWlAtR1Y4SUdPSHFOcmVlRUdCZGRxVnfSAcsBQVVfeXFMTm10bHBIX1FiTXRHTENjakdFVENHaUxuUlBMQlhWeDN6UFFSbkZXb0JCQkRwNDdKTlJwRDhuZlA5U2RrOEVKSkhJVjUxZUluRXNjQnVqTW1jOWdSMWp1ckp1dU1XNzJLdE1LUlBYY1ZGUE4tdm1HUlFnNUVPcFd6WHR4RVVNU3VfS0Z3cVJ0U1RMdG9aWUwySDdqRE1fdVl2VjJQUTgyM053VDJfNFJSRzlyMl94aUhORkJ1M1kyeWh4YlFNaGsyTzQ5UnM?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOWV5TnVQU3NzSmVTZVBoTGphMTBBel9PbFRTdVFleXhJRTh0SmR5OFFsR3NVVlFOQWVmeWcybUhZX3FPZjNmWUtkZjV5cWF1TjJ3ck44NUFpQ0NOMVdHVHFqaGdPT2F3UlJEcWhwbHI2UXFtVU9WQUJkZUF4eEw5aEtyRlozUXlsUVlzbzBtSC1hdTRTT3FaLUVaSUthSDc1NVdocUNZSlpWWlHSAbABQVVfeXFMUEpBcHVZSHNDWHI2TG5HeUVFcmtzbHZSR0twSmhVRHNERGNqRzlmcEF1QzZZZ1VuNmNiNHowX3ZPWURyZjF4TXpvdU1xenFzU1hzWkk4VU1HenR2QlpxUnB6eU5xcVpZZHJ6Y2R1cVo5czBBZXp2WlRCWi04SnY1QlNpMkx4ckZRSEl4UVpsQ3dtSTFuTDJPdlM1Q3JoRDdfRHhqRmJsdnBiZFc2NU9FT0E?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/bihar-forecast-changing-weather-conditions-ahead-imd-warns-of-rain-lightning-and-dense-fog-2026-12-27"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMm9lQWdEdjV6WmFvUkVnazRfN3hhRzZkWUljM2VhVUtpZ05wTG9md3lCN1h3MW5hVW1FUlpjZGtNNVZ5czh2c3FVQnY5S052Um1OUzVFSzVCdUxucl95OUluZndJdzZ5aVIxaEI4S2lTYUhyOV9jWC1vemU5dkRydjdwdDZOd0Mzbjd0Uzc2d3RJbnNUbUN2OTQ5X0hpWnY2bllPdU96UXM3eC1jaDQzRGtfN3RxYkdQYW9aV2hCbmhXWTVmcURKN09iTTJCQdIB0wFBVV95cUxPMDVmTHB6bUZHNTJwUGFLOXZUNHczVlJhMG42eTBtVjFrX3NGNk9QSWpLQnBKSG1na0hkaXhocmVsem15c0VXd1E0SFVyQ2ZmZ1VybjltMWl4UUF1bUhRNmhrZ3NHV0RFMzh5Y1czQm1wak1NRjJIWS1MNmliWXFSM3NiYnBfeUhBZjdKUEo3ZDh6VE0zWUFqS042V2R1d2pYM2pFUEx6QjhBWENvSzJaRUQ2blItSTVZWVJEbVpVaE9yelF4WnJEX3ZkUll5Q29fTURr?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-28 05:30 IST",
-      "brief": "बिहार में शराब तस्करों पर पुलिस का शिकंजा, 10 लाख की खेप पकड़ी; 8 गिरफ्तार। इसे Dainik Bhaskar और ABP Live ने रिपोर्ट किया है।",
-      "image": "images/10-8.jpg",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-28 07:08 IST",
+      "brief": "बिहार: आज कई जिलों में नहीं निकली धूप, अगले 24 घंटें में कहां बारिश का अलर्ट? अपने इलाके के मौसम का हाल जानिए। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और ETV Bharat शामिल हैं।",
+      "image": "images/24-amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
       "id": "yet-another-vote-chori-rahul-gandhi-alleges-bihar-voters-bei",
       "headline": "'Yet another vote chori': Rahul Gandhi alleges Bihar voters being registered in UP, accuses BJP-EC of collusion - The New Indian Express",
       "summary": "",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "topics": [
         "politics",
         "civic"
@@ -98,6 +118,11 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelI1SnJWaGVpX21DeFRnRXl3SmF1MzlBQWhsZ3EzX29mUFg3b240b0xoeFNlV3JTWkRsXzRBMTlSZ0pRbV9FeHhoamE4Q294OUVHamQ2NEp6U1B4M1oxVUdNWHg4a2lNanpvcDBKTk94SklXVG45cnFlSVV3cnRrZEJzU1E0SkZKbmdBbW5FQkJ2UkIwV1RqZFpiWWdsUEdfTER4c3Uzay00UdIBrwFBVV95cUxPRThBbTlyYjNvWkZnRV90NmNZTGV4RlBVbXg5YzFIVGl2enJqVkJUbXdxQWYyMFNrRUhZWUJQUXI3YWZrb0V6NlplZmY2a21VbEFPRmxUaElGVHFUbFpYUXUxbVVrSWhSYU1Nc3hfN1JEMGw0REp3ejRjWVVMWm9tai1kNGQ2NHYzR1AzZ2V2dkg0LVRIMF95aUNzOGNERS1mbUFsazhFbTFEOThuYnJF?oc=5"
         },
         {
+          "outlet": "The Shillong Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXlWUnRMTExqMExwSVlKSzctWktpdHdPUHBWbF9YUFlTLXFFY0xEeWhYT2VYSmdwSHZ3VFRsSmZsYTNvVmhvZWxNUnQ2elZuN29XYkpEb3BQZ19Wc0RvZDBON1B2Rkh0RDFvcmQ4clZMWmV3LWZhYjFwQV9ROTh0N2V1UXluZXl0emlrNmVteF9Qd2pITC1jZUtxdGJyOGF3TUxjWThybw?oc=5"
+        },
+        {
           "outlet": "The Economic Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRnlXeF93MW5WUjJCbDhzeFBRMURwQkxUQk5WVUl1cFFqN0pQMXFKNjNqYlJhUHdkM2czMThnNXliU1dPaFVtalVKajE5WDB6NVhYb0oxaW9Dc0FGdlQzb3E1eTRwMmh3OFk3eXJfVllab0xvMDYwR1FhdUNGc0ZkaUVNQkhxMThpZ1FrQmZVZWJITWwycERabTRCWEMyN1dHb1RkenRuWmZJdWJSblZVc096TWVrdnExLW0xZ05pVmMzYXNuRlViNzc4MVM2bXkydGozNjFUdnZWdFUwTXZab2t5UEloOUtGSkhVd2RnOE1PQdIB9wFBVV95cUxOVVExcU9rWUFLSWdYNGtQWVlUdnlSY2V2UHRBZkF3RGNZVV9CcUxsNUFSQ0JjQ1R3NXhMTDVPYlRfNk5NbWZiRjlhSFdzT0s4YnFzcFBVMW9uUWVyYnNoalFiVm1Ha1l3V1gtS3FXZ3dRTEVqMGJXTGRvMV9uTDNzdDRPTnktaUVOR08zR3JhMVZpM2ZHVDRfY0dLaXU0QmtwM0xPaExVNXZpQ0psVWlaeHZzR2ZrTkUwZWd5QllReWFCNjIzcThabkd4N01TR295MEpCVENvQ0xpTHNVTzBTYmh0Y3FMVk9pYUp5RWplcHpiRXp3VENn?oc=5"
@@ -113,12 +138,40 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYVZnbUZrS2FhMGlNem9pRnhtSGZocmtQUmhjNkZEY2pPNjVEYkdubjFZS2lzREg2Njd5Um5pVkRrNmc5UFl6em9ZWHB4dldUYVR1WnluOVpOeGVsem5PSDZ6b1N5ZnR1X1EzZEpPUk9FMDNodTRkMXlzaHg3MmM2ZF9YaUtqbWtBa1YyYWgzUDBrOFNoUi11elhwNVEwdUxkRktwUEVwanViLWpyT3lNeU50MWNuSnl2eWRDdGZ1SmMyb3dhbnNTSWxGaUF6Njc3aVpyN1dWc2tUa2V1YmlFeDM2UmJBdDhscjNRcjAxUWJxeFU2OFHSAfsBQVVfeXFMUHFxYXBWcXJXMExQcVk0UG1PeGhlbnY0ZENlQWg4U01HVG5NOFE4MlJUbHZ0dnFRdU51dzZNM0MwRG1ZUWFHNlMxeTVOdUdGMFE1N2JIdXJUSWZHM2hJNHdvSGppTnpBdUoyclB2anNwb3JBWUV5WEk1dk1tenRJYXg0NWYyRVg0d0FVNTB4T2pFWDdGazB3Q2VadjVINjA2UkRhVGRDX0dZRDVyQzRxTEU1UzFBeGx0VGtjcnZSb1B0Yy1OTTA0RkdFdEZLZ1ZRNU8zdTBvdnFWOURwYjhyN0FaSEQyYkYwSUE3WnB1dF8zbklJamdzUVgxNkk?oc=5"
         }
       ],
-      "source_count": 12,
+      "source_count": 13,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-28 03:39 IST",
-      "brief": "'Yet another vote chori': Rahul Gandhi alleges Bihar voters being registered in UP, accuses BJP-EC of collusion. A politics-related story. Covered by 12 outlets, including The New Indian Express and ANI News.",
+      "latest_published_ist": "2026-12-28 07:01 IST",
+      "brief": "'Yet another vote chori': Rahul Gandhi alleges Bihar voters being registered in UP, accuses BJP-EC of collusion. A politics-related story. Covered by 13 outlets, including The New Indian Express and ANI News.",
       "image": "images/yet-another-vote-chori-rahul-gandhi-alleges-bihar-voters-bei.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "10-8",
+      "headline": "बिहार में शराब तस्करों पर पुलिस का शिकंजा, 10 लाख की खेप पकड़ी; 8 गिरफ्तार",
+      "summary": "",
+      "date": "2026-12-28",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVJBQnZxeEdtdDRwZExoUXZJZ250LWJuUllYQWI1MTR0d1pEWUhtZk5UZ01VUUdoRm1UWHYwT3B5SzEtNC16VnZCTjYxdXBYdmQ2OXZiUE4ySnJNM1V2cVlib1pGUGxXYjU0TkE4UlBGN2pBVlZlY3lOWDhJcklNYTg4V3oxWTFYSVRyZXN3dWtEUzQ3VEl4d0tueVVDYks5SF8tT0hMSWhqNlA1S0p5YzRzb1VFZnkyZW9HSDNVS0YwekFmbWM0QQ?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/motihari-news-liquor-smuggling-797-litres-liquor-seized-eight-arrested-ann-3232257"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-28 05:30 IST",
+      "brief": "बिहार में शराब तस्करों पर पुलिस का शिकंजा, 10 लाख की खेप पकड़ी; 8 गिरफ्तार। इसे Dainik Bhaskar और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/10-8.jpg",
       "image_kind": "photo"
     },
     {
@@ -337,7 +390,7 @@
       "latest_published_ist": "2026-12-27 19:42 IST",
       "brief": "'एक और वोट चोरी', राहुल गांधी के आरोप, कहा- यूपी में जोड़े गए बिहार के वोटर्स, बीजेपी-EC की बताया मिलीभगत। इसे AajTak और Satya Hindi ने रिपोर्ट किया है।",
       "image": "images/ec-aajtak.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "pm-400-jagran",
