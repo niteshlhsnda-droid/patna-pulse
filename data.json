@@ -1,9 +1,70 @@
 {
-  "generated_at": "2026-12-29 08:55 UTC",
-  "generated_at_ist": "29 Dec 2026, 02:25 PM IST",
-  "story_count": 61,
+  "generated_at": "2026-12-29 09:25 UTC",
+  "generated_at_ist": "29 Dec 2026, 02:55 PM IST",
+  "story_count": 62,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "jagran",
+      "headline": "पटना में मां की आंखों के सामने इकलौते बेटे की चाकू गोदकर हत्या, पत्नी ने कहा- पुलिस आ जाती तो जान नहीं जाती - Jagran",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNllKdGFGYjZ5UVc0Wm5TZUgxQy1VYTNvZFdMVTBqSDJZbGptYUpQTkpZaHE1M1pxWnN1dXYxZTdGVWltY3ZTZFZHVU5BTXFvRWpXXy0wWDlPV3ZCRFUyRnRnTDlpUGRaWGtZdXdQTzhyWlpYRnpQbm9JMHVndGJTV2FtVXRHQTBIbUZBVV9IeEdPOE11N19hZkhTaFh4QVhiNEpYSkVwQUdfMkw4TWhUZEE0VGRoWkdwQXNubTdEcDRWUE1PWkZIaHc3QmM?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFNXdDNoYjhXUXQ2TW1oVm5NX1d4TXhoVUJuYmtOZE5vOEFlVHZsbWNXcTNDdGVWZ2R4bDhwMnl6dS1HYlBsRkgyT0g0alpFbzEtRFpaVDlCYThLY1JQQk5XU0tlelVHT3VtWmJpb0ZRM3c4QnZxYUlSbVc2aVB5WGd3NkpJUDZ2YWNFTFFsZ1ZrYURXQk93YjNPWVkxMElmSm9Fbg?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb1VkSzV5THFMdWhjSHlOeXZJVFo1TFQ3LUx3ZEdCellVOG9SUDJ3WUZwcUp0UlQxSzZRSS1IMEw4aU5RMm5jRzdGa0RqMDBwQ1N5WjZkUi11Q2Zxei02Q0ZNZFJJai1rQk1FZ0k1eXUtczlyMkY3ZmdBUWw0UzhqZHM2TEQ5QnlWeTNVZHRCa29EZGhORFVicEpZdEpjWXNzcTF4QTktR2FlLXlEaEN2WU4zWWFaSDZNZ0lzWlh1YS1aaGNyY3pTdTFB0gHPAUFVX3lxTFBpcFdoZzQ0aUlaRzFmYnVzY0JBRlV2SmU2NnVzUnRpbzRpdHR1YmFNWlkyZFdmcE1GTnJIZDl6cHN1bnhFSDdGTlFkYkxhRFR0V25lWDdtQkNLU1BpbF9hV0R4aC1RMF9oZTJpYUtrY0NmVjE0ZGFacVRGNFhCcFJUNmhnRHBxcUpUbXNiV3VHekxzM0s2VzJ6ckdiMFU5bHdnYlhiMzh5TWtWNERQZVh5b1R1Q3kzdGhBLWtIemJTYmw5ZGkzX3dwcWtSVVdoYw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-29 14:13 IST",
+      "brief": "पटना में मां की आंखों के सामने इकलौते बेटे की चाकू गोदकर हत्या, पत्नी ने कहा- पुलिस आ जाती तो जान नहीं जाती। इसे Jagran और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/jagran.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "patna-hc-orders-bihar-ida-to-pay-contractor-5-36-differentia",
+      "headline": "Patna HC Orders Bihar IDA to Pay Contractor 5.36% Differential GST Arising from Tax Rate Hike - SAG Infotech Official Tax Blog",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "SAG Infotech Official Tax Blog",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZF9zc25VRnVGY1cwNmNrXzhvTnBJNHdIcklXeS1FcVNWZnB1Z1ZZdjlRVHJkLWd4MzlkazRmbmU3eWd5S2k1aVlfTnFUb3RDX3ZXd3N6WTlXeUNSbGpRNEw2NUQ5NWw3Z2wwY0xNeEpTMjdsYWN1VGZ5Y1piOEhEN3JrVTJNemhnSjJ3TXFNcWtQaWdZUVBlUU5xUWpURVdiUTJGb3RtRHo?oc=5"
+        },
+        {
+          "outlet": "LiveLawBiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmtkY2kxcmNKXzI2UVBpWXVwaG4yd21hQjNkWWR6TmRxUkw0OHcwUmh4VlNnTXVETmdMMFJScC1ESmNTRWpjZHpJLXJNa01KYmZQWTg1bE85aDRmdXVHZlBidXpiUjNvaVB5dWpxQV80amxzUlQ2WktOb19TNWVIXzhSVlV6Z0tPWWVwc0pZN2tBXy05X2R0a3c0UUdfQnNPVU5qaEprZE9FWlE2aEhTS2hoZWlFS1VrazVGS0pCM1Nyd0dBSnFsYXRSTUpsWkXSAdQBQVVfeXFMTUNmTXR5S2NwN295ZXV2LTl1MDkxd0Y3Ulo1NnpsdTZtMnBUVkdSS0luWHdKQzV2bkROdTJNdlF6X1NQakZqbUlEd0pDenJmSmRtbFV0anh2VUhnVmRkZGdBQWFIUXVXZlkxMmN0TmJLS1dvbTkxcEtoaG0wcDJGUVVoZkpla2dPeUU1R3FJenFoMi1lWlp0eHg3dmdBX2hPTjRzSFpna3RUYTRJcVpsRUEzMUNtc3VMdUs0clBTWERydFZaWEs2MWRyLXVCak56cHhwWnU?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-29 14:11 IST",
+      "brief": "Patna HC Orders Bihar IDA to Pay Contractor 5.36% Differential GST Arising from Tax Rate Hike. Covered by SAG Infotech Official Tax Blog and LiveLawBiz.",
+      "image": "images/patna-hc-orders-bihar-ida-to-pay-contractor-5-36-differentia.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "dainik-bhaskar",
       "headline": "पटना सिटी में युवक की चाकू मारकर हत्या: हमले के बाद अस्पताल में तोड़ा दम; पुलिस पुरानी रंजिश के एंगल से जां... - Dainik Bhaskar",
@@ -88,69 +149,6 @@
       "latest_published_ist": "2026-12-29 13:58 IST",
       "brief": "बिहार में शराबबंदी खत्म करने की तैयारी?: भाई वीरेंद्र का दावा; बोले- समीक्षा का मतलब ही खोलना है, विरोध के ... राजनीति से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें News18 Hindi और Dainik Bhaskar शामिल हैं।",
       "image": "images/dainik-bhaskar-deb142.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "2026-10",
-      "headline": "नीतीश युग का अंत, सम्राट की सरकार और सड़कों पर उतरे छात्र... बिहार के लिए कैसा रहा 2026? ये रहीं 10 बड़ी घटनाएं",
-      "summary": "",
-      "date": "2026-12-29",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTZCZGhfWjllMWVWWTdnSGc3VGNDY3NESXpMbWVMYWthS2NObmdlVFExbTJlZEY0NHNOZGp3NHhjSzdHRzZodzh5Wmc1WjN6enRUcy0zMnptQVNleUF2dmJZVVNCNzNHLW5tYnBSSEtWMFZfTVZNeUZHUGFxaTFRcWdLZjE4R0RPWnFST3ljYVZ3MkhRank2Z2Y3Ty1Tc213VkVtdk0zVVVULUU4eDMwZmhCVdIBuAFBVV95cUxQYUdmTERVWVVSaGhaSlM3V05tVW42VGdUUUdqVzlJM0paZzUtMzlxaU40cnVlWlp1OElWazZCUTl1VW1ZRUNSc2JwUm11cTBJdE5HN0JhVS1EUklmX2R6NDVMLUYwZWJpQkFhMENMU210NDJpc18xZXQ5LVFaQnV1UmQ1Rk5zdGlyWHBSMU5yaUl5dFFjSThzWHpnRmgzVU9CS0U2TUlwTVpTM08wU3lqV1lrU3VhQzk4?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0wzLWdLdU4yNU00WWFQa1dYQ09JTDk5ekRBNmhiQU4yNEVPVG5LWXgzNmt1NmU4aXlWT05fVjV5XzdRVjJydnIxZ1M4ZWNxcnhnOXB6TkJxOG5IejNmNXRCNmVZNDFLUUVrNXpSNHJWS2U0Q0dpd2owMlFjbUhUamx0SC1mMDRQNXFNdGdITmtNbFhwbXozQXJVcjlCU2NsSmU40gGoAUFVX3lxTE44RlRHRkRfTzlCRExMa0RGdGhvYm52TVBXb29vTTg4S2xQQ1hDcEFzRWtHYXN6ZlZKaDE5OHgzNTU1T1RONHVQbXVLTEVkSTR1OEJDWjBlaWFuRTVZb3pQZWxpM09XcVd5cUhMSkxRSGlKYXpQdkd2d29hUlp2ak0yeHUzblpKZ3NhLXhFcWpDanMzSTNDSHFsY3hIUE9PRTZWOTJwc01Obw?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUw3V3plSkRmZUdzMTZiSUhnR05KSDFQN3Q0ZnQ0NmQ1a3gyaURSNlhIdlo4TXFaTGZhLWZSNGlRSEdMSnI5X2tDdHVhbERDT1lMWGtDQkhmYWRhcHVLeUxKd0JROHdKZFFMVjBIRDhNanZXSHBrcG5VSTlKNS13ZHJlQmlSX2pQaVVxT3NHUlVvNEszVnNsMXhsR1ZLcTdoVUU4Y3VZYkxQV1hWeFhVQlpiYjBhb1R3WW1helRyZVNRSVEzV1BXbNIBzgFBVV95cUxNMndvQmVYdl9ZLVg4OXhnaVJGd3BuZlF3QmJ5UTR5QlRGelBZaGg0aXhCc3lmSWlJTHREVng0NjdtNkZ0Qk1Qc0J6Y25RdDVxLUhwRDBNRk4wWUl3Z3VOa0JzZmloUXNNb1FyUVg3bFc0ZXNXZEZzV2dNYjNSQ3VLaXhlLVZiWmxDQ1dJTFZXSTJNWkJUY1hlejBWUUYtVjFHbkFUSXA0RzdQLU95dnVVYjlYUzVrWGo2NTlWYk5CVTcyNTNWZk1qZHdEdzF3UQ?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeXktWFFfNFNoWHpTSW9pci11MWg2Smc0T3pqeEZiTE5Fems3VUpGQmpaR3VvbVJRdENER2RabW45Nm4xU1lMMzEtcDNfaURzNkllTG5SdDlNNXRNcXJBMm1pOVg2TC1JYWg4WU04OXd3aW9hN204VXVpaG5keGZCc21oemNPOTVWcU5YRUtxbDc4Ym9TbmQtUXFLeS1fdFNkaXpOYjh6ZF80TDFGel9RZ2JIaFVTbGRYclVvc1BZQzYwa2pTNjNHQXJqUXRmVkVlcElEbtIB2gFBVV95cUxOek8tQWp2aWY1ZE9nRElsNGtWZmJTODRmbXB0U2FycnFOSHFTWVU3TzRrQ0xfQV9ET1ZyY0hlS0QyMWIxb3dGY05EQUhwM2FtSzNWZW5MUkdhcmZqU09RYXNxd0d3Vl9TYmNzZHMxQVVoV2M3aG1ZZGZrU212NlFSNHdWTTI2XzFOUjFCNzRBT01fYjJfRmRMV1RyU2JwVC1Ca1BKQXFHcDJhcnlxOFFNN0VReDVlZGcyYnpja0pNYUtVLVAtOElzSWFvQy1zZUtLTlBCVzVJODQzZw?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDZlLS04dnFPaWt6NkRPZkpjbDBWdTdxMF93MjlZNDl3d2NmR0hTeXp3VHo1UkVIT0h6VzlvbkxMRWpyWllmcElUams3dFp2UEZOVkc3VHdaTGlHV0hmUmxTenNXTXVkOGRIaDVCd3JsS2VNTXR3aFZJRTZsZEMtWTRBMXI5eFVWWlRVQ2Vhc2hhOEx2LVozNklaUWlRZFh4dWhHbklybzFNOURFeUgtbDhRQ01GZjl0Q0ZOSnRvblRGcEFUNzVXaERiN0hJZ9IB0wFBVV95cUxNaVhaYVRwRGRBVGJpa3loT1dTR3ItQk1KblZ6aWFacFZIaWNBdzZVcFlZX1JhOFlkTnFBZy1rMHdXazRFZy1rQlFDVmRqaWxfZTBhSnVtTVJpSFFYRmdNVzB4aC1HUnZudWJtOWVRREJHUUV3dkVrT2JZQVJXM3pYTk8xQ0tfamlBcUhfSGZoSHRTYkcyRFZKc3RycFNVZHVXSjdrS05uVG16VHdSQi1qZ3dGanVXeXo2bnRmeWZEcjczSFpSRUhOaEMwZ3VGLUxwWHY0?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWEtWZ0dfSzU1QnYzUzRoSXhzdXZLaUlqN3cxTHJrVWgyWl9KTDdLRTNjd0pzcXR5djQwNVRieEU0MlpqcEEwaFBXOV9RcUZ0djl6RlRwdzAtbE16NlZseDhLcmRhaWw5MFhyVVNvTDJfYmxUazZ2VmdPWG5JaXJIYl9HTndCOWNuZE1tcFJxb1hFM2h4NUV0dnBxbWNlRFpIeFRyXzRBOTFRc3ZzMlpRQlhTR3dicy1PSzF1VzNRYmtZYmVuWTJiV2VFeGpBX3VGS1HSAdcBQVVfeXFMTzhlT05Id3ZBOWVwTlRZcmticnBiVXZzU09jbnA3YmJFdDh6Y0tLQmxSYzJ0ZXJxWVZ3U0pHdXpXT1l6R0NYclI1MG0zVjgtRWZZV2FKczZjblg5U214c2k5R3h5dlM5bXAwX2JPOUVEYlo5ZjVtRWdld084Q3BEOE81UlZodzRPTjJ5Z2t6RVc1RlN6d1RBbk92TGRSWGphdGRVNmJ3Y1EzZ01vS0dHSHZ6NjY0SW9VWTl1ZnlWMmlNcTdFOU9GWGhvaHAzd3NJQ1V4MnVHTkU?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUGtOYkVUeEdBUW9hX3FhVXRZTTRuTm1zWWFoYXBvcXhlYjM0WTVPbWdGV0dEb1FXT0pDOERka3gwTjd4MVhhSEcwT3Fpdlp4WHpZVDBaekNJaDl1NW1Kcy1XaWF5b1B1MkRldUMyWHlkY1JYNFBWSW1oclZVbWNMYVBIQkMweDRQdTZnLTVlUk9RZGfSAZgBQVVfeXFMTU9YY2pZeFFVd1V4Z0ZyMnR5LUFkS0lvak9JQ21JZ1FfcUNyanl6U3ZhdEU1MnlENzR4V19UQnp6QzZodF9FdjBvNkN4SFRJalZIcXBKYlNTT2pGVFBPTS1US2xQVk1LYzdNWUFBM3ZBSDB0YnhxNjRxY01Wc0tFY1E0cjhJWGZINzdyVFgzZHBrUjBCNWd5NjY?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://www.prabhatkhabar.com/state/bihar/bihar-year-ender-2026-nitish-samrat-prashant-kishor-neet-bpsc-student-protest-top-10-events"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakJYQzMwQmpNQXF2N3hfaFBDTGJ1cDZ5dlh0U0MydkdubGU3dzhOQ2FLTk51RXM2dnZxZ1FXeFZkbkRrVkk3aGlKSVBBQm1pcEhidFRNZGdMVEdwSGN2TG81NlU0TElkNVJuTzBkaWpSTjE1YVJZZlBqemNvak1Cc3FUMGVENG1wVGZMTWFNcmZISV93blN0N0RGNDR4SVNtaGlNSXlJUUtkTnltYU9mTXQtRW1xQnFFSmQzWkRCVWZVaG8?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-29 12:14 IST",
-      "brief": "नीतीश युग का अंत, सम्राट की सरकार और सड़कों पर उतरे छात्र... बिहार के लिए कैसा रहा 2026? ये रहीं 10 बड़ी घटनाएं। इसे Prabhat Khabar और Jagran ने रिपोर्ट किया है।",
-      "image": "images/2026-10.jpg",
       "image_kind": "photo"
     },
     {
@@ -164,6 +162,16 @@
       ],
       "sources": [
         {
+          "outlet": "NDTV",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZGZZR3gtc3BjY2liRjE0aTdhUFM2LVlRYkdod3VRMXkwOElNalZOQ25wa3RFbVhoUTVjdGwxQVNDcW9hZTN0S3NTSjJyS2VoSnpsRy1mSTRLX3V5UEVzQTA5UkhuaTlGWWZMZEFHSW4xd1N0dk5wMmdPdjJoZ3VCZUh1TmJRbkpqS1NVTFg4cnZVUlJsTXhaOUJJSWVrSlJ5V2kxUGVpRFFQNWhIazIwejBES252aXRteUZjQWozMFFoRlowdFY4ZC1mSdIB0wFBVV95cUxOMFJOdzZrVF9henhGMHRmLXdQOWVUeU9FQkRSX2ViSGZ2d1NHbEtPOFFWeXBSbHF4ZmR6NXpHWEFrVVFqMkpFMkdBTkk4U01iRVdmS3NtLVFfTlFRUVhJQXpWVjVXNTJMWl85bUI2WlFmYUZNc2JkQllXTS01bG5XeXFZdF9ULUFWZUE4ZFpFSXZJTENfV1p6U09uUFc4bnJQeTduRmNadHZ4dHVhSDZwMDFLQU1iZjZPUThvbGhzNGpVSUdobjVsNUVOUE54cUc0dXlZ?oc=5"
+        },
+        {
+          "outlet": "Dynamite News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMzVkUm5aREwxSVF4dXcwQUVNX3lWbDVuVy10aHVvNV9zNDEtbWRJVm9RbFhQLU1rTFh6YUF2T0ptNldSbGxlVll3bFZ1MVpSZHozaDF2YXhxeVFMOVUtSWlzVVdTalVJWHV0dVJVdFlQYXo5RXJVeTEzMWJIMFVGb2kycl9OQXhEWU5CXzRn0gGTAUFVX3lxTFBnQ1FpdjJfSkxyMFNVN0hia3dNNEtwRUV1dFMweDBmX1FGWk5OX0V3a1hkTURXSjdrc2VBYll4dUtOMkx5eTFKTGtjd21VTFBEWWd2cDNqYVFJdUZEYVhXcDhmemhwSS1ORTItcEVibDJSRmpOa2xxYXNvTktRSmV6dGc1LXdrSzN1WTM3djZicVdoYw?oc=5"
+        },
+        {
           "outlet": "The Times of India",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ3JMTC1MV3FfazBmSEVoMkVOLWRvcmhrVkdzMFB0S2EtU2dNZWpkWWxYOE5vQlZLY3BDZExDM3BIaDUwMHhUdDRIdHFRdFJkeERSZDdkV29NSmFiOHBFclQwY3lrVEk1VjNrMHNrZlRpbVBjSHdqb1pKQ20zUVp5NFBJWXVXWTNQTW96LW9TWTJVS1NBLTRXM2tWVmc2dmY3bTVqeVJXb2RKUWZrQVM2UHR5QlFGRXB5QU5uajdJZU5tblZPU0k0TUNjdk1RZ2VIRkNVeEVlQTMzN2F4Q29kMk5CbkhJZTR6TzlzTFFWVHJHZFdNTm55OGN1WHlDNFBtc2fSAYcCQVVfeXFMTmVYd3FhLTdHUlZvRDR4ajlMVmx2bGZrSk0yQzBOVGE0NERjQTkzYW9maTlpN25xWHdIWThzXzdNeXM0T3Jnak4yQ0E4VXAxaFAxZHpNTG50UGVTMHJQeG1YMUJVS093V0FLSXRaaEEtUnBBRDVnbnA0Q1ZZUjhtMDRqdF9PY1JCd21sYnR6X0J2MExudzlSVF8wanpzaGRYX3dMNGJPeFBENlpPN1BfdVoyaHFRSmtCbWQzbGoxajNCUjlESTh0LUJlRlB5N2ExX3BqakdoMXNVd1lTNGdnUWpoTE90UVlmM1pKU0JrWE1wQWxfUlpQYlRFQWhTeEV0OEZmd04zX3c?oc=5"
@@ -172,29 +180,19 @@
           "outlet": "Asianet Newsable",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMGEtMlhVM01IcmU0RXBqdlpQVWcxcFh3dVNwUnRnSVNFU3FOSTZsZHdxcjk2bjNsWkxDaUJOMmEzS0tEX29yeHNzREpUUm9SV1UtS19HZXc0Y09ucWpIVF80VVhQdlU1VWZEaUhBSDFDNlhsUFdvNnMtWjVvclhHUzNfb2JGaTN5SlNDc1RWamlSZUxYeGdjanR1YTRZR1RrdkwyeFA4T095MDJqNnN6RDNJRDJLbmdsazMzRmdxZU9zWk8tZlZqYm1zVVNBd1c4blRIZGJOc2ptNVdLNU1YSnpNaUYxWV9TTlNfMGdDYWVOcG80eFRfaHBKNWRqd9IBgwJBVV95cUxNZDI4QWpBd3d0S0dYcHdwMFBQMnBQWTF4Zk5QVjZFUFZFc3l5aXBLa3J3aGdNX0pVdjBKeDNvdk5tUXBnVlBJQ0xpSkJFUk94MTc5SFBQR0ctQmR1bjVYUEFRMV95bjViYUpnZUVFZ29FcEdmY2Nld1YzOGtGZloteDZNOUczWDlubHlIOUdTTC1SWFVDbUxsVjAyNjBpbVE2Z0lVemwyLXgzU29rT2JNaG9WUTR1SE5ydWJSYzZfS3I3ZEZCazhxbWgtSDlQb3lUakNLbTRxRk9Cb05VRDV4RUw3MFRNVGZjTVdCcldHVnNURDlBYWQ4RzVGZ3VGWDZua0Nv?oc=5"
-        },
-        {
-          "outlet": "Dynamite News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMzVkUm5aREwxSVF4dXcwQUVNX3lWbDVuVy10aHVvNV9zNDEtbWRJVm9RbFhQLU1rTFh6YUF2T0ptNldSbGxlVll3bFZ1MVpSZHozaDF2YXhxeVFMOVUtSWlzVVdTalVJWHV0dVJVdFlQYXo5RXJVeTEzMWJIMFVGb2kycl9OQXhEWU5CXzRn0gGTAUFVX3lxTFBnQ1FpdjJfSkxyMFNVN0hia3dNNEtwRUV1dFMweDBmX1FGWk5OX0V3a1hkTURXSjdrc2VBYll4dUtOMkx5eTFKTGtjd21VTFBEWWd2cDNqYVFJdUZEYVhXcDhmemhwSS1ORTItcEVibDJSRmpOa2xxYXNvTktRSmV6dGc1LXdrSzN1WTM3djZicVdoYw?oc=5"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZGZZR3gtc3BjY2liRjE0aTdhUFM2LVlRYkdod3VRMXkwOElNalZOQ25wa3RFbVhoUTVjdGwxQVNDcW9hZTN0S3NTSjJyS2VoSnpsRy1mSTRLX3V5UEVzQTA5UkhuaTlGWWZMZEFHSW4xd1N0dk5wMmdPdjJoZ3VCZUh1TmJRbkpqS1NVTFg4cnZVUlJsTXhaOUJJSWVrSlJ5V2kxUGVpRFFQNWhIazIwejBES252aXRteUZjQWozMFFoRlowdFY4ZC1mSdIB0wFBVV95cUxOMFJOdzZrVF9henhGMHRmLXdQOWVUeU9FQkRSX2ViSGZ2d1NHbEtPOFFWeXBSbHF4ZmR6NXpHWEFrVVFqMkpFMkdBTkk4U01iRVdmS3NtLVFfTlFRUVhJQXpWVjVXNTJMWl85bUI2WlFmYUZNc2JkQllXTS01bG5XeXFZdF9ULUFWZUE4ZFpFSXZJTENfV1p6U09uUFc4bnJQeTduRmNadHZ4dHVhSDZwMDFLQU1iZjZPUThvbGhzNGpVSUdobjVsNUVOUE54cUc0dXlZ?oc=5"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-29 12:05 IST",
-      "brief": "'Bring a broom, she's possessed': Bihar headmaster suspended after video of chanting, exorcism goes viral. A civic-infrastructure story. Covered by 4 outlets, including The Times of India and Asianet Newsable.",
+      "brief": "'Bring a broom, she's possessed': Bihar headmaster suspended after video of chanting, exorcism goes viral. A civic-infrastructure story. Covered by 4 outlets, including NDTV and Dynamite News.",
       "image": "images/bring-a-broom-she-s-possessed-bihar-headmaster-suspended-aft.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "navbharat-times",
-      "headline": "'पंजाब को न्योता देने आया हूं', प्रकाश पर्व पर बुलावा देने के लिए अमृतसर में सीएम सम्राट, स्वर्ण मंदिर में टेकेंगे मत्था - Navbharat Times",
+      "id": "hindustan",
+      "headline": "सम्राट चौधरी ने अमृतसर के स्वर्ण मंदिर में टेका मत्था, सिख समुदाय से प्रकाश पर्व में पटना आने की अपील - Hindustan",
       "summary": "",
       "date": "2026-12-29",
       "topics": [
@@ -207,22 +205,17 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXdES0xKNVNaQW5RS3l3TXQ3bUhDWmJBcTA4bXk4eENOU1BqWklPWHAwVWhLbVNJS3pvTWNTamNxSnh0S2ZGN0M2eFVNWm1ES3JpMWFwSWxNYk5vUTBhQUNIMUg2X0pqbU5jdFpxbno4VDVjX3l3bHRUaGh4ZWFscHA0NWttVEtxZkFCQ29HVHFiTTZoR2c3QXhzX2Q0VkNlVmc0YUUzeUktVEQ5M0VIRlJPVDJJVlRLQXBHRXdwYVhlWElwMHgxTWdScENvYWhHSXZ4YVU3NmRGV1ZPN3poRGQxWmM1cEU3Umk1RVY2ZlFQUnRRd3fSAfsBQVVfeXFMTW00X09ib3FWVTF3aGxkNGxkbXEtZHZScFZHbFF5VXVUODZJMmRKeWt0RWNFZC1fZ2NxV0dLdmZGRW5aUnF3M09pblpKeks0eWhIa0Znd01SU0wtemhmeXdudU1IOUdaQU1PX3JPV1VWUnY0VlJLWXNwb2JWS2JRMHE2V1RKYXY2QXJXeFlQblhHQ0VLRjFRTEUwWXhoejB0bFdOUFZtMndUQUpVSjVISVpGREtkNW5UT0FrT2pZN3BGUnBsdU5TclFlMEJqZjZiTVRXc0dnamdfZVU2MFI2WVVNQlV6U05RU2dVejZlT3hiQmtVcjZ1c0Zfd1U?oc=5"
         },
         {
-          "outlet": "Navbharat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRWd5R0VIMHd1RVNkQ1pfMnpBWVNHZ2VTRTcyY0hCZXBfU05QTE9zQmZxQlpGc1VGVVRFeFREUjdVUG5GSEo2bk14YkZGVFM5UEZXdFlJUGZlckdDSTd6RG9MMGVQQlNkWk4tdk96Y000d1M5eXk1RkdsOUNiTFVwZG05QjhORmV1VHNBYXgwOGVhN2FtUXAzTlhHWDhZQUFSLWdMN0JTMExnSWxFNzdzRkJObHZNWE1BT2RLN0plcG9lRzFCVXpERWtPcUNobWJVY2lJeldWVzFpRGJuUTZoOXVpaGlNdEtINWxzUGlVWdIB9AFBVV95cUxPTFlHOEU1VUp0Q2twU0E0cGpTM0R4S0hhXzg1RDJySVdEc2Y1RUtzaWRvUi1PQlluakxrRUYxd19ZZXBIY0lEcnVBeXREUmg5SUdZNENpbXp3Y01rZWR4OWdrWkZJWktFYUt0aW5raVA1Q040M1RKQ0s4YnVLZXREdDV1MDdaUFhGSFpXcFdLR0pvVkNFSTV5VUh0UEJFcjNzSzkzWnJIaEtEVFNhRVZQOHZ2RmhrWF82S2I0c0lLNmpqOTNNUVA3dDctRG4zdmdoMzJITXVPYXA2SGtWS19YWko4bWttd3RsaDNUWjBhQ21vX3dK?oc=5"
-        },
-        {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEdJM2FOei1XTXJnQ0o0REUtU0JWdS1tSHFxd19rOUpGZTBBTVRtcmlkakNUOHFZRjk5bGZyOXJuR1lvQjBWWmwxcHZDaVNJbGRYclduRTV2NUVHMW5Tb2dqWHFCTk5pRFY1LV9CWUJZU1cxRzB1QVRCdUk1RFVkek9wVnItckd0ZlpKdGltUTQwV0MxSWpxb0Zzc2gtbFFCejNXQXMwa0ItZ19NemkzTmdDbHVlcnJ3MnpYdNIBwgFBVV95cUxPellfS1J2TmV0UElaRjZnNkw0TWtBYlYxblNGOGtwWjRNYjNIcHN0R1hfT1lqVGtWeGNhQ1VmX0FEVDc1Q1VBOHQ2dE5hMGdDbVctTGV3S0V2cUh3UjgzTTJuWVVQdzRuTHNjc0RxQU5tRXFFVmI2QUhnTTYwVk5NUTN6c19YRm1mUXFwdFZ2SHdCNFE0ZDl1VzhwZzhmNUk0Y3ZQU004dFdOaHUxWTdxSmZEQll5N09RWFdkLWxWS184Zw?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-29 11:45 IST",
-      "brief": "'पंजाब को न्योता देने आया हूं', प्रकाश पर्व पर बुलावा देने के लिए अमृतसर में सीएम सम्राट, स्वर्ण मंदिर में टेकेंगे मत्था। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Hindustan और Navbharat Times शामिल हैं।",
-      "image": "images/navbharat-times.jpg",
+      "brief": "सम्राट चौधरी ने अमृतसर के स्वर्ण मंदिर में टेका मत्था, सिख समुदाय से प्रकाश पर्व में पटना आने की अपील। इसे Hindustan और Prabhat Khabar ने रिपोर्ट किया है।",
+      "image": "images/hindustan.jpg",
       "image_kind": "photo"
     },
     {
@@ -374,14 +367,14 @@
           "url": "https://www.abplive.com/states/bihar/bihar-cm-samrat-choudhary-security-lapse-21-police-personnel-suspended-ann-3232816"
         },
         {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLWlxZy1nOHlydFE0a1U3LTAxdG5UanF3bDRId29laC1qalZaYWxEbGVfRGpGTTMyMWw3SnlZc1FPMU1FZVMxWDlqczRCV2FvMWlOMEQ2V1ROTGdua3huNVB0N3FMSGMtT0hCMHZwWEppUDFheU5hOEpuNTU5T1lLQjVPcnlRcEhUR0RKQzMtby1MM2c2RTVJT0pCWFRpcWdNVkprNjdZSjJQY0FlY1VESFQ1TDJuT3N6MEtlSFYzWUxkMnBnRzVCbDYtajJEOGhfTTFJdNIB2gFBVV95cUxNS3Y4Tk02X2M5NHJsRDBjVzMwNHhia0VZcVJYYmNXVDI3by1VQlVmMm5HMVVHUkJSdlBzOGFyYWxxNXl3Y1VnTFZVRXZRQXJZRklXdjFYWU55THAyMmoyN2lILVZUeFg1MGNJdERwMWNmSU1HbVY2OVRYcGFaMExXQkhGUlJvWVF3aVVNOWV2UmJrbXVGQTVRZ2I5T25ISFNNZkJHTHZwVko0TVl6d3hSMWpiTW1NVzZqMUlSNUgycWFQbXZ4Y2FXNG9jRjk3MHdSS2FvaDMyZE9jUQ?oc=5"
-        },
-        {
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPanpmV2tLSjBKN0xpd2N6Ul9uNmpkT2MwOWNoTnNLSFZqZkFRaFljTURMeUNMYkk5c1pPV2xzcWJwUEl2QzhIVnRMR2tOQlBtckZDM0J2ajlvel9lMG0ydDFaNTdIRkZUV2VNc2s4QXdVTXZKRFh0Q1RzS1E1LW04ZWY4c1pCaGdfbl9GV0ozbFpFTjJGa0dlX3p0QVV4UFhvWG1FQktLcGdKaFpMcmE1cF9NVlYwRWtFaWlhNGo5YTAtMjVock93TG9HaFp1SkdmNUpHeDVKTEtGNS1MMEotU3lXVUZodDNTNFJPdjJUZTVGbmvSAfgBQVVfeXFMTlhaYnA5bjJ6NHVqWFlWTWh5ZmNtaUpneDBuQ0I1ZkRaeWlVQlhVY00zelpqNVZwdDdTcTFmdlNYUU9sOXl3WF9qYXRGeENEQ1RxN244Q3lyY2RNZF9DR3ZwSXVqLTA3dU1jd1ktWHVzajM2QjJoTDhKNWVyZlAyeF91ekFuZDZlRm1TVFhzWWFhU1VUZVNJS29TaFFteGdxTmljWVB2LTY2UXYtR0FDSVZtamZXZXowNlhfVllrZ1hCMjVFaC1TcDdPaEhQRG9fLTNmV1g4MFVkaVVxUUZFaTZwa05RMTB2Y1lYbFh5VHpGSlpOVnNmQXY?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLWlxZy1nOHlydFE0a1U3LTAxdG5UanF3bDRId29laC1qalZaYWxEbGVfRGpGTTMyMWw3SnlZc1FPMU1FZVMxWDlqczRCV2FvMWlOMEQ2V1ROTGdua3huNVB0N3FMSGMtT0hCMHZwWEppUDFheU5hOEpuNTU5T1lLQjVPcnlRcEhUR0RKQzMtby1MM2c2RTVJT0pCWFRpcWdNVkprNjdZSjJQY0FlY1VESFQ1TDJuT3N6MEtlSFYzWUxkMnBnRzVCbDYtajJEOGhfTTFJdNIB2gFBVV95cUxNS3Y4Tk02X2M5NHJsRDBjVzMwNHhia0VZcVJYYmNXVDI3by1VQlVmMm5HMVVHUkJSdlBzOGFyYWxxNXl3Y1VnTFZVRXZRQXJZRklXdjFYWU55THAyMmoyN2lILVZUeFg1MGNJdERwMWNmSU1HbVY2OVRYcGFaMExXQkhGUlJvWVF3aVVNOWV2UmJrbXVGQTVRZ2I5T25ISFNNZkJHTHZwVko0TVl6d3hSMWpiTW1NVzZqMUlSNUgycWFQbXZ4Y2FXNG9jRjk3MHdSS2FvaDMyZE9jUQ?oc=5"
         }
       ],
       "source_count": 6,
@@ -833,6 +826,11 @@
           "outlet": "Shiksha.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdWxmVXItMjUzTldxQUxYc1QxVWdEaU9RdzF4Vm9Jdmgwb3JFNU9aNGhNR2ZJY2wtejRwaldWdHBZTThSbkRLRjdnU1ZxbGxWZy1hRjhiekljZFRSeEdySnh1YlNDMEZyeDVoMjdvc2tVYWUtM1J6aDVMcDRpbzA0N3VZNVd1NWJwalJadXVaM3kyekVsaUlpVThfeDdRcWV4WGNaUm1NTlRJMklDbWZrTkJNd2JIR3BONGRYSnB6bng5b0c2OXZ1UFhQdDdXZ3R0X0xPZGd2WWlVdVhYcl9lQ2xYNA?oc=5"
+        },
+        {
+          "outlet": "Shiksha.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmlOMXlmUUNpOFQ5QjcyXzkyb2VRYzAzYkV2UXlOeE4yWFpaXzRRWnFyeENlOGd5TkZ6WGY3S3dyQ2VUSV93cDlEVVNLY0N2STZtRS01bUthUG51OF92dWpUQ1N2TTllMXZxV2VLcnlzajYwd1AzTF9SMW5QVzg0TVo1LXkzQmVHM1llS2VtYkVVeWgzSXJlVUtJN0w5U2dvN3dqRnRwTlpZTmVZODRCT3Z4OFBLSjZTR1o4T3h5REc0LTFELXZDVTlucVM3RXpTanhKQXNpVQ?oc=5"
         },
         {
           "outlet": "Jagran Josh",
