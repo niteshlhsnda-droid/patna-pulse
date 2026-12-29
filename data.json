@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29 19:55 UTC",
-  "generated_at_ist": "30 Dec 2026, 01:25 AM IST",
+  "generated_at": "2026-12-29 20:25 UTC",
+  "generated_at_ist": "30 Dec 2026, 01:55 AM IST",
   "story_count": 61,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
@@ -520,14 +520,14 @@
       ],
       "sources": [
         {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUdFaVVidWFzOTl1Q1JlejIzWUFWZ1JwMWNEaW9oTllTajByYVExSUx4QWE0by1HRFQwUHVHV1NVRXl4VXFrelpLaklXendVWFpReUExODNIcHl2R2ZObTItSWlNMHlsSzRNMkxHelN5cUMybXpyY2g5RXZaVHpuUGxoc0k0eFNiN0ltdnZRcE5iU09SMW5qbTBXTW9pQUp6UXg2d0VCVEQ3bEFOSUNqNzEyMEtLTlJfNHpCSVZRc0RxOEtX?oc=5"
-        },
-        {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREkza1NWTUNCdWRVT0hUbWlUaHFfMmk0ZDdvLWhJaDhMRzJFZHpaVkV0M2liUUU2UGVHd0VwTlNya0NuMU43bEREU2dTTjJJYmxTR1hHSUY2UkJoS21ySlFvbW02cERtZDNuVUE4NnRoX0VvZW1YYXlnemNTc1MycWxEYXNhVnoteDBFTFZqY2R3R1ctd3ZKSFczbkdnOW1SM2pUQ0VtOE9DanFVcFEtdzFkSmo3LWZ3VEI00gHAAUFVX3lxTE1aVzdMWk9obnExRXBHYmhyTEh3RmJESHhLUWYwOHFaSXo4UHNYVHloQlJRbm50X2lRMDlEQXhCSW1YdnlMUzlaa3o4YWJrcmNiTGh6T1o0N1VKMDhkRGNVRUxIMTNGYncxRHRZSHBtdl9HM3JveHZrVE52aFRUc1lCalhZTm1UTkQxckdFdnh6VkE4RzU1anNOSDBxbnhBMHo4MFQ1NnBnWDllRXZ2ZHUyY0lKUXVkVGQtM0VfSTRtQg?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUdFaVVidWFzOTl1Q1JlejIzWUFWZ1JwMWNEaW9oTllTajByYVExSUx4QWE0by1HRFQwUHVHV1NVRXl4VXFrelpLaklXendVWFpReUExODNIcHl2R2ZObTItSWlNMHlsSzRNMkxHelN5cUMybXpyY2g5RXZaVHpuUGxoc0k0eFNiN0ltdnZRcE5iU09SMW5qbTBXTW9pQUp6UXg2d0VCVEQ3bEFOSUNqNzEyMEtLTlJfNHpCSVZRc0RxOEtX?oc=5"
         },
         {
           "outlet": "News18 Hindi",
@@ -544,7 +544,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-29 15:14 IST",
-      "brief": "Fact Check: क्या वैभव सूर्यवंशी ने पटना में खरीदी 30 करोड़ की जमीन? जानें वायरल दावे का सच - News18 Hindi। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Prabhat Khabar शामिल हैं।",
+      "brief": "Fact Check: क्या वैभव सूर्यवंशी ने पटना में खरीदी 30 करोड़ की जमीन? जानें वायरल दावे का सच - News18 Hindi। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Jagran शामिल हैं।",
       "image": "images/fact-check-30-news18-hindi.jpg",
       "image_kind": "photo"
     },
@@ -656,7 +656,7 @@
       "id": "bihar-woman-turns-15-lakh-investment-into-3-5-crore-business",
       "headline": "Bihar woman turns ₹15 lakh investment into ₹3.5 crore business by repurposing electronic waste | Trending - Hindustan Times",
       "summary": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "topics": [
         "economy"
       ],
@@ -677,16 +677,21 @@
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWXphVk9lT0JNcmlWUTZLaktiTURnVlN6Q1pnRDVCdXNtVHlvZFlLM2FZcDItLXJUaTEtLVBoYTFpVzdGRHVGX2FJTUU4bVNLMGtHbDBRWDRnb1RTWmk4RDh3dlROQXZvUENQZGwxWlRPTnNpZ3kyVU5abmlTMjdma2dxT1NhUmk4V25vOHlfNE5ONnhZc3c4MVBFNWJhUHdwTXRfNmlSbkVndU93LVB5b0ptNkQ4UkZ1M0lLajdfOWw0MTFwbWJmb01Yc0tXZUh3MHpTWWU3WUNIQ1NockVWSFItYkFXRE9obm9ZWXBJcGdYSUVo0gH6AUFVX3lxTFBLUFpHYlQ4WmUtTHlrV2xtLVk5NUhGZDBsYVFUcUh6WEdJUVVMc20zdnZOcnh6ZWxlV1ltX3VYZVRBbFBjWDh3aXl5eldsMDZoZS1xaXdBTmNFVE1RYWV2YWFZMDNwVTUwNWVkOWQtdGhfdEk3T0ZTN2p5cW1rYUdtWjU2VWFyS25jVVZVbVB2RGlOU1c1ZzdRcWM2alFTXzFDSFdlUVpHZllnc3pIejhfdEdPakRFQ3RLVGdTMi10VFpHZWE0ZkxBakhUZmh3aHM0emRIMHdSTjU5TGdJLUpMOGtWNVBuN3pnbHRveWp2WFNfMkgwU3loVEE?oc=5"
         },
         {
+          "outlet": "Oherald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlRxV1lrZFJ3aHZFa1VLNEJHNnNDaEFuUWx4SU5rdTZxaEs0T1NsQ3V4NjdUcXlxbU5jUGU0S2ZBMERFMVpndzZYOXplY1psdE9CcDZ6S0UwbUdEWkJQYkNTVDhRUk8yM25BcGllSGE0ZzRmc2JFaERRdEw4WFBGbXQ1bVVoc3F1S0x0Rm16TFcxY3YtaHNFTFpxUmQyTXNtYUo0YW91azZNYUNwY0lSSEZwUURSa2dFbnpLaGZIVGJENTZwRDdPS2Q0aW92UU16bjNMN3ZPRUlIc3lkaXgwUWlEVjVBc0Y5eEplYXZ6ZXc?oc=5"
+        },
+        {
           "outlet": "Hindustan Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPemVtZVgtMTR5dzM3amdwYWQ2VXAxNnEzam1DdERXQVR6dGthT05HTS1RV3NIaGxtQ0NGb1U2eUhiWUJkSk5xX0g1Ry1yaXkydXJkOUVCZlF1UkxfUVNuS0JjenU3NFh4R0YyYV9kdjRUVk9KLUVnWU1MUHkxaEtXUldrYkJlTnBTUXRqUlpoQlZZNXJmQ2MxVzgyYnp2VnhPSXVrVTRIQ21Sc3dpT1pHN2R2OU9nRmd3YmdURi01eWVlVHV6ZUZsUUIyWWZTdWtKaldLWWtsRDBYLXNLUGszVXZObHpHRk5P0gHuAUFVX3lxTE9pdEU5UUE5R3kzb21ZMUZuQWxkd2JYbnRSak8xdHc2YXhuTFdFdExYTzVHLTZnMlZzRmFvSTBHU1pqQ21lOXJEVlJjOElYQ3NMU1paQzhEdTZXRkluNU5pQ3Q1aUhMbjhldWZpRUZKNGRXOWdkNThXcUZVYVZSNElpb1BuS1JPcUxyejIwTzNPb1ZKUjN2NmVLR0ZvOVJPTjBsdFN3YjV4a1BvTkF2bUtiOGJ4bmlROGJaYU54UGRvWDRVenJUWVJ6SlJlamhHU0ZhWTNGbkZENjhwX1ZXVXdXbF9fZm4xc1lTbGxpRGc?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-28 23:19 IST",
-      "brief": "Bihar woman turns ₹15 lakh investment into ₹3.5 crore business by repurposing electronic waste. An economy-related story. Covered by 4 outlets, including NDTV and Livemint.",
+      "latest_published_ist": "2026-12-29 09:13 IST",
+      "brief": "Bihar woman turns ₹15 lakh investment into ₹3.5 crore business by repurposing electronic waste. An economy-related story. Covered by 5 outlets, including NDTV and Livemint.",
       "image": "images/bihar-woman-turns-15-lakh-investment-into-3-5-crore-business.jpg",
       "image_kind": "photo"
     },
@@ -883,34 +888,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-should-have-its-own-ipl-team-navy-ship-be-named-ins-pa",
-      "headline": "Bihar should have its own IPL team, Navy ship be named INS Patliputra: Governor - ThePrint",
-      "summary": "",
-      "date": "2026-12-27",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUwySC1Jcm9jR2tvQmxWUmpRalFrSkZxSDRlclhldVFzYjNoeElnekNKUjVSS1hwWS1hMnF3R2ZIMmVUcWwxb0JKRjhlLWhUYWdINlQ5dGZSTFpUU1o3Vk9qcWJkZFM5T3FKZEFPeXBVUmNua1p1dW5pY01ndGZWNE45TlBaVDNvbWZhcENfQnJjM0ZiaHNfVGhUem1jV1BHQzFYTHpQZ3cxcVh1MVNTb0xLcGFRYnpaYjBkc1l5MErSAcYBQVVfeXFMUEM3b3JJMFhCNVlQQlVyS3kyQ0N2b3VSaXRMR2FrM2RybGhIbE5sWlJFVXJKR0FUOGx0dkhPR0VvZnpfcnF6eVRBakZobVZ4MmRjdldKeHp4eS1XTHUtN1FSekdUVUVJUDI5SEdOOF9fXzFzekJZaVZOWXdUZm0xWm55bVdTNFEyeGw5NjJRS2JpRUg1UnpMRDAtVzVCa1JXc2FtME1NbnlYajlfdEE3Q2VxYzRQQ3NMSEZZY0xuOS1lYkpfYVNR?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX1k3MWdqSTJPWDlfdDlFQ2FvSnNnU3pxTldsTnFwcmFpLV9oYVlZVHROZ01vZF82QWVxeHpsN212ZG5WVkU1cGlrTEhZTWFHbTVUSlAwVzFRT0xMVndpcVJBVjdBYXVHaXh2ZXNrYlJlcS1yQnJjcW9FaUFvZEsycDAwRlhxcmMxcWJlZlNfRkJCeFFyNy0yUGEzbU1adWRiQm5FYUMzdnRDVGdhOHIyUVdn0gG3AUFVX3lxTE5BZTgzaTJjQnJhbGtVdTVmSWlfandRMDJ1SkRtMFFPNnlldHo5dTdHaVNWbHBxYlB2Wk1pY29DNDdnN2JhM2VLdDBoaHZvd0U5eFh4T01scE9pR0NTejNuanp0TDhfOXdiZDV3U29ucUFjOHJxY3RWMHFBaGp4c3RucUcwcVIxSlVhZVY3aWdkMlNOOUZzTVkzZi10M1ZSQjB0SzNJSjV6RExNWURHQTREeEZWQ05kSQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-28 00:15 IST",
-      "brief": "Bihar should have its own IPL team, Navy ship be named INS Patliputra: Governor. Covered by The Times of India and ThePrint.",
-      "image": "images/bihar-should-have-its-own-ipl-team-navy-ship-be-named-ins-pa.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "indo-bhutan-ncc-cycling-expedition-to-boost-bilateral-ties-b",
       "headline": "Indo-Bhutan NCC cycling expedition to boost bilateral ties: Bihar CM Samrat Choudhary - Deccan Herald",
       "summary": "",
@@ -998,6 +975,34 @@
       "latest_published_ist": "2026-12-27 15:06 IST",
       "brief": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org. Covered by Shiksha.com and Jagran Josh.",
       "image": "images/bihar-board-12th-practical-admit-card-2027-released-download.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "one-voter-multiple-elections-congress-slams-bjp-ec-collusion",
+      "headline": "'One voter, multiple elections': Congress slams 'BJP-EC collusion', says Bihar voters listed in Uttar Pradesh as well - Deccan Herald",
+      "summary": "",
+      "date": "2026-12-27",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLUJTRWFsTVY0NHhNSjJLb0xNUGF3NXJmR2dNcFpiYW1UaW1nU1RUMGZsMEViRkd5OS0tREJ1WUoyY1M3LXVBdGtwNmpReFZnZVQyTzBReF9hcGh6TVFoLXZYSkViSGNMd1FSZ1o0QTQ0MDVWYzhjaGpOOEhlU1Fpb19TdXhfdndmTmdSSVhONjhxNExsaUhzaXFLTUdsNXFHRHdqbU81MXBfYUV0NGtYem5nNjE1alFNNEgxVmtiTHZwSEliWGFJU2lWTnliRmhxSTQ0OElwbjhTOE9uZHRaM2JvdG1kcG1YcTk1Y003MNIB9gFBVV95cUxPLUt3YUVuUm5nc1F3a0dGamZrR2dPcDhJVmh2YlkzZl84TWw4bk94dUFDNlRpQXR5Tkk4c05jNjdRekxvdGFtYzdBYUllNUdHNUw3ZjlueG5abXVoWFJmdE55UW9XdEYyU3E0ZGNOTlAxbVU5cDBYRDdQcnNrb0tIYmxudGdveWxUbDBGa25ONC11QmI1UzgxWlpRMk94QzlyOHVMRGJwOHZ2amtzQlhCYU9hVDBDTXFkUi05UVJkOWV5eGszVXR1M3pzYjJSOUhvU2lmczR0N3EyQVVfS2NIbEUyakxwZkN3dGRKY1ZuZzJnLThsZ1E?oc=5"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeWM5dENOZlpyaDZ4Ry1XN2xKdlQ1bzJRd1dweUhibExQT21wWGRERWtYeGpRLXBxZEJvQm9tdTR0N1M0bURoUE1odkZsb3ZlR19BY0w2cy1TdUZVUWNxd0diX0g3ZUlfQ0hUVjh0R2ViblMyOWJjVUI0Sy1jUi1CYmo1cmdnV3dwdFd4M0RmUVJGaVhtOEJ5bzQ5WjlxdmRob3YtZmY1VktxZkRCVG1BbFpsTkJPSDFvVVphZnZ2VWlwRTZVcUgzbGRoeGFRZDUzcjJXTjc0aGJ4VTJ3U0wzcTJWY1lsN0tRd1daYXhoZnNITERRQ08yblJvSQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-27 11:20 IST",
+      "brief": "'One voter, multiple elections': Congress slams 'BJP-EC collusion', says Bihar voters listed in Uttar Pradesh as well. A politics-related story. Covered by The Hindu and Deccan Herald.",
+      "image": "images/one-voter-multiple-elections-congress-slams-bjp-ec-collusion.jpg",
       "image_kind": "photo"
     },
     {
