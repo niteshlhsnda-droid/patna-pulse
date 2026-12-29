@@ -1,9 +1,43 @@
 {
-  "generated_at": "2026-12-29 07:55 UTC",
-  "generated_at_ist": "29 Dec 2026, 01:25 PM IST",
+  "generated_at": "2026-12-29 08:25 UTC",
+  "generated_at_ist": "29 Dec 2026, 01:55 PM IST",
   "story_count": 61,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "nh-19-amar-ujala",
+      "headline": "बिहार में कोहरे का कहर: NH-19 पर एक के बाद एक भिड़ीं आठ गाड़ियां, ट्रक में फंसकर सहचालक की मौत - Amar Ujala",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDZqb09MeTdmdHBHSzNKeFpnODR2ZGdpd1JORUZHNElhYTJ0LVdqOHJCckVuLTd0S05NWnNYUXRyNmtUWVc3SnF1NDdWNWVSV0lYS3dua1lRX1VfdUo0ZWU4cFp5djZCSkRxN3FTZkt6OG42T2F0MXhySFE5MjRDLVNhM0pFYWpuYm5nbDZfbWt6UUNQVFM4ZEUyMHZzbXNEMG5udGlqS1NLZGdLVWExWlo5NU5xZFBIcDlFczBiY1UzVzBQV01sWDZmajk5Rm1Qem8teVVscErSAd4BQVVfeXFMUERJQkh1Mk4wZ0RRbE1kRkVDWEh6dTZxbFRLN0xRaGhadkFPYjBXUmgyM1FwMDV6ejV4LTIzTUtPM2ktc1JjSi1sT1lJUmJYWHFsWF94N01GZWVHdjdVZ2RXbERhUGt0ZVVMcm1zaHA4UGxFRjE5enU2WU5NUGtTQVNxdVBrNXhhZkZmTHpBT0xRSVhYQnc2bGxoUDhtTlpTeU5rN1QyQktadnJRVmIyeFhHSEYxODMtb1gyWlBvdThIRnNQbGRNMnNidGlXajlSelJTc3MyeUcyQWlWUm1R?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/patna/fog-wreaks-havoc-in-bihar-eight-vehicles-collide-in-a-pile-up-on-nh-19-assistant-driver-dies-2026-12-29"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzNoOW5qSGxzdWUza2d5UUNaTTJqX25nbEs1QUZpWkJibUZjVkI4SG1GRklNQVZSRFZlWTFpYk0zd0dkR0VsYkJPcXdXeDFaUHpUVVZtUzhuSjNKVFRXeHVBMEpBNl8tZTNlb3dMNF9qX3puRUFzZzA5VTBZVXhCM3JGTmI4b1EwaWRybUNxSURsZHFpckI4QUdLVmtvSmhjMTN4UFlPV3lpODA3dmRfdWFwbmtuekxmREVZ0gHAAUFVX3lxTE92RHZ6S0std0xRRkRLSzhMd2p0OXprVTVkX3BjV3kyaEgxS2t4Rm5ZLUVfWC1fZDJEVXptaGtwN1l5anNjOFB4Y3A2S20za3BzWmVyejZkaDVlUWpVY2FyQlROUkpQMjJjMFJkVGhuSkhEclBWdkp5c2hHWGlnT2N2dHNESnVJbWozTGpWQ0FPYkVIRkE1MGxDY2I4ZklxUkdrX3FETmdGYzd5eEI3YUt0dUl1MmcxUmlwSlNfUVhubw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-29 13:18 IST",
+      "brief": "बिहार में कोहरे का कहर: NH-19 पर एक के बाद एक भिड़ीं आठ गाड़ियां, ट्रक में फंसकर सहचालक की मौत। इसे Amar Ujala और ETV Bharat ने रिपोर्ट किया है।",
+      "image_credit": "Amar Ujala",
+      "image": "images/nh-19-amar-ujala.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "2026-10",
       "headline": "नीतीश युग का अंत, सम्राट की सरकार और सड़कों पर उतरे छात्र... बिहार के लिए कैसा रहा 2026? ये रहीं 10 बड़ी घटनाएं",
@@ -26,6 +60,11 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeXktWFFfNFNoWHpTSW9pci11MWg2Smc0T3pqeEZiTE5Fems3VUpGQmpaR3VvbVJRdENER2RabW45Nm4xU1lMMzEtcDNfaURzNkllTG5SdDlNNXRNcXJBMm1pOVg2TC1JYWg4WU04OXd3aW9hN204VXVpaG5keGZCc21oemNPOTVWcU5YRUtxbDc4Ym9TbmQtUXFLeS1fdFNkaXpOYjh6ZF80TDFGel9RZ2JIaFVTbGRYclVvc1BZQzYwa2pTNjNHQXJqUXRmVkVlcElEbtIB2gFBVV95cUxOek8tQWp2aWY1ZE9nRElsNGtWZmJTODRmbXB0U2FycnFOSHFTWVU3TzRrQ0xfQV9ET1ZyY0hlS0QyMWIxb3dGY05EQUhwM2FtSzNWZW5MUkdhcmZqU09RYXNxd0d3Vl9TYmNzZHMxQVVoV2M3aG1ZZGZrU212NlFSNHdWTTI2XzFOUjFCNzRBT01fYjJfRmRMV1RyU2JwVC1Ca1BKQXFHcDJhcnlxOFFNN0VReDVlZGcyYnpja0pNYUtVLVAtOElzSWFvQy1zZUtLTlBCVzVJODQzZw?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDZlLS04dnFPaWt6NkRPZkpjbDBWdTdxMF93MjlZNDl3d2NmR0hTeXp3VHo1UkVIT0h6VzlvbkxMRWpyWllmcElUams3dFp2UEZOVkc3VHdaTGlHV0hmUmxTenNXTXVkOGRIaDVCd3JsS2VNTXR3aFZJRTZsZEMtWTRBMXI5eFVWWlRVQ2Vhc2hhOEx2LVozNklaUWlRZFh4dWhHbklybzFNOURFeUgtbDhRQ01GZjl0Q0ZOSnRvblRGcEFUNzVXaERiN0hJZ9IB0wFBVV95cUxNaVhaYVRwRGRBVGJpa3loT1dTR3ItQk1KblZ6aWFacFZIaWNBdzZVcFlZX1JhOFlkTnFBZy1rMHdXazRFZy1rQlFDVmRqaWxfZTBhSnVtTVJpSFFYRmdNVzB4aC1HUnZudWJtOWVRREJHUUV3dkVrT2JZQVJXM3pYTk8xQ0tfamlBcUhfSGZoSHRTYkcyRFZKc3RycFNVZHVXSjdrS05uVG16VHdSQi1qZ3dGanVXeXo2bnRmeWZEcjczSFpSRUhOaEMwZ3VGLUxwWHY0?oc=5"
         },
         {
@@ -37,6 +76,11 @@
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXZvT0RKWVQ1dm5UaFZDT2l1YkRaSlpkeE5nTjZvZU5TVTZpWnBYX2l5eDY0Mk5MTEx4UDZFUzRlck9zY0ZLZVZldkd0d3lQMkVUV0dHcmRLQ014VlRxRXc5d2hOWUg0cWZwUG9xV0lFempFT0VKTUZrYTdaM240Mzk3TmhMR1dRVDVQQlB4am5HR1ZHX0FZb0ZGbXN6ZE9DTlFDUVR6U0F1anJuUGx5TzQxb1huN2VwS0xod21zcUXSAcYBQVVfeXFMT3F6a1YwYnVUdEZtMFRZdExNN3pmWFc1MTd1cnhFLWFxcWlwZkx5eFlwdTk1RV9VVXdnaVFvUE5JaVJONTJSaWVtU1pYMmdtd2xFYUZZbWJfTm1laWJxMzZxd3F5TlVTbndwS1RXZnZXXzNPZEsyZEpNZVFkY1l2QU9mY2JWRS1kM3FIWDRFd1B6dS1SaXd6T2YtMkdfeWZwNlFZSzhuME1FMWZyODhrUkx1YzhRR0dDU1A3NVpocWhmUnhZc0NR?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUGtOYkVUeEdBUW9hX3FhVXRZTTRuTm1zWWFoYXBvcXhlYjM0WTVPbWdGV0dEb1FXT0pDOERka3gwTjd4MVhhSEcwT3Fpdlp4WHpZVDBaekNJaDl1NW1Kcy1XaWF5b1B1MkRldUMyWHlkY1JYNFBWSW1oclZVbWNMYVBIQkMweDRQdTZnLTVlUk9RZGfSAZgBQVVfeXFMTU9YY2pZeFFVd1V4Z0ZyMnR5LUFkS0lvak9JQ21JZ1FfcUNyanl6U3ZhdEU1MnlENzR4V19UQnp6QzZodF9FdjBvNkN4SFRJalZIcXBKYlNTT2pGVFBPTS1US2xQVk1LYzdNWUFBM3ZBSDB0YnhxNjRxY01Wc0tFY1E0cjhJWGZINzdyVFgzZHBrUjBCNWd5NjY?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -287,8 +331,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "si-21-aajtak",
-      "headline": "बिहार: सीएम सम्राट चौधरी की सुरक्षा में चूक मामले में बड़ा एक्शन, SI समेत 21 पुलिसकर्मी सस्पेंड - AajTak",
+      "id": "21-amar-ujala",
+      "headline": "बिहार में मुख्यमंत्री की सुरक्षा में बड़ी चूक: हेलीपैड के पास ड्रोन उड़ने से हड़कंप, अब 21 पुलिसकर्मी निलंबित - Amar Ujala",
       "summary": "",
       "date": "2026-12-29",
       "topics": [
@@ -301,9 +345,24 @@
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS1B5MWRqODV5S2hkLTZEb0NZS1RrWmhPTUdseWd1al9lSjZsaEdhQXJnNFRrNW9qR0JLRy1wbU9BVGZPOUV2eHlZWWNtSVl6SS00RHVmbFNlelBRQmZKUUc0dU94S0VRWVJobjcyY21kTmczeHUtTWdnQWpPc09DVERNOHMzdWxRR0xHbEhKaGxVNWFYNUNBNkRvdlYxTFQ4Y3BDSUNTalRKZURUOEcyZENjcmRWdmVPT3BNczkwaTFKM2hFNnNuamZNZno1eVFGWDBQUjNDQ3lORWFHTmJVWXZpc2vSAeoBQVVfeXFMT3BVVXdaSjlpR3VLOEJBOV9pQzUybFBBVVY5VWx3cXFqaF91STBnRkJEOGs3U3Y3cDNLbTVBNlhPY3pBQ1I3eXBYbG9MZG9rSEhzbzJBdUR2Q0xzSTZrcWxvX0d2Z19qNXhRRkkxdEhid21SeXhTc2N0a3pWQ1VhVnVUb2RROU00eXo4OE1DZGpZRHZuMkh3TUZGaTNqMnRGYmdOUjJ1OG1ZUGlwNFA5VU51X1ZyYTBlWjZZZ2xaSkRrdWk1cEo4RFlMdXlYY3A1a21IeHZDUmVkRmdKdVdtOTJoUGZGYnctN0tn?oc=5"
         },
         {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0s1LVZ1T1IzdmJ4MEI0dFhKMXN1TjZfbzVRY29NeVdWMzNwWTlZNEl6MEFXcEg4SFRZYXo4dUhEYlhxbGprWGdBVWVPUEJNYWp6WWQwd18zNElNU0xaSUVjX0tYMEtoajNweXZnaHNNRTNVQmVMVzg4MTdPcVpsNUZhSThEOVgzQlFCaHdwVlJZQzZCTzB3NXhjakhuUE1vRzhzenVCeGtIbG5vSkpJd1VPN0ItYXNPeVJSTl9ISVVwcDRzczZZZdIBzgFBVV95cUxQa1BQV0swRFVqbXBKWloxQlJtR0NNMWZHa25WdExPUG1VRU5ERnNQbDgwZ1l1N2tzQXBESFc1cFkxSHdMTjI5S1p3dDQxYTNNOVozVjVSVFUxOHgxN2NSa0FtWDgyUkJoUnhGNV9vaUtQT0ZGQnJSOURobU1LbDRxbFVpeTk5TmxqVUxhd0VZcWVfdVdOd1k3b29oZWQ4NU9NWDJLbjBGZXl6dUR3a1d6dHJMRlB4VlJUVmxRZUdGY2FlMl8wd2VjaENEY0FvUQ?oc=5"
+        },
+        {
           "outlet": "ABP News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3JrN09MSWFFVnNBbWdQOG05dkFVRFJfeDZKcE93T3hDSGVhclE5MUVHM0JkYm5TTzR6U09waXNNSXoxdUY2enFBcVFtbW14eHdOTzd2MC1lYjJ2MTRPdWc4SUJlVXZIaGk4THRRWHE5bk1NbGc4c0dzT1lXclFfUkhEQUxyWGhubWJ6OVlzdkJad0tFcU1oQlY5ZTZ1SG5xeXZ2aURyUjQxSlRHWWdKT3JlRXdQYjg2Mkcw0gHAAUFVX3lxTFByTGRnb2lPTHBGaWU1aDBlQ2c4a3gtWWpqNmE5cC1GRFBtVThoZzAxSW5nRDFaOU5adzhXM3Q2UVY0RkZlV2VKaXUwR2RfT01GTlh3SDNPSzZ2ZXZzYVhXbWxVaGx3S0gxOVhwY0JNZlRSUDAwR1N4czhOZGJUUmZiWHV2cmwyVzdtdjJuaHRsaWJZYm56V3cxeW1iVV94Ry1wSmhZY0ZKejJvdEZJT2FzTUxKZ05VRHJWNXpJdGt1aQ?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/patna/buxar-sp-suspends-21-policemen-including-si-over-security-lapse-during-cm-visit-patna-news-c-1-1-noi1581-5080158-2026-12-28"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/bihar-cm-samrat-choudhary-security-lapse-21-police-personnel-suspended-ann-3232816"
         },
         {
           "outlet": "Dainik Bhaskar",
@@ -311,17 +370,17 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLWlxZy1nOHlydFE0a1U3LTAxdG5UanF3bDRId29laC1qalZaYWxEbGVfRGpGTTMyMWw3SnlZc1FPMU1FZVMxWDlqczRCV2FvMWlOMEQ2V1ROTGdua3huNVB0N3FMSGMtT0hCMHZwWEppUDFheU5hOEpuNTU5T1lLQjVPcnlRcEhUR0RKQzMtby1MM2c2RTVJT0pCWFRpcWdNVkprNjdZSjJQY0FlY1VESFQ1TDJuT3N6MEtlSFYzWUxkMnBnRzVCbDYtajJEOGhfTTFJdNIB2gFBVV95cUxNS3Y4Tk02X2M5NHJsRDBjVzMwNHhia0VZcVJYYmNXVDI3by1VQlVmMm5HMVVHUkJSdlBzOGFyYWxxNXl3Y1VnTFZVRXZRQXJZRklXdjFYWU55THAyMmoyN2lILVZUeFg1MGNJdERwMWNmSU1HbVY2OVRYcGFaMExXQkhGUlJvWVF3aVVNOWV2UmJrbXVGQTVRZ2I5T25ISFNNZkJHTHZwVko0TVl6d3hSMWpiTW1NVzZqMUlSNUgycWFQbXZ4Y2FXNG9jRjk3MHdSS2FvaDMyZE9jUQ?oc=5"
         },
         {
-          "outlet": "ABP Live",
+          "outlet": "Amar Ujala",
           "type": "news",
-          "url": "https://www.abplive.com/states/bihar/bihar-cm-samrat-choudhary-security-lapse-21-police-personnel-suspended-ann-3232816"
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPanpmV2tLSjBKN0xpd2N6Ul9uNmpkT2MwOWNoTnNLSFZqZkFRaFljTURMeUNMYkk5c1pPV2xzcWJwUEl2QzhIVnRMR2tOQlBtckZDM0J2ajlvel9lMG0ydDFaNTdIRkZUV2VNc2s4QXdVTXZKRFh0Q1RzS1E1LW04ZWY4c1pCaGdfbl9GV0ozbFpFTjJGa0dlX3p0QVV4UFhvWG1FQktLcGdKaFpMcmE1cF9NVlYwRWtFaWlhNGo5YTAtMjVock93TG9HaFp1SkdmNUpHeDVKTEtGNS1MMEotU3lXVUZodDNTNFJPdjJUZTVGbmvSAfgBQVVfeXFMTlhaYnA5bjJ6NHVqWFlWTWh5ZmNtaUpneDBuQ0I1ZkRaeWlVQlhVY00zelpqNVZwdDdTcTFmdlNYUU9sOXl3WF9qYXRGeENEQ1RxN244Q3lyY2RNZF9DR3ZwSXVqLTA3dU1jd1ktWHVzajM2QjJoTDhKNWVyZlAyeF91ekFuZDZlRm1TVFhzWWFhU1VUZVNJS29TaFFteGdxTmljWVB2LTY2UXYtR0FDSVZtamZXZXowNlhfVllrZ1hCMjVFaC1TcDdPaEhQRG9fLTNmV1g4MFVkaVVxUUZFaTZwa05RMTB2Y1lYbFh5VHpGSlpOVnNmQXY?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-29 05:30 IST",
-      "brief": "बिहार: सीएम सम्राट चौधरी की सुरक्षा में चूक मामले में बड़ा एक्शन, SI समेत 21 पुलिसकर्मी सस्पेंड। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ABP News शामिल हैं।",
-      "image": "images/si-21-aajtak.jpg",
+      "brief": "बिहार में मुख्यमंत्री की सुरक्षा में बड़ी चूक: हेलीपैड के पास ड्रोन उड़ने से हड़कंप, अब 21 पुलिसकर्मी निलंबित। इसे 6 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ETV Bharat शामिल हैं।",
+      "image": "images/21-amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
@@ -334,21 +393,21 @@
       ],
       "sources": [
         {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUdFaVVidWFzOTl1Q1JlejIzWUFWZ1JwMWNEaW9oTllTajByYVExSUx4QWE0by1HRFQwUHVHV1NVRXl4VXFrelpLaklXendVWFpReUExODNIcHl2R2ZObTItSWlNMHlsSzRNMkxHelN5cUMybXpyY2g5RXZaVHpuUGxoc0k0eFNiN0ltdnZRcE5iU09SMW5qbTBXTW9pQUp6UXg2d0VCVEQ3bEFOSUNqNzEyMEtLTlJfNHpCSVZRc0RxOEtX?oc=5"
-        },
-        {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREkza1NWTUNCdWRVT0hUbWlUaHFfMmk0ZDdvLWhJaDhMRzJFZHpaVkV0M2liUUU2UGVHd0VwTlNya0NuMU43bEREU2dTTjJJYmxTR1hHSUY2UkJoS21ySlFvbW02cERtZDNuVUE4NnRoX0VvZW1YYXlnemNTc1MycWxEYXNhVnoteDBFTFZqY2R3R1ctd3ZKSFczbkdnOW1SM2pUQ0VtOE9DanFVcFEtdzFkSmo3LWZ3VEI00gHAAUFVX3lxTE1aVzdMWk9obnExRXBHYmhyTEh3RmJESHhLUWYwOHFaSXo4UHNYVHloQlJRbm50X2lRMDlEQXhCSW1YdnlMUzlaa3o4YWJrcmNiTGh6T1o0N1VKMDhkRGNVRUxIMTNGYncxRHRZSHBtdl9HM3JveHZrVE52aFRUc1lCalhZTm1UTkQxckdFdnh6VkE4RzU1anNOSDBxbnhBMHo4MFQ1NnBnWDllRXZ2ZHUyY0lKUXVkVGQtM0VfSTRtQg?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUdFaVVidWFzOTl1Q1JlejIzWUFWZ1JwMWNEaW9oTllTajByYVExSUx4QWE0by1HRFQwUHVHV1NVRXl4VXFrelpLaklXendVWFpReUExODNIcHl2R2ZObTItSWlNMHlsSzRNMkxHelN5cUMybXpyY2g5RXZaVHpuUGxoc0k0eFNiN0ltdnZRcE5iU09SMW5qbTBXTW9pQUp6UXg2d0VCVEQ3bEFOSUNqNzEyMEtLTlJfNHpCSVZRc0RxOEtX?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-28 21:34 IST",
-      "brief": "15 साल के वैभव सूर्यवंशी ने पटना में खरीदी ₹31.5 करोड़ की जमीन! सोशल मीडिया पर चर्चा तेज। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
+      "brief": "15 साल के वैभव सूर्यवंशी ने पटना में खरीदी ₹31.5 करोड़ की जमीन! सोशल मीडिया पर चर्चा तेज। इसे Prabhat Khabar और Jagran ने रिपोर्ट किया है।",
       "image": "images/15-31-5-jagran.jpg",
       "image_kind": "photo"
     },
@@ -961,39 +1020,6 @@
       "latest_published_ist": "2026-12-24 13:05 IST",
       "brief": "Khan Sir visits Hanuman Temple near Patna Junction after recovery, dedicates 'new life' to society - https://www.indiagazette.com/. Covered by Public TV English and https://www.indiagazette.com/.",
       "image": "images/khan-sir-visits-hanuman-temple-near-patna-junction-after-rec.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bpsc-72nd-cce-prelims-exam-date-2027-out-check-new-exam-sche",
-      "headline": "BPSC 72nd CCE Prelims Exam Date 2027 OUT: Check New Exam Schedule at bpsc.bihar.gov.in - Jagran Josh",
-      "summary": "",
-      "date": "2026-12-22",
-      "topics": [
-        "education"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran Josh",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbHdLQ3A5WjRDSmlBeGhmb1g5QktUQURNMngzQzBZZFpJem85OEZhc3pac1hweVp6ODE5OUJoZVM3Wjc5cWVwalJJT3VxY2hEeHdRVDFIX3FiRlBwQ1VLYWotUVpkUHB1YXlySDVDNVU0aV8xUzJUSjhUZ1BrcWNxQ0RIWndRd2lhX19VaTc3RFpVNG52Qm9vaHFMUWtpRWxaOEJOOFJaV2k2bkx1MkhGREpWMllMbEZKQ3ZFX0hIS2xjMzhwRFdDZHFfQ0hTaVHSAdYBQVVfeXFMUFB5UUQ3Q3dVaGNQbTFkS2xReVRqN1VpYl96blVfTXk4MGxKb1hsMV9oZ3RCZ1A3bDZnNmtwN01PUUdvdFNJN1RhSGpVV1l5ZS1Oa2xPS1F0YmxuTjhZVHByLTFkZXp0eVE0bFYybm85aDBDbVdHWlEtNU9zQW9YaG9INnBzX1cybDF2X05TUU5xY0p5V3NQZEFmei1hMFJzYmtoVkk3UmZkdDB0OUhDN2hlZXp3U3FSTWZJSjhMS0tkazlpX2dEamxWMU43dzNORFZBZXNiQQ?oc=5"
-        },
-        {
-          "outlet": "Adda247",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52U2NtZzVyS3BxYWM2dkZ1dGNhRk53Nm9XRlp6MjVmWXRDLXdvY3VZSEFSazhjVl9rNFFla19OOEFSZV93dmN2QkRkaHAwUzNxOUdwVy1UOHVKeHhnR0hVNzlYakw1aTNBYkI0Yg?oc=5"
-        },
-        {
-          "outlet": "Adda247",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYW9MOXEwXzFmU3pZUWxtYUlKeGZSOF9rSmpPNnlCa25adGQzMUVkZWt1WC1uOXpmQWRmVWZ1bk11eHR0MzVoZzV3b2ZsV2FhWGdXbVRMelZYVFhZcWNZVDBRSVJVWlhhNDRYUENrZWliWHFCWWlCajkwU1hmOFFQVXlpR1Y?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-22 18:15 IST",
-      "brief": "BPSC 72nd CCE Prelims Exam Date 2027 OUT: Check New Exam Schedule at bpsc.bihar.gov.in. An education-related story. Covered by Jagran Josh and Adda247.",
-      "image": "images/bpsc-72nd-cce-prelims-exam-date-2027-out-check-new-exam-sche.jpg",
       "image_kind": "photo"
     },
     {
