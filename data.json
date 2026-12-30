@@ -1,47 +1,9 @@
 {
-  "generated_at": "2026-12-30 09:58 UTC",
-  "generated_at_ist": "30 Dec 2026, 03:28 PM IST",
+  "generated_at": "2026-12-30 10:28 UTC",
+  "generated_at_ist": "30 Dec 2026, 03:58 PM IST",
   "story_count": 64,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
-    {
-      "id": "navbharat-times",
-      "headline": "पटना में लाल सूटकेस में महिला का शव बरामद! मर्डर के बाद फुलवारी स्टेशन के पास फेंका, पुलिस ने शुरू की जांच - Navbharat Times",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Navbharat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOQXdEU1gwMjdTSHdHemlQZTNpNUZsTzYtZXk3SjBHT29UbWQ3amQ5dHNRUXR4bjcwVWQtVWV2R2FOVEc4Wm9ieUZ1cTFwVlNFS0o2NFd4NE9uZ1h4NzYzdzV4LWhDVkFDY3VWUEw1elBmVmM5NWJKRGI5RmgyS0NqMUhvOVlDM0R5ZVNBY195QS1iZWxwUWtQNVJWQy0xZEtyYVFqMzl0cVI2dG5iVi12Y3BwNkdlTGZ5ZTg1c2JSazFmSHo1ZV8yZnp4LU9IQmZDYjYwTXhRWU1leXlYYlpNaVlnTDVUZDROcnlkNnRNakZ5WE1VdVh1eXFMc1UzVnVCWkloVUpVYUhGSVR6SUt2aF81VXN1ODFCcGkydg?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUdCM1F1alRlY3k0R0RkQU03c1U1cjEtMmR5VjU3MUNSVktfQ3lZUDU3M2R6SlV4LU1qSEEyZ28tNzVGOWNvWUoxMDdBUTBST2ZYTEQ1Z0IzS0J3WXJ5NEU3T1B5SDJFUU03MElBSWpyRXptODlTUUV2dHUtLXFxMm5oMjd2ZTRZa285WFdBcmZqempjWHRMTV9FVGVpMzJkcHVFeWNzbktUNmdmaDF4b19SUEFjTV93YTlKN2psb2tXZy0tRWfSAcsBQVVfeXFMT0F6TkNNb0xuOU1YTnp1eXBnbE5hd2FNX0paRTgwYk1uYkFpU2kzZS1KZlhiZy05b2xPelBmMUJBRHRNaHlmUzlTSEVZX2F3ckhZcGpVWTI0SFA3eXk0VjRJZkZwblJvNklHdDUwY2NrTU83c21FeS1qUjVUNEpVSTlINHlUaVhIMTBfRkRhaWZFMGpidS0wU3l5RURFcWxfNnFpeXhzam5WQWxENDV6VGIxUWNXRjdBaWJGQV8waWNmc2JLTF80ZGI1YzA?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVBFbUVFUzc2Q1BJaENyeE5aQy14WlYxaGotVGdDTVp4RURKN1BBeU5qaFFHclFRRVhCNVlrYk1hZVdVWTNGdUZlR3Z2SUphanBBLVJVM2dLcC04Zl92QnBQVzFnaktEck02Um56RWc4UVNqeGk1dGNqV1VDR0UxcU9rOEEyV0duamFmZEhkemFXZEVxSGVGQW5uUVJHOFJRd1B1MTk4a3I5aUZFZ1k4TERaem1lQ2FkcEllU2IzQ1hHQTTSAcgBQVVfeXFMT0Njd1FXVGdabk9ueldlZks1dUxpUHk5QXF1bGt5b1hJYldqUUZqR2F1REtEWWkzd3JMRUFsRjNzZlNFUllfRG5QSHdYcFZZMW5lVzYtT0ZVVTlHdXlRUzBmVnRIMDRVVzNFU2N2ZU5qZC1CdjdmR25sZ2JDNFdLYnNMcGdMNlBFeU4xWGRpREFYUlFrX3cyc3gyc2NNdXVlbHNpbk1fOHlsLTR5VlgtbVlwTk5lS29fSlp0MTJVdjVYM21BMXNKRmM?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVRoS0tyalJ6QjlSYzFlNk1zWTJhZTZRV0VGU2haXzJ6Skh3N0Z4aEh0ekd4V3owdklmM3MzUk4tWnBKbkplOFJwQkJnem42dngyUTMtMVJ4RE9YWWYzRWYzQWZDVnpSWHd1RXIwMkJSXzFKd3dRUm5YMUI5SUFMbmxJaDFKSHl3YWFDVjRHeUZnTnl1b0ZRc0xNOWFuejAyeFhodVZB0gGrAUFVX3lxTFBXMVFTeFlVLTdZM1hTLWpkYWw1N2JWSVIzR3drWEMxcDFGaFlYb3ZROVNjSk03R0FPQWgzR29vSFV2ODRNLVphbHFnazgxTGQzWmFlNmNveGhEME9WMFBMZy1iQnZ1ZHM3cFA3RXh0TWFFSFNIZEgtZVNxU2hBd2tYYkF1Q3dDMEN1R09LMDdnRzNDTVluNzgtSnBWRHpnaVhtbVlXNjZ4SEtSYw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-30 15:07 IST",
-      "brief": "पटना में लाल सूटकेस में महिला का शव बरामद! मर्डर के बाद फुलवारी स्टेशन के पास फेंका, पुलिस ने शुरू की जांच। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Navbharat Times और Dainik Bhaskar शामिल हैं।",
-      "image": "images/navbharat-times.jpg",
-      "image_kind": "photo"
-    },
     {
       "id": "bihar-govt-transfers-43-ips-officers-11-districts-get-new-sp",
       "headline": "Bihar Govt Transfers 43 IPS Officers; 11 Districts Get New SPs, Kantesh Kumar Mishra Appointed Patna SSP - Indian Masterminds",
@@ -67,11 +29,6 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQlZ6VmtaVGNXd2VscWZFUnIyc2x0UDBjbnh0Vi1zZE9UaTUySl9TcVJSb0ljTjVsNlZWa29YcG5jM3VRdWNPbWkyQzM1dmhzOXBETTJzbks3aTVKbmNNanluTEswbHBtWnVzN1Zpc2VXcjd4NkJKQmo3U21CdHdJYWs4S1RaNUg0T2lTMmtvN1BqZTA?oc=5"
         },
         {
-          "outlet": "ANI News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGVlQldVZ0ctN2pyMU5ZTmJBZXI2TVYtR0JBd2xXbG5pLWxLSmlNX05oaS1hcW02RlF4cnhKX0NFdVlJaUcxcHlFTEJVd1BLek1xS1FFT2N3eC1KbzhPOTFaeWZzT2N1eHpRZE5Cblo1RFZWNjA5a2ZRRm9ZN2NsR3BSRzVQanhwVzQtTm5qekdWa1NNUWJUY0toXzNINW0yb2k4TFB6UE9ndkcwUHRqN1hNbDVyUnV2dkc4Mg?oc=5"
-        },
-        {
           "outlet": "Whispers in the Corridors",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZzBodWU3MUpuTmE0bDlGRzBpRXN5VE0zNm10b2stbXdJM2x3UVlKNTl2MkE4ZUxobEdDRTY2RTFGZjh5eE9vY25WTXNfeDVvMFlHekpwTDRGbEJxYTNxc1V3V3U5cHk3c2FXNUQ2bkFrOTlLZE1LTXl0c0FyTFVXVGdaMFU2WTR5emJ1bHBDbkY0dng5YVl3eFlPbnA?oc=5"
@@ -92,12 +49,116 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckJBYUdmUDJLR2sxd1ViV20tQ2RWa0lHMEdETjBWbXM2bVlrem5EUTVEcmhDblQyUUdUOUJLQUktS0llUXU4djFHcU4zZUItYlNPZmJPc2tBNndOTHhidlhIalZxYkRpRUNISXpNRlpYczZSSkxyblZXUGVKQzk4SGRuekg5UXh2RDVqMmppWDhvQlpCNGJON0toeUdKQ2hIUnhlRHBkaWx0dkxyVVd3MGZ0TVNfQTNnRHN2Zy0zVVlIUQ?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-30 14:23 IST",
-      "brief": "Bihar Govt Transfers 43 IPS Officers; 11 Districts Get New SPs, Kantesh Kumar Mishra Appointed Patna SSP. A crime-related story. Covered by 5 outlets, including Indian Masterminds and The Times of India.",
+      "latest_published_ist": "2026-12-30 15:50 IST",
+      "brief": "Bihar Govt Transfers 43 IPS Officers; 11 Districts Get New SPs, Kantesh Kumar Mishra Appointed Patna SSP. A crime-related story. Covered by 4 outlets, including Indian Masterminds and The Times of India.",
       "image": "images/bihar-govt-transfers-43-ips-officers-11-districts-get-new-sp.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-cabinet-gives-nod-for-setting-up-lichchavi-university-",
+      "headline": "Bihar cabinet gives nod for setting up 'Lichchavi University' in Vaishali - CNBC TV18",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFjS0RxdDltdTFzTURzTF9RVU54b1c4RDJlbURkVUFCWGlUeVZyb1VyT0tNQTF5TWdqNFlLYjhFZ2I2SElaZU5mZmZwTy1kWTBEUzNvUzRhWEJBd2pSVmlBSWlzU19vVWI0VlhidU1FMmdnRW45OU9oenpTdTkyV2Ixc0Y3QWxTTnh5M3lJcnJQSzVGVndqT1l1dlAwTE1aV1VxMjBTTlpIdFd4QUt4V9IBvgFBVV95cUxPcnpHYVJRRGJfSzV0NU8xaVZGT0x6dkhSTVR6cXBTdjRhUUdxbVVwRk9kTm9YY2RwemVvLVV0S1JvX2t1UUlvdWJRdUY0TW1aTHpRM1JhZHNSanlGeFNncG10by1aTUlFSnRQaXYyeUQ2VzFlZXVOYzY3QkZNR3QxaWZ1SU9PLWEwT0pLM01nQngyRGlBcTRtcWhHM0JxSkxvUTBEalp2ZnpnNklEMGJLTVc2WUs2bHktMm1JMndn?oc=5"
+        },
+        {
+          "outlet": "CNBC TV18",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXFlX3VZVlNCdTRtWmhBNXdaZUIyWGxwaFRCTkhsWGtWRUF0X0lRaW9iMVpuNHFGSkdsVG9ybUd4S0NtZTB3MWpGdUtOR2h4MFBKdmFBVlZNU1NZMXFqLTdVTVJFazhJN2gtNjc4MXJyTkV6dHk2amNETG16LUwzb3hIOGNNWTZSLVNmb3VLY0Z0VGZxei1uQVJ0MFBIYlV4bWhWR3hBNWNVVmhKWEZIY1BFZXlVZ9IBuwFBVV95cUxQaTBKdlJvMTF3YnhNMlU5MzZqVHZ0UnRkT0l3TXpneTdzYy11VkZlTzFDY1duQXVVeWtYbHlKczVmb3dEY2ZOanB3UzlZOVRsRF9WclRMdVhvYTJ3MzRBOVJ6VWRhOWM4ZTBaejNsNG1sc3AycTFfRTZWYWFoNkt1RlI5dDkwOG02RUNDYk1tQlcyTU9IaFh3UDAzV3d3djY3OHNYSGd2TklKLTE0WE1zRGRmMG5DMlI5ajNr?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 15:37 IST",
+      "brief": "Bihar cabinet gives nod for setting up 'Lichchavi University' in Vaishali - CNBC TV18. An education-related story. Covered by The New Indian Express and CNBC TV18.",
+      "image": "images/bihar-cabinet-gives-nod-for-setting-up-lichchavi-university-.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "dainik-bhaskar",
+      "headline": "पटना में लाल सूटकेस में मिला महिला की लाश: फुलवारी रेलवे स्टेशन के पास से बरामद, पहचान नहीं - Dainik Bhaskar",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUdCM1F1alRlY3k0R0RkQU03c1U1cjEtMmR5VjU3MUNSVktfQ3lZUDU3M2R6SlV4LU1qSEEyZ28tNzVGOWNvWUoxMDdBUTBST2ZYTEQ1Z0IzS0J3WXJ5NEU3T1B5SDJFUU03MElBSWpyRXptODlTUUV2dHUtLXFxMm5oMjd2ZTRZa285WFdBcmZqempjWHRMTV9FVGVpMzJkcHVFeWNzbktUNmdmaDF4b19SUEFjTV93YTlKN2psb2tXZy0tRWfSAcsBQVVfeXFMT0F6TkNNb0xuOU1YTnp1eXBnbE5hd2FNX0paRTgwYk1uYkFpU2kzZS1KZlhiZy05b2xPelBmMUJBRHRNaHlmUzlTSEVZX2F3ckhZcGpVWTI0SFA3eXk0VjRJZkZwblJvNklHdDUwY2NrTU83c21FeS1qUjVUNEpVSTlINHlUaVhIMTBfRkRhaWZFMGpidS0wU3l5RURFcWxfNnFpeXhzam5WQWxENDV6VGIxUWNXRjdBaWJGQV8waWNmc2JLTF80ZGI1YzA?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVBFbUVFUzc2Q1BJaENyeE5aQy14WlYxaGotVGdDTVp4RURKN1BBeU5qaFFHclFRRVhCNVlrYk1hZVdVWTNGdUZlR3Z2SUphanBBLVJVM2dLcC04Zl92QnBQVzFnaktEck02Um56RWc4UVNqeGk1dGNqV1VDR0UxcU9rOEEyV0duamFmZEhkemFXZEVxSGVGQW5uUVJHOFJRd1B1MTk4a3I5aUZFZ1k4TERaem1lQ2FkcEllU2IzQ1hHQTTSAcgBQVVfeXFMT0Njd1FXVGdabk9ueldlZks1dUxpUHk5QXF1bGt5b1hJYldqUUZqR2F1REtEWWkzd3JMRUFsRjNzZlNFUllfRG5QSHdYcFZZMW5lVzYtT0ZVVTlHdXlRUzBmVnRIMDRVVzNFU2N2ZU5qZC1CdjdmR25sZ2JDNFdLYnNMcGdMNlBFeU4xWGRpREFYUlFrX3cyc3gyc2NNdXVlbHNpbk1fOHlsLTR5VlgtbVlwTk5lS29fSlp0MTJVdjVYM21BMXNKRmM?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVRoS0tyalJ6QjlSYzFlNk1zWTJhZTZRV0VGU2haXzJ6Skh3N0Z4aEh0ekd4V3owdklmM3MzUk4tWnBKbkplOFJwQkJnem42dngyUTMtMVJ4RE9YWWYzRWYzQWZDVnpSWHd1RXIwMkJSXzFKd3dRUm5YMUI5SUFMbmxJaDFKSHl3YWFDVjRHeUZnTnl1b0ZRc0xNOWFuejAyeFhodVZB0gGrAUFVX3lxTFBXMVFTeFlVLTdZM1hTLWpkYWw1N2JWSVIzR3drWEMxcDFGaFlYb3ZROVNjSk03R0FPQWgzR29vSFV2ODRNLVphbHFnazgxTGQzWmFlNmNveGhEME9WMFBMZy1iQnZ1ZHM3cFA3RXh0TWFFSFNIZEgtZVNxU2hBd2tYYkF1Q3dDMEN1R09LMDdnRzNDTVluNzgtSnBWRHpnaVhtbVlXNjZ4SEtSYw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 15:07 IST",
+      "brief": "पटना में लाल सूटकेस में मिला महिला की लाश: फुलवारी रेलवे स्टेशन के पास से बरामद, पहचान नहीं। इसे Dainik Bhaskar और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/dainik-bhaskar.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "5-bihar-cabinet-big-decisions-vaishali-university-5-star-res",
+      "headline": "बिहार कैबिनेट के बड़े फैसले, वैशाली में यूनिवर्सिटी और 5 स्टार रिसॉर्ट; राजगीर को मिलेंगे दो लग्जरी होटल - bihar cabinet big decisions vaishali university 5 star resort rajgir two luxury hotels - Jagran",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "DD News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmNsdU5wdkwtS2tFeFE4Q1Q1OWNpTHNXc0pxdDloenN0UVBFazFaSEF1RTlHNldXcnBXX3ZwOTlnejI4WEpIVVUzRG9PRjU0SmMtbmhuWU5UUWtSUkVHekYxSzltbTVieEZQNXpsd3psN3dpYjBjWjVLNng5MlpzOE9UajFmc0VBbHhMb05JdlI5bTJtcG1FZE94R0NSdl9ESFF2UjI0aldGTjcwSF81NHZxTTdSQ0cxb1BMTFpNWWh6RmpjQlYtcHFzZw?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS00xR3pVTkNYM0k0c0F4WlFEckdVclN6S3RXVkpqWlFIVi12bWJqYVRKMTBUMldkM290QjdWaU9YNjhLSVhxaDV5VmR0SFJ1OEs4bmVLaGRRb21yR1drbjl5Y1JuR2hOLXF2b0hSYmRTNFJkRXRJaUY2MkViZzNQSTJMMmJzaVpBTUhMVTd2a01rYktLSlRqWTZZcFBWaVlJQ1V4WE91SElCY2JWR3BHSkpWMjl5X0YxeGlKRGo4UWlwZW0yYjBuZHYyRmNqNmtEOTlkYg?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHpvb1FsV3lmdXQ5U01yLWpuMklXU0Y2Z0xmQjRWZ0s2VTJLUUZRZjQ5cS12dXdOOTdQUFRzRjkwZU5xLWFHa1JEUkpkNGlDSWJOb3JGOXRIcWt3Tzl6aTdNZWd1YVYxLW9lNjZRdTFURlV2ZXRTaF93b1RxRmN0aXNpeElyaW5nLVVTd0JlS2tZNUNoRjl3MnlfeG9qRkRQVUZkNldzRHdlU010VWZOTWJJTTYwYlBmZzkya0RINFo5M2FobGVz0gHMAUFVX3lxTE5CVkx3NG5rZ1lHM1Z1MjZKRmZNXzJlM1BxeUVOYXF1ZjVza0tMTXBneFk4cUFZVzg4MlE4TF84UGR0VFB2bEJWYWhVQnZJa3FKM05ta0hvbVl4bFEtako5WndYdjU3TUhuT18yaWNYcU1LalNwYTdybmpjZXVBQzJjc0lRQmVSOHBfbnpIR2F5aDBDLXJ5SU1rTUFTRkVubkZTQjI0TkFhem9qTmxocWVjd1lzYVJ1NzVPMTZoU05oY0d0MnZpa3E5QmJIcA?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-cm-samrat-chaudhary-reaches-vaishali-for-cabinet-meeting-inspectsnvenue-with-deputy-cm-muzaffarpur-news-c-1-1-noi1236-5086754-2026-12-30"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOejBnaFhTWHg2ZUlPbXg2OGowUWdhY0h6cEVSR1luYlVBRktGcnZoWDRuc0o1QURPSktPNFF4dnB2NG1ZaDRiazBGUUZtRGtjS2ZiR1c5QjU0cmY1dm5CM2dFOEJsMkhGcnhEVUU0VWxjR2FqT3NnOU1xYnFDd1dvMlhNSFZJRFcxX0xiQUtYTlZiRTg0bVhHb2xKOHpUbUN0LXVOVVFvU2RiT2lTNWhXb2hrTGo3NTFTUjBGQmx3eGRseEZqUmEzWnM0TEhyM3NjamJwSGlqeFVNMm9TOVowMV9ST0dnMkhoTzBqdGJWY3ZGb0dNVmZVeTc3STVXcUUzUnAxbWtROGJLTW9MWW5Yc1dSaHBRWDNZckZXVnF2M0hHUjdpNkRF0gGsAkFVX3lxTE9vUHY4VE44QW14cVN3bnN4MXIyaWU2VFFhTThUT3VVam16NmtmOGpxcW5JY05ZZmloaDdwazByQjNGcDNFY3lqN1BqSHpiUzNuT3VtUWhTVG9TSWNFWHo5d1FycjhVTGZPTnptaTB4QTRHTk8wSjZZMDRwTWRfaWhwakx1dGRHekx6U2VFcERuZlhlQ0ZaZG9WWFdvTmJEbmN2QTdaSmduVHFYeV9DRXdQX3NRVXZ1NUFXWHFuMERZcjRWQkduQ3BudUd1LXJqaEZuQl9SdVJyak5iMUlYdW5HR2U3MDBJdmptVi05aUVkM2hhTDlFd2tkd1VQNFVSVXVjZGhrWUVnX01xbTRyUy12Tnl4ZjVLT2ZXVElCR08tVllCUzNxbF9MWUo4bw?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-30 14:04 IST",
+      "brief": "बिहार कैबिनेट के बड़े फैसले, वैशाली में यूनिवर्सिटी और 5 स्टार रिसॉर्ट; राजगीर को मिलेंगे दो लग्जरी होटल - bihar cabinet big decisions vaishali university 5 star resort rajgir two luxury hotels। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें DD News और Jagran शामिल हैं।",
+      "image": "images/5-bihar-cabinet-big-decisions-vaishali-university-5-star-res.jpg",
       "image_kind": "photo"
     },
     {
@@ -109,6 +170,16 @@
         "general"
       ],
       "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWdLV1Bfc1d2VTJXcXAzRVBKRWdiVGJHOXpobk96ZVI5WTJadUw1YkY2aFRHNGZadU1jYlZWTGJxQXM1RjhHTkwxMXd0bnRVTmI2alFfcFg2bEI3bzVxUWhENnB2R1VINjdhb0JtanFQaVhPTUVhZ1pvVldrY2s3WlRodmVFU096aHdoMmU5b3htaE40Z1VGM0F3QmNWV1NtWWthZmQ1ZEhvcDVCRWx1ZHE2OA?oc=5"
+        },
+        {
+          "outlet": "Hindustan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRi1PSF9qVS0wbXQ3X0tLN3hWb2NQblBSeFVGWUczTmFGWFZZQ0g3Vml6eVpsTnFrTi1PcHJTRWZfS1ZtOWZJRDRQbnVQRkNTZTFVanBlUVB5TTNGaHdETlFwbXgwNGtndGtrZUU3dURjaTBRb3RkRnFNTXRROTZTZjBHSHg5cnFWang0eHRLeVM0aGxwRmNUWVJMMXVTd0ZMVzM0RU5xZzRBSFFvSS1TdVo2bGlQaWo1MVN4MGtUZk9INC1yZ3dWWFk3TTNRX2h0eEEwSkln0gHbAUFVX3lxTE9PQV8xVnY4Y0JiYkJaRzFMMUM5VTJhYzVhdXNyd2l1MS0zNjFwVlNRYTgxUkM1cjlqeGpvN1NjZTlRXzNpdFhReEpYZTh0VWJ1ZUpYZlNvbUxwc3pHWVhfVS10TWRPTk5SRm9LUng0T1Nqdm5mYnFSWlJYazUyMDczOE4yWHVWcXpVWWVaZ0ZLLVVjN2FFN2tjX2lwMUJGSzU0WG5YY2lYdnlES0pUc1FmLWVtSi1pdEtLVEhNWkdCN3ZiTjFYMEdfOWN5d1NqOGY1Qms5eUNfLXdVZw?oc=5"
+        },
         {
           "outlet": "News18 Hindi",
           "type": "news",
@@ -125,17 +196,17 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzZKcXFuWTlwWTNSLWUwRW9yUjBsWlpuYzZHeGxQLXNJaXBMSlBNVG1jX0ZRSTQ4bGRaOVpLUXZuNEVEcGhkMmJ1dTJ5eHk5WkwwWHhoYzlxQnZzZHJQZ1Y5dGNhVS1jTG1IX1lVdDBpUkMwbHlPZlhTUnc4aERud283ZzNwTFJZZ0FabVRIY2paMG13R3lXNjEtZExnakp1cnFFRVAwVllkVWhCMDAxQWV1b180RHczS1hOOHdiQzlVT0lj0gHKAUFVX3lxTE12MnBiT0F6c19mZEdSN2R2Vl84ajYySXNYWVRBeWF5aFltdXpoNVhvQlZXcm1KZWJCVHNwVVhZOTI0YzRlTG9LeVowLWhDLVFVYXNWeV8wdXNWR0ROd1F5MXAyeWdaMXdkOHpLWWVWRkU5OS1HY1ZoWG9KMF8yQ2YtUG9vUF9JQ2ppUER1SV9wWmNGdzVOWDVGNlE3Q19SeHlGc0FlR2Zib25za2Y2OWRuc1hlY01wWGF0eTRNWTQtbzZUdUtBdGdjYkE?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-30 13:57 IST",
-      "brief": "बिहार के लिए 2027 का रोडमैप वैशाली में तय करेंगे सीएम सम्राट चौधरी, पटना से बाहर साल की आखिरी कैबिनेट बैठक,... - News18 Hindi। इसे News18 Hindi और Prabhat Khabar ने रिपोर्ट किया है।",
+      "brief": "बिहार के लिए 2027 का रोडमैप वैशाली में तय करेंगे सीएम सम्राट चौधरी, पटना से बाहर साल की आखिरी कैबिनेट बैठक,... - News18 Hindi। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Hindustan शामिल हैं।",
       "image": "images/2027-news18-hindi.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "bpsc-tre-4-0-exam-date-2027-out-bihar-teacher-exam-from-24-t",
-      "headline": "BPSC TRE 4.0 Exam Date 2027 Out, Bihar Teacher Exam from 24 to 27 April - Career Power",
+      "id": "bpsc-aedo-recruitment-2026-out-last-date-to-apply-31-dec-for",
+      "headline": "BPSC AEDO Recruitment 2026 Out, Last Date to Apply 31 Dec for 935 Vacancies - Career Power",
       "summary": "",
       "date": "2026-12-30",
       "topics": [
@@ -161,52 +232,52 @@
           "outlet": "AglaSem News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZzBLT0NNZXRUcnMzMThiNTF4RjBsd1JwLW1qTXlNM1NfMmJtckdLZVd0SkFYcG5vUEhmOUJDSEhPazVDVUx2UHFJZVdmNU1XUDNRM21jVUtSLVZiQllaRC1uUElXaTNrbEE?oc=5"
+        },
+        {
+          "outlet": "Career Power",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uME1neWxXZ2kwTzlpWTM2MzdwbFJpelZCcmdzeWdDVFN2ZngtXzg0V0RBaV9KRVYza3l1Y0xmLU0xRFFTMk1uNktLT0dEZDVnYXoxdS1qUXppRm5RLTR3SUN4ZXFueGI4NVE?oc=5"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-30 13:52 IST",
-      "brief": "BPSC TRE 4.0 Exam Date 2027 Out, Bihar Teacher Exam from 24 to 27 April. An education-related story. Covered by 4 outlets, including Career Power and PW.",
-      "image": "images/bpsc-tre-4-0-exam-date-2027-out-bihar-teacher-exam-from-24-t.jpg",
+      "brief": "BPSC AEDO Recruitment 2026 Out, Last Date to Apply 31 Dec for 935 Vacancies. An education-related story. Covered by 4 outlets, including Career Power and PW.",
+      "image": "images/bpsc-aedo-recruitment-2026-out-last-date-to-apply-31-dec-for.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "5-bihar-cabinet-big-decisions-vaishali-university-5-star-res",
-      "headline": "बिहार कैबिनेट के बड़े फैसले, वैशाली में यूनिवर्सिटी और 5 स्टार रिसॉर्ट; राजगीर को मिलेंगे दो लग्जरी होटल - bihar cabinet big decisions vaishali university 5 star resort rajgir two luxury hotels - Jagran",
+      "id": "60-amar-ujala",
+      "headline": "बिहार: नालंदा में जमीन विवाद में पूर्व फौजी की हत्या, खेत देखने निकले 60 साल के विनोद प्रसाद को मारी गोली - Amar Ujala",
       "summary": "",
       "date": "2026-12-30",
       "topics": [
-        "education"
+        "general"
       ],
       "sources": [
         {
-          "outlet": "DD News",
+          "outlet": "Amar Ujala",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmNsdU5wdkwtS2tFeFE4Q1Q1OWNpTHNXc0pxdDloenN0UVBFazFaSEF1RTlHNldXcnBXX3ZwOTlnejI4WEpIVVUzRG9PRjU0SmMtbmhuWU5UUWtSUkVHekYxSzltbTVieEZQNXpsd3psN3dpYjBjWjVLNng5MlpzOE9UajFmc0VBbHhMb05JdlI5bTJtcG1FZE94R0NSdl9ESFF2UjI0aldGTjcwSF81NHZxTTdSQ0cxb1BMTFpNWWh6RmpjQlYtcHFzZw?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS00xR3pVTkNYM0k0c0F4WlFEckdVclN6S3RXVkpqWlFIVi12bWJqYVRKMTBUMldkM290QjdWaU9YNjhLSVhxaDV5VmR0SFJ1OEs4bmVLaGRRb21yR1drbjl5Y1JuR2hOLXF2b0hSYmRTNFJkRXRJaUY2MkViZzNQSTJMMmJzaVpBTUhMVTd2a01rYktLSlRqWTZZcFBWaVlJQ1V4WE91SElCY2JWR3BHSkpWMjl5X0YxeGlKRGo4UWlwZW0yYjBuZHYyRmNqNmtEOTlkYg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOXhWRW5ZRGpDUDN1bjVyQkhGNmlMVUZtUmJZYi0wVnV4REIxLVlFaFdFMzBhc0VydHg0T2lVd3dxc3hkMHdwOVdhT3BTVWZRNHRmZllRbjN6aWdQak4zOUwxdy1vai1wZEJWT3VEUERxbC1BTjFrTkdENVU0TUJXeWlieXlMYUx2aGhtOHV4TE5GLXZ3bmhoMGJ3cVZEbzBOOUF0eElFSk5BZHo1dHphMDBxallyQ2NjOHEtZ0JCVUxTUkNMcHFkS3NrZDNPMlhwb2tKWllSX3BjWUlOMGpyVDI1elpnUdIB6wFBVV95cUxQTnFncUJPY1BKbG0wRk5IWDQxeE5FOVBqZ2lxZG5nM2hxeGdCWmRRdlN3Y2xRZW5sekhtZmRyZDNNNUxWdVJ6V3lvV002TlByak91WU9jTS1Pak04Y0wybmFTZE1IWlotZU04dmpYbFJfQzViNGhrc0hNS1BZTTdoZnlxNmpINGd5ZmRsa2Q5Tk9WXzNIUlNnczdOaEZiT2VhVUQ0d25ySGZpYWFIS3IwaEFCZ0lPODFqeVg3R3EybDN4YjZKOF9iaVd0dlVSc3ZyTkR3MTdpVFZEcTNZZGFVZ1A1cjJqUkhhejhv?oc=5"
         },
         {
           "outlet": "Amar Ujala",
           "type": "news",
-          "url": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-cm-samrat-chaudhary-reaches-vaishali-for-cabinet-meeting-inspectsnvenue-with-deputy-cm-muzaffarpur-news-c-1-1-noi1236-5086754-2026-12-30"
+          "url": "https://www.amarujala.com/bihar/patna/nalanda-noorsarai-former-soldier-shot-dead-over-land-dispute-dharmpur-patna-news-c-1-1-noi1243-5086731-2026-12-30"
         },
         {
-          "outlet": "Amar Ujala",
+          "outlet": "ETV Bharat",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOejBnaFhTWHg2ZUlPbXg2OGowUWdhY0h6cEVSR1luYlVBRktGcnZoWDRuc0o1QURPSktPNFF4dnB2NG1ZaDRiazBGUUZtRGtjS2ZiR1c5QjU0cmY1dm5CM2dFOEJsMkhGcnhEVUU0VWxjR2FqT3NnOU1xYnFDd1dvMlhNSFZJRFcxX0xiQUtYTlZiRTg0bVhHb2xKOHpUbUN0LXVOVVFvU2RiT2lTNWhXb2hrTGo3NTFTUjBGQmx3eGRseEZqUmEzWnM0TEhyM3NjamJwSGlqeFVNMm9TOVowMV9ST0dnMkhoTzBqdGJWY3ZGb0dNVmZVeTc3STVXcUUzUnAxbWtROGJLTW9MWW5Yc1dSaHBRWDNZckZXVnF2M0hHUjdpNkRF0gGsAkFVX3lxTE9vUHY4VE44QW14cVN3bnN4MXIyaWU2VFFhTThUT3VVam16NmtmOGpxcW5JY05ZZmloaDdwazByQjNGcDNFY3lqN1BqSHpiUzNuT3VtUWhTVG9TSWNFWHo5d1FycjhVTGZPTnptaTB4QTRHTk8wSjZZMDRwTWRfaWhwakx1dGRHekx6U2VFcERuZlhlQ0ZaZG9WWFdvTmJEbmN2QTdaSmduVHFYeV9DRXdQX3NRVXZ1NUFXWHFuMERZcjRWQkduQ3BudUd1LXJqaEZuQl9SdVJyak5iMUlYdW5HR2U3MDBJdmptVi05aUVkM2hhTDlFd2tkd1VQNFVSVXVjZGhrWUVnX01xbTRyUy12Tnl4ZjVLT2ZXVElCR08tVllCUzNxbF9MWUo4bw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVWR0bUFleUNoRVg3QUN3ZEVEMTVwNnVCdy1SbF9PeXBIeTBiUXJLYUlBeWF0WTd3UWQzaEZqdE5oeVVtM3VISDBxajdZcjFDeEhVN2hGZnJfcWFRcTlpVzBVdVBjWnlkaHVyZmNaWWFkd1J0OUFTTnJsVm91RWtkRzE1RFg4UGpVTWlz0gGQAUFVX3lxTFBlUUVaLW91NkZWcm9TRTFyZ2JSZncyR2NvM0tUY2hYanhrUElZNjEzNzNjSlpXWFRKNU1ZTHVrVkxmQmhmcUszemxhNG5CRnF1VlFsUDhZaWUzNVFHWmtTekhkNjBzLXRNYWhBc0kyUE82LUQ2NHAzWkVRal82YTZXUEV4dkNHa0NmLXNDOGlFSA?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-30 13:46 IST",
-      "brief": "बिहार कैबिनेट के बड़े फैसले, वैशाली में यूनिवर्सिटी और 5 स्टार रिसॉर्ट; राजगीर को मिलेंगे दो लग्जरी होटल - bihar cabinet big decisions vaishali university 5 star resort rajgir two luxury hotels। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें DD News और Jagran शामिल हैं।",
-      "image": "images/5-bihar-cabinet-big-decisions-vaishali-university-5-star-res.jpg",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 13:08 IST",
+      "brief": "बिहार: नालंदा में जमीन विवाद में पूर्व फौजी की हत्या, खेत देखने निकले 60 साल के विनोद प्रसाद को मारी गोली। इसे Amar Ujala और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/60-amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
@@ -235,40 +306,6 @@
       "latest_published_ist": "2026-12-30 12:57 IST",
       "brief": "Bihar govt effects massive police reshuffle; Patna SSP among 43 IPS officers transferred. A crime-related story. Covered by Deccan Herald and Outlook India.",
       "image": "images/bihar-govt-effects-massive-police-reshuffle-patna-ssp-among-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-announces-teacher-recruitment-assistant-education-offi",
-      "headline": "Bihar Announces Teacher Recruitment, Assistant Education Officer Exam Dates, Check Schedule - NDTV",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "education",
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTZsRnBvdkZQSXBEbnNBRjl1VEVsNlhsc1hQczl6MnV0Vm5zSWhMNWI1dEhJYTVrVW05cXN2MzR2NVNrM3A0WVdNV3pYVDlnM2xaQU9GX2dFbi1GX0Nsb1Q1d2taUW1DbW9wRVpKTWw4cWFjb1lPODRqQ0s4a0JYTHVMaWZlMkVqQktBcDNPNnF6UE51RzF0QTl1YzlrWlhVTjlQS2NuRHhYQTR0OTNhSmlLY9IBuwFBVV95cUxPdmVRVVI4S2Zla0VzOE5hbjNLUXFKXzNHN3dxUUNOeFJDUjRteTZSSGYzanlodktjYThOV0dob2lNOHRwaFhSU2lKVmtvb2NlT0NSVEpXSUk4dV9RVGVlWGk4dXFUUHB4OWRuLTBQbE1kOUtOc1llNlpubDR5bkQ1Q19xM3lhSEVfSEE0eE01QXZ1elRBcGlEbVZYcDFBUUltU1dvaFE3OXg2Sjl5cXJaZVgwbDZ1ajQwUXZR?oc=5"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNHVidDF5LWZ2OGQ2elRkYklwbEdaR05OeVRpV2pNZ1EyY3lybHI1aTdTaUNYOGlMV0NVVGxRSjlNbjlhWGxMRE5OMF9ZeFVFT1ZOeXNQWGlvMzljRzBqU3E4YktST3RkeGdtbG1GZnlDZVBuWXljM0wwbXZfWVA3Ry0tYWVnM2ZBUWZ6aTBVMEF6MzRwYnAxZkVBQnpOeEdZYkc5b3pYY2NSRmdGT2o2bzNuM1BWckg1dWdHRmw4V0NseXFLQUNHZXNRS25pVDdfc3VWZk1iOWRCOElSRHlUMEJQUjhKWEFXOWRFUTI3SmlaMjV0anhrbXJBTnlPemfSAYcCQVVfeXFMT2pBcmVyNE10aGg3YzhybVo3U3FydVhnVndCZjFaMmlMMk5EWVRiSmFwMlh2WVFORHlVOTl0cVZuS0hVNXNoYmpQNEgzQXFtRXVsUzlNNnJiamk2SktuRHVUaGVKQms1LU5peEtibE5lY0I3cUhUVDB1dTF0REZxaVdxaFN5Sl9FU3h3bWFTNGlhSF90Vk1EVGc5VmpYd0w4MHREZWNWa0tPc1ZFdXhVT09wcmRnSmJTLU1VQ1hHQVQyOHlGeTljVmF1cU92dnh1eDVYakVqeEdESDZIMEJzcWhVR3M2b2hVWWE4NWExRDBoME13NUdWVldaRTRFbTdPcGlEamt1RFU?oc=5"
-        },
-        {
-          "outlet": "India TV News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWXFXbUI5cEd6R0x2VklvdjJwNi1TYkVvb3FockV1bUFtWGl0aHBwd24zUnhTWGZuQXBtbjE4V0F1XzVralpYbFp5R1BwT3Awb2FfWm8zSTBBdTZ2N1VzaWQ5empJUzl0b1o5UlZ6R0pmckYwbGhURkdGTjdleWFqVHNqS2RzWlJxbjFUcjBob0R4bW9MWmJxODk4N1lMc050dHQ1T1owX0tRVTJ2S2FSN0ZTQjk3SnVpejhsTkZjakJiSjJQR3VxMTZ30gHPAUFVX3lxTE1FSHpQdVVJMjJRRDlNQnVtamxzS2JLY2ZGaGVuYnQwMWhnNUotajBqdDQtc1RPSl9IRDVOUjN6Qk51Smc5b0xUckZEaHhEU1Izb25aSWQzT2RrcGNzMDVCZzJtV2dFZ1J5UVg2LVZBNkpRMnZLYndZYV9ZNjdwS0dqNXJNWE0yX1RncnhYYnhpamRxNVgtOW9IM0hrRFBNZE0zNU8xbDI1RzF4ODZJaWowblNmczNkU3hSWDdFdmNHeXJBT2FhamRMSGJkMklrcw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-30 12:55 IST",
-      "brief": "Bihar Announces Teacher Recruitment, Assistant Education Officer Exam Dates, Check Schedule. An education-related story. Covered by NDTV and India TV News.",
-      "image": "images/bihar-announces-teacher-recruitment-assistant-education-offi.jpg",
       "image_kind": "photo"
     },
     {
@@ -406,19 +443,14 @@
       "image_kind": "photo"
     },
     {
-      "id": "amar-ujala",
-      "headline": "तेज प्रताप यादव: लालू के बेटे के आक्रामक तेवर बरकरार, कहा- बिहार में कांग्रेस का अस्तित्व मेरे पिता की वजह से - Amar Ujala",
+      "id": "story",
+      "headline": "'भाजपा दो मिनट में ठंडा कर देगी': तेज प्रताप का आक्रामक तेवर, कहा- कांग्रेस का अस्तित्व मेरे पिता की वजह से",
       "summary": "",
       "date": "2026-12-30",
       "topics": [
         "politics"
       ],
       "sources": [
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWUpDTXAzaXFDQXJnME82VkUyenhmbGNFYlJIbXBPRWZXdU5LQWJWaWpVa1hGN0VVWEtEMldxTDBUUlRvdDE2SEN6eUkxOHRwdVE3LS0xbUFVejFHVGZuNlllTzdtSmFtb2FDN1lpUXFFM1VoSjVfYnBRa2pvRmx3b0cxeTJLNWVkTVZCOTBMVGY1cklCeXF3aEp3Z2d4ZWR6NnFTUnM1XzVPemllNUV2RFFkbkZ2SFpnUk5iWTlWNENqUi11RlVuN1c2Z1VJWllTdEZnX04yWE4xSHJtdTF3bS1wb9IB6AFBVV95cUxQdHp4X0FjdkFQY3p2WlVMNVBCbGVlbWVBcG9KdHlMM0h2YjZUUnhjSDJDaWRWcXMyOC1BY0hDMGdZcDQ4OGZjWURWSVZwUTNlTkxFVkhUak5SbkhLb0NqLXEtWDJVdXhyNEEzWXhjdHNSRnJETEFGUUo2bVl0em4ya3YwekpNdFdwNEhBakYtSjcxbmFscHJfQkw5MkxxWWVWX1NTWkxPUHNZdVVaNXJiREFuWFNJbUFaYmVFN3VJMkZGeUltd0R3c1Fqak1fbGhxWnRHc3NWbHcxa0xRdF9KX1ZUYXRPaGNS?oc=5"
-        },
         {
           "outlet": "Amar Ujala",
           "type": "news",
@@ -434,8 +466,8 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-30 09:18 IST",
-      "brief": "तेज प्रताप यादव: लालू के बेटे के आक्रामक तेवर बरकरार, कहा- बिहार में कांग्रेस का अस्तित्व मेरे पिता की वजह से। राजनीति से जुड़ी ख़बर। इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
-      "image": "images/amar-ujala.jpg",
+      "brief": "'भाजपा दो मिनट में ठंडा कर देगी': तेज प्रताप का आक्रामक तेवर, कहा- कांग्रेस का अस्तित्व मेरे पिता की वजह से। राजनीति से जुड़ी ख़बर। इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/story.jpg",
       "image_kind": "photo"
     },
     {
@@ -460,17 +492,7 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDZlLS04dnFPaWt6NkRPZkpjbDBWdTdxMF93MjlZNDl3d2NmR0hTeXp3VHo1UkVIT0h6VzlvbkxMRWpyWllmcElUams3dFp2UEZOVkc3VHdaTGlHV0hmUmxTenNXTXVkOGRIaDVCd3JsS2VNTXR3aFZJRTZsZEMtWTRBMXI5eFVWWlRVQ2Vhc2hhOEx2LVozNklaUWlRZFh4dWhHbklybzFNOURFeUgtbDhRQ01GZjl0Q0ZOSnRvblRGcEFUNzVXaERiN0hJZ9IB0wFBVV95cUxNaVhaYVRwRGRBVGJpa3loT1dTR3ItQk1KblZ6aWFacFZIaWNBdzZVcFlZX1JhOFlkTnFBZy1rMHdXazRFZy1rQlFDVmRqaWxfZTBhSnVtTVJpSFFYRmdNVzB4aC1HUnZudWJtOWVRREJHUUV3dkVrT2JZQVJXM3pYTk8xQ0tfamlBcUhfSGZoSHRTYkcyRFZKc3RycFNVZHVXSjdrS05uVG16VHdSQi1qZ3dGanVXeXo2bnRmeWZEcjczSFpSRUhOaEMwZ3VGLUxwWHY0?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONXdLRzMtbmRIM1dKVVJQc0dQMHNQa0VlRVZDUzZrekluQ2VjWEtiSDc5Q1NLVjF0VlVPT1pEc05zZ0MxX2hWTUFfME5vazVuZ1ltdnFuSm5wRllJWjhBQUNoVFZjaU1lYkFUN2RmNlNDUU1VcjZaRHZvQXhVSGxvbW1yYVkzVllBM05yNlh4ZWltUnR6bktONjJGdkxqbXlnU0Z5VFJXajFyd2pudllON1NwZU9YNjl3QjQzTFFJLXlkQVXSAcgBQVVfeXFMT0tsNGlnQVZqTG1BZGQ3a1BLcThPYmk3T3lhdWdJSGJicERCTXdTNFpuTU4tOWVFR29LSU9FbVZUQmswX2l6Q0tRY3ZCZ2VUWmIxeFAzbWEyVzYxNGpUTzgwQVNNTF9EWWtBbHNyemwxYmdwQzdTV2tkeUF4SGF2OUZUR2JzOHpQNkRvS1daaFBqNTZFUW9xRWx4cWZZTXdESS1VZHY2OXc3dlNUMHdxSnhPSTB1aHZCc1pTcEZ5TzFUS19NZmRqb1M?oc=5"
-        },
-        {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0tPUHRPNDUtWmZpc0ZjTTN5UXRFdHVmS1E4S0JvQ0xnYVFHejdkN2VDV01kVW9OeDRrLVZIQ04zTkFSN3JzVkJ0amlzN1JFZVRjOUhudlFZRm56ZlhQSnNMa0tZQTlJYWl3a09tQWVBQ0FDTHdzaUZrdUN4bldxMDRhQ09Ib2dmVjBzVkVmQlBlRzZFSG92ckNKcmxfeTBjQUhwUUkyY0JoVFMwb19zckNnUWgzZWhvVHhZSlllOGNFbjjSAcgBQVVfeXFMTVdzSXJiZHhsSWhtVGpjWHBBU2JnZU4wUHY1NFgtMi1LenJPTGJXWlRXeEVkUHkzU3h0bjZxcDFmNkg3b2JwRll4U3hhSnZtRkdUTHRNMVh6RDE1VUJTMnRUdEE5YUpnbk1Jc0cyTnlUbzV2LWpHNmFLcVg3RFBiVHEyWUVHUEFmcnRQVC1QNE13STNNUmpJQ1h2aWh5Nk1iTlZBZ29QOEM0VWx6SG9SRS0yU0FMR3FGZFY0ZGs1TjAxSVR3bDZjaDQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjFKcEVNNjRXSUlremFpT2Fwa2g1VHkwNjdfRTZDY3EyTk1oak1ZYmJjdXptUzN4R2tVMFUwcmo3OVByMkg5X0VSdWR0Y3QyUGNDdEl2QjJsTTZmX0s5anNmdnNnMWRaaE9kR0Zqb0dZbEU1dmZIZGFSVHlaTEc0bnVsVDBqdTRLMzhCejVCUdIBlAFBVV95cUxQNEpXTV9UNjlrUzQwN0FMOFRhX25hRkFDQUM5TW11RERDbjJCU0w2MU9JR3B1SmNkYnJvZy1VbWFNQ2l0dk9QRzNrWGxwVU5ieXdzQW9BTlc3MzNHMF9ldVJmTUR2NlNpTUlqa1J3cVBaeWJnd2RpcHl2U3JiTTJodWJPNEF3RUhMQ2t4Z0FyU2NSQ1ph?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -480,12 +502,32 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjFKcEVNNjRXSUlremFpT2Fwa2g1VHkwNjdfRTZDY3EyTk1oak1ZYmJjdXptUzN4R2tVMFUwcmo3OVByMkg5X0VSdWR0Y3QyUGNDdEl2QjJsTTZmX0s5anNmdnNnMWRaaE9kR0Zqb0dZbEU1dmZIZGFSVHlaTEc0bnVsVDBqdTRLMzhCejVCUdIBlAFBVV95cUxQNEpXTV9UNjlrUzQwN0FMOFRhX25hRkFDQUM5TW11RERDbjJCU0w2MU9JR3B1SmNkYnJvZy1VbWFNQ2l0dk9QRzNrWGxwVU5ieXdzQW9BTlc3MzNHMF9ldVJmTUR2NlNpTUlqa1J3cVBaeWJnd2RpcHl2U3JiTTJodWJPNEF3RUhMQ2t4Z0FyU2NSQ1ph?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDZlLS04dnFPaWt6NkRPZkpjbDBWdTdxMF93MjlZNDl3d2NmR0hTeXp3VHo1UkVIT0h6VzlvbkxMRWpyWllmcElUams3dFp2UEZOVkc3VHdaTGlHV0hmUmxTenNXTXVkOGRIaDVCd3JsS2VNTXR3aFZJRTZsZEMtWTRBMXI5eFVWWlRVQ2Vhc2hhOEx2LVozNklaUWlRZFh4dWhHbklybzFNOURFeUgtbDhRQ01GZjl0Q0ZOSnRvblRGcEFUNzVXaERiN0hJZ9IB0wFBVV95cUxNaVhaYVRwRGRBVGJpa3loT1dTR3ItQk1KblZ6aWFacFZIaWNBdzZVcFlZX1JhOFlkTnFBZy1rMHdXazRFZy1rQlFDVmRqaWxfZTBhSnVtTVJpSFFYRmdNVzB4aC1HUnZudWJtOWVRREJHUUV3dkVrT2JZQVJXM3pYTk8xQ0tfamlBcUhfSGZoSHRTYkcyRFZKc3RycFNVZHVXSjdrS05uVG16VHdSQi1qZ3dGanVXeXo2bnRmeWZEcjczSFpSRUhOaEMwZ3VGLUxwWHY0?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONXdLRzMtbmRIM1dKVVJQc0dQMHNQa0VlRVZDUzZrekluQ2VjWEtiSDc5Q1NLVjF0VlVPT1pEc05zZ0MxX2hWTUFfME5vazVuZ1ltdnFuSm5wRllJWjhBQUNoVFZjaU1lYkFUN2RmNlNDUU1VcjZaRHZvQXhVSGxvbW1yYVkzVllBM05yNlh4ZWltUnR6bktONjJGdkxqbXlnU0Z5VFJXajFyd2pudllON1NwZU9YNjl3QjQzTFFJLXlkQVXSAcgBQVVfeXFMT0tsNGlnQVZqTG1BZGQ3a1BLcThPYmk3T3lhdWdJSGJicERCTXdTNFpuTU4tOWVFR29LSU9FbVZUQmswX2l6Q0tRY3ZCZ2VUWmIxeFAzbWEyVzYxNGpUTzgwQVNNTF9EWWtBbHNyemwxYmdwQzdTV2tkeUF4SGF2OUZUR2JzOHpQNkRvS1daaFBqNTZFUW9xRWx4cWZZTXdESS1VZHY2OXc3dlNUMHdxSnhPSTB1aHZCc1pTcEZ5TzFUS19NZmRqb1M?oc=5"
         },
         {
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://www.amarujala.com/bihar/patna/bihar-police-transfers-43-ips-officers-transferred-ahead-of-new-year-2027-patna-ssp-2026-12-29"
+        },
+        {
+          "outlet": "Navjivan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR05ZMF9qa0duWDd0MTRCOHAtdmtIdkkwNWRuZ25vTmFFTm1RY00yb2pQUFI0cmtqM0pONDNWSGM2c2hNQUVxa1k5ZGRPTk9BU3prTWhBZ1pyVE1qaXNGUFFkZVUxclh4cktBUTZzQlh3a2FCajNOVlR6YmNMU3hTS1RWUV8yeVdXVTI3b0stejQ5b3J2OGRTRDByS0LSAaoBQVVfeXFMT3RfWTVkTUZtUF9vRGZBaHhuT3JhWXRyV21seWNmTGdOQjZ4YVY3ZlZwVDJQOUMxVHExYnRoT2VuMHFtaEk3NHRtdFgtM2wwbWFfQmw4QmhjOWszTkNaSXExc0pvc0IwbEJKS1VvcG5xXzlsTFBOdkRfdVhib29UaS01ai1fb2dYQVZEa2k1S3NnRkxMUDJwTVlsYllzaFF5VFFvbXR4RWlhQ1E?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0tPUHRPNDUtWmZpc0ZjTTN5UXRFdHVmS1E4S0JvQ0xnYVFHejdkN2VDV01kVW9OeDRrLVZIQ04zTkFSN3JzVkJ0amlzN1JFZVRjOUhudlFZRm56ZlhQSnNMa0tZQTlJYWl3a09tQWVBQ0FDTHdzaUZrdUN4bldxMDRhQ09Ib2dmVjBzVkVmQlBlRzZFSG92ckNKcmxfeTBjQUhwUUkyY0JoVFMwb19zckNnUWgzZWhvVHhZSlllOGNFbjjSAcgBQVVfeXFMTVdzSXJiZHhsSWhtVGpjWHBBU2JnZU4wUHY1NFgtMi1LenJPTGJXWlRXeEVkUHkzU3h0bjZxcDFmNkg3b2JwRll4U3hhSnZtRkdUTHRNMVh6RDE1VUJTMnRUdEE5YUpnbk1Jc0cyTnlUbzV2LWpHNmFLcVg3RFBiVHEyWUVHUEFmcnRQVC1QNE13STNNUmpJQ1h2aWh5Nk1iTlZBZ29QOEM0VWx6SG9SRS0yU0FMR3FGZFY0ZGs1TjAxSVR3bDZjaDQ?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONWMtUjNTRnpfak5hZ2dfb3VzWUdBNkhPQmc3RzRpVVlpb3czc0RqcFdzeUsxdHBQNkROZEM0djAyazJwT0JDT3U3bFZ2ZzlPUGstdFJvTmJkQUZ0NkwwbzJ1dUdpUmp3TTFraml1YS1ibzJhSXQ3QmtfZnpSWUxiN2lZRmxVa0U5SUdJUXM2R2xCalY4NlNoSEw2MVkwSkUwc2lEYVVTYks0TWlTVkdNZDhuZ0UtRy1KNEVOMzcyOTJyTWMxOGV1cnVYQkPSAdIBQVVfeXFMT0FQQzBIazI0My1TdFV0bUlQZU1VMDFxZjFNaTdadUU5cEhNb3pZQks0bDJnZVBUMlo0ZVpCVzZ1Wm1PYUMwOWY5WERVZFFBV1ZiRHZYbXlhejNLNXk2Yi1vNEp2MjlSc2NMSzhKZlJVVGN3Y3hod1FlRjRoMGJCbFFzQmpBMzdlazRnR0xWUUhSME9vekEyUzBkdWtqZHFnWVl3Q2tJZWFCakNtVVA3cml3cElMb0FFdHExckZjTElIWS1NU19FU1NMcXNXcXJmZ0R3?oc=5"
         },
         {
           "outlet": "ETV Bharat",
@@ -503,16 +545,6 @@
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbHhIb25WdHNIelNMemJXNlVNYnpwZi03alFHWlBRR0ROV2huU1NNU3lxbDhWYk54Y2xjTHNsYWUyOFdqSVprR21jTzBvYUpzRnFrbWhmdnAwYWhhWnpxMjdYZ205VDhzSDVFbmU2alpVeEtoSU91RWZ3Z2dyRVhPS3JRbk9fRDBaS1FKdDdrbjZpOHBVRTdxTmc3dTJ0XzItS3l4VUxXLWw2T1FPZ3lQbGxEWjdXdENmNm9HN0FXY3RKNVFUTmUwZmRlY0lDck1LNWpKdkJibEp0bTZhSXRhS3phUTl5eUVyNnpQQmFlSVptZUluWnJvedIB_gFBVV95cUxQSDlJVDNXLWVZUTgtSklsUzVFVU5jYkh5MEE0cWdLY0ExU0hiMGkxc3ZmbnQ4OTVOTGR5dHlLaFFfTjhtc2RoeGZjTzJ6em1abU9Qbl9DcTQwd1dIQmxGLUljQTBWOF9ON0k0ejEtVWpMaFZRU3pYSWY5MlByZzJFUE9DLVh2Q3BBNUJDa3IybGh0VkdDUHphaGNhNXJmd3cydmV6d0ZKMnRzRlpQYnAycDAyR3hPRk9NbW1jekJEbXBIZ3Y1ZDFBckFMQVloLWJ1NExCQXUxRW4zSkxaSkVrQTd4X0RnRFh0bVpQVmdoQkZTcU9jVWpOYkRsSXlTUQ?oc=5"
         },
         {
-          "outlet": "Navjivan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR05ZMF9qa0duWDd0MTRCOHAtdmtIdkkwNWRuZ25vTmFFTm1RY00yb2pQUFI0cmtqM0pONDNWSGM2c2hNQUVxa1k5ZGRPTk9BU3prTWhBZ1pyVE1qaXNGUFFkZVUxclh4cktBUTZzQlh3a2FCajNOVlR6YmNMU3hTS1RWUV8yeVdXVTI3b0stejQ5b3J2OGRTRDByS0LSAaoBQVVfeXFMT3RfWTVkTUZtUF9vRGZBaHhuT3JhWXRyV21seWNmTGdOQjZ4YVY3ZlZwVDJQOUMxVHExYnRoT2VuMHFtaEk3NHRtdFgtM2wwbWFfQmw4QmhjOWszTkNaSXExc0pvc0IwbEJKS1VvcG5xXzlsTFBOdkRfdVhib29UaS01ai1fb2dYQVZEa2k1S3NnRkxMUDJwTVlsYllzaFF5VFFvbXR4RWlhQ1E?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONWMtUjNTRnpfak5hZ2dfb3VzWUdBNkhPQmc3RzRpVVlpb3czc0RqcFdzeUsxdHBQNkROZEM0djAyazJwT0JDT3U3bFZ2ZzlPUGstdFJvTmJkQUZ0NkwwbzJ1dUdpUmp3TTFraml1YS1ibzJhSXQ3QmtfZnpSWUxiN2lZRmxVa0U5SUdJUXM2R2xCalY4NlNoSEw2MVkwSkUwc2lEYVVTYks0TWlTVkdNZDhuZ0UtRy1KNEVOMzcyOTJyTWMxOGV1cnVYQkPSAdIBQVVfeXFMT0FQQzBIazI0My1TdFV0bUlQZU1VMDFxZjFNaTdadUU5cEhNb3pZQks0bDJnZVBUMlo0ZVpCVzZ1Wm1PYUMwOWY5WERVZFFBV1ZiRHZYbXlhejNLNXk2Yi1vNEp2MjlSc2NMSzhKZlJVVGN3Y3hod1FlRjRoMGJCbFFzQmpBMzdlazRnR0xWUUhSME9vekEyUzBkdWtqZHFnWVl3Q2tJZWFCakNtVVA3cml3cElMb0FFdHExckZjTElIWS1NU19FU1NMcXNXcXJmZ0R3?oc=5"
-        },
-        {
           "outlet": "Patna Now",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kTUZEN2ZZN0I1T0tpdGRHSFUwa3FiRl8wX2cxQWgybVJvdHg3NjVyQ2dPZXRDVzVpZUc3YlBCRjNDMkNad0N2a2hmZkRteTl6OHd1TnRTTQ?oc=5"
@@ -527,7 +559,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-30 09:14 IST",
-      "brief": "बिहार में 43 IPS अधिकारियों का तबादला: पटना समेत कई जिलों के कप्तान बदले; जानिए किन्हें-क्या जिम्मेदारी मिली? इसे 9 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और ABP News शामिल हैं।",
+      "brief": "बिहार में 43 IPS अधिकारियों का तबादला: पटना समेत कई जिलों के कप्तान बदले; जानिए किन्हें-क्या जिम्मेदारी मिली? इसे 9 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Amar Ujala शामिल हैं।",
       "image": "images/43-ips-amar-ujala.jpg",
       "image_kind": "photo"
     },
@@ -560,44 +592,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "amar-ujala-7435d6",
-      "headline": "बिहार: आज उत्तर बिहार में घना कोहरा, पांच जिलों में ऑरेंज अलर्ट; पटना में नए साल पर बढ़ेगी ठंड - Amar Ujala",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Hindustan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObU1OMFhBVVFFeldVekNOd2xfaDRwNm92c0g1cjlHbnhDbklRLXR5ZmcxQVlER19QLURta1NMTkhGSFJZbFdzREJFbVg2b0l4ZVFsRmdOUXpUYUp2UExjemRGcS1rS0NBeFBVVEwwWl9Pa054T2VKOU5sQWtVN3VWNzZ3MjctU1VFWDRQNDd2MTRJVF9qLUQzLVNLZjNvQTNhOW9HWmFNN0dTdFoxaVgweHpMV2J0ekMxSTdwTXBxMHJXS1RoT3hkdkx4N2pmZ1VfNHRnTHc5U1R2NHVjeFdTNko1dHhfaFZGNTJDSTBUa3hrNm5JZnlIWVBVd9IBgAJBVV95cUxOWFY4QWdhbmota2ZRQVh6VGFxMFVtYVE4MmtvcURNVEVBRHkyaGlwaEI3OUxXd081QjJuOXAtbE9oUXdwblhRQ3N6NHI4MzJqVVZVci1GLV95MXVOZ3pNOTN3N0RUbkFieF9Oam9VRmdZcW9YUGh1aXNTZS1GQ3AwSHJTWEx4Q28yT1lrZGs1NmRGR003SlhEX3l2aEV0eU9RdXk2WkJQbk5meUdUT2NvbG5ReVF2YkduUXVCYnJzOWl0ejF0THFyTHNkeXhjQXdvZlVCM0pJb3k2SmhtS05CT2V2U0QtMFpzenRMZ1Yxb0Q0NThlNVRHUzlfMmk5OHpJ?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdTlEOEx4MndSUmc1MnVzUjVrM2JDcWFNLVViLWtjOXI2eFE2eHpUUHhQbzFUY05DRkxMSjFKaUh0TG9Ic1d5Qi1xby1URXBoMGpmbUJoX2VxLWM4eUtXVFVJNXVQbHFoaW93T1RXRUtxWWZZSl8xS01IRUVSOHVJMTBReENWal9iN3JXZlBmM2pVaE9qLW5hZGxXVC1DdFA2REpNd1pqUFlpUVNkVzQ4YUNBX2tFN3RnWWJOTDE1ZGRMZ9IBxwFBVV95cUxPQXZnQ3JSU1c5QnpVUlRCeEpWX3NQanF2Y0VTSVllUWNRYldkOGV0TTdIaHVqZmxzWlVqUFZLaFZQNm54V1BqdV9jejVSRzQxU2VuN2std05aa3lwRmlmSnJ3X2xEVENZcHAwYTd4ODJRRngxNGQzWnJBeGJ5T2htWXBDay1POGlWUmRPY1VNemhsMmZsaUxicmNQYXRibFhlVHhkT1FBOFJoLW10UWJzNFpLd1RpTExRZjBtX1VSOWtpZFpOcVRJ?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMWZFOWRVOFcxUXQwb0NxV1N4LW40dlZCbWZXNXdFamV3azBFS3FnZmU3a1NqZ0R1WG5KQVd0Tkp3TjFGRHJtQXZDZTZydk92MVdSSXpLN0l2TjRJVE9QMnoyNTFSRGNPM252aFdYMnNlbm14bHdEVHlZNzdSY0ltSUIzVGdHcEFkY1B5UE4zVUQ0UE50U3VTeHFIbTJ0bzZsYS0xY2pvRTQ4QXRBQmcxSnA3RWNDamRhc1JxWjUzT0ZtVlZBNFVyUUlzVzVmZUNkMUJtOHBJQUw5aWRHZmfSAc8BQVVfeXFMTVk5aGpRekpSREZCYmsyZVZEd09VU2RGZWVlbmVHZTF0QjJhb3pUY3YxeWZQMWZHYlpZQU1Ma0JHRHpkV2twWjdDdFFyWGlBZEZwaEM5MEh6RWZ5WXV4bzZnb0FmemFsaXFUVnYwR05kRE10UWh6Z0dOeUVudzFBUkVkck94Y3paNmlmM2ZJcDJlZ3VyODVYLVRjdmJjcnNTYWlJV2dQWU1ZTkNnLWlNZjMwT0M3RDB4aEJkMERMYVRvMnJFbEpzeTVheG0zWGtZ?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/patna/dense-fog-warning-in-north-bihar-no-special-alert-for-patna-and-south-bihar-2026-12-30"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-30 08:34 IST",
-      "brief": "बिहार: आज उत्तर बिहार में घना कोहरा, पांच जिलों में ऑरेंज अलर्ट; पटना में नए साल पर बढ़ेगी ठंड। इसे Hindustan और Amar Ujala ने रिपोर्ट किया है।",
-      "image": "images/amar-ujala-7435d6.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "4-jagran",
       "headline": "बिहार में बदलेगा मौसम का मिजाज: कोहरे और बूंदाबांदी के साथ होगा नए साल का स्वागत, 4 डिग्री तक गिरेगा पारा - Jagran",
       "summary": "",
@@ -607,9 +601,9 @@
       ],
       "sources": [
         {
-          "outlet": "Prabhat Khabar",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUJhd3VTcXFrRU9mOEZGdHMybHJyZm1PWlNBOXRfdHdQUnNoM0xqZnozdF9MTDBsc1hldFpWNmNMaUt5Ylg0c3JKdXpaLURtZDhjNWxScGpJRHFRTWNsVXpqMlRYdnVZd0NhTlR4VmRNdGJ2Z3oyY3RuQXVjZ0hWS3l0cmk4OTYwSjlqajNLNUxwTkZOdHFfYWs2V1hvZUVKV0h1WmUyT3lwS29ZRUHSAbMBQVVfeXFMUGFnMWZhMF9ReTh6TkhLM1hCQjlaTzRsTU9tWkVKa25Mc1NXeVdfNU0yTXpVRUZRd3kzbURPNGFCcGNkMHc2ZUFpaGpoR0dPNlNkWVhpckJGN3BpMGpid05DbUN2eHN6VXdGZ2N2RFh3LWJ4RWN4MmprdXZxTmpscWNSbTVXOHhhYVFHS2R3d2E0dlY3ZTFkZGw5QndxTHhiRllHSjMyR1VxeDFLOXZlMmQ1R1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHAwNUZncFJrdEtuLTR5Y1JacGNOOHdsdzBBVkIyNE94MzhwVEZoUnJSSjhDaDJ1OHdYZ21HVGx6VTczUUxaMHVYLUNvMGFXZU5KY2FVRk02RUxBX1VNbXNER29FMzdZaHpGSjVzbGlKOFpfN3JSSnhrRUkwckN0SHBXOVVxQjJFcmgwLVBoWmdzTFZaZkxyTFlCZzN0Rlh4azFSalVnOHQ0VkFVN0k4dlZFdGhqVndMbTBOWA?oc=5"
         },
         {
           "outlet": "Jagran",
@@ -617,16 +611,16 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1Q1SzdmU25wZjhMRVlnbHpyWDRuQlRSNUtaS2pEMUJQNUhPQ3Axbmg4LURkaHkwSzh0T2tkc096SEZOUzgxV0d4elJ4Rk1KRm50bVpOR0h1c0RDaHZGdFBLTkNrVGJVRFRkNldubE5pYXpTSGxDeExXenh4ekJvYk9kenI4YXhqbUlYOWI3dDNFMFRfc1VzUzFwZTZROE14SFUwUXRGMkxaR2ZwUDAyeW1HMFRFb2J1VUE?oc=5"
         },
         {
-          "outlet": "Jagran",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHAwNUZncFJrdEtuLTR5Y1JacGNOOHdsdzBBVkIyNE94MzhwVEZoUnJSSjhDaDJ1OHdYZ21HVGx6VTczUUxaMHVYLUNvMGFXZU5KY2FVRk02RUxBX1VNbXNER29FMzdZaHpGSjVzbGlKOFpfN3JSSnhrRUkwckN0SHBXOVVxQjJFcmgwLVBoWmdzTFZaZkxyTFlCZzN0Rlh4azFSalVnOHQ0VkFVN0k4dlZFdGhqVndMbTBOWA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUJhd3VTcXFrRU9mOEZGdHMybHJyZm1PWlNBOXRfdHdQUnNoM0xqZnozdF9MTDBsc1hldFpWNmNMaUt5Ylg0c3JKdXpaLURtZDhjNWxScGpJRHFRTWNsVXpqMlRYdnVZd0NhTlR4VmRNdGJ2Z3oyY3RuQXVjZ0hWS3l0cmk4OTYwSjlqajNLNUxwTkZOdHFfYWs2V1hvZUVKV0h1WmUyT3lwS29ZRUHSAbMBQVVfeXFMUGFnMWZhMF9ReTh6TkhLM1hCQjlaTzRsTU9tWkVKa25Mc1NXeVdfNU0yTXpVRUZRd3kzbURPNGFCcGNkMHc2ZUFpaGpoR0dPNlNkWVhpckJGN3BpMGpid05DbUN2eHN6VXdGZ2N2RFh3LWJ4RWN4MmprdXZxTmpscWNSbTVXOHhhYVFHS2R3d2E0dlY3ZTFkZGw5QndxTHhiRllHSjMyR1VxeDFLOXZlMmQ1R1E?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-30 08:18 IST",
-      "brief": "बिहार में बदलेगा मौसम का मिजाज: कोहरे और बूंदाबांदी के साथ होगा नए साल का स्वागत, 4 डिग्री तक गिरेगा पारा। मौसम से जुड़ी ख़बर। इसे Prabhat Khabar और Jagran ने रिपोर्ट किया है।",
+      "brief": "बिहार में बदलेगा मौसम का मिजाज: कोहरे और बूंदाबांदी के साथ होगा नए साल का स्वागत, 4 डिग्री तक गिरेगा पारा। मौसम से जुड़ी ख़बर। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
       "image": "images/4-jagran.jpg",
       "image_kind": "photo"
     },
@@ -731,7 +725,7 @@
       "image_kind": "photo"
     },
     {
-      "id": "dainik-bhaskar",
+      "id": "dainik-bhaskar-6cdda9",
       "headline": "पटना- लोहानीपुर में एक मकान में लगी आग: धू-धूकर जला मकान, फायर ब्रिगेड की टीम पहुंची; लोगों को निकाला गया ब... - Dainik Bhaskar",
       "summary": "",
       "date": "2026-12-29",
@@ -755,7 +749,7 @@
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-29 22:03 IST",
       "brief": "पटना- लोहानीपुर में एक मकान में लगी आग: धू-धूकर जला मकान, फायर ब्रिगेड की टीम पहुंची; लोगों को निकाला गया ब... इसे Dainik Bhaskar और News18 Hindi ने रिपोर्ट किया है।",
-      "image": "images/dainik-bhaskar.jpg",
+      "image": "images/dainik-bhaskar-6cdda9.jpg",
       "image_kind": "photo"
     },
     {
@@ -825,7 +819,7 @@
       "image_kind": "photo"
     },
     {
-      "id": "amar-ujala-c99564",
+      "id": "amar-ujala",
       "headline": "बिहार: लालू यादव के 'हाउस अरेस्ट' पर प्रदेश में सियासी घमासान, मंत्री ने कांग्रेस को मनमोहन सिंह की याद दिलाई - Amar Ujala",
       "summary": "",
       "date": "2026-12-29",
@@ -854,7 +848,7 @@
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-29 17:12 IST",
       "brief": "बिहार: लालू यादव के 'हाउस अरेस्ट' पर प्रदेश में सियासी घमासान, मंत्री ने कांग्रेस को मनमोहन सिंह की याद दिलाई। इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
-      "image": "images/amar-ujala-c99564.jpg",
+      "image": "images/amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
