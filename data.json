@@ -1,12 +1,45 @@
 {
-  "generated_at": "2026-12-30 02:28 UTC",
-  "generated_at_ist": "30 Dec 2026, 07:58 AM IST",
-  "story_count": 60,
+  "generated_at": "2026-12-30 02:58 UTC",
+  "generated_at_ist": "30 Dec 2026, 08:28 AM IST",
+  "story_count": 63,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
-      "id": "43-ips-ssp-sp-news18-hindi",
-      "headline": "बिहार में 43 IPS अधिकारियों का तबादला! पटना के नए SSP बने कांतेश कुमार मिश्रा, लिपि सिंह बनीं बक्सर SP; देख... - News18 Hindi",
+      "id": "4-jagran",
+      "headline": "बिहार में बदलेगा मौसम का मिजाज: कोहरे और बूंदाबांदी के साथ होगा नए साल का स्वागत, 4 डिग्री तक गिरेगा पारा - Jagran",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "weather"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHAwNUZncFJrdEtuLTR5Y1JacGNOOHdsdzBBVkIyNE94MzhwVEZoUnJSSjhDaDJ1OHdYZ21HVGx6VTczUUxaMHVYLUNvMGFXZU5KY2FVRk02RUxBX1VNbXNER29FMzdZaHpGSjVzbGlKOFpfN3JSSnhrRUkwckN0SHBXOVVxQjJFcmgwLVBoWmdzTFZaZkxyTFlCZzN0Rlh4azFSalVnOHQ0VkFVN0k4dlZFdGhqVndMbTBOWA?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1Q1SzdmU25wZjhMRVlnbHpyWDRuQlRSNUtaS2pEMUJQNUhPQ3Axbmg4LURkaHkwSzh0T2tkc096SEZOUzgxV0d4elJ4Rk1KRm50bVpOR0h1c0RDaHZGdFBLTkNrVGJVRFRkNldubE5pYXpTSGxDeExXenh4ekJvYk9kenI4YXhqbUlYOWI3dDNFMFRfc1VzUzFwZTZROE14SFUwUXRGMkxaR2ZwUDAyeW1HMFRFb2J1VUE?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUJhd3VTcXFrRU9mOEZGdHMybHJyZm1PWlNBOXRfdHdQUnNoM0xqZnozdF9MTDBsc1hldFpWNmNMaUt5Ylg0c3JKdXpaLURtZDhjNWxScGpJRHFRTWNsVXpqMlRYdnVZd0NhTlR4VmRNdGJ2Z3oyY3RuQXVjZ0hWS3l0cmk4OTYwSjlqajNLNUxwTkZOdHFfYWs2V1hvZUVKV0h1WmUyT3lwS29ZRUHSAbMBQVVfeXFMUGFnMWZhMF9ReTh6TkhLM1hCQjlaTzRsTU9tWkVKa25Mc1NXeVdfNU0yTXpVRUZRd3kzbURPNGFCcGNkMHc2ZUFpaGpoR0dPNlNkWVhpckJGN3BpMGpid05DbUN2eHN6VXdGZ2N2RFh3LWJ4RWN4MmprdXZxTmpscWNSbTVXOHhhYVFHS2R3d2E0dlY3ZTFkZGw5QndxTHhiRllHSjMyR1VxeDFLOXZlMmQ1R1E?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 08:18 IST",
+      "brief": "बिहार में बदलेगा मौसम का मिजाज: कोहरे और बूंदाबांदी के साथ होगा नए साल का स्वागत, 4 डिग्री तक गिरेगा पारा। मौसम से जुड़ी ख़बर। इसे Jagran और Prabhat Khabar ने रिपोर्ट किया है।",
+      "image": "images/4-jagran.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "43-ips-ssp-1-dainik-bhaskar",
+      "headline": "43 IPS का तबादला;कांतेश मिश्रा पटना के नए SSP: अनंत सिंह पर एक्शन लेने वाली लिपि सिंह की फील्ड में वापसी; 1... - Dainik Bhaskar",
       "summary": "",
       "date": "2026-12-30",
       "topics": [
@@ -34,18 +67,28 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXpRX3Bra1lSRlltdm5LcURyOEdkSFUySmw5Z0lTNTRPdjlKMTZGT3ZXb1NBNU9lcnp2bS0wdzhfZUJfTUdkTkJzX2NsV05nb3MzUGdOR2JhODVZMHlhZ2d4RU5teVN5d1Y1VEpXdi05bEMybVNyWFp4cDhfekY2T25kcHdKX1lEdi1tNVRSbjZaNk9EemlNU0JBaXNuMUdNWHdJU1F6bVA4YW5ZNGlUNkFaQURzMkJ5R2fSAb8BQVVfeXFMTU9tQWVXY0pRMHIyaTJMNk1FUTB4TVFWTm45MnFBWENzLUJYaWFfdkFDZWhXVzFxdHFnZ0p5aGFXZl9oZnlwX2RZNHhIMGV5bW96cW96ekdKbU90bXpIU2xFLVIzckVEalRTNEVFazVtZGVzcVhKM04xbGlGd3FKMllrd0ZYRGNNS3AtcVI5UEdkc1h6cWJxaGVvSEQzYmlRSVRkTnU0eDllMjJpSWN6LVZXaS0wc05HM2FkRlVXNUU?oc=5"
         },
         {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOei15ejBleDJDRnJwVUUxR2FTTkxHd3B2QU9DVEVfSkVYRWVOWWtsN1VlVHVQdGRqdExOZDNBaE9xTFY3R0JGNWhzTlUyV1BXVDNLUzJCLS04WTBWR082ZUFFYVZKcVE3am5NdWRFTF9oQzZPV0ZoNHNiaXRPSTdZR3lKNERoLTNrUzBSOGhMeU1hUUpqZHQ3VWoyRGxBcV9uYURLS1pqZGdXLTEyQWVqV3U5Q3ZrWnh0dUHSAboBQVVfeXFMTnoteXowZXgyQ0ZycFVFMUdhU05MR3dwdkFPQ1RFX0pFWEVlTllrbDdVZVR1UHRkanRMTmQzQWhPcUxWN0dCRjVoc05VMldQV1QzS1MyQi0tOFkwVkdPNmVBRWFWSnFRN2puTXVkRUxfaEM2T1dGaDRzYml0T0k3WUd5SjREaC0za1MwUjhoTHlNYVFKamR0N1VqMkRsQXFfbmFES0taamRnVy0xMkFlald1OUN2a1p4dHVB?oc=5"
+        },
+        {
           "outlet": "ETV Bharat",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0VTeWJRNXA4SHpvcXBDckZfSUM3YWNRaGZWRnNhV3F2a1REcERLc1ZCNWNGRFRlc2lUUlNCTzBQWVpucXdmOFJRdEp2UjN5eDhJcU4weDExVVdNdUN2a3N5M2RPeHdBMTNuVWMweGJ5UVR0V3NXUmc4THJYMUd2WnV2NHdxcWhGN21VNEdtNFlSckY5cDhxT3BBZDcxRmtNOHNLNzd4dlJXQ1RK0gGyAUFVX3lxTE44c0hYSnVjdzZmYmRxVWlPbGJxTEpnQWpVTjVvNmRqY3VnaTM5QTVhOEVtbHRoRnZnQlVmbHpEeGNHU2lPVGpKYmxmdUozRnpsLWRfcllHTVZ2WmRUSG1QcjF2QmhTYnVKWXZ4OGM0c2thTTlYLWpLRnFGVU5GOUlNckVZWjlnZmJxQlZKRk9Yc1ZWbTV5ZW5GRTRSNWltN1dPR3ZyeHZxM1pHdTgwT1kyanc?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSC10RHMwX3FwUTN6OWJtenNma29XT25YUDRSRml3ZjlTblZUenE1UlFnUXZiU1lfdDBWS3FwMzdudmNtYndsREMteldZZ250TW9TeUM3N1E2U290eVNRdkhoYVowZkpFZlF1NnNES2FSU0swM3JLM3RtVllIeWg2ZHhSTVBwNnFpNWhNVXk1ZWdHVXJMZ19KcloxZ1BuX0dWaWJEVEZ6TUZicldjS01nUzdIOWE2NFXSAbwBQVVfeXFMTzUyTzdsM0c2dGdPR0ZwVHhKNHZBbDFwTjZ1a05kTTg3c3NLLWpIZjNmcWRQQjcyWWtNSmRuY0tOajZkb2gwYXptd18tOWtEZmcwazlZekhrN3ZoRDhPeXZYUExlZm13VTBFRTljQ1pLbE85MUtoQ2Z3ZFVnUko5QmQzdElCZVhITlhDMXFYdWNjN05jWTBJbGU5Mi10UnZTMjNLZGpQcmVyYnl6RnlOeXI5MWh6YldXQ05DenU?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-30 07:14 IST",
-      "brief": "बिहार में 43 IPS अधिकारियों का तबादला! पटना के नए SSP बने कांतेश कुमार मिश्रा, लिपि सिंह बनीं बक्सर SP; देख... - News18 Hindi। इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और ABP News शामिल हैं।",
-      "image": "images/43-ips-ssp-sp-news18-hindi.jpg",
-      "image_kind": "photo"
+      "latest_published_ist": "2026-12-30 07:50 IST",
+      "brief": "43 IPS का तबादला;कांतेश मिश्रा पटना के नए SSP: अनंत सिंह पर एक्शन लेने वाली लिपि सिंह की फील्ड में वापसी; 1... इसे 6 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और ABP News शामिल हैं।",
+      "image": "images/43-ips-ssp-1-dainik-bhaskar.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "43-ips-amar-ujala",
@@ -59,7 +102,12 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUF9uOGQzblNvM2tGV0xjWkcwa0w2RTVOVVhoUkV0OFVGNjZacVdPUWNGUkw0SE5raVRNVWx5dzJnaGNjdGR3ekJMbHc4Wm5HbWV0bG1SUmszRDhQNlFOUDVGU0ZpQThfc3JHWmZpQ1dmX3VQeTlnODc0QmdBcjBVaDdDWmlaRWt1YmVKRF9rYnZ6ekRpVldnQmtBVHo0WkFzLXJ3YXdMbUZRZEJLVlE3WFdqYk1OSVJ2MnY1b053UHZhVlHSAcgBQVVfeXFMUEJlUnFBTWtzMVAwdk00bi02TEtLWXNmeDNqN3lBVWEwVlVhcmJnX2xwd2F4YkF2U2ZHNmVUSWl0MEpqM2ZrRVhxSGozbDgzNFhnTlBXbjNxOXZZOVQwQ3U0OUMyYWs5RENLanFsVzFNM3JxclZNQ05JRmZHWUxHUGhadHN6eHg5TTVEbWlWYmM3MlR3cy1OYU5zUUhGUGJ4TG01bXVkX3BLZ1QtdURaUVgxelNYeU4zSjlWYng4UnM0UUxZZzlON1I?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUY0QjVmcXVTbXZfUHhaUjlRWUwwX0xjbmxzQnRDZGFPYU1iWUMyWUswZFpsWVhweGtENmxiUGRSX3VGVlh5MURSRGZ6a2RoNXdXYnBaLXdJNjJkaGxMZzdzYzFCTm9IZm9mRG9JZXB1WkdYYWtyRGNnOXhveHl5ZEVNSTVyVG5wdll3akRDN2I2UU9UMkRSd09lbXZBZ2pnZlg4RElzaUtSbDM1TkNXRXNLdmFKZ9IBuwFBVV95cUxPMHZEWWJfU1lJVWEycFh0Z0ZXLUJKT3ZVZ0RHcWRQaVZfOHhxdEpsYnE1Z0dCdUdmdllNOVZ0TzNzOWxucDZnczN4N2JSRXlQYkprcjBrWmZhSV9JR2hDR0x1UWY1LXhWUEZ4Tjh1eTNTOVJfYVc3c1NsbHVvOVlvcFVwZ3VZNk5pdTVIUDZ5ODAyd3NwTVhXSWM1eWIwT3p2dVlGZ2pHZDhaNmxiRzJIakhZdmpQV2tkNFhn?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0wzLWdLdU4yNU00WWFQa1dYQ09JTDk5ekRBNmhiQU4yNEVPVG5LWXgzNmt1NmU4aXlWT05fVjV5XzdRVjJydnIxZ1M4ZWNxcnhnOXB6TkJxOG5IejNmNXRCNmVZNDFLUUVrNXpSNHJWS2U0Q0dpd2owMlFjbUhUamx0SC1mMDRQNXFNdGdITmtNbFhwbXozQXJVcjlCU2NsSmU40gGoAUFVX3lxTE44RlRHRkRfTzlCRExMa0RGdGhvYm52TVBXb29vTTg4S2xQQ1hDcEFzRWtHYXN6ZlZKaDE5OHgzNTU1T1RONHVQbXVLTEVkSTR1OEJDWjBlaWFuRTVZb3pQZWxpM09XcVd5cUhMSkxRSGlKYXpQdkd2d29hUlp2ak0yeHUzblpKZ3NhLXhFcWpDanMzSTNDSHFsY3hIUE9PRTZWOTJwc01Obw?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -79,27 +127,27 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYzdxa1ZieVhfMkowLWZvYTBtSUh2LUswVF9xRzVrTUZ5bVU5VVJnYXJqYnBaUXFTRTUxbzJrSnJ5SUpBUlJSbzB6UjQybk11VVN2aW1pamY0akZIUUc4am90OWJJVzgwS1kyNTJmM2M2VklDajlkRXV6Zl93QTdmWXI3eDd5dkRlZVZwYUZOU2pUYjRwVlE4RV9JOVI2MHl4emhBQjlBcVdwZ0F6cDhORnlDRWhFZXhDdUx2V2M3SjU0RUFEd3liNWZsTzU3SzlIaFJwMUYxNNIB3AFBVV95cUxOY0FWcWFSNmRMOWJQeUx5azVvUlhMaExWMHhnY1lKLU5EY2p5OWppMndwVzFUSU1WMjhHYUFyWlloS3UyOXZzM2oxcXNRYTBvLUJ6UW5SazMxd2d6WUZhS1B0Sm1Tejhud2hsVGpkX2VGNTQ0U2lYTmtsOEY0aDA5UWc2Y2phdnhoWEk4TEIxMjM2MEswT0lzWFBUb3FNa0htdUlOdHItc3NmekJJZjRkelNqOFRQNGZxYy1Sc0JmSU4yb053V2tySGZiQ1ZkZUZQTUkwbkJGYXY1QldQ?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHZBaHVVckNmV3YyY2h5OUthQjJQYVh5VnNmODg5QXBPSkViVlBLVjR1QnVlNlI5MGpzazF6YTRBUU52TDNieEZpTmZRN1h0b2RJREdCLUJkYXNlTFE4Rk5kSHZGQUREb3ZKQXp4WnhUMFNRNUNSOGVfRW5iQkpwV2pzNV9pVF94MFZZQ0RGNXRCdkg3SGZKZ2QxeW9YZDZuejJna25wdkFaRU3SAbABQVVfeXFMT1l1WFhYS3o2c3BEQktnX0JiZzRjdlF0MHUxeGZrLWlKSVNqV0IwbEdZY2pfemtoeUFUYWxVbzE4b1VFUjJzMU1NT1RtNWZ4RWs5VXdpc0NjZ21LbG5XVGdodndhRHBpc2R5YUxVeVNIazhyc3F2cjBOUWJsU2VpaFVqZ1VWZF9RMWtMSWt1WnhBcVQ0WTdGTXB4S2F0cHNlbmJNLXRQUHZBa1hlOXp1U08?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUF9uOGQzblNvM2tGV0xjWkcwa0w2RTVOVVhoUkV0OFVGNjZacVdPUWNGUkw0SE5raVRNVWx5dzJnaGNjdGR3ekJMbHc4Wm5HbWV0bG1SUmszRDhQNlFOUDVGU0ZpQThfc3JHWmZpQ1dmX3VQeTlnODc0QmdBcjBVaDdDWmlaRWt1YmVKRF9rYnZ6ekRpVldnQmtBVHo0WkFzLXJ3YXdMbUZRZEJLVlE3WFdqYk1OSVJ2MnY1b053UHZhVlHSAcgBQVVfeXFMUEJlUnFBTWtzMVAwdk00bi02TEtLWXNmeDNqN3lBVWEwVlVhcmJnX2xwd2F4YkF2U2ZHNmVUSWl0MEpqM2ZrRVhxSGozbDgzNFhnTlBXbjNxOXZZOVQwQ3U0OUMyYWs5RENLanFsVzFNM3JxclZNQ05JRmZHWUxHUGhadHN6eHg5TTVEbWlWYmM3MlR3cy1OYU5zUUhGUGJ4TG01bXVkX3BLZ1QtdURaUVgxelNYeU4zSjlWYng4UnM0UUxZZzlON1I?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjFKcEVNNjRXSUlremFpT2Fwa2g1VHkwNjdfRTZDY3EyTk1oak1ZYmJjdXptUzN4R2tVMFUwcmo3OVByMkg5X0VSdWR0Y3QyUGNDdEl2QjJsTTZmX0s5anNmdnNnMWRaaE9kR0Zqb0dZbEU1dmZIZGFSVHlaTEc0bnVsVDBqdTRLMzhCejVCUdIBlAFBVV95cUxQNEpXTV9UNjlrUzQwN0FMOFRhX25hRkFDQUM5TW11RERDbjJCU0w2MU9JR3B1SmNkYnJvZy1VbWFNQ2l0dk9QRzNrWGxwVU5ieXdzQW9BTlc3MzNHMF9ldVJmTUR2NlNpTUlqa1J3cVBaeWJnd2RpcHl2U3JiTTJodWJPNEF3RUhMQ2t4Z0FyU2NSQ1ph?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3pCVDFFZUZnQWNqN19LRDRwQzd2NGNvN3hNVUtfS2tvSkVsUk1laENtYnM4aDJhVDBzWG9keHRiSzRVdGFtNWpGNi04bEVseHIyckF1RFhzaDdCUU1ZTjQzWG52NEZkU3V6V2JuckdCZHAzbm5aRUpnSDRvSktkYjU4N1ZlMHRIWjBiQnVfbk52a0hGSkRGTVZNdndFRDJqVmJleVZxVDNjZDNuU1lidUFZdzhGYThV0gG-AUFVX3lxTE5Ea1FRYTBKTXpWY3JaU3dvRk9RWEtZUXdCQnI4OVdtLUJjTTJBN2gxTVM2SGxQUU1rOU5vUlFQOG1YbWpVT05aaVZhelZmc2U0aWE1TmJqQlJFNlY0SmdQWW9DaVlPV0FSc0JZb1pLWGEyRU0yRDA0VlQ3UTRNSmxlZGVGMmN1SnFtdC1qRlp4NFRmanFVS2ppQW9IZmFYMExrN1FMOEdpUXdia0E4cUpOaXhyYnFDbEhoS1RVQmc?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0wzLWdLdU4yNU00WWFQa1dYQ09JTDk5ekRBNmhiQU4yNEVPVG5LWXgzNmt1NmU4aXlWT05fVjV5XzdRVjJydnIxZ1M4ZWNxcnhnOXB6TkJxOG5IejNmNXRCNmVZNDFLUUVrNXpSNHJWS2U0Q0dpd2owMlFjbUhUamx0SC1mMDRQNXFNdGdITmtNbFhwbXozQXJVcjlCU2NsSmU40gGoAUFVX3lxTE44RlRHRkRfTzlCRExMa0RGdGhvYm52TVBXb29vTTg4S2xQQ1hDcEFzRWtHYXN6ZlZKaDE5OHgzNTU1T1RONHVQbXVLTEVkSTR1OEJDWjBlaWFuRTVZb3pQZWxpM09XcVd5cUhMSkxRSGlKYXpQdkd2d29hUlp2ak0yeHUzblpKZ3NhLXhFcWpDanMzSTNDSHFsY3hIUE9PRTZWOTJwc01Obw?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHVuNUJCWDZHLWtPWHNJRUVlbFhjT005UVJOTVlnZTZCTWJwaFJDWlAyTFFHTVF4QVpuaDNJWWUxei1oRjJXMVB3azVlU3J1blVqakc2QjB4UkljWXpRYll0WTllSmJ1SWdmaWJYaTI3VjMzZFZmMUowZlk1ZDFDU09NN3Q3RnBMUEhrS2hhRWM5LXZRLWN4Wk1QV0dqWlI5RnE1ZFZsUUY0a3VLa1ZTSNIBtgFBVV95cUxQOTdXZFZacXZ5Z2dmVk1TTjR3TVQweHhUcG1RTFVXVUY3enhYVk82eHB3MElmS1AyS0RLQ0QwQzV1bV9XRjZlU0hheXF4dnpTSGlsNTE2RFJUc2pLMGQ3YUFoUWVpTjR0SWhSOU5nMVlXc0FJenNGZlV5a0M1eGphazF6VjlieHJXV2pXVjREaWU1OXBlSHY4cWtuM1c0eHJ6eG92VFJBbThTSUp0VElMUnhLc1lWUQ?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEI5OEk0X1l5eFFEcnhrbWtqdWZtWWNuZkYxdGJEYmRvbWhzWmJDX1JjMDgxR3U2RFFrb3h3UkJDZXBObkhQRkZVRjZaYjVrRklvaGsxWUNGb1c4QnQ3MUJWSVNRcHkyWl9sX2VCZ05id0p1YlNLbmV1bEJwc1U4c3M3X3p6UlBObWJLMloyMU91M3BYSkJWTzFaWndnSEZfcVd1eDJGbWgyVW9aVUt1QkZDUDlzZExubWfSAb8BQVVfeXFMUEdxaVZDLW0xR1gyVnJZNHl5RHFGUkxOS084R2ZGMzI1Q0s1R0czYl9mWjhHRXhCOXhTN3NORFVGanJEcmVtSUNlU1RWV3VYWTdyVHZudV9yRjVmRFk4cVdHbVBQRkt4dnowSEEtdEx0bFBjS3JJOXNTSVRTMWp0WWZ4Y18xbUxqNVNGc3p6SHp3RTl0X0tmNHhtSl8zcHlrZVlqVlh5NzI1clpKamo0U0wzbU9jaWgyT0N1blNhSDg?oc=5"
         },
         {
           "outlet": "Amar Ujala",
@@ -110,17 +158,12 @@
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONWMtUjNTRnpfak5hZ2dfb3VzWUdBNkhPQmc3RzRpVVlpb3czc0RqcFdzeUsxdHBQNkROZEM0djAyazJwT0JDT3U3bFZ2ZzlPUGstdFJvTmJkQUZ0NkwwbzJ1dUdpUmp3TTFraml1YS1ibzJhSXQ3QmtfZnpSWUxiN2lZRmxVa0U5SUdJUXM2R2xCalY4NlNoSEw2MVkwSkUwc2lEYVVTYks0TWlTVkdNZDhuZ0UtRy1KNEVOMzcyOTJyTWMxOGV1cnVYQkPSAdIBQVVfeXFMT0FQQzBIazI0My1TdFV0bUlQZU1VMDFxZjFNaTdadUU5cEhNb3pZQks0bDJnZVBUMlo0ZVpCVzZ1Wm1PYUMwOWY5WERVZFFBV1ZiRHZYbXlhejNLNXk2Yi1vNEp2MjlSc2NMSzhKZlJVVGN3Y3hod1FlRjRoMGJCbFFzQmpBMzdlazRnR0xWUUhSME9vekEyUzBkdWtqZHFnWVl3Q2tJZWFCakNtVVA3cml3cElMb0FFdHExckZjTElIWS1NU19FU1NMcXNXcXJmZ0R3?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRkt3N1V2eEpPcVFacmFLNk1TOUxUaTZLd2RiVERsUDJZRzlETUNRVThzWWpVM0NZZkI0QkRnTG4zZXZual90MnI0bmIwN19sdE1MdWhRM3dxLWdEbVVBbkhzcVpsUnN0dDVOd3RLWTZLaXVtWTRDVmRKZVc4UXBJVG1NcWVkOXBaejg2c2cyQU44a19lcUZiOUNQM1E4bmFKSFJKQUU0X0plRWswalVmTWhtZUNVWDRX0gG-AUFVX3lxTE5nOHFKMWh0UmxZWGRudnVwUFBIbVQtZU1hSUJiQTRBaFJCYXR1UU0zVlFaT2dRcnpYM2pRdUtfRFhLUFBLYjh1aTd0bFRjTF9ka0E2ZlM5TlBpaEZPU09HLVhsU3dfUUhIclEtNmFLd21xSUdsRVEzb25FYVVWbGpKVFpFakRkdlZZQTJrUkMwMlkzdlpZQi10V3pPVlpuYzhNemhQSWF6aXk4MnRUYWhuRk04YUx5RVF6LUVycFE?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-30 07:00 IST",
+      "latest_published_ist": "2026-12-30 07:39 IST",
       "brief": "बिहार में 43 IPS अधिकारियों का तबादला: पटना समेत कई जिलों के कप्तान बदले; जानिए किन्हें-क्या जिम्मेदारी मिली? इसे Prabhat Khabar और Amar Ujala ने रिपोर्ट किया है।",
       "image": "images/43-ips-amar-ujala.jpg",
       "image_kind": "photo"
@@ -187,6 +230,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "the-lallantop",
+      "headline": "बिहार में अंधविश्वास सिखा रहे हेडमास्टर, छात्रा बेहोश हुई तो टेबल पर लिटाकर मंत्र फूंकने लगे - The Lallantop",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "The Lallantop",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY0x6eVJMTG1MT0FHNE9wWE5CWUczUjZBRDJYYlRhU3pQZWlwaFFiZmJiaG91M1ppLWxMZFhVTnFPdXRLemlyVnNsenFNQlMxczVuVDg2eERrUGpLNVVEdkpEbjZnRWpscVl6d2xLSzJHUmZGQzd4U3V0VzM3NnhXSkp6VEF5cWl3NzlkUlQxZ2hNZjJBRzNORWtfcjhhYVdQQ1NlbVVPNmFDN1JPR0JSdlpkclp2Qks2eEtGSnRZRmtfN2dyUkHSAcsBQVVfeXFMTUNYLVVkUDFiUjBkR2VFeTY5TGpncElDSWR0NVZ6bk9qQU9WaTRWX0FiMFpJLXNmemFyMVZWc2lReWNtSDNXanZfaThwQWFLblAxa214SVl5S0wyTHlLMVBHYTUyaTFRWXRNNmdmRGlBWkJCbFNDcE5pWXluNVo2alpxckNIeEdnV21fQjNFbWJCd1dLNHdEYm5xaGV1aUhCbGtZT05SYjdDQW1wNjJVVnpsOV9yZVZnZ2FiQ1FrTU1wenhhd28tLVdNcVk?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzZPQ2dxeUd1U0ttNWhvdWx5T09RTVNJbEh0Z2U4QjJTZzdGYlFuRlVqZWFnYTFYNHdNN3NMXzVDcEJCVms0YlJXT3Vqb2cxSUJyTW1yT0NhMTEtOVo4R1RDVzAzUmloZEliYl9rcnVTd0NHaW9zYmlFLVpXSjJiWE5jNWlwbTBucVNfYWk5RXJCaVhka0lrTUhHV3dpTTloM3I1eTEzd1FEeVhZWC1zSzQ3OTI?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-29 23:31 IST",
+      "brief": "बिहार में अंधविश्वास सिखा रहे हेडमास्टर, छात्रा बेहोश हुई तो टेबल पर लिटाकर मंत्र फूंकने लगे। इसे The Lallantop और Jagran ने रिपोर्ट किया है।",
+      "image": "images/the-lallantop.jpg",
+      "image_kind": "placeholder"
+    },
+    {
       "id": "congress-owes-its-presence-in-bihar-to-my-father-tej-pratap-",
       "headline": "'Congress owes its presence in Bihar to my father': Tej Pratap hits back over Lalu 'house arrest' remark - The Times of India",
       "summary": "",
@@ -197,9 +268,9 @@
       ],
       "sources": [
         {
-          "outlet": "The New Indian Express",
+          "outlet": "The Times of India",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNHJyQjNza3dabUl3NmtGOG93cFlhUTZacl9CcmhaV0xUQXJ1WW1qaTJOMXVQZ0ZUblU5cUd1d2VTb2diT2ZlR0VuUU5zYy1uVGY3S0Z5QXlJdXdJTFJONmF4eUtRTDNNVGl5OEJHaWtOV2ROQW5DTHUzdlFJVVM0Z1g5TG5EMUVLSlFPZkQwUk1BSExlU1lfWTd4QTdzc3owQjJMX2tLNVhxcTdzU0ZGaEVzN3NOMjFGbjE4M08zSlVDbWVPclVFN2NwT0xta1dUemI0WnFoRnBjTFHSAegBQVVfeXFMUGo3bGo0T0cweGZ3Mk9DVkVFNzB2UUVWNzhpMVlMdkZpSWZyNnNIV2NJcGlaSFpPakxIOVNuVjUyV3hSdFhCdkdRZ0s0Tm9JSVpmVG9rRHljVGlvVlZXeFdJQjUtNkRENDVmN1RZUHZ3dzR4RFFqRUlnSzl4RHQzZTJ5N1ItLTZ3VEJDZkZhQmRodGpmb0RZTXdlQk1xZldqRHlkT1hpSDBUaHZVTWxWNjRNVXFJNm1TUmIteFZiLUJoa0F6a1VVNWNIdVpNXzEzTWtXa2pNSmpaM3pvbmhPTG1TcFV0VjlhSQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYlNpQ2kxM2YyaUJwRVBiWi1Uc1lvdEpXNmhncEh4eHZxVDhsdGhpbzNyNlhUQzYwZHljTW1ORWtaSDJIUTg4dlY5cGJtWGgyX1MxQTJSdTdIX2xBVEVwQVYzOXhpUnc2T3I5Y09NZldsTGs0VmJvUnUtcGZfa3pOS0ZuVkpNTTA3dmxtYjNxYmJRdmxUVEw2ODJKbVBGWlFhLWhMVGRpZGVkaWZJSnNEaE42eENkQjlNOXBUODlxWFRaek9uQjZKMFRyT3doclkwaWlnbkw0eXFSbkZXbU80a2ZTLUFJU1U5dmpPbEY3N3R6TjJVN1MzRXFGd9IBgAJBVV95cUxNbFJNLWFNM3VPS20xdG5YTzVIdGZ5a0cwRlZuZlFzTnJpcGhiNElnU1VVWHIzWWdqT2I3NFBFbDh6RDAzeFFfdFVhQ0ptcVVNZHhxeW5tZ3dQT0p6aUVWNGZ2eHJ4QlJENWlSTG56YkpEdmtTeGFrNWZqcm5tRDVvMmJpbDJ4UGVQYkdyc3dDZmd3Z2E0cmxpQTNKYnFhX0tpRURrNE0xOWh0TktDUHNUUk9zSHdaa0lkdUpzZzk2V1ZHMW1CcVFSREFFX2UzOU5CbXhJbTc4Qk5ubnJTUkdQTjFrMU9aN0F3YVFRcUNwNFRrT2puYThreHdvOWxWY1Zp?oc=5"
         },
         {
           "outlet": "The New Indian Express",
@@ -207,16 +278,16 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUtBNnVrczZqY1JNTFR6ZWs4cXIxQXh0V2JRdGRDUXJqbUd1OUlQeWdNT1NEUGw2Y0FBUUFUeFJUNmhkZkxTS21PNDNOVDM3MmJWaDdzdS1KRjc4UEI5ZnRkRnZDMno2RGNHaGZVMklUdVJMd0wzMlhBNnpLYUJtYWg2TTlFYXpsQWN1VDA4eGxMYkxFM1otTkl0THJ0ZXdGcE5HVlVtREZ0ZGl3VHg0Q3N2S3IwVmVjZ1ZWVEVGWGdUX05Edkg5NnhKaGVISU9jdnZCcG1kSzE0d9IB5wFBVV95cUxPdkkzVHdNY0NLSEhzakNkOVEwSFY5bkVCQ1lOdXJ5aEdKWkdBTmpyR2U0X2lrRVAySDRHUVh2Qmt0Z0o5NVNPMU13V2daWmRXWGxySnQ2VVlUTTJ2bXhPbUtMVWhONk1IOXY2T2lRc2sxLXpzREQ2Nnhjd2lfaWRwUVpUU3A2R2xzWkppVTlKdlpCR3J5SHZDcDBaMVRfTWZuNTg5Vzc3ZmRKeGZmdno0ZGtrWnlQTnBZTG9CcUp4OTN4M3FOUXRzRXd0UlJxdV9lQmQtU2xkWm9GYjhHTy1oT3ZGUG8wekU?oc=5"
         },
         {
-          "outlet": "The Times of India",
+          "outlet": "The New Indian Express",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYlNpQ2kxM2YyaUJwRVBiWi1Uc1lvdEpXNmhncEh4eHZxVDhsdGhpbzNyNlhUQzYwZHljTW1ORWtaSDJIUTg4dlY5cGJtWGgyX1MxQTJSdTdIX2xBVEVwQVYzOXhpUnc2T3I5Y09NZldsTGs0VmJvUnUtcGZfa3pOS0ZuVkpNTTA3dmxtYjNxYmJRdmxUVEw2ODJKbVBGWlFhLWhMVGRpZGVkaWZJSnNEaE42eENkQjlNOXBUODlxWFRaek9uQjZKMFRyT3doclkwaWlnbkw0eXFSbkZXbU80a2ZTLUFJU1U5dmpPbEY3N3R6TjJVN1MzRXFGd9IBgAJBVV95cUxNbFJNLWFNM3VPS20xdG5YTzVIdGZ5a0cwRlZuZlFzTnJpcGhiNElnU1VVWHIzWWdqT2I3NFBFbDh6RDAzeFFfdFVhQ0ptcVVNZHhxeW5tZ3dQT0p6aUVWNGZ2eHJ4QlJENWlSTG56YkpEdmtTeGFrNWZqcm5tRDVvMmJpbDJ4UGVQYkdyc3dDZmd3Z2E0cmxpQTNKYnFhX0tpRURrNE0xOWh0TktDUHNUUk9zSHdaa0lkdUpzZzk2V1ZHMW1CcVFSREFFX2UzOU5CbXhJbTc4Qk5ubnJTUkdQTjFrMU9aN0F3YVFRcUNwNFRrT2puYThreHdvOWxWY1Zp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNHJyQjNza3dabUl3NmtGOG93cFlhUTZacl9CcmhaV0xUQXJ1WW1qaTJOMXVQZ0ZUblU5cUd1d2VTb2diT2ZlR0VuUU5zYy1uVGY3S0Z5QXlJdXdJTFJONmF4eUtRTDNNVGl5OEJHaWtOV2ROQW5DTHUzdlFJVVM0Z1g5TG5EMUVLSlFPZkQwUk1BSExlU1lfWTd4QTdzc3owQjJMX2tLNVhxcTdzU0ZGaEVzN3NOMjFGbjE4M08zSlVDbWVPclVFN2NwT0xta1dUemI0WnFoRnBjTFHSAegBQVVfeXFMUGo3bGo0T0cweGZ3Mk9DVkVFNzB2UUVWNzhpMVlMdkZpSWZyNnNIV2NJcGlaSFpPakxIOVNuVjUyV3hSdFhCdkdRZ0s0Tm9JSVpmVG9rRHljVGlvVlZXeFdJQjUtNkRENDVmN1RZUHZ3dzR4RFFqRUlnSzl4RHQzZTJ5N1ItLTZ3VEJDZkZhQmRodGpmb0RZTXdlQk1xZldqRHlkT1hpSDBUaHZVTWxWNjRNVXFJNm1TUmIteFZiLUJoa0F6a1VVNWNIdVpNXzEzTWtXa2pNSmpaM3pvbmhPTG1TcFV0VjlhSQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-29 22:37 IST",
-      "brief": "'Congress owes its presence in Bihar to my father': Tej Pratap hits back over Lalu 'house arrest' remark. A politics-related story. Covered by The New Indian Express and The Times of India.",
+      "brief": "'Congress owes its presence in Bihar to my father': Tej Pratap hits back over Lalu 'house arrest' remark. A politics-related story. Covered by The Times of India and The New Indian Express.",
       "image": "images/congress-owes-its-presence-in-bihar-to-my-father-tej-pratap-.jpg",
       "image_kind": "photo"
     },
@@ -249,6 +320,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "4-33-320-4-33-320-bhaskarhindi-com",
+      "headline": "बिहार में अगले वर्ष अप्रैल में होगी बीपीएससी टीआरई-4 परीक्षा, 33,320 पदों पर होगी शिक्षकों की नियुक्ति | ????? ??? ???? ???? ?????? ??? ???? ???????? ?????-4 ???????, 33,320 ???? ?? ???? ???????? ?? ??????? - bhaskarhindi.com",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "AajTak",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFpwVGdhcHZWNEtOVXFVRVVUVzZ2OWQ5TVQxLTYwYUNBOEFvcklpN3dEU2JTVmxBeG9ScEROc2ZMNGZnaEJMRndyc1ZOSC16M2NZTXEydXBPZnhRZTRDNDJKVTR2anB1RWJxX2I0b2ZkeWRRX1RCSEI5Mjlabnk3b2JMdE95X3lYNVI1V1JaaE1WSjMyYUhuekNkbHc1ZEhVVEUxMzJwTUpFQlk4UVRZbzZwYVdXQdIBuwFBVV95cUxQOWliSjQ1clI0b3ZzS0lfS3U0X3llSEx1aXUwbkVUaW8yTXhfZXZIMk01cVBnS0QwRnZwYjZYSkt5SV9Eamx3VHFBUGdLdkx3VE50bk1MRG1xOHFpaUNlcm85SU9PM1FvNUpXWWlXcXF2cU5LSFl1R2RhTmo5UTFYbzdvV21Hc1M1bGdTUmFNMlR3TFBiUzFqTmlmYThqdzlGbVJLRkMxOWh4QlhhS2wwUXQ0N2liX09SbjBJ?oc=5"
+        },
+        {
+          "outlet": "bhaskarhindi.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzN5dko3WExoTlBPZHFjNDdIT2hiNDlOT29FdXp5UndYZ1VOaHRUVWYzTGJBNzUxbWkyZGZ5MmN6WTZieTN6QWNlOEVQb3JWV0VtaGt4UnVGVWI3S1dNdmFxc3czQlppZ09nanh0bnBVVmEtRUE1SjFrTXpramJ1T0VXb1k0ZzVMTU12NjlOeEoxVVA5cmNQNGhzTEJqcWJLcXVLMDNrcGVyQ01PWkVHTHN1NGJzMU5XNmxvZ3oxWk1oNFhaMVdYUU13RVktLWpIYy12cGR6Ukhjakk?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-29 21:27 IST",
+      "brief": "बिहार में अगले वर्ष अप्रैल में होगी बीपीएससी टीआरई-4 परीक्षा, 33,320 पदों पर होगी शिक्षकों की नियुक्ति। इसे AajTak और bhaskarhindi.com ने रिपोर्ट किया है।",
+      "image": "images/4-33-320-4-33-320-bhaskarhindi-com.jpg",
+      "image_kind": "placeholder"
+    },
+    {
       "id": "tre-4-24-27-30-33-320-10-dainik-bhaskar",
       "headline": "बिहार- TRE-4 परीक्षा 24 से 27 अप्रैल तक होगी: 30 जुलाई तक आएगा रिजल्ट; 33,320 पदों के लिए 10 लाख से अधिक आव... - Dainik Bhaskar",
       "summary": "",
@@ -278,7 +377,6 @@
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-29 20:11 IST",
       "brief": "बिहार- TRE-4 परीक्षा 24 से 27 अप्रैल तक होगी: 30 जुलाई तक आएगा रिजल्ट; 33,320 पदों के लिए 10 लाख से अधिक आव... शिक्षा से जुड़ी ख़बर। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और Prabhat Khabar शामिल हैं।",
-      "image_credit": "Amar Ujala",
       "image": "images/tre-4-24-27-30-33-320-10-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
@@ -358,23 +456,23 @@
       ],
       "sources": [
         {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelM2MHY3R0lnUi16UUhQRkFnOGpUb3pnLWtXQTZGQ09oOVNkN0w4TjFReUZGZ0F1YUp1N0dnVFQ4Y0pCUE1OZUI0b0NNbDFTZW1BRzVWcEhQUlpYeDBXWGxQXzZ0VnFDSXNjcGd1MUp5ZWw5a3VQX2txU0h3dFpCd0lTckpPX0tETkZXSDZWa3l0WGlGS1BONXQzS2dPUGt5M3lkM29WY2_SAa4BQVVfeXFMTVh2NFNJaUIzRVBoTTVFWThpS29NQkFnR09HazRxOUs2dnFsZjFGU0lOU0RQRG91MHdpV09XQkx1cmdacTFZUFdjOUQ0STVkZDZrbXNURlBEMG8xMEJCa1A5bVJpUUozc2Z1QTVheXZIcmZXTHlsSm5tNFhZNERDM0RnYzROUnFaUWJITFBmVHJRU0VmdWJsbnJ4VkNZYlJiYUNTSFhKLXkxR0lSak5B?oc=5"
-        },
-        {
           "outlet": "Patrika News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzBHQk5BQ3VUSFJnbTBmemk0cEFia1dFLUZ6MDlRaXlVOFpGeFdUai14NlJKQWtYeU9zMHFxZUJ1aGVVUzJwWGRJVmduMGJCd1pzUnFJM3QtSEJzMFlrcXNKMGNodUllZDN5azR5Tk9fZlNUZVAxa0V0NG54RG9jcTVQeDJUc1lxaWQ4MVZjMFJDS0JHWTd5eWJ2WVBpb2VpdFhIVG1hdHNNRm4xNkpudWdtbzBkSldGcGJ30gHAAUFVX3lxTE5FenhzeTdFbXhUb1hSb1REUE1YTmNva0ROXzdqclBXM3BzaDZqSkhmMXRIV25JQVhMZ1RaOUxjNEUwN0dlcnlidFR0ZVpXdjJnSmZkMGtHaWVGZ3pNVnVxTGhYa0gzeTNyVkFXUnF0UXl4Vm5PNzMxeWRxVF9qVmU5WkhtT084TU5uLWlkM1NxcktncVVVTmRaaGxuVW90VzZmN0dVVC1CNGRJb21yaXdTZXBsQ2U1MG1KMm5CNDE4MQ?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/bpsc-tre-4-and-aedo-exam-dates-announced-check-full-schedule-3233318"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-29 19:46 IST",
-      "brief": "BPSC TRE 4.0 Exam Date: बिहार शिक्षक भर्ती परीक्षा की तारीख जारी, 24 से 27 अप्रैल चलेगा एग्जाम, देखें शेड्यूल। शिक्षा से जुड़ी ख़बर। इसे ABP News और Patrika News ने रिपोर्ट किया है।",
+      "brief": "BPSC TRE 4.0 Exam Date: बिहार शिक्षक भर्ती परीक्षा की तारीख जारी, 24 से 27 अप्रैल चलेगा एग्जाम, देखें शेड्यूल। शिक्षा से जुड़ी ख़बर। इसे Patrika News और ABP Live ने रिपोर्ट किया है।",
       "image": "images/bpsc-tre-4-0-exam-date-24-27-patrika-news.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "bpsc-aedo-recruitment-2026-out-last-date-to-apply-31-dec-for",
@@ -407,6 +505,34 @@
       "latest_published_ist": "2026-12-29 19:36 IST",
       "brief": "BPSC AEDO Recruitment 2026 Out, Last Date to Apply 31 Dec for 935 Vacancies. An education-related story. Covered by Careers360 and Career Power.",
       "image": "images/bpsc-aedo-recruitment-2026-out-last-date-to-apply-31-dec-for.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "story",
+      "headline": "भाजपा दो मिनट में ठंडा कर देगी, कांग्रेस की बिहार में कोई हैसियत नहीं तेज प्रताप यादव - दैनिक भास्कर हिन्दी",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "politics"
+      ],
+      "sources": [
+        {
+          "outlet": "दैनिक भास्कर हिन्दी",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaldvM1hnQ1Y3V1B3OXdubXllRVBHRzJQTUpsMzZIVEt6STMwQThWWlllZkE4aHR4Y1NGVGxmcUFueEZoZmMxUGgtalRMX2dWc1NsYVl5ZEtXNzF5R1YycERndTQzalJRS1NEU19mUGdyd21Ha3Z3SXZRUjlaa25XR1kxSnVVOHItbkR6N1BBenR0M3hzQU1tNU13Z2p0NkZOc1F3WldrWjU4MkJWU0NEM3lENm02b2prWFZWeXpveGxwYkN5RGp6eUNRNmpnVEpfNFo0?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/lalu-yadav-house-arrest-tej-pratap-says-congress-ko-bjp-2-minute-mein-thanda-kar-degi-3233291"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-29 18:30 IST",
+      "brief": "भाजपा दो मिनट में ठंडा कर देगी, कांग्रेस की बिहार में कोई हैसियत नहीं तेज प्रताप यादव - दैनिक भास्कर हिन्दी। राजनीति से जुड़ी ख़बर। इसे दैनिक भास्कर हिन्दी और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/story.jpg",
       "image_kind": "photo"
     },
     {
@@ -471,18 +597,47 @@
       "image_kind": "photo"
     },
     {
+      "id": "2029-abp-news",
+      "headline": "बिहार में दो साल बाद होंगे पंचायत के चुनाव? इन वजहों से 2029 तक करना पड़ सकता है इंतजार! - ABP News",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUgyOHBWbWZfeUczbGxQRnN0UzNDYjBVZFYxNnNuSUFFYnVRV3VXV3VoekZDdEpiaUZVdkRFYkVhdThfemNGZC1QeDVvQlBDek1oSkdMaHpjM09kTjNiSDZLTmxMTFJneUd2VGxUT0hYZ2dMRW0wLW9UUUdxREJCVk1obndzV291YXpMOVVTeVU1aVlSNWpmam5RZWpDelZsbFFlOVkzaTNLa0FVUGtfbWpiVHRJVUh5X1RuQVQxZENtZ9IBxwFBVV95cUxPSVVCZlZPNGFZck15c0lBU3czSm8xbzJJdXVKelViYlBiZFJpM0RCRk9pU1drLUFpbUdMalN5V3JTeW01YWZVS0oyaUdEMHhGUVlsMWFNak53OHZXODZXSnVEWU5XbGZqZWU3OEtyLXJuYXV6T2thaUxpNjFackNGTjgyLWEwd19uSkRaS3hRVkk5YmVnQkpITDhueXN0TVlLQjlSY1RVOXRhaXl0aG03aHVGUzZKMThFWVVBSVdvR29yZElaaDQw?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/bihar-panchayat-election-delay-2029-deferred-until-2029-due-to-delimitation-ann-3233262"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-29 17:20 IST",
+      "brief": "बिहार में दो साल बाद होंगे पंचायत के चुनाव? इन वजहों से 2029 तक करना पड़ सकता है इंतजार! इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image_credit": "ABP Live",
+      "image": "images/2029-abp-news.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "amar-ujala",
       "headline": "बिहार: लालू यादव के 'हाउस अरेस्ट' पर प्रदेश में सियासी घमासान, मंत्री ने कांग्रेस को मनमोहन सिंह की याद दिलाई - Amar Ujala",
       "summary": "",
       "date": "2026-12-29",
       "topics": [
-        "politics"
+        "general"
       ],
       "sources": [
         {
           "outlet": "Amar Ujala",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOazlZcWtmbVRuOW5kN3gxS3BZalBYWmJyeGZhQWNNWG1Sd3M1UUF4SGNHV0tHTUN6d1NHVnZ3RjZlTFVENG0teUYxVmt3ZjVxV2ppNklaTWlXRnBpSVVoYmZNSlRwMFVuc0czZ180SmF0VThIRjdLMU5LeTZZQ0l3XzFETUdZMEFvTndPSFE3LTNDSlU5UzlCWGRaeTNZRWNDWWpicHF1M05lOEt0VTFVSTFSR3ctTVRRRnZfNHZDcF9RVldoQTUtdkdmMndzZXp4MURrVkhvOG1vRTA0aG5nNXlVaFNFNjZSbjE2UFZWTkszSnZOd25zMFdHeDF1UGgzcVhvMDV0RFc4c21HWlh4VUYxTDlKckQtbmfSAZ8CQVVfeXFMTk5yVlpmSXFaNWR6RDRNM2s0bEEydGYyMVduQnBfcWJSR3liNmIxajlQYnVLUVBQUFhSSm8ySlJtamx6WEFHeGVOaXdELUVQa2dtMFRHcTBfVkZJVzFVZmdFVEgzcEYzaXhPUmF6YzJwdFdQV28zdXMxZFk2YzdSQlFvQUExQ2N5VE42UEhVeVNyN3FIRi1lZ2dMcTVLakMteEQxYmd6VTUwS1l1MlliMzAzN19iSkhtRU5jSThUSklmN2xJLVZSRkJrZXNEYXBDRnF4eF91TUdxZ2YtbkdUN3N5QTh4RmQ3d0ZIYzExOTQ2ZDJYZmdfaUtlOEpod2JfNTBMcmtSemt1NWNsa0Rsc1BPWWtabDQ0RTJDYzk5eG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQaWxrRUdCZ1BLVEQ1RklyZzdnOEljTHNSR0tzR3JxUkIzZEY5clhGVzZYeTViWm5SOFR1S0puMGlWNVVlUFk3clBROHFKTElLWGNLWF9sUjR1Zl9sNWRhWjVKNy13RFJFQWxTZktGWmMxUG41QjFoWWliRnZhZnhkQmJsY0cySS0zTmJTcDBxWmlqMG5LOUlQZUFXMG5QV1FTUmpnSzIyWUlMUmgyb29SN0ZSVTAzZDdQeW5OLVlUdHlxdjlCSThQSzBFN2xiUEFIal9Ca2xmVXNmeGlnMVhXTmxmeXZyYzc2WUtQUTN6Y2ZZRVpPMy1uWWpURG45NXN2eFlweVdFZE1DdWFoZWxLUXIzQU9peUtzTkdvZm9UN3ZwbEprVjRMdk1EUDNfdw?oc=5"
         },
         {
           "outlet": "Amar Ujala",
@@ -492,14 +647,14 @@
         {
           "outlet": "ABP Live",
           "type": "news",
-          "url": "https://www.abplive.com/states/bihar/jdu-on-lalu-yadav-house-arrest-claim-rjd-congress-controversy-3233093"
+          "url": "https://www.abplive.com/states/bihar/lalu-yadav-house-arrest-row-rjd-leader-mangani-lal-mandal-attacks-congress-3233245"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-29 17:08 IST",
-      "brief": "बिहार: लालू यादव के 'हाउस अरेस्ट' पर प्रदेश में सियासी घमासान, मंत्री ने कांग्रेस को मनमोहन सिंह की याद दिलाई। राजनीति से जुड़ी ख़बर। इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
+      "latest_published_ist": "2026-12-29 17:12 IST",
+      "brief": "बिहार: लालू यादव के 'हाउस अरेस्ट' पर प्रदेश में सियासी घमासान, मंत्री ने कांग्रेस को मनमोहन सिंह की याद दिलाई। इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
       "image": "images/amar-ujala.jpg",
       "image_kind": "photo"
     },
@@ -576,6 +731,39 @@
       "image_kind": "photo"
     },
     {
+      "id": "fact-check-30-news18-hindi",
+      "headline": "Fact Check: क्या वैभव सूर्यवंशी ने पटना में खरीदी 30 करोड़ की जमीन? जानें वायरल दावे का सच - News18 Hindi",
+      "summary": "",
+      "date": "2026-12-29",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUdFaVVidWFzOTl1Q1JlejIzWUFWZ1JwMWNEaW9oTllTajByYVExSUx4QWE0by1HRFQwUHVHV1NVRXl4VXFrelpLaklXendVWFpReUExODNIcHl2R2ZObTItSWlNMHlsSzRNMkxHelN5cUMybXpyY2g5RXZaVHpuUGxoc0k0eFNiN0ltdnZRcE5iU09SMW5qbTBXTW9pQUp6UXg2d0VCVEQ3bEFOSUNqNzEyMEtLTlJfNHpCSVZRc0RxOEtX?oc=5"
+        },
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnlwbS1jb0lFQ3NNOC1tUFlwSjNkbG9FRXJ1UFQwY1Z0dTFSWmVxaWF2VnYyekdrdVhISWZnZlptc1U5VF9RTWRKNl9QR3lHb1FKNHZFeDhaYk0tcjVXZ2t1bWNkSzNhZFdybTQ0N19GX3Y5WTRuZFN2Y2tja0JORzRJWjRXbDRwNW1Ydy1rd1NDSEhsZ0NyVWxVY0xKNTVqcWpCOHJaQkhQRFVteFhQY2Y3VjktVEw0b1F3RkYyT3gtVjk00gHKAUFVX3lxTFBvWVZSSTJGOE55SnItNEZ6UElMcDE2Nm5mOHpDM0hMTzBqQ1dMQzZ2VndzSHQyS3E2eF9iNWE5WmNocHBDaDNENGxGekpBN0xWbnpEVnVOU1g1MjZDTklBWHp6dGsyYWhQSmYwdURNYjZPS1k2X3JiMk5JOTJyRDVJV1FnNFpfc0xHQ1FFcmh0S05UTWJNX21jRGtYVkFEZ1JIejFQOW1pcG92X3ZtZXN2YXhPc2EzTVZpd2tYYnZHaHdfTHQxVXo5Y3c?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYzhESkdiOFAtYlVkTmoxU2dKdEMtdmROd0o1WG8yQ0J1NkdvcktrZGtYbWVvMWFENzEzT194SWxlX09qa2xZQ2E3S2dnTHhZWkVXX1J0cGFNVUlIWFRGQXozdDlHVFRKWjFWamNqaUlpMWt5RjJab0pEd1NzdkFoMzcxR3c2Rk9fY1VEdGw0Y0FCaGlaNnFxblNNWWM3aGRyT2xHLS05ZjJMVWRfYjl0T0tJRzM2WEJ1X3d5VXpCMklCNnhYX0FSY3psR21LcEVsM2Y2OVNlOXhpNm84dGRmUGUtQkN1dk1nLWxDbFotVdIB9AFBVV95cUxOM0xOcEk3MjZiRi1TTjg0S3FOUzByUzdRVlhSMV8wVHdyaDBHcXNRQWdRQ2d5aGNUNUotZEE1cUVsZUJfaHE5YnNtYl95S0NYWVpBeXRRMzZBMTh5c2NTNHhZQUhJUVpOYUItYldIdkJKWWFtaUxnc0NfMU1iblMxeEdZdFJlNThxVm1pV05oN2U1UjhFcS16LWVVbEMyZXcycUk3UDB4WnVSUUtsWnJZWjl4R3NyMTJWQzBCenRnaTZDaDk2aENXTEpKNXlVVTFXbTRZeWx1cUxmZ2ZnRnFhbjg3NDRHbVZHdERtazBfenpPTVdy?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-29 15:14 IST",
+      "brief": "Fact Check: क्या वैभव सूर्यवंशी ने पटना में खरीदी 30 करोड़ की जमीन? जानें वायरल दावे का सच - News18 Hindi। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और News18 Hindi शामिल हैं।",
+      "image": "images/fact-check-30-news18-hindi.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "jagran",
       "headline": "पटना में मां की आंखों के सामने इकलौते बेटे की चाकू गोदकर हत्या, पत्नी ने कहा- पुलिस आ जाती तो जान नहीं जाती - Jagran",
       "summary": "",
@@ -606,62 +794,6 @@
       "latest_published_ist": "2026-12-29 14:13 IST",
       "brief": "पटना में मां की आंखों के सामने इकलौते बेटे की चाकू गोदकर हत्या, पत्नी ने कहा- पुलिस आ जाती तो जान नहीं जाती। इसे Jagran और ETV Bharat ने रिपोर्ट किया है।",
       "image": "images/jagran.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "story",
-      "headline": "बिहार: पति ने हथौड़े से कूचकर गर्भवती पत्नी की हत्या की, वारदात के बाद खुद भी जहर खाकर जान देने की कोशिश",
-      "summary": "",
-      "date": "2026-12-29",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/kosi/husband-killed-pregnant-wife-with-hammer-attempts-suicide-madhepura-bihar-news-kosi-news-c-1-1-noi1373-5083229-2026-12-29"
-        },
-        {
-          "outlet": "ABP Live",
-          "type": "news",
-          "url": "https://www.abplive.com/states/bihar/madhepura-news-husband-killed-his-wife-and-he-consumed-poison-ann-3233115"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-29 12:53 IST",
-      "brief": "बिहार: पति ने हथौड़े से कूचकर गर्भवती पत्नी की हत्या की, वारदात के बाद खुद भी जहर खाकर जान देने की कोशिश। इसे Amar Ujala और ABP Live ने रिपोर्ट किया है।",
-      "image": "images/story.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "fact-check-30-news18-hindi",
-      "headline": "Fact Check: क्या वैभव सूर्यवंशी ने पटना में खरीदी 30 करोड़ की जमीन? जानें वायरल दावे का सच - News18 Hindi",
-      "summary": "",
-      "date": "2026-12-29",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUdFaVVidWFzOTl1Q1JlejIzWUFWZ1JwMWNEaW9oTllTajByYVExSUx4QWE0by1HRFQwUHVHV1NVRXl4VXFrelpLaklXendVWFpReUExODNIcHl2R2ZObTItSWlNMHlsSzRNMkxHelN5cUMybXpyY2g5RXZaVHpuUGxoc0k0eFNiN0ltdnZRcE5iU09SMW5qbTBXTW9pQUp6UXg2d0VCVEQ3bEFOSUNqNzEyMEtLTlJfNHpCSVZRc0RxOEtX?oc=5"
-        },
-        {
-          "outlet": "News18 Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnlwbS1jb0lFQ3NNOC1tUFlwSjNkbG9FRXJ1UFQwY1Z0dTFSWmVxaWF2VnYyekdrdVhISWZnZlptc1U5VF9RTWRKNl9QR3lHb1FKNHZFeDhaYk0tcjVXZ2t1bWNkSzNhZFdybTQ0N19GX3Y5WTRuZFN2Y2tja0JORzRJWjRXbDRwNW1Ydy1rd1NDSEhsZ0NyVWxVY0xKNTVqcWpCOHJaQkhQRFVteFhQY2Y3VjktVEw0b1F3RkYyT3gtVjk00gHKAUFVX3lxTFBvWVZSSTJGOE55SnItNEZ6UElMcDE2Nm5mOHpDM0hMTzBqQ1dMQzZ2VndzSHQyS3E2eF9iNWE5WmNocHBDaDNENGxGekpBN0xWbnpEVnVOU1g1MjZDTklBWHp6dGsyYWhQSmYwdURNYjZPS1k2X3JiMk5JOTJyRDVJV1FnNFpfc0xHQ1FFcmh0S05UTWJNX21jRGtYVkFEZ1JIejFQOW1pcG92X3ZtZXN2YXhPc2EzTVZpd2tYYnZHaHdfTHQxVXo5Y3c?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-29 11:02 IST",
-      "brief": "Fact Check: क्या वैभव सूर्यवंशी ने पटना में खरीदी 30 करोड़ की जमीन? जानें वायरल दावे का सच - News18 Hindi। इसे Jagran और News18 Hindi ने रिपोर्ट किया है।",
-      "image": "images/fact-check-30-news18-hindi.jpg",
       "image_kind": "photo"
     },
     {
@@ -810,35 +942,6 @@
       "latest_published_ist": "2026-12-27 19:01 IST",
       "brief": "Indo-Bhutan NCC cycling expedition to boost bilateral ties: Bihar CM Samrat Choudhary. Covered by ET Government and Deccan Herald.",
       "image": "images/indo-bhutan-ncc-cycling-expedition-to-boost-bilateral-ties-b.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-school-holiday-2026-schools-closed-up-to-class-8-till-",
-      "headline": "Bihar School Holiday 2026: Schools Closed Up to Class 8 Till December 31 Amid Severe Cold Wave, Check Districts - Jagran Josh",
-      "summary": "",
-      "date": "2026-12-27",
-      "topics": [
-        "weather",
-        "education"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran Josh",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVFpEeUM0NkdHZzdDZjF5VlBBcWlsTXFpRk56OUN4Skg2bHJNNHBCSU00VTZGZUx2MU41SW5ES180VV9fV1F6NXJFWkRXODZMYkFsb3NfRjFqeUdpYWtJX19Hd1dhbG9hYjdxTjVILUpQUzJoWkVOZmwtNVJOdU9CRUhXek9PbDExLXJRX05FdE84aUlpeDZsdFlqWHdVRzZscVZuaGgwX2JEZDM1cmtZYUIyekwySG8td3dlM05mb1lBTU53REhBcEtScDZpODJJa3A5NGNLSDN2R2R3TTVFWEF30gHoAUFVX3lxTE5sUEd6UDdkY2tMelA5S21MaVNxbzNTZTRyRHc3YUVEYjlJbkh4Tm1HTUdjZGlveUtxblBodEhORTlhN0FzT2Q5TnltdklMZGg1UGw1N21IVWEtV09DemdNVWFkd181UC1vT3kxRjlKVlp5NnlYT0kzalVGakx2TzZYSVlpdnFjTTRQSURSZ0Z6eFVwckZ0QkFwZGlOdl9XQ3VDeDhWMVV2NEFDakJ5LWlEOG5VeW1RWkxrb3puY19sX3hUR29zcUM0a09IV0VoU05NRDU3UFk1cm5wcVdTM0E4emIzNUhEQnY?oc=5"
-        },
-        {
-          "outlet": "Patna Press",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVdsTUR1YW9XNUlZMWx2akJMaWFpNGp2QUNucW51VnQ5dFhXWTdRWkFsZDFUZVpKM2U0dXVfTjkzaHJHTUw2bDZsZUoyc1JVYkg2b3N6YnRpaTF0bkZ4dWthYy11ZEZ6bVpJaE9laVhhZkZiYzdfWm04RGpHSnF4OFE3YWU3dzExbHhRUXJvMTJmZk5GdEdMMXlmYlFzQ2M5UmFoT3VTempUUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-27 17:36 IST",
-      "brief": "Bihar School Holiday 2026: Schools Closed Up to Class 8 Till December 31 Amid Severe Cold Wave, Check Districts. A weather-related story. Covered by Jagran Josh and Patna Press.",
-      "image": "images/bihar-school-holiday-2026-schools-closed-up-to-class-8-till-.jpg",
       "image_kind": "photo"
     },
     {
