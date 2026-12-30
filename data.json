@@ -1,9 +1,70 @@
 {
-  "generated_at": "2026-12-30 06:28 UTC",
-  "generated_at_ist": "30 Dec 2026, 11:58 AM IST",
-  "story_count": 64,
+  "generated_at": "2026-12-30 06:58 UTC",
+  "generated_at_ist": "30 Dec 2026, 12:28 PM IST",
+  "story_count": 63,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "story",
+      "headline": "वैशाली से बिहार के विकास का नया खाका तैयार करेगी सरकार, पहली बार पटना से बाहर हो रही मंत्रिपरिषद की बैठक - दैनिक भास्कर हिन्दी",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVdZNS1NcUNiMkFubzFmSDFLc21zYUhJNHl1RHNiVmlYSEhCcWI4QVI4VGx0Vkp1dmVndUVmeGY1MTlueUtUbUdEV2xGMDA2NDliRzVJMlp3WC05TUozME50aFpDT1V6S1Vwdk8xamVCTGtYSXUwa1NyejV1MDVucXA3Sl9PcFFJMVBqZ18xUFppZm1Kem54ZUFRa0s4UFdYcUVoZXYxOTZZTXpvUldRRHN0OHgxVWxNN1ZqRXNURS02Ui1BWWZsbU9uQ0MyYTZpdlJ1dDQwQdIB3AFBVV95cUxOaV9mSjEyUlRSWURMMlhBSERsZ3pmOXNyT2h2Z29FQjFNcHdHUXkxTkZRblFEOUtDcVVJWllSRm8ySUFkVy1pUkltMDZZX1dtRXl0X24yUXN0bWpjSEpFNzNUV3QxVFFmR3QwaV9TR2RjVXF4QnRJek52WGRuc3F3N0FWTF96X2N6c05LTld4UUY4eG03OXNTazFRM280bmt6YXg4bDZzUnFDNGhobnR1UmZkRTRxMXBTd0pjazZZcGFHUUUtbmdHZTRySFpJb1NyU3Jpb2JDeXRTMDNn?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWdLV1Bfc1d2VTJXcXAzRVBKRWdiVGJHOXpobk96ZVI5WTJadUw1YkY2aFRHNGZadU1jYlZWTGJxQXM1RjhHTkwxMXd0bnRVTmI2alFfcFg2bEI3bzVxUWhENnB2R1VINjdhb0JtanFQaVhPTUVhZ1pvVldrY2s3WlRodmVFU096aHdoMmU5b3htaE40Z1VGM0F3QmNWV1NtWWthZmQ1ZEhvcDVCRWx1ZHE2OA?oc=5"
+        },
+        {
+          "outlet": "दैनिक भास्कर हिन्दी",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ01sUGJDZkxqdTZGcUU5ZkxoUm5KUm9qdVBjZGd2YmpYLV9JdEN1QzNRUWRjcVdNa2tHblh1Vks3RU10dktqeGt6V1FiMkF1T3ZZTzJfZHdMWWRZN3Y1cHd3dmU2aldsQ3EzOHdud2hsakcyWXB1YmgwaHkxTV9wdHdtSWtIaENOUTBKYU5FT3IxZG5WeDUtTEFROUFkNlN5NFQ0dXBOWG9WNHE3eGEyeEVUUVlvVTRzMmZYTjRXLVFwaF9YcWtRU0ZWd091cGptNFNOaHlGZDZ3T2NqUEt4UFJ6MHdfdEZRNXZuRmxJWEFTMnRwLXJr?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-30 11:16 IST",
+      "brief": "वैशाली से बिहार के विकास का नया खाका तैयार करेगी सरकार, पहली बार पटना से बाहर हो रही मंत्रिपरिषद की बैठक - दैनिक भास्कर हिन्दी। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Navbharat Times और Jagran शामिल हैं।",
+      "image": "images/story.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-school-holiday-calendar-2027-schools-to-get-60-holiday",
+      "headline": "Bihar School Holiday Calendar 2027: Schools to get 60 holidays, check summer vacation, Diwali and Chhath break dates - Education Times",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWEtJeE5rMTU5VDBHS0lITFptaS1TWHpTcUV1dVJKRGRUcHUxcWdRWU1TX0tkSW85M3kzYmFVQWZ3bW94bnNtd2pna3IzdENCeHZLMzd2Y0d1Y1drbElNcm9aeTVEN0ZtbTJqbHFhRDZSR0g3emZEdDcyTmtPSHVpTDh0eUw3amZyQXQ2WDNacFR4NFJHQjdKRVhrY2hKOUJaZzI5djlOZDMtc29KekRTT0dmUk15ZDU4Z1BWN3dsVnNqNUROMlRFSHhxN0dQZVpPWkNHZHFySGdkSUtlWjlRQlc4RjFXbWMyMVR4OXFrbHgyQU9uNExncjNESdIBgAJBVV95cUxNc2lyZVc0QV9kb0t2ek5teHJ2N1pWYUt4cmx5Z3VVMlBkT0U5ZDRJc3F6Ym0xOGYxYjh2R2xCV1J3amRRNXEtRXZpeWl6TEUyVk9DMHZINWw1Ny1tNnVuSjNiSHpDbjJjaW0yYnE0bDVyX2FQSGxmRUVsNmg0ZEJuUG1PN0FBc1BsY1AtdzRwQU1nRVVDQXNyMS1LZWlxX0h6TERISU5zV1Uwb2stSF9VYzNpWUUzQ0xtaUhXeWNnOW91ZS0wVGVXeEhJQlB2TlhxODVneWtkTWIzNnoxRjFOSlQ5ajFpeW9uT3ZfUm4yQ1pFVVhwcTh4MkxUSHk5ZkpM?oc=5"
+        },
+        {
+          "outlet": "Education Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQOWIyNFFqTFRUc0V5QmNmdktka0lZbV8xMEVlVkRydS1pWkZweDBtRXBGRUpwWXJlUjJRMkFITTl4SWZZa2xEUmQ3SGZNRnZUY2hFVXREZk5DTWlnNGhYblN0bU1MV3NjSXdGUjFTOHlvazgxb2VPbVc5UTh5cVJ5a2J2YU5penR0MjRxQzBvOFp0Q3dzekJwbU1pa3BqbF9kVS15cWFoUkNfVFVCcmhDZzJHYWZyTUh4SGlyMkpNN3FxVUVRRDFHdVNFdHlHYkhXM0x4WWF5bUswNjBHYkN5QWVUYlNRYmdzT1FhWlRwdkVOYV95Q1o0Rl9PMzUwRzYwMXdtZ2dn0gGLAkFVX3lxTE1MSEFPRFVsZzFiTWVwNlNOOC1UTEs4LW9XOU80REFNMS1sb3VtaVFnR21BQWJDZ2ZpbTZJUTJNcTR0M2FsZmFmUk91MF9sR1NvWHZUWFJMV1k0RktCYWRUMjhpdEd6elppV25BM0NmMGluM3g2VHl2WGNtQ09iU2NNdjNOUzkyeGduUk51aGVXNnVYak9KUF9BRUNzNS1KaThTZ3lzV0I1M214TUk3R1VRR1haaDdKa05pOUprUlFaV3NLUXVfa2tRNGZwOEpCX1d3OUQtQ0pLTEpPcjNWcGdpVDJzVHp1QUt3cUpMcTZIeXBuY2FKMXdOR2hkaUE0cVRPMUR5Tm9iMnFORQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 11:14 IST",
+      "brief": "Bihar School Holiday Calendar 2027: Schools to get 60 holidays, check summer vacation, Diwali and Chhath break dates. An education-related story. Covered by The Times of India and Education Times.",
+      "image": "images/bihar-school-holiday-calendar-2027-schools-to-get-60-holiday.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "43-ips-amar-ujala",
       "headline": "बिहार में 43 IPS अधिकारियों का तबादला: पटना समेत कई जिलों के कप्तान बदले; जानिए किन्हें-क्या जिम्मेदारी मिली? - Amar Ujala",
@@ -26,17 +87,12 @@
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0wzLWdLdU4yNU00WWFQa1dYQ09JTDk5ekRBNmhiQU4yNEVPVG5LWXgzNmt1NmU4aXlWT05fVjV5XzdRVjJydnIxZ1M4ZWNxcnhnOXB6TkJxOG5IejNmNXRCNmVZNDFLUUVrNXpSNHJWS2U0Q0dpd2owMlFjbUhUamx0SC1mMDRQNXFNdGdITmtNbFhwbXozQXJVcjlCU2NsSmU40gGoAUFVX3lxTE44RlRHRkRfTzlCRExMa0RGdGhvYm52TVBXb29vTTg4S2xQQ1hDcEFzRWtHYXN6ZlZKaDE5OHgzNTU1T1RONHVQbXVLTEVkSTR1OEJDWjBlaWFuRTVZb3pQZWxpM09XcVd5cUhMSkxRSGlKYXpQdkd2d29hUlp2ak0yeHUzblpKZ3NhLXhFcWpDanMzSTNDSHFsY3hIUE9PRTZWOTJwc01Obw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX1dUdkdRX0JRcFNtRGZVa2xVNHQwOVpnbGl5NC1palRpcW13QlVWY3QwUVM5S2tmaWxFZkU5alFiVnZrRFJ2QkctSm1qYjYtdkZ6TU5kczVVMVN0RlJnWkEtQXNkLU9kYTRfd0w1djU0cFU0TlZVeU43MVZOcUVGOFlIXzN6Q0x3eGxzbHNMenpRU0VfQnNSd0VhZDdQWTdWOUJHaXAtbXBTZjFVVU5nUDFuLXRiZ2JObDRmV1NaMlFmV0ZkM2t3dThKRlQxQdIB0wFBVV95cUxOTngtWERpSlRWYjJqeDhvTW5Fb29mVWhRV2pmcXhmQUlkZENQTUYxVWJMSG81RHdVLXBrYjBBZmhkVWFCSzJvY1lHZTdWWW4tZU9YSVlVSFVWY2RiTFZJSHpEd2ItMm9NNXhWYU1IVE1CbUhvQmNaVURHVTVYVVVUclU5ck1DWEZhODZTUFo1RlZVcnpUc0Y2cTVFMmFGaFhqX0JvbGZfUG51WEcxai0wZm1mNnlEZUtnSzhNVlU1Q0hhQlFJcElGTTUxRDg4ZFdlTkhF?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDZlLS04dnFPaWt6NkRPZkpjbDBWdTdxMF93MjlZNDl3d2NmR0hTeXp3VHo1UkVIT0h6VzlvbkxMRWpyWllmcElUams3dFp2UEZOVkc3VHdaTGlHV0hmUmxTenNXTXVkOGRIaDVCd3JsS2VNTXR3aFZJRTZsZEMtWTRBMXI5eFVWWlRVQ2Vhc2hhOEx2LVozNklaUWlRZFh4dWhHbklybzFNOURFeUgtbDhRQ01GZjl0Q0ZOSnRvblRGcEFUNzVXaERiN0hJZ9IB0wFBVV95cUxNaVhaYVRwRGRBVGJpa3loT1dTR3ItQk1KblZ6aWFacFZIaWNBdzZVcFlZX1JhOFlkTnFBZy1rMHdXazRFZy1rQlFDVmRqaWxfZTBhSnVtTVJpSFFYRmdNVzB4aC1HUnZudWJtOWVRREJHUUV3dkVrT2JZQVJXM3pYTk8xQ0tfamlBcUhfSGZoSHRTYkcyRFZKc3RycFNVZHVXSjdrS05uVG16VHdSQi1qZ3dGanVXeXo2bnRmeWZEcjczSFpSRUhOaEMwZ3VGLUxwWHY0?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGlzczNJT0FBdG44Ykgzb3FCNVZFS1lDVnR1eTRqS0N5eTdyRnlnZW5YakI0bnlxUkloTUYzWjdmY3lidDR0VGJjR0VPXzc1ZkY5emliSW9ObThLaks2SkQteWNkLTM3WDFaczFtd1hLZExTbDZrT2ZtX3FBSm5DWnl2N0VEc1k5a0oyZ2Jid3BpUWN2VUJNaU1BYkFxZ253Mnp4WGg0OUxkZ0x3WGpBYVpGMEFVTHFHOWlXT0JMRUJlRHpHYlJHS0ZSZ3ZVSGRCeVQw0gHYAUFVX3lxTE5Cb0FUSXJvR3YxNlptVGE0QWtFTnVlbm90N25pdG5RQ2lpWkhtOF9YVHdDcEI1VFJLNW5NWGVNcmdfdFNmQXloQmtSZE9JdEpwXy1idkZhN1JYNlc4Y2JlLXVVZlYtMGU4bGFhMDd1SE9GNjExeHdGMkF5M3dKazRFSTcyWU1xYVB4SW1yUzdNb0xwQXNHbWJ2Y3Y4U2RfOFZCa3J2X1dSVWZtNXo5UVBjRTVWNmZGNGFoU0tTdUtTRklrZFI5d1FUT3lEcUtmcy1mano2RksyRA?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -97,71 +153,10 @@
       "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-30 11:32 IST",
+      "latest_published_ist": "2026-12-30 10:19 IST",
       "brief": "बिहार में 43 IPS अधिकारियों का तबादला: पटना समेत कई जिलों के कप्तान बदले; जानिए किन्हें-क्या जिम्मेदारी मिली? इसे 9 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Amar Ujala शामिल हैं।",
       "image": "images/43-ips-amar-ujala.jpg",
       "image_kind": "photo"
-    },
-    {
-      "id": "story",
-      "headline": "वैशाली से बिहार के विकास का नया खाका तैयार करेगी सरकार, पहली बार पटना से बाहर हो रही मंत्रिपरिषद की बैठक - दैनिक भास्कर हिन्दी",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Navbharat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVdZNS1NcUNiMkFubzFmSDFLc21zYUhJNHl1RHNiVmlYSEhCcWI4QVI4VGx0Vkp1dmVndUVmeGY1MTlueUtUbUdEV2xGMDA2NDliRzVJMlp3WC05TUozME50aFpDT1V6S1Vwdk8xamVCTGtYSXUwa1NyejV1MDVucXA3Sl9PcFFJMVBqZ18xUFppZm1Kem54ZUFRa0s4UFdYcUVoZXYxOTZZTXpvUldRRHN0OHgxVWxNN1ZqRXNURS02Ui1BWWZsbU9uQ0MyYTZpdlJ1dDQwQdIB3AFBVV95cUxOaV9mSjEyUlRSWURMMlhBSERsZ3pmOXNyT2h2Z29FQjFNcHdHUXkxTkZRblFEOUtDcVVJWllSRm8ySUFkVy1pUkltMDZZX1dtRXl0X24yUXN0bWpjSEpFNzNUV3QxVFFmR3QwaV9TR2RjVXF4QnRJek52WGRuc3F3N0FWTF96X2N6c05LTld4UUY4eG03OXNTazFRM280bmt6YXg4bDZzUnFDNGhobnR1UmZkRTRxMXBTd0pjazZZcGFHUUUtbmdHZTRySFpJb1NyU3Jpb2JDeXRTMDNn?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWdLV1Bfc1d2VTJXcXAzRVBKRWdiVGJHOXpobk96ZVI5WTJadUw1YkY2aFRHNGZadU1jYlZWTGJxQXM1RjhHTkwxMXd0bnRVTmI2alFfcFg2bEI3bzVxUWhENnB2R1VINjdhb0JtanFQaVhPTUVhZ1pvVldrY2s3WlRodmVFU096aHdoMmU5b3htaE40Z1VGM0F3QmNWV1NtWWthZmQ1ZEhvcDVCRWx1ZHE2OA?oc=5"
-        },
-        {
-          "outlet": "दैनिक भास्कर हिन्दी",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ01sUGJDZkxqdTZGcUU5ZkxoUm5KUm9qdVBjZGd2YmpYLV9JdEN1QzNRUWRjcVdNa2tHblh1Vks3RU10dktqeGt6V1FiMkF1T3ZZTzJfZHdMWWRZN3Y1cHd3dmU2aldsQ3EzOHdud2hsakcyWXB1YmgwaHkxTV9wdHdtSWtIaENOUTBKYU5FT3IxZG5WeDUtTEFROUFkNlN5NFQ0dXBOWG9WNHE3eGEyeEVUUVlvVTRzMmZYTjRXLVFwaF9YcWtRU0ZWd091cGptNFNOaHlGZDZ3T2NqUEt4UFJ6MHdfdEZRNXZuRmxJWEFTMnRwLXJr?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-30 11:16 IST",
-      "brief": "वैशाली से बिहार के विकास का नया खाका तैयार करेगी सरकार, पहली बार पटना से बाहर हो रही मंत्रिपरिषद की बैठक - दैनिक भास्कर हिन्दी। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Navbharat Times और Jagran शामिल हैं।",
-      "image": "images/story.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-school-holiday-calendar-2027-schools-to-get-60-holiday",
-      "headline": "Bihar School Holiday Calendar 2027: Schools to get 60 holidays, check summer vacation, Diwali and Chhath break dates - Education Times",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "education"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWEtJeE5rMTU5VDBHS0lITFptaS1TWHpTcUV1dVJKRGRUcHUxcWdRWU1TX0tkSW85M3kzYmFVQWZ3bW94bnNtd2pna3IzdENCeHZLMzd2Y0d1Y1drbElNcm9aeTVEN0ZtbTJqbHFhRDZSR0g3emZEdDcyTmtPSHVpTDh0eUw3amZyQXQ2WDNacFR4NFJHQjdKRVhrY2hKOUJaZzI5djlOZDMtc29KekRTT0dmUk15ZDU4Z1BWN3dsVnNqNUROMlRFSHhxN0dQZVpPWkNHZHFySGdkSUtlWjlRQlc4RjFXbWMyMVR4OXFrbHgyQU9uNExncjNESdIBgAJBVV95cUxNc2lyZVc0QV9kb0t2ek5teHJ2N1pWYUt4cmx5Z3VVMlBkT0U5ZDRJc3F6Ym0xOGYxYjh2R2xCV1J3amRRNXEtRXZpeWl6TEUyVk9DMHZINWw1Ny1tNnVuSjNiSHpDbjJjaW0yYnE0bDVyX2FQSGxmRUVsNmg0ZEJuUG1PN0FBc1BsY1AtdzRwQU1nRVVDQXNyMS1LZWlxX0h6TERISU5zV1Uwb2stSF9VYzNpWUUzQ0xtaUhXeWNnOW91ZS0wVGVXeEhJQlB2TlhxODVneWtkTWIzNnoxRjFOSlQ5ajFpeW9uT3ZfUm4yQ1pFVVhwcTh4MkxUSHk5ZkpM?oc=5"
-        },
-        {
-          "outlet": "Education Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQOWIyNFFqTFRUc0V5QmNmdktka0lZbV8xMEVlVkRydS1pWkZweDBtRXBGRUpwWXJlUjJRMkFITTl4SWZZa2xEUmQ3SGZNRnZUY2hFVXREZk5DTWlnNGhYblN0bU1MV3NjSXdGUjFTOHlvazgxb2VPbVc5UTh5cVJ5a2J2YU5penR0MjRxQzBvOFp0Q3dzekJwbU1pa3BqbF9kVS15cWFoUkNfVFVCcmhDZzJHYWZyTUh4SGlyMkpNN3FxVUVRRDFHdVNFdHlHYkhXM0x4WWF5bUswNjBHYkN5QWVUYlNRYmdzT1FhWlRwdkVOYV95Q1o0Rl9PMzUwRzYwMXdtZ2dn0gGLAkFVX3lxTE1MSEFPRFVsZzFiTWVwNlNOOC1UTEs4LW9XOU80REFNMS1sb3VtaVFnR21BQWJDZ2ZpbTZJUTJNcTR0M2FsZmFmUk91MF9sR1NvWHZUWFJMV1k0RktCYWRUMjhpdEd6elppV25BM0NmMGluM3g2VHl2WGNtQ09iU2NNdjNOUzkyeGduUk51aGVXNnVYak9KUF9BRUNzNS1KaThTZ3lzV0I1M214TUk3R1VRR1haaDdKa05pOUprUlFaV3NLUXVfa2tRNGZwOEpCX1d3OUQtQ0pLTEpPcjNWcGdpVDJzVHp1QUt3cUpMcTZIeXBuY2FKMXdOR2hkaUE0cVRPMUR5Tm9iMnFORQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-30 11:14 IST",
-      "brief": "Bihar School Holiday Calendar 2027: Schools to get 60 holidays, check summer vacation, Diwali and Chhath break dates. An education-related story. Covered by The Times of India and Education Times.",
-      "image": "images/bihar-school-holiday-calendar-2027-schools-to-get-60-holiday.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "bihar-weather-today-december-28-yellow-alert-for-rain-and-li",
@@ -962,34 +957,6 @@
       "brief": "पटना सिटी में युवक की चाकू मारकर हत्या: हमले के बाद अस्पताल में तोड़ा दम; पुलिस पुरानी रंजिश के एंगल से जां... इसे AajTak और Dainik Bhaskar ने रिपोर्ट किया है।",
       "image": "images/dainik-bhaskar.jpg",
       "image_kind": "photo"
-    },
-    {
-      "id": "honour-killing-suspected-as-2-bodies-found-in-sacks-the-time",
-      "headline": "Honour killing suspected as 2 bodies found in sacks - The Times of India",
-      "summary": "",
-      "date": "2026-12-28",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdE92TGRMVHhmNGlJTTNwMmFGcDR4UzdMd2VYbDRWZ0RRYjljMklZT3UyX3B1YkNTaHRKa2RIejdSUzlfUXlSSnZfWkpaUnBOejQtdmdLUVdnQ1ZDSFNlYVNpeUxjbjcwZHo4RU1HRmN0dGR2MmVBeGVuQ3pEM2k5LTFpT2NCMXRMcWlxTm5MZ0ExdkxJendSZE8zbXV4VGUyeTBfN2ZiVXl1YWJWUW9XUzVRcXFjaEgxQWZzaFdCMFZWQdIBxwFBVV95cUxQLWlXbV8ySTRmRXRmYTJwajJ2M3dQOTVmeE1fckszWEoxc25QdXgxbURlS2gzN1ZtMlBTS04xWTZ6MkI4RXZTZVpFblJhSXphejFaRGtReldnNjNhTElNcGJOc29wM1ROU2o0SXhMNjBwMDE0Vmg1TzVRdWFDeTZfMWlPUkgtTHpUOEc0eXpVWmdyTnJqd2RQN3lTZVM2Z2U1YTZ1T0pTWWM5SGV1QzJaUUp6cGxOVjV4YlJ5VXgzdDJiWUt0WFo4?oc=5"
-        },
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU9sWG04Sno1TUFPZzY0cXVoQVhlTlk0OE5TOF9GdnZWcmJFQm5IblhHRzZQWHQ5cVZBSU1zSjZSTDZxQWxsWWhjS1pVZmNUcXp1ZEJ5Nk5iTURURmdRZEZmRG1BUi1WblBCc1JabDM2WDhGaUNTeFVMYkNINFRqektPTGoyS1YxTjAweGoxQUo4M1pnZzFEOTgzeEHSAZ8BQVVfeXFMTmhGWnRwdFNzcVVzWWZXZXNmM0RGZWhEZU80WTQ2VEJqOVhEQWVQSFl4YzRzZ3p3S1BwcHp5Y2F4ZG5GWkVIUEttM3FFbkZ1b1dXR3haQk9ZTFNfZWNFOWdOSWZZT2x6eEdFUzJ6RnR2UlFtMFl2bTJtQzdhQkhtdzBlSWwtQ0k3c1hTTy1mRUhvVGNiX0ZrdGkzT2VJWXJB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-28 22:00 IST",
-      "brief": "Honour killing suspected as 2 bodies found in sacks. Covered by The Times of India and Rediff.com.",
-      "image": "images/honour-killing-suspected-as-2-bodies-found-in-sacks-the-time.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "indo-bhutan-ncc-cycling-expedition-to-boost-bilateral-ties-b",
