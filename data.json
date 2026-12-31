@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31 07:29 UTC",
-  "generated_at_ist": "31 Dec 2026, 12:59 PM IST",
-  "story_count": 63,
+  "generated_at": "2026-12-31 07:59 UTC",
+  "generated_at_ist": "31 Dec 2026, 01:29 PM IST",
+  "story_count": 61,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
-      "id": "husband-stabs-wife-to-death-injures-mother-in-law-in-bihar-a",
-      "headline": "Husband Stabs Wife To Death, Injures Mother-In-Law In Bihar Attack - Rediff.com",
+      "id": "bihar-man-stabs-wife-to-death-injures-mother-in-law-in-knife",
+      "headline": "Bihar man stabs wife to death, injures mother-in-law in knife attack - Deccan Herald",
       "summary": "",
       "date": "2026-12-31",
       "topics": [
@@ -22,14 +22,24 @@
           "outlet": "Rediff.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2hCSTVrU0xHS2xUdmlKcXdZdGRuTXN4MFc1WXdRVWVlaVRFMDB2SVBBc2lYZVR4YlVJOU9meHh2dFllcmdGb1piY0l2Vy1VMzlSTDhrbE42VFl6SUdjM3NaRnQtMEJObzFnRUhtYTFGLU00TGtTU3dDRnNCV01LQVBmZVNKalpPLVRnRm16R2JoN3dJQ3JQa3JYeUY0NXo00gGjAUFVX3lxTE1KazNDQ2JoMm9fWm9tNWE5dV9VczB6aTJZQmtSSnBDaTRDTWI3b1lwWDZwejI3M1d1azk3WGRWWnNrTzJPcFNoQ294UlVoTmhmVFU4MHkyZ0txT3cwbUNRX1gta3BqLUNPUDhPZmQtbFRsUEtZVkExaV9LM2sxVUtZaFkyZm1BNXB6N2VCMGNtLUY5ZndfcnZRZ1pNMzFBN2hTdjg?oc=5"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZyd3hraV9pOThJajVDYkVHLU5mX2g5Rkxhd2NwaGxJTk5Pa0UtTmNFc0hHc0xGNjJMYXp3Q3hCd3A0OFpSUkF2eWFtWE8zUUF5ZndET2ZlVW9JakJrcUtkODVVRlVTQy1faFJ3UU8yZVlYc2JWRUFPMUt2WWIxYXBNeXlpM0p0MjlOTUN2X0hlM0RRVmk4cXNDeEY5bnAzM0VwamtoMnlIcHViR2I0?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHJuRlpsYWR0R1BZeHhsdG41U1FwWkZxbHpkSkhsTWVuS0VObjZ4N2JsVGh3VnA5enJGR1daUnFqLV9ETWhxTkFMUmhLeDU5VHZCblQwckVKMnYyMzdEaERFS19VSkEyc3ZhUVUydElUVzBOR2ZUNkZEeVRadXdPeHgzOGF6d3RiamtWOG1OOEdCUjVlZWg1YVU3TTZFdWdURWhhZNIBqgFBVV95cUxObTJ1Y1lYUWotQWFSUklHUzd2OS1kSWVtMGtYT2JqN0lnOWdqdEtSMy03ekxuYmxlUVRYMzZhRXBPcklTZ293enFfTjRaSVlPREtEeS1LaWVtX3pqOG9YVS1QYmY0RkVxUm9rRU5adE8tZk9CZmF6VWRjNDh3amh2X2ZFVjB3alg1VUR3Wm13NTR2dTJHWUI3Q29FaUJIYnE0YmpidWVESklHZw?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 12:39 IST",
-      "brief": "Husband Stabs Wife To Death, Injures Mother-In-Law In Bihar Attack. Covered by The Times of India and Rediff.com.",
-      "image": "images/husband-stabs-wife-to-death-injures-mother-in-law-in-bihar-a.jpg",
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-31 13:07 IST",
+      "brief": "Bihar man stabs wife to death, injures mother-in-law in knife attack. Covered by 4 outlets, including The Times of India and Rediff.com.",
+      "image": "images/bihar-man-stabs-wife-to-death-injures-mother-in-law-in-knife.jpg",
       "image_kind": "placeholder"
     },
     {
@@ -42,6 +52,21 @@
       ],
       "sources": [
         {
+          "outlet": "AajTak",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd01DRkg2VWRZTmpXWXRTaDBpdEwwYzBPYU5ZQ1QwQ1hoeU5mOHRzVWN1OEhsc3RaNS03NnpOMW5UMTZMWUp2cDUzQjR0dWFITGo1dFJDdTZLVS1Sd1RMMXFsNjhiUkJWYVktek9CUFgxaERnN3FxUmJ5eDRmODFnX25WVGJnVWh5SFdoTnF2M2dsaW5NRTJuUzNkWFpHd0VrUnlWYUpraFd4N3NoRklTX0JpcTVoMDZ6alQtbWxldUFQbGlZMUlSWi1QVWhrb1M0X3Y2UDdaT29ZbmvSAeABQVVfeXFMTlkyemhGU1JXbHdLUi02TmFyVE9uOGs5NkJiTGdwSFM3UzZLeWR5cHMxZnZpZ0JoQlNMVWEzZ3d5bGlvSno5dVdmUWltZjQya2gxWmJtRWwtTXhKUnk3Yjhfa3QyMnNiLTcySUhNZG9xSGVHdDE3RW1EdFlncjRYaElRNDU2YTVhOUJsNVlfbkhkM2lidUJNc3pYYzg5Y01wVzBVVkd3MGxFMVJWQWlDMXdjZW1Bc0FxN3BWSFA1dzRmV3pTYnh0YThUY19MZF81QjV0SVhNb2p3alRHenNlc2k?oc=5"
+        },
+        {
+          "outlet": "AajTak",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGZpZTNzT2lvZU9UdFJ3QnJMdVZ6eDh5Snl3dzRWaGU5NmNiRnE0bUE2Yi1CYV9NamRpQjV0UkowMk1RMEhxLTU0RFFNWHZuUmQwdWRVNExTR0w5Rmg4b3hPV2V0bDdraTIwc0p0cmFtamJ4QWZobkRwUVgwZHJyU3dQZTBIZ3paQThRWW5vM00tZDI0S283eWxCWkhfVHRvMmxMSVVJWEx1cHFqcXVBM0N0NDliUWtsTmoyVXVNMW1tVjF3eEdJbDBkcVJsV250V1FJUdIB2gFBVV95cUxOcGZBQk9XV1BLRUtFWDVzUmNoeWgwa0phX1V5SEduZkN3eTQ1UWRGMlRLTUxTOV9SbGRrSWk0X0p1MDhhRDNuT2ZGZmhoSFpHT0lMOE5iaTROeVE0dVdNNzdveUJmeDdYb18yWk1zN29lRy1paUp6Q2pjc2VlVmNYM1JlR1RyYktERzYxRXQ1Y0hJaVZLU0RDMjdSSnVNU1hIM3RkZzRtd1dCS2dMRWJOSTFvd2pYSFhqdE1yY0ZfTS0wd2ZlLVFkc2ZRcHN2MGtsYjNqc2ZIYVhuUQ?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/bihar-women-reservation-35-percent-tejashwi-yadav-attack-bjp-government-3233865"
+        },
+        {
           "outlet": "Prabhat Khabar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYy01Q3ZRYVItTUstTk80dzQtNW40bGp5OGNubTdaanpxYTVSb1FXalZkUWE3ZWZaMjZFb3Z4YVpXXzB4VG5jSFRuNnVkXzVrVHNNX3drU3diSUhjUUFzQ3ZPU1dSalo5VGJGekVSazRPa3E4T1FIUWUyQUdCNVhCMERkRkZOTENCSE9GSl8tZWEwZy00Y1A5X0lBTlpLTmtlbVdTMEdQZWdTYUd1TmdNYmgwQjhuWFN1cXfSAb8BQVVfeXFMT0l2cEdIRlAzbm9RcENkSEpyS0VWd3pTd0ZyQXdUUGw1bWUyRTVqVl9KSDZoX1UzMXl1SWI3VGpReGFYN1F2Y0RFTFBrWDI5M1BfVjl4cGdlVEdULVhvaExVUDJuZnJJSFVnWXBsNHg5ZDhJQmt3aEVxdy1rRDI2WlZISDlQWTdaWlRkS0RaR0NRZmRFY21lZHNKRzJkLVdKT25CVGxpdjFidkJ5VFFSZ0FuU1puUHBQeXhIWEtrakE?oc=5"
@@ -52,11 +77,11 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQjBXdFZXWXdNWFdrUUlkQnBCLXZLRlktOGlwc291VHJuRWd3cnZwcFctanFNUDhiczFBQmxoMmltYUUwZ004S1pWa2JhY2pJbmJFOTFwQWdtYkdVUU9SRzlxMkM5M0RnQWk1c1hiTGg1TEh5YWJFeDBPWmxoay1QN0FxV3BXWEsyRUc2cVBFUERoX05mS2RRcHl0WlNBVDdLeVlLNWVIVVBXbUdlYUY0QVdta0l4R2FBMU1lQWFFSdIBxAFBVV95cUxNWTBEWUNRVGxZaEtJcGMxWjJMZkNhelQwTnNDUEN5dVRsQkZoNnBBS3UzX0lfd3NKcmxZOWxVeks1RlR2a0F1UEFzbmNZTnhYMnpyTTBzeEJnTVBpWGFISEQtTUZNc3lmRjRNTl83STJ1Q2p2am8wUEt1RV9ZODh3WkNhU2l3U191ZlhubjUtczgyRTVrdGpOZnBiRGtOd1BUbG5TMml4ek9aRDJWWkJOZ21UWXV3V2xvUFBWaUcwUEU0Z2Fp?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 12:16 IST",
-      "brief": "बिहार में महिला आरक्षण पर तेजस्वी का सरकार से सवाल, बोले- महिलाओं के हिस्से की नौकरी पुरुषों को क्यों बांट रहे? राजनीति से जुड़ी ख़बर। इसे Prabhat Khabar और ABP News ने रिपोर्ट किया है।",
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-31 12:55 IST",
+      "brief": "बिहार में महिला आरक्षण पर तेजस्वी का सरकार से सवाल, बोले- महिलाओं के हिस्से की नौकरी पुरुषों को क्यों बांट रहे? राजनीति से जुड़ी ख़बर। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ABP Live शामिल हैं।",
       "image": "images/prabhat-khabar.jpg",
       "image_kind": "photo"
     },
@@ -99,9 +124,9 @@
       ],
       "sources": [
         {
-          "outlet": "Amar Ujala",
+          "outlet": "Navbharat Live",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN0RJWVBiZ3pjTk9BTW9nZDA2NWo0aU5kNnNKV2xfRmdHMTNTb3dHUlY5OWpjZlpUQmxZUHNUd2RGZ3lnQklOTVZSb3VoUndYc2ZBVEtnQ2dHb1V4aEwxTkdLOXczdm0wcTRVU2ZoQldqUUtvbWJCMmJVLUVlZ2o4elJ4UWlIclI1eHhjS1otN0U4RW5QcDZ3ZXU3U2Z0S0ljX2NCYjRWY09DMmVKMXJuWmZvZ2s3MHlQYzNPS0xPd095OVhFRGowU0JTYk5VZVJqZ2VEd2NIQ2JpT2dMYi1J0gHkAUFVX3lxTE1iTW44bzNrTnU2WXZzVlU0M3JTaE9IdWJEU0dhMkN4elFtLXMtNVlJaUZFd3hqRmNKN0xobmEtQTNWMDZna2R4YjlPenExT1VSa1RzcFVCOXhINkpPeE5reUZGZVpLX1RFUnM4ZDREUGtXWDdpVjlTUnpDRVJDaEJJMVpxVEQ1MFpRd0toWXBwSmduakwyM1BlZ0daLUJSdzV2U2tmQlhuRWFKdHBQdWQ1eXl3UjNDRFgzdnY5UWc4anM1UFFiWGMxNUVMZEo4WE9zQ0VjT0hPaUpwczRVa1R6Z0t6Ng?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYTR4SlRWTzNsaElHdVRaaWM5MWNpRUxhOE9HQTRSZWwtdkV1YnhocTdLMkQ1Yk9WYkV3blo3RUFsb1VhSldsU085NnJYMVpKSHJTTkt5cEtRNG5LNTY0dGRzVXB2TWoxUHJlMEJfMTFyS3NCNHdHQU8tRG04LUV5cUFTR2hZVnRCVUJWbU5NVXMtZ3oxcmFHS1RrcjNzVHdaUDNPYTZYaThNeldfUXZUNEU0VGphb05FMW9ZM1dTaFl1RkxYS2NxM3Y4cmI5STTSAdwBQVVfeXFMTnpRblRHYndVcFNDNEJBV1lOMlRHelBKZjIzNEY5bVJCczUxY3ZJWFFRTTIxWWl5cWI3OTFyQ1VJV0tCcVc4U0JXX1ZZODBDUmpaU2xOVmUxX0VEclVtVExRcnVXWEp3cGl0YmVXMUxGb2F2am9EdHRUanQ4OExZSG9sRFItbThndjVjUVBHVEFEdUxON0NiNDk1THpnbjFVaDVLVjZRck52X3RoZS14eW5tcnFqejEwbExTQWxKWHZHMVh5MjlldGpneHRBV1AwRTRadUpvNWRObWhiWQ?oc=5"
         },
         {
           "outlet": "Dainik Bhaskar",
@@ -111,26 +136,26 @@
         {
           "outlet": "Dainik Bhaskar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWUljYWxNaHJZQy1TODJ0THZuYnJ4ZVpscC1ZbHlFbi1PWG90QWxZSlc4eW5OQzBjWlY3a01QaWlVWmVXX0pfUVlGLWdicmk4WUYySDJDaDJ2X2xXblJONWpValBlLWViMEkyREFJWFJ5VVdtT2thcTVfcG92UXNVb1RfQWxQd3o1aGhMLVZVVndsaF9IZnlkZFJHYkFjeFNZZl9JQ2tOZVJUbXVMemtUalVhTU01Q2pVczlmS3VpbjFsWElQRTNCMTJ5UWJoMkx6Y2hGZnV3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFBDNHdVU1B2aVI1ZldNMVdUU2paNnRwUVMzaTg3X2xHalhiT0JNNV8wcnRBVmwyTUdKTVVFZlRTTWxhWThYWDNwWlFtZEYtLTVFTnljMDk5VHBpMjB0bmlzZU5Xa19PNEY4ZkRXM0otdGxYc1VxanVGWnkxNzlBaGZTZEhqN1ZqaGZWbTlobUlwQm1YTF9IdnE0dVZ4ZUxOdGJnMWNqM3BNUHBaa2t3ZXBQUG41YTU2aDFMQVdCMlgwaUhocTBaTlRXY9IB0AFBVV95cUxPUHV2MEtKMjZZSHllVFY1MlhvLThBN0o1T3BESDBjeE9ES3lKNG56Q0RfYlVZaHJKNDQ3V2tRSkJRTG1wMkRMd19DUmJENnNvdHZQNHJxOE56S09Hb0hxMWNlMXdKWDZyemxTQ1RHaVozbEZLSGlJMTFmQ3IzTkxoU1Y1bkt0MGtfa0xlSUJQTjcxRG9PWU9hcGxfTGpmaktmQWRjNmhaUmtfWGtFZENmdGV6Rk1tLU5halJMN2ZwbFloZHJzWWpJQ0tPaDd2WXNk?oc=5"
         },
         {
-          "outlet": "Navbharat Live",
+          "outlet": "Amar Ujala",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYTR4SlRWTzNsaElHdVRaaWM5MWNpRUxhOE9HQTRSZWwtdkV1YnhocTdLMkQ1Yk9WYkV3blo3RUFsb1VhSldsU085NnJYMVpKSHJTTkt5cEtRNG5LNTY0dGRzVXB2TWoxUHJlMEJfMTFyS3NCNHdHQU8tRG04LUV5cUFTR2hZVnRCVUJWbU5NVXMtZ3oxcmFHS1RrcjNzVHdaUDNPYTZYaThNeldfUXZUNEU0VGphb05FMW9ZM1dTaFl1RkxYS2NxM3Y4cmI5STTSAdwBQVVfeXFMTnpRblRHYndVcFNDNEJBV1lOMlRHelBKZjIzNEY5bVJCczUxY3ZJWFFRTTIxWWl5cWI3OTFyQ1VJV0tCcVc4U0JXX1ZZODBDUmpaU2xOVmUxX0VEclVtVExRcnVXWEp3cGl0YmVXMUxGb2F2am9EdHRUanQ4OExZSG9sRFItbThndjVjUVBHVEFEdUxON0NiNDk1THpnbjFVaDVLVjZRck52X3RoZS14eW5tcnFqejEwbExTQWxKWHZHMVh5MjlldGpneHRBV1AwRTRadUpvNWRObWhiWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN0RJWVBiZ3pjTk9BTW9nZDA2NWo0aU5kNnNKV2xfRmdHMTNTb3dHUlY5OWpjZlpUQmxZUHNUd2RGZ3lnQklOTVZSb3VoUndYc2ZBVEtnQ2dHb1V4aEwxTkdLOXczdm0wcTRVU2ZoQldqUUtvbWJCMmJVLUVlZ2o4elJ4UWlIclI1eHhjS1otN0U4RW5QcDZ3ZXU3U2Z0S0ljX2NCYjRWY09DMmVKMXJuWmZvZ2s3MHlQYzNPS0xPd095OVhFRGowU0JTYk5VZVJqZ2VEd2NIQ2JpT2dMYi1J0gHkAUFVX3lxTE1iTW44bzNrTnU2WXZzVlU0M3JTaE9IdWJEU0dhMkN4elFtLXMtNVlJaUZFd3hqRmNKN0xobmEtQTNWMDZna2R4YjlPenExT1VSa1RzcFVCOXhINkpPeE5reUZGZVpLX1RFUnM4ZDREUGtXWDdpVjlTUnpDRVJDaEJJMVpxVEQ1MFpRd0toWXBwSmduakwyM1BlZ0daLUJSdzV2U2tmQlhuRWFKdHBQdWQ1eXl3UjNDRFgzdnY5UWc4anM1UFFiWGMxNUVMZEo4WE9zQ0VjT0hPaUpwczRVa1R6Z0t6Ng?oc=5"
         },
         {
           "outlet": "Dainik Bhaskar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFBDNHdVU1B2aVI1ZldNMVdUU2paNnRwUVMzaTg3X2xHalhiT0JNNV8wcnRBVmwyTUdKTVVFZlRTTWxhWThYWDNwWlFtZEYtLTVFTnljMDk5VHBpMjB0bmlzZU5Xa19PNEY4ZkRXM0otdGxYc1VxanVGWnkxNzlBaGZTZEhqN1ZqaGZWbTlobUlwQm1YTF9IdnE0dVZ4ZUxOdGJnMWNqM3BNUHBaa2t3ZXBQUG41YTU2aDFMQVdCMlgwaUhocTBaTlRXY9IB0AFBVV95cUxPUHV2MEtKMjZZSHllVFY1MlhvLThBN0o1T3BESDBjeE9ES3lKNG56Q0RfYlVZaHJKNDQ3V2tRSkJRTG1wMkRMd19DUmJENnNvdHZQNHJxOE56S09Hb0hxMWNlMXdKWDZyemxTQ1RHaVozbEZLSGlJMTFmQ3IzTkxoU1Y1bkt0MGtfa0xlSUJQTjcxRG9PWU9hcGxfTGpmaktmQWRjNmhaUmtfWGtFZENmdGV6Rk1tLU5halJMN2ZwbFloZHJzWWpJQ0tPaDd2WXNk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWUljYWxNaHJZQy1TODJ0THZuYnJ4ZVpscC1ZbHlFbi1PWG90QWxZSlc4eW5OQzBjWlY3a01QaWlVWmVXX0pfUVlGLWdicmk4WUYySDJDaDJ2X2xXblJONWpValBlLWViMEkyREFJWFJ5VVdtT2thcTVfcG92UXNVb1RfQWxQd3o1aGhMLVZVVndsaF9IZnlkZFJHYkFjeFNZZl9JQ2tOZVJUbXVMemtUalVhTU01Q2pVczlmS3VpbjFsWElQRTNCMTJ5UWJoMkx6Y2hGZnV3?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-31 12:15 IST",
-      "brief": "कानपुर सेंट्रल की जगह गोविंदपुरी में रुकेंगी 4 स्पेशल ट्रेनें: जनवरी में बदला स्टॉपेज; प्रकाश पर्व पर दिल्ली-पटना के बीच भी चलेगी आरक्षित स्पेशल - Kanpur News। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Amar Ujala और Dainik Bhaskar शामिल हैं।",
+      "brief": "कानपुर सेंट्रल की जगह गोविंदपुरी में रुकेंगी 4 स्पेशल ट्रेनें: जनवरी में बदला स्टॉपेज; प्रकाश पर्व पर दिल्ली-पटना के बीच भी चलेगी आरक्षित स्पेशल - Kanpur News। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Navbharat Live और Dainik Bhaskar शामिल हैं।",
       "image": "images/4-kanpur-news-dainik-bhaskar.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "bihar-allows-men-to-fill-vacant-posts-under-35-women-s-quota",
@@ -515,14 +540,19 @@
       "image_kind": "photo"
     },
     {
-      "id": "nyoooz",
-      "headline": "पटना के बांसघाट में बिहार गौरव उद्यान खुला, कबाड़ से बनीं विरासत की प्रतिकृतियां - NYOOOZ",
+      "id": "14-98-14-98-bhaskarhindi-com",
+      "headline": "पटना में 14.98 करोड़ की लागत से बने ‘बिहार गौरव उद्यान’ का उद्घाटन, कबाड़ से संजोई गई बिहार की ऐतिहासिक विरासत | ???? ??? 14.98 ????? ?? ???? ?? ??? ?????? ???? ??????? ?? ???????, ????? ?? ????? ?? ????? ?? ? - bhaskarhindi.com",
       "summary": "",
       "date": "2026-12-31",
       "topics": [
         "general"
       ],
       "sources": [
+        {
+          "outlet": "bhaskarhindi.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVm05MjhFWXo0TjhEd0hORjh6VW1QeVlWNmVicW8yNTZEMlJYSXlrSHU4RTJSa19iM3I4SncyX1M3Z2tFaklyQ2toU2UtVGVlZ3h3ZW13eFNMejYwTUx4cHU3bVNoWGdjUldlVmhDZi1JbkYzZzFIXzhpdnJTV19DcmlXTW9NZVpqdkI1UDNmNzczcHE0Rk9YajJlZUd2YkQtRXFFbnNWQmU3TnRsbm5wMnNMUmxWSlBFZm9rUURKY0lXS0xseTFZNER3c0hkRWpvUHZwamNwRVNjVU0yRldvQmFKLUpKMmpyRlFGa2N3QU93N3ZDSDgw?oc=5"
+        },
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
@@ -534,12 +564,12 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGNPUDdNS0QxOXg4SjNtSldPckZpejZRT2dvamxaWWJtOUxDcEQxYUZVazFIUkVySDZLMXN1SGRsSHAzNjVXLTgzNmtyVS1CanpSVy03RW5PbUc0UlB2aXJpNUJDbkNwZUdKaFgtemluLTFiRU4xWnFmVzZycmpCbmk5VUcxSDN6UGx6dy1KeHFld21wekZINXE4Z2lUVFNnQkE?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-31 08:03 IST",
-      "brief": "पटना के बांसघाट में बिहार गौरव उद्यान खुला, कबाड़ से बनीं विरासत की प्रतिकृतियां। इसे Prabhat Khabar और NYOOOZ ने रिपोर्ट किया है।",
-      "image": "images/nyoooz.jpg",
+      "brief": "पटना में 14.98 करोड़ की लागत से बने ‘बिहार गौरव उद्यान’ का उद्घाटन, कबाड़ से संजोई गई बिहार की ऐतिहासिक विरासत। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें bhaskarhindi.com और Prabhat Khabar शामिल हैं।",
+      "image": "images/14-98-14-98-bhaskarhindi-com.jpg",
       "image_kind": "photo"
     },
     {
@@ -580,6 +610,11 @@
       ],
       "sources": [
         {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0VTeWJRNXA4SHpvcXBDckZfSUM3YWNRaGZWRnNhV3F2a1REcERLc1ZCNWNGRFRlc2lUUlNCTzBQWVpucXdmOFJRdEp2UjN5eDhJcU4weDExVVdNdUN2a3N5M2RPeHdBMTNuVWMweGJ5UVR0V3NXUmc4THJYMUd2WnV2NHdxcWhGN21VNEdtNFlSckY5cDhxT3BBZDcxRmtNOHNLNzd4dlJXQ1RK0gGyAUFVX3lxTE44c0hYSnVjdzZmYmRxVWlPbGJxTEpnQWpVTjVvNmRqY3VnaTM5QTVhOEVtbHRoRnZnQlVmbHpEeGNHU2lPVGpKYmxmdUozRnpsLWRfcllHTVZ2WmRUSG1QcjF2QmhTYnVKWXZ4OGM0c2thTTlYLWpLRnFGVU5GOUlNckVZWjlnZmJxQlZKRk9Yc1ZWbTV5ZW5GRTRSNWltN1dPR3ZyeHZxM1pHdTgwT1kyanc?oc=5"
+        },
+        {
           "outlet": "India TV Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbHhIb25WdHNIelNMemJXNlVNYnpwZi03alFHWlBRR0ROV2huU1NNU3lxbDhWYk54Y2xjTHNsYWUyOFdqSVprR21jTzBvYUpzRnFrbWhmdnAwYWhhWnpxMjdYZ205VDhzSDVFbmU2alpVeEtoSU91RWZ3Z2dyRVhPS3JRbk9fRDBaS1FKdDdrbjZpOHBVRTdxTmc3dTJ0XzItS3l4VUxXLWw2T1FPZ3lQbGxEWjdXdENmNm9HN0FXY3RKNVFUTmUwZmRlY0lDck1LNWpKdkJibEp0bTZhSXRhS3phUTl5eUVyNnpQQmFlSVptZUluWnJvedIB_gFBVV95cUxQSDlJVDNXLWVZUTgtSklsUzVFVU5jYkh5MEE0cWdLY0ExU0hiMGkxc3ZmbnQ4OTVOTGR5dHlLaFFfTjhtc2RoeGZjTzJ6em1abU9Qbl9DcTQwd1dIQmxGLUljQTBWOF9ON0k0ejEtVWpMaFZRU3pYSWY5MlByZzJFUE9DLVh2Q3BBNUJDa3IybGh0VkdDUHphaGNhNXJmd3cydmV6d0ZKMnRzRlpQYnAycDAyR3hPRk9NbW1jekJEbXBIZ3Y1ZDFBckFMQVloLWJ1NExCQXUxRW4zSkxaSkVrQTd4X0RnRFh0bVpQVmdoQkZTcU9jVWpOYkRsSXlTUQ?oc=5"
@@ -615,11 +650,11 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1p5UWlhRTdqNG9YRXRaeGZzbGRZUE4taWlIa1NGSE1OaFZwUm5idUxIUzlfTm5mTHlMdWhzdmFsbnl2X2dvMEoxcExEd3hUb0N5cmZKYWk4ZEtPV3RCMV95SWItWG9WamkwQkZ3X0JMakQyRExPaXdoUXh3dzJpUXgyZG9GTV9zaUt0ZF9vblZVY2fSAZgBQVVfeXFMTmxIbU9fMWRaSTMzYTZtQU5yY0pRRFBaTzE5UDVfeVMxSE4wRlF2UHMtYmxmUlN6ZUJvbXNYcU5yaW1EMUdBUXhuTXJxWVZIbEstcno5alNKUDZ1VWYxLXljdm1BNXp0QzVmZXp3ekVZZUZMeFktZ1lvZWs2N242dE1LUEdwMTJDQmlZUzRsQmRVa2tKall6emY?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-31 06:40 IST",
-      "brief": "NEW YEAR से पहले पटना ट्रैफिक पुलिस में बड़ा फेरबदल, इंस्पेक्टर से लेकर सार्जेंट तक 29 अधिकारियों का तबादला। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें India TV Hindi और ABP News शामिल हैं।",
+      "brief": "NEW YEAR से पहले पटना ट्रैफिक पुलिस में बड़ा फेरबदल, इंस्पेक्टर से लेकर सार्जेंट तक 29 अधिकारियों का तबादला। इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें ETV Bharat और India TV Hindi शामिल हैं।",
       "image": "images/new-year-29-jagran.jpg",
       "image_kind": "photo"
     },
@@ -648,11 +683,6 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFjS0RxdDltdTFzTURzTF9RVU54b1c4RDJlbURkVUFCWGlUeVZyb1VyT0tNQTF5TWdqNFlLYjhFZ2I2SElaZU5mZmZwTy1kWTBEUzNvUzRhWEJBd2pSVmlBSWlzU19vVWI0VlhidU1FMmdnRW45OU9oenpTdTkyV2Ixc0Y3QWxTTnh5M3lJcnJQSzVGVndqT1l1dlAwTE1aV1VxMjBTTlpIdFd4QUt4V9IBvgFBVV95cUxPcnpHYVJRRGJfSzV0NU8xaVZGT0x6dkhSTVR6cXBTdjRhUUdxbVVwRk9kTm9YY2RwemVvLVV0S1JvX2t1UUlvdWJRdUY0TW1aTHpRM1JhZHNSanlGeFNncG10by1aTUlFSnRQaXYyeUQ2VzFlZXVOYzY3QkZNR3QxaWZ1SU9PLWEwT0pLM01nQngyRGlBcTRtcWhHM0JxSkxvUTBEalp2ZnpnNklEMGJLTVc2WUs2bHktMm1JMndn?oc=5"
         },
         {
-          "outlet": "EdexLive",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkl3NjF1UVpUc3dfYTBlcDJHdnlJcnlkbVN5WTNHbm55MHpab0lGMFNsNm13eFBjcG16UWg5b0lfTlEwMDNRTHNTXzgtbXNQaW9iSWRoVjhOczNwRTNsbmtrVDg0ZEFxb1FhN2N4bnJsRTRudTRNRnNRTE5KWTN4a2tTTFp2eWM5ekw3YnlMcUQtNE1PcDFxdTB1M0ZGdXdKenhB0gGwAUFVX3lxTE9HdWpRV25BVldSN1RiNFFaaWVHb1EzTEtZcTRBRE9vTENrTEZhbnhTd0JNaTRTU2NKUU5mQ2ExWDNad0Y0TE1ubmdNUmlhN29uRFUzaDNneXZkZGM5X2Q4c2hheko1eTRZcVd6YzVDRnF2WEVTQ3dsWnNzNGtFRWJSamFkQXBDWEpLUU5nR2R3VlNZRmRqbjVjallQVW0xYnJKaFA1c2p5dmpTckYxZzhK?oc=5"
-        },
-        {
           "outlet": "CNBC TV18",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXFlX3VZVlNCdTRtWmhBNXdaZUIyWGxwaFRCTkhsWGtWRUF0X0lRaW9iMVpuNHFGSkdsVG9ybUd4S0NtZTB3MWpGdUtOR2h4MFBKdmFBVlZNU1NZMXFqLTdVTVJFazhJN2gtNjc4MXJyTkV6dHk2amNETG16LUwzb3hIOGNNWTZSLVNmb3VLY0Z0VGZxei1uQVJ0MFBIYlV4bWhWR3hBNWNVVmhKWEZIY1BFZXlVZ9IBuwFBVV95cUxQaTBKdlJvMTF3YnhNMlU5MzZqVHZ0UnRkT0l3TXpneTdzYy11VkZlTzFDY1duQXVVeWtYbHlKczVmb3dEY2ZOanB3UzlZOVRsRF9WclRMdVhvYTJ3MzRBOVJ6VWRhOWM4ZTBaejNsNG1sc3AycTFfRTZWYWFoNkt1RlI5dDkwOG02RUNDYk1tQlcyTU9IaFh3UDAzV3d3djY3OHNYSGd2TklKLTE0WE1zRGRmMG5DMlI5ajNr?oc=5"
@@ -663,11 +693,11 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcnQ4NlJRTWNaQkU2WklZYVJyb3RpSlhqdF9lYVVRVlFnNUVPX0poM2poRDFXRjRhOXZlenU0R0lzblpEZHhEaWFoVFQ5QWVVLXBNRnpaRjBJMm0yMjBsYTQ5SWIwYUFQU0U1aVU0cnNFUkdTUnh5cDFOeWs4TExyeTVKWGZ3MWttY3pxVzFFN0dJNWdrR1BlTlU4OHpndw?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-31 04:20 IST",
-      "brief": "Bihar cabinet gives nod for setting up 'Lichchavi University' in Vaishali - CNBC TV18. An education-related story. Covered by 6 outlets, including The Times of India and The Hindu.",
+      "brief": "Bihar cabinet gives nod for setting up 'Lichchavi University' in Vaishali - CNBC TV18. An education-related story. Covered by 5 outlets, including The Times of India and The Hindu.",
       "image": "images/bihar-cabinet-gives-nod-for-setting-up-lichchavi-university-.jpg",
       "image_kind": "photo"
     },
@@ -717,18 +747,13 @@
           "outlet": "AajTak",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3VTSTl6UWhZQ29iRGdjdGdfUUhnYXhmOGpkX2NVQ2NRdkQ1dDZkVUFZUHQ4enU2SzJDS05CcEFIa0V6ZlJ5QzJ5ZDFTcUF3a19PeWxfVDl4VlNack5FblIzcWdFczFNV3p2RGd0anZ5Vmo4NExCR25SSnVkX2tqRUdydVphUmVueUdLZXM5dnNwM3NSbmhRSUFKa3BqUGxmWGZIVkt2d2lfeEE4NTgtNG5YSFhOU0hpczIwOXZzMUhaQUhJZ2ZiVG9iSXlGdktPbkdNNk9TbnBpZjFsRllR0gHkAUFVX3lxTE5FSTBJQ01Yc0czSWpzVWlSbmdiQ095dkRwTkZlanNFN2F3VDF3UHVxQzAwNWJDbnhRSjhNWV9BcG45TXhXVVV6aVBNVUZXNmE3SjV1SXVwSmttRC05Z0duam9Mci15R09OY2dpWDQ3Y0Rtblhtb2pVTzdjNlQ1czZxRXZaamI5VGRVUU1JZ3N5ZkZORC0tUFl3bi1UZzYwdlAyT0V1Z1JhUDdKdzdiZW9xNWlKLXlVR2wxbm9Mc0doemMyaXBETDZOVm9HNC0zcHZpa09ueG45YV83NmtrN3BzeHVfag?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/patna/patna-today-bihar-gaurav-park-inauguration-congress-press-meet-among-key-events-in-patna-on-december-30-2026-12-30"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "latest_published_ist": "2026-12-30 20:21 IST",
-      "brief": "सम्राट चौधरी एवं नितिन नवीन ने पटना में बिहार के पहले ‘वेस्ट टू वंडर’ पार्क का किया उद्घाटन। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें ThePrint Hindi और AajTak शामिल हैं।",
+      "brief": "सम्राट चौधरी एवं नितिन नवीन ने पटना में बिहार के पहले ‘वेस्ट टू वंडर’ पार्क का किया उद्घाटन। इसे ThePrint Hindi और AajTak ने रिपोर्ट किया है।",
       "image": "images/theprint-hindi.jpg",
       "image_kind": "photo"
     },
@@ -857,34 +882,6 @@
       "latest_published_ist": "2026-12-30 18:49 IST",
       "brief": "बिहार कैबिनेट का फैसला: अब खाली नहीं रहेंगी महिला कोटे की सीटें, मेरिट के आधार पर पुरुषों की होगी नियुक्ति। इसे Jagran और Amar Ujala ने रिपोर्ट किया है।",
       "image": "images/story.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "ssp-tcs-hindustan",
-      "headline": "भोजपुर के गांव से पटना के SSP तक का सफऱ, कांतेश कुमार मिश्रा TCS में इंजीनियर भी रहे - Hindustan",
-      "summary": "",
-      "date": "2026-12-30",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Hindustan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVERxMVVoZXhnelA4WUFOWk5QbHc3NFdwYVk4QmNDSE1KaGtmNzZuc296QlNCeDhaWXlmY3JYeG9UazlqTmFsQWtYQW5nRXJaT1l1LVVuTFdNWk52emwtdW9RTGNWRW9sYTJPblFISEt3OFBZd3p3UnUzYVJEenpKZUNOejduNkxzazlYU09iOG1ZeGZaQWlHOEFpVVBuR2V3MktrWXhjRWNlUzZBSFJkVl9nOWxBNGViYTFfcGgxTElUWVlNbXlkbEs0TTBlM010QkFfNG1FQU1kQ1BEWVHSAeMBQVVfeXFMUGhNUG5aRUFRRWNZOFVHYmtzU2xSN3Mwa1g1SVR6aEVwSV8wMkthZ0w4eXluYk1ISFRUUXgzekZncXZIa2NXb2xqOEQtMlctVGRDb2ZBODQzdWltSEV6YjdZSXZXVHB2VmR5M3FaWjlWVm5XVjZDTWxCaW5NTkxHVmY4ZVFfTEt2VTJLMDRGMXNKa0JDeTZqaW1RaFUzS0Q0OVJOcmVCSnpYb2RvR1pGR0lsZEUtWDNOVlpDMWhrbWZROXg1OEN2UGQ1eHRDZFd6T2Jvdl9neVBDQ21Bd1ZZXzlzb2M?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTBjdllNbGRHQ3BfV1ZGVmdKenA1UktoV2l0SzdUeVBQSHlxRzYxXzdYaDhQRlFZUk91dzI4cUkyMzIxVklVWUU5aWhOeHE0bUZ4cHFnYmc4bmFnY2hndVQtdm5fVW42eDFYUERUZlJCaTlUV2ZRYTltRE1jRnhwRmFoM1VoOFRRSlh4UmpFVGxyVUNBaWtzZDlHR3JqY2RxdjlzaHJacFIxdWRDRUtxbTZlTWhYbDZvanJjRi02X2xYbGw5N0M0VlhpRFIweU800gHWAUFVX3lxTE5BS1dIYWVwT0J2VUlramJ2YTVGTEFSRXlPaGdmXzRNQ1h2OGRjVlF6a3VjZUlZOEhSazBESEdzNm9IUG45ekxYZDBYU191UUZjRVZSOU04ZTRtajhZYW1hc1BHUGd3MFBjNnNRRjB1NFVPa05QZkNhckRpdUUwaV9NMnVRWEMxdUlpQzdZZ2haVzIxejBraE15Y0tvNkcyQjhacE5iU2c2aS00dW96YnJZNTVPQllyc3p5TUppR3BjekJEbWdjWGR0allvNjFmc2tvUjFIb2c?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-30 18:37 IST",
-      "brief": "भोजपुर के गांव से पटना के SSP तक का सफऱ, कांतेश कुमार मिश्रा TCS में इंजीनियर भी रहे। इसे Hindustan और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/ssp-tcs-hindustan.jpg",
       "image_kind": "photo"
     },
     {
@@ -1050,34 +1047,6 @@
       "latest_published_ist": "2026-12-29 20:03 IST",
       "brief": "PM Modi, Shah likely to attend Guru Gobind Singh’s annivesary fest in Patna on January 8. Covered by 3 outlets, including The New Indian Express and The Tribune.",
       "image": "images/pm-modi-shah-likely-to-attend-guru-gobind-singh-s-annivesary.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "a-huge-honour-pm-modi-praises-bihar-woman-whose-startup-grew",
-      "headline": "‘A huge honour’: PM Modi praises Bihar woman whose startup grew from ₹15 lakh to ₹3.5 crore - Livemint",
-      "summary": "",
-      "date": "2026-12-28",
-      "topics": [
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "Livemint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkktQ25QWFB1eVBIWEg0NmxlQXVWUXBoVjNrRDFMa2FzOFZaOE1IRVBvN2tmVFdrUV8tc0oxLXRwRUtWUm9FQkItOUJYZ2MwT0s1cU5oYVpVWXY0M2xiTEd5SDRKclBKNk9LVHJjektkcEhNRVFvWlZQVndreXVnLXZ0OVdBeHhQRm90anpHbk82RGNGX005TnZ1aWwyU21pUkdCZldPOXNSY2RUOVZheVdFWGo3Umc5Y1VscW0zX1hYcFotcU9UY2NZV042SlFPT1dydnk2NEp5d9IB3wFBVV95cUxNeHNTcE13STRfWDRnekFFTVdod1JKUzRaUkNRWFpDLVRuQ2lMVVZfbjNqSkpPSEdsMjhBejR4dlRxTjBtamx1aVlyaDI5Q2tZYk9yb2ZITTJLODloMEprc1ZsMEpKeldpSjlENGRTZVZQM3pxVHJVcDl4NW5weE9IZ2Jxei1DT0Y1YzNsMGRSeUFqOTFoMGZlR0JmS3hxcGxqQ2xsQ1VIUlZnYWc1Mm5IaTR5MVhoREc3cmdXeGFUSllKazRfZ29xVXVPN3FldHdYYk5kUlNfREk1T2cwWjV3?oc=5"
-        },
-        {
-          "outlet": "NDTV",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3B0YXgxV1BLV3pBcXdHX2M2T09VVkVOMlRtQ3AwbDZUVTNyeDJxdU1GYXl4cDU5a3QwZmYxcXA5Rk96QXAxaEdDMzkzTWdZVU5pNG82cUtCWlpENVVLaFMtc1IwbFVSUFIzWng5VUFvdXgyYkRNVDgtcVJhUl9NT3NsYnFFemtoZ083U1ZWYnZpbjVpeklydzBFcmV1dWRicTlVbl8zamFUQkdPRGRGQU9UaldnMWRPVXh0RnNVdzJKM0HSAcsBQVVfeXFMT0FVZTdQbTVvUWhXX2ZsSlN0eVJVa0xlOVJ6NGNHTXg3TkNEMloxUHNveURwUEJWcG5kejJ2VU01bzZxdHMxTHBCRlJKMURKdkR2V0N0RjhJbW5idjY5cXQ5VzVlWXpxcm5JbkhDcWo1anE4c2VJdzZkbEY1cXY5bXhZY1ZXdC1OelFxLVQwLVp5bjNIalExZUh5LThraFl0SlR3R3NkVGVCTmlNUUFkU2prX3JrQ3pKWlY3TlktdlkybDNtRUhHQ3JVV0U?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-28 23:19 IST",
-      "brief": "‘A huge honour’: PM Modi praises Bihar woman whose startup grew from ₹15 lakh to ₹3.5 crore. An economy-related story. Covered by Livemint and NDTV.",
-      "image": "images/a-huge-honour-pm-modi-praises-bihar-woman-whose-startup-grew.jpg",
       "image_kind": "photo"
     },
     {
