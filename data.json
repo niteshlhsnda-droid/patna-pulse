@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 13:40 UTC",
-  "generated_at_ist": "01 Jan 2027, 07:10 PM IST",
+  "generated_at": "2027-01-01 14:10 UTC",
+  "generated_at_ist": "01 Jan 2027, 07:40 PM IST",
   "story_count": 49,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
@@ -63,6 +63,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "2026-etv-bharat",
+      "headline": "राष्ट्रीय पंचायत पुरस्कार 2026: देश की तीसरी सर्वश्रेष्ठ पंचायत बनी बिहार की बीकोपुर - ETV Bharat",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalpFZE8tbHNSQTQ3bzVKMkdJa3ZWRERvdndpMlk4YkdMRy1sMzFjMllmT0FVZUNibzNfaU85QlV1MWRONUpMbUl1TUZWZmt1M3A4V3VkT3BsVkdsanVqX2Zpei1JandlblRkSndnRDFaS2pNc1NUUjFtSkJhbnY0eVFPbGI2OVFZU2d1WmZn0gGTAUFVX3lxTE9DYVBKZnlaSDRBUi0xTUppSC13aGNRTF9OUU5mTWdodzdaYjJSTXJ5WTNjSm5sMGpUR1VpWlRIbEFsQ0JwRktQOXc5RVpCVkd0cTltQkVYRXVwYWJQNEZ4Z2F3R0p5S3N0dWJXVzRSeFZDOGRGam9rWUNGZHVNM0c5UTVBTnYtR29CcXppeFRvelI1WQ?oc=5"
+        },
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSW90ZFZuYjVlUWZlamxzUmtPYkpLQTZPQldjODlLS3ZaRzdXRXFZMXU4bG50Sk1pQzNUZUlCWHkxS0piRkdNUUl1ZWZCdU40NGFkSm4xaGdCLTkyVnNHT1VrUHVHVTFoeG9IVk56LURsSTB3Qk1HSUZtd3BOWnAyU00zam5FXzVhYjJjeWJjdmlUVEd4V0xZeFhxUGxfd1YtNFczZkVXSUM4eG1SMHlqLWdWcmNRSVXSAbwBQVVfeXFMTzQ4NWtNSkpCRHdxRl9xb1VZNXpMbkFQSng0d0ZMaEdDQkhvVWRZYmJoN3JubHJ5SmtILVpZUGpQbzUzaXdZTTk2V1IzbjRoZnV0cUVaaVl2b1N4NjFPSE5GanlwMGVKM2Z0aFhick9VWFcyWkFLU2NWeE9rWnEwV2p0ZFItLXM1c1g5T2pBYUpoRE9lZmctNzAyckFBcGxIQTRyeFRyTnpTTWRwVW1zdm5ncDJ1MERONmx4T3o?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 17:29 IST",
+      "brief": "राष्ट्रीय पंचायत पुरस्कार 2026: देश की तीसरी सर्वश्रेष्ठ पंचायत बनी बिहार की बीकोपुर। इसे Prabhat Khabar और ETV Bharat ने रिपोर्ट किया है।",
+      "image": "images/2026-etv-bharat.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "earthquake-with-magnitude-of-3-7-hits-bihar-no-casualties-re",
       "headline": "Earthquake with magnitude of 3.7 hits Bihar, no casualties reported - BusinessLine",
       "summary": "",
@@ -91,31 +119,84 @@
       "image_kind": "photo"
     },
     {
-      "id": "patna-bjp-leader-targets-prashant-kishor-with-missing-mla-po",
-      "headline": "Patna BJP leader targets Prashant Kishor with 'missing MLA' posters, promises 'bumper reward' to anyone who finds him - The Times of India",
+      "id": "amar-ujala",
+      "headline": "बिहार में कांपी धरती: जमुई समेत कई जिलो में भूकंप के झटकों से दहशत, लोगों में मची अफरा-तफरी - Amar Ujala",
       "summary": "",
       "date": "2027-01-01",
       "topics": [
-        "politics"
+        "general"
       ],
       "sources": [
         {
-          "outlet": "Deccan Herald",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEhsUjBWRDRvQ016cHIyU29YTWI4X0o5dkxUVG5MLVFHS3V4ZUFOLTAyWEhYUVcwdmF6QzlQZmV0RjBubDdYWDB1WXJUTEtPSGR0bzJ4UEQ5c1M2WjNwYzNYNklWMFllazFqTFZQMW4yanpXTUxiUm8wR1pkNFJsbi16ckVJY2taNm0zejNqNk1JVHNiMmhFWG5VMTlBYUFWNldnMEJrWWZWZG4tVUxFemQ3X3pIaHMwWFAxVFk3azk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWw1T0xZaUVIajdmRGNyZG95NEs1aHhJTktxVlpOWHctZVZXRUd6NUZuLTl3QXBTcmk5dTJvYnZVMFlFek5seGt1UVl0dHh3a0FLN1h4QWJ2R2Iwc0V6cDJtUW52YmpfYjk4cXVyQlFNamdORXFFRGpIamRzd0h3WUJBYkc1RzhFN2pJalNzbjU4TGtqc1F0TmZKZWltZnlPdkRlUGxYdFlSNjgyNFE?oc=5"
         },
         {
-          "outlet": "The Times of India",
+          "outlet": "ABP News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWFpnVzFxWUJ6LVI0RXcwQ0VRckNicUwwVS1nb3BnR0R5dHdoMmlkbUlPVnVQOXVBbllKTWcxeUpaYzdOSlkxcjhyUTVkWERTTmVmVGV2YnkzRTFtOWNfYnpPUi1obEcwN3NUTk4xNUVfRmtoYTR1U3I3eDRLcGtBVWQ4QlhDaG54U3dBbGtZU2h6SnZEMFVUcHNkVFhqWDRzZlROQXFVd0Npd3czazRhcU4wMWsxZHliU09UQmdCTFhxODQyTDZjdlBmZVA0Z0hpOGpWbXpJLWpYMm9BVm9LY0NKbDlNRjdEQlJWNjdaU2RUSDFQVG9zaVYxNTEwWFNxQjVTNmJhWU1GSVRRVUhNd2xMYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1hWQkNfd0NQLW01MGstdC1JaWtMM3BJZEF3eXlUdlFzeEVIZkVVSEkwOFV2S0F6WkpzOHJvMVpVWnpvWXRJaHlFT2hQU1BRUzVBLW5JRUVXRFRicmw3TnNDb25haG44VWJwS0h0ZTB2b3VmR0VIeTlUNDhMa0lTM0EwckhQSEtvM21hcHdrYUE0OFhnc0libTIxeUdKVnI0enUwRDF3eW9hMjRVZDFheExqRVdOZ9IBuwFBVV95cUxQbXlSdXhGNGtzN3FqaVFUaEQ2RUZZVVdvd0UwZGdTUGRGa3E3cjJtbUFpa3VQYTRmQndSbnNjM1RQRlg2cGdwcW9SWTNwWk5RUzVhcEF6TDFVajN4WlJFLVJ3S0FqR0VUVzF5R1d1a0JvdS1YaEFJY2wxbEQ0VXAwTWpVZ0NiXzJiN2lPSVlTSklFYWJZdFRrM0ZDMHItbjFFSXFJN2xkS1pTTmluN01NUFVOSWpLVmY2TWZZ?oc=5"
+        },
+        {
+          "outlet": "NDTV India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVZyakNrWEZfZDZMSWxES0J1dXFiRXlnZy00enNlTGRLTW1BTWUtd1RxZ09FY2dhZ19qTFZGZExnTXlMcjI2ekJUbGFJdUV2elpOSDBqQTRiUkN0YjFPQkI1akJMdnUyZGcxVVd4LVlBQk5aWkFkWXRZcktBejZlbTh4ZVl5a21NMzRYRVA1WnpaVVRXN1Y5MS1jMXFQaHdKUTRHM213d09Fd0hxR2pj?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaF9GUEZiaEtidmptUHNMRGV3cVotckYyNkRfSVJ5RE8yS3ZGTWc4OVdFSVR3NjlsVkpyZXRHcGtXcW04VzF3UzZKaWd4cDlybzNYS01YVi1yVm5IMElXTjBfRDBfNk1rcExiLWZrUGpYdHJzdFdTcmRjOWdEOUx0RWJfMEVHZjlURkx5eXlyTFE2amVWZGZBZVFEM0RlME8yQXIwUkFzTnlVWHhWNXFDTF9fT01tSzN1YWxwWE56aEhHNlA2X3c3NjNkVFZIWk1NSG9RQ0xROFdWWF9KOFZhZU5TMUJ4dU9PeUxZYzNxR0kyWGJTUXBHcmo2R19JM1pHR3c?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/munger/bihar-news-earthquake-tremors-panic-people-rush-outside-shiv-charcha-women-in-jamui-news-munger-news-c-1-1-noi1245-5093903-2027-01-01"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2027-01-01 16:04 IST",
-      "brief": "Patna BJP leader targets Prashant Kishor with 'missing MLA' posters, promises 'bumper reward' to anyone who finds him. A politics-related story. Covered by Deccan Herald and The Times of India.",
-      "image": "images/patna-bjp-leader-targets-prashant-kishor-with-missing-mla-po.jpg",
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2027-01-01 16:02 IST",
+      "brief": "बिहार में कांपी धरती: जमुई समेत कई जिलो में भूकंप के झटकों से दहशत, लोगों में मची अफरा-तफरी। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और ABP News शामिल हैं।",
+      "image": "images/amar-ujala.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "2-41-dainik-bhaskar",
+      "headline": "बिहार के कई जिलों में भूकंप के झटके: जमुई, मुंगेर-लखीसराय में दोपहर 2:41 बजे महसूस हुआ कंपन; घरों से निकले ... - Dainik Bhaskar",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ETV Bharat",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQjRZM1lqajdwSTdKVm9lRGR5SGFRYzA5QTFXWjBjdHUtS0hnUUpyUExhVWVUY3BpWTFfbjNNY0lMT3loV2RaTU1WZkhkcjFfSUdUakxKQ1NLcGllbkY0cFBfYklMM01Uc1dPWUI5am9xdDk4RXBvN0Q3cWFsbE5ETWplVnFKQUFILWVmeC1FTWZVY2d4RkpsM0JNUUlvaXAydXFV0gGoAUFVX3lxTE4ybVVkTDhPMm5iM0lOXzEwajdfWDlCN1J4QWlWc1hpeW5kSER6VlJiSy10S0xJeTNUTkUxWGtyTzJQVHNrdVBtUy1ZVnZXampNbTVRT0czbmNZUkk4NzQtTFRmVlVZOGRsZ0xIVUlWU3lnMVpWS1JmTEVIY2x1dGhOMk5PdEI0Z2NFX3dCZGZkUGtwNjZsN3BkQkM1aEwxZ1pkTjJfUXBKZg?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1pTaDFrSzNWT25INlBOX09GWHNib3lwMnBZckRmb0dFM2xVeldjUWdBNGxWWF95UlpELXNIdlY3X1lXRUdmVHBpMTZiZFRLemlFbks2WE8teG5rSmZ5dWsyWVR4TUdWMXV5eEJGSEMxaWw4Z1JrTGVVcTM2YUpVNXBzSkVIQzZ2SWd5MUQ0c1dncE9vdV81WGRRWF9KdTlZODBXRmZ4YVd3NlRmdlFjeVZScndRR3NnY0HSAb8BQVVfeXFMTkYzbGZUbmt0MlNQTWZYLVdVU0xlRkF0SXI0NXY5SkFWSXU5dmpvX0h0ZHc3U0VHZUpveUw0bjVOT1ZkUktreVlVUVpSTVN3S08tYmNEUUdoU2dqQ0NMQk1PTnRwQlVaZmd6N3A4b1ZaQjA2Zm84d0JNak9IcU1JQ0NBU2liRzI3TWpnQXlqNHdidmowdjJJc3lWc1k0NmJZSkJZU1VlRVM3VEh1VVRvYnhCb0NwMVdFMjJmelNDS0E?oc=5"
+        },
+        {
+          "outlet": "Hindustan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNEdXWHMtY19TOTNRWHNtSjFlcWFBLW9Wc3ZDWWxpaGhwb19na3ZXYUVZVUlaYlVDVjRmR29EVV9yZXZyM3EybE9Bdl9ScTlhZzN6LWtUTzBIbVNHTTFyUk05djVIcjl3dzFGeU9rdXljSTlMcVBZcGFxRU1KcEdYU0pIcEphblZLdDFtMzlmT3NvYkZNMF9ZQjFLaV9ZNkYxUHdjdUF6ajc4ZEo3aGIyUGYzT0R5SjdiamNhR2Y1ZFR2QU84Rk5EMndmOWVCZ1ZQQ3dqeE55ZUNtYXNQTWZZ0gHkAUFVX3lxTE9pbjJ5b1Jxb0hBRUQ3dWEzYnE0TkJjQ0l5TWlKeGFiVDdZNTdzQXBkYmppelRWVkhPblpnWkdrM1pJV05FX2tUSUNmYml1V3daWWRXYUppekhXWXdfR3NpM0h3UXJ5RnB1MlRUTGkwLVotLS1IOTFkNDV3SDdiZ09PNndjYjVPVFRUenJiT2UtNnBvLTZ0aWR6TUFNMnlRdVdoOEV3eHV6dTlNa0FKajMyUUduWTYwR1FsWHh3N0pKVDQ5R2tMbmxnVEFQMGdkYU5FbndEUEVvTzI3LUhLVy1WWUs5TA?oc=5"
+        },
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZk5MYWU4aWxGalRTQ0psQ09hWTN6S08wMlJoSnltRXd4MFF2dnliNmpJdGhZekwxS0Q1YW5sM3FFajV2Zl9kQmM5cVVWTGZQeXJUb2l2OWJoejNIVVE5RTZ4Z2JlLUhaX3hsaUs5OGhGR3hVQ0hyZFhhS2RzcmQ1b1RNUXlGdldDam12Z01OelVCWEJnTUtOazllbXpfVDVVOUtuRmRTaDhyWDFsWjlISlo2Q1hET2pEWHB1SDJvYnphR2JtM3UxemxuamE1Q0xlQVHSAdcBQVVfeXFMT01qNFhQMEpIVWhtS1cxeVQ0SEFwbWdMVlhSN1NqXzI2RUNYVjVsMEhxOXA2SXdPY3Q3UXVBUlV2LUx5akppeTdmNFFUbzBXX0ItLWhDVTRfM2lSWUozOC1ldjl5QUh3SDQzQnktZG5FX1VjUjJrS2lSSUtoU3ltcGQ0OEZuXzN6ZjIyME9FZVBFWXpOUUNGT2RFRFJkaHNuZWRDSzd3c1lBWGVIUTM2bm9NcVhwblhoN1JuSEUyQkU3OVVUbzFndGdxbi1iU0JHY0NTWDNuSUU?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2027-01-01 15:18 IST",
+      "brief": "बिहार के कई जिलों में भूकंप के झटके: जमुई, मुंगेर-लखीसराय में दोपहर 2:41 बजे महसूस हुआ कंपन; घरों से निकले ... इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें ETV Bharat और Dainik Bhaskar शामिल हैं।",
+      "image": "images/2-41-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
     {
@@ -187,39 +268,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "cabinet-nod-to-setting-up-of-lichchavi-university-in-vaishal",
-      "headline": "Cabinet nod to setting up of Lichchavi University in Vaishali - The Times of India",
-      "summary": "",
-      "date": "2027-01-01",
-      "topics": [
-        "education"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEdOM0pCbklKUVVaV1ZDYmcwSm5HRy1DSzJlZDdSLXM2a2JuX0g3Rnh5UzhzbjcwTDMtYmhVdWJBUUVSWjFMR1k0bFNDSmg0MDRHMW5oa2JVUVBMUjdsR0RkaVExNVNNT2NnWVZ1ODBlZy1BOGpzY2RrdUdoY1dyb0hXN0F3WjZKSFBLNS1NY1EzZnJjRExNVkpERlBzZmt0T0JiNGlpQzlWMmdFLWRsM1lWano5dWdkUHRIQ1U1YzN5VHJDb09VY0FyYnN0QUHSAdQBQVVfeXFMTWRzUFhoLXFNenZNaXlCLUxTcng2ekFRTWJ3aUsyd0Z3Ulp5TVpWSjRmYTdZQW81Z0JfbnBlZnNRYk41eXF4U0c2dWlKYVRoUG45Y1hhOTlMYnNPR2VFeGQxcnkyNFZxUFZNaEY0YU41SW9MWHhLajF0OFVoNk40VXFGeGZmeGgzV21vLWpzcHBUMzBCXzBZaThublRlRnBYUzZFYkNFNjNsR2xfQzFJVjdTMzFldjZ1VzhCZXYtWER6X3hvYkp3Q3pvZTNSQlBqQUtpZUY?oc=5"
-        },
-        {
-          "outlet": "The Hindu",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPemdEX0pSQTFvdGdhVE1nS1ZvZ2JUX18wMFItZUltY0NuQ2lUSWk5MFRIdTlxQ2tsRWNHQk9lUFhjbHJEZ0xTYlVVWHNaVDVkWmtQWnZ5amFzVFNWNW5MUW9kaDU0M1oycXJkYzZNTEVhaXNzNnREX21GaFdnSUhlSHhSTEJudWwzQnI5dTFSVHp2VW54NE9XamM1MVNpSjZRTWVaX1hEZDJULWRVTnA4Tm93RHRXa21EeXVlbERpUjhHUdIByAFBVV95cUxNcnRpUFJ6N1QtNU03bTMwTUUzeFZEdmNORFFhTlVFZHFoMVFpV3lIeENLXzdnXy1sT3F5aTR4MDVIWkgzdmthWXpib2xfbEY2ZlVsRGp4ZnVzRHZnaEw1SmVfeDNiUDE1aXVsSDVKT2FSeC1mTDM5dmxiX01KYWxFNk4zdy1OYTBvNW1HSExzTkhWY3RTOW5rUDFKMXFGLWVId05RRC1XV0NFZTUwbjBqV2FSZTh2Ml90YWNFRjM0Y2JueklNVUVjMw?oc=5"
-        },
-        {
-          "outlet": "BW Education",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEZhYVkxV1hCS3pfdWZOZFB2SkdVVHZsT0QwY0lSbjdZVU5GRVpYTFBUY3RRalZHOFRGMVJnSzdzN19PTnZDWHpWbFN5VGZjYkl0RUNaY3RwSlNoN2xET1JZS0pNWnFSalNaOG5IZExibXpEcE1oVmpGYTBWZHB1UDI5bUoxRTltbnphRmdRM09FdVM4?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2027-01-01 10:56 IST",
-      "brief": "Cabinet nod to setting up of Lichchavi University in Vaishali. An education-related story. Covered by 3 outlets, including The Times of India and The Hindu.",
-      "image": "images/cabinet-nod-to-setting-up-of-lichchavi-university-in-vaishal.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "vacancies-to-rise-in-various-departments-for-male-candidates",
       "headline": "Vacancies to rise in various departments for male candidates after Bihar women quota rule tweak | India News - Hindustan Times",
       "summary": "",
@@ -265,6 +313,39 @@
       "latest_published_ist": "2027-01-01 09:03 IST",
       "brief": "Vacancies to rise in various departments for male candidates after Bihar women quota rule tweak. A politics-related story. Covered by 6 outlets, including ThePrint and The Shillong Times.",
       "image": "images/vacancies-to-rise-in-various-departments-for-male-candidates.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "19-amar-ujala",
+      "headline": "बिहार: नए साल के पहले दिन 19 जिलों में घने कोहरे का अलर्ट, सुबह घर से निकलने से पहले जान लें मौसम का हाल - Amar Ujala",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUZFRUxpWXF2YXNhc0pXT2pESHd0UXBOU3RhNDZCYkl0MUczR1ozNUNPMFF3Rm5EMEoyYm5oSmNDUmlpTXpER2ZJdGdfMlY5Q3U2NzBWSUVUYU1JNUFEYWZEa2ZudGh6Q1RNdXctaGVOYWNnaDJOVzBRVGlxMDAwaER3WVItXzZheW9Dck1OWi14NTRYRDF2R2dOb1FHSmg4M29mbXhRVGZ4czd0WXFTUndOcXrSAboBQVVfeXFMUGh1WmluSDVZN0tfX2ZLWlpDamY3LXRNcUpDTmFnM2F1MEJ6ZlhCWVNWUFVIMEZjY3p6Z1J6VmhnejJXZU5XQWlmcUpIMDlXN3p1QjhEdklZZUVPQlJITTJPa0xHZzVkQjFNcElHaXlNWjg3Qkt5MGRKRGVJZVB1aTVjV2F6b3pkdVR0cG1KS0R1RlBkaDBwNHNINEhFd1d1bjJPSURoRV9TU09CbHROUHRUVlhwaGZFUjJn?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/cold-wave-conditions-to-intensify-in-bihar-as-temperatures-drop-further-2027-01-01"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVh5azh3RVJTZl9UbTBDVXV6T2pMdklfU1BjRVU4dXktelJXdWloYXJZdlBpSzdtcUNOdm01dEF3ek16ZU5PSzM5VDl4My1ORDhpLXVTVGMtWjQ4eVlyZ0c4el9DWWZMZ3ZNWV9IWkVmTXFLS2ZWUFBLN09YeTlFSlU5Z3ZJMTVPa0JxNkR3dW5KNC1hS3RXcGt3M1UwdlBNa1RnRlJoelNtOTVqdHN2Rk45VmvSAboBQVVfeXFMTWtaUjZtYUJ1cjBweFZ6Vmo0bkJzRURxZkk3aGdNdmFubWtWdWtSVTlibC1nOWoyRE9Ja19oV0tfRGlvUVo0OGVrNkZJcWRiOHhjbzRqaVAwR0dsaWVQTlZydkFwOEttbDY1eHV4QUR3RV9mV2R0SDlsdEZVOHV6R3BzdXFnUFhZT0RRNi1iaFQ0QU0tcGx4VGdYQnl4UWVaWHVPUC1HcnYxR2NBM0R0aWpSekpnb1VObmdB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 08:53 IST",
+      "brief": "बिहार: नए साल के पहले दिन 19 जिलों में घने कोहरे का अलर्ट, सुबह घर से निकलने से पहले जान लें मौसम का हाल। इसे Dainik Bhaskar और Amar Ujala ने रिपोर्ट किया है।",
+      "image": "images/19-amar-ujala.jpg",
       "image_kind": "photo"
     },
     {
@@ -346,34 +427,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "iit-patna-graduate-earns-10-times-more-than-her-railway-empl",
-      "headline": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy - Education Times",
-      "summary": "",
-      "date": "2026-12-31",
-      "topics": [
-        "civic"
-      ],
-      "sources": [
-        {
-          "outlet": "Moneycontrol.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYktKZ29oX0E5djFHZTNmYkZ3YTZsaHFIZDY1d3R0U1hzUGJjR2ZzWlp6NXFJenBkeVI3bV82YUMzbjhrLXNEVnY0VXRsal83RUpFaU9PZTVMQlRmWHNlQWxQMWJnY0U3aFhTOXBhNllHM3d5SnVnMTJXc3pJNEN0VWtLdk55RTY0NW9YVGxqcS1MZ1hScmVLTnRBOXNRdDlaNlRvNFFsTGFzZzlwdVNZQjdfZ2l3ZGFhZ29BLTQtNTVSbmh3aUIxdWJHUmVYbjYxY3Q2UEFUYzFadTlrZ1d2NWpsWno4d0ozWkHSAe8BQVVfeXFMTlF4NGZjOW1OSWkwTHpBbDFvbXJ3MGZCS0hBY3ZRbHZzc2dXNTcxZFdNamNvc211VGM1d2pac3JhQ0t1VGtubE1jMzJuMUNHLWRGRzhMYzlvMjRGbm9oSE8zMmQ3dGs3VWJJQXcxQXg5czJiNFNpTm5rRXpoQjFFRlBweHBRNWZ3RzNJS281UkhqZWl2OHhfQ3IxRndwNWJZSnk3SF9BRlZyZjhaTnM1dkF6ekdFZHJIMVhEcDUyS0FoaXhtaGZVNUJXZlBybHJNbkpITm1tV1dYVUxkR01ac0NONU9nZ3lrQXZ4ZDRlam8?oc=5"
-        },
-        {
-          "outlet": "Education Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVmhFTjVoMkE5TUN0bDItRlBBdnRVT2dCYW1nV2tHOE0wOWcxQWFic3FQZHNoY1J3WW53bU16RWhoR041NGM2NTlESXNGOXJMSnFOaFhuaElobjVnQ18yYXh5VFRaUHJzVlVfZDIyY29fVVp1S0lrWm5QaHZLNDNHSzQwT0VnQWgxQkMwM3A5a0RrSDViZnU2Wk5ReFNjTVlhVDNhd0w2cnQtWk9xSWQya2Y4WFZYWEdfOVN5anU5NjczdUlTNG5fSXlQQUlCZG94TGhVNE5UWE1DNXBCVnFoYXB3UEhxb1FXUTdZYldqWVF3dkV3NHJDT0ctc255cE9KaDdRLWFPMmp0emEzWndqQ2xBZ3YzRUMwOUhIVjJ6SW1kTk5obzlVQ3QzRzItTWNC0gG2AkFVX3lxTFBfM0QxSUJKQ3dXVk9NVEUtY2JyWmFWQzNjdGtiQ0VJTzJPaTJRNWpYTFBlSHZtaGV4VG9JQ3N1UGpmcF9maUF6el9IX0NYNEpjcmJZcTM1TjZnOWJ0djdRUWN5R1pUd0owYVhOMkplUEhOT2RxWWRucTNsTlVyNzBGNlQ3dXh0SDYwYUczQmp3azJDRHJ0WXlQZEJxWmROT25QX09zY1EyZUZ2RTdLMjJxcktkZXlRMU1JWDNsRnR0VHF0Nk1oeEk4Q2hmczNzNE9sbDI5UU14SkJYLWhQcHNtY3hsTlE5bEpJYU5TZmNoejFQOGNQU2Vrb2dTTXhCVlQ0b1lFMER6OGVGYlZzQVhhdXViSjhGaG5pU3ZsYnk3a01kX2lNZF9vbGpOTUhYa05vYm1LblE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 17:09 IST",
-      "brief": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy. Covered by Moneycontrol.com and Education Times.",
-      "image": "images/iit-patna-graduate-earns-10-times-more-than-her-railway-empl.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "allegations-against-jailed-mokama-mla-anant-singh-under-prob",
       "headline": "Allegations against jailed Mokama MLA Anant Singh under probe, action soon: Bihar Speaker | India News - Hindustan Times",
       "summary": "",
@@ -399,44 +452,6 @@
       "latest_published_ist": "2026-12-31 16:11 IST",
       "brief": "Allegations against jailed Mokama MLA Anant Singh under probe, action soon: Bihar Speaker. A politics-related story. Covered by Hindustan Times and The Week.",
       "image": "images/allegations-against-jailed-mokama-mla-anant-singh-under-prob.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "pm-modi-shah-likely-to-attend-guru-gobind-singh-s-annivesary",
-      "headline": "PM Modi, Shah likely to attend Guru Gobind Singh’s annivesary fest in Patna on January 8 - The New Indian Express",
-      "summary": "",
-      "date": "2026-12-31",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "The Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGl6eldUdHY4Y0t4ZFNuaS14aEdWUk9nNEd4Y1ZfeHNrOVdSZ1VBUk1OMGJwZmUxTXQyVjEzU3BIWlJMRDllQkJjamQ0UWtuQkFlc3AxbGJBOXZGT0hsMjR2bG1EZFMzME1qWndpa2t4VXQ0U0ctcUY4Q3ZPUmhSd2xKeGNIV0pHaGgzVk5obEswRVBTS0JPR21NYVVwT2dQekRNWi1nWl81enFfQjRvWHFEY19KTWhJ0gG8AUFVX3lxTE52M3U0cVRTNmFMSEVrbEFqRU53eE9UVF96YUtTZmRBZzZyaVpMc0k3RTVMeWlqNXhjVUFWWk1tTXVpWFlwUzdJNXNnVHBWS3V6Sy1pdFRWeFhoazMtWUVTZjVZam1RTzB2LVNDVEVsUndiSHlYaGdkMGFuMTIwV3hEbEZQSHE5b2VJX3AwSUhKR3ZRZkxSWHFCZmFidXJmeFNjNmFtRDNydDJCb0tMQUg1TDhEOGZmai1VUkhS?oc=5"
-        },
-        {
-          "outlet": "The Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjRpR29hZmNiY0Z2dDlEcm1qS1U4ZzJRN0Q5ZEhEX3M3U2g4aHFkZXBLbUEzNUlaREdwOFpNRW5GcE5zTFZtZkVsZjRFM0hyWW4yVFFKOG5CR3JpWWFQS19JVEd5b005ZGlKcUxxQTVZckY1aXdGSGdiWXlPLUNMR1R1RWhIMzc0RlVMNS15TXkycUdnMTh0VHdDQ09xNVo2Mk1JU1JoUU5fYWgyYUpIbzNJazHSAbgBQVVfeXFMTXE5Y3RIdkNGdHY5NE1vSk5YeU82VDF1R2JHRjFpQ0MzbG1yMTlKNHFiY3Fac0ZOUWZKUTdyWDdHRzFnUnN6ek5KeG1wclYyYUp1bExCOTFHMmZjNlFOdkpqQTBiMmRJbUtVeERIWDlWMExBUXBuVXc0UERVRU5KazBFSWtfTm1UVHVPR0ZHZU5YenotSVdIT3JIZU5IWW5vczNrckdfOUxVQWZPay0yWkVlZmFMTkluZQ?oc=5"
-        },
-        {
-          "outlet": "The New Indian Express",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVG10TXJzYWcyZ3hRUFZGREh5bVpfRWFDZEVOeEZCS0JnOXdxNzFnTktuSkFFZFYwc0k1cTNEd1RaSzctYW5YZW5ZQXl4ZE5QRllZc1BjUjNUWnhjUjAydzVmMmFTNGlFa3NDNlJ0MFhpUkRVNGtFMVVJYlFaWUR5OU5CV3JkMXRnLUxONXN1UlhjUTR2Y3FwV1VVRHBhUlBuVzhpSFR0ZGJHUmdGUU1SbXo4OEFWVVAxUU1GVXFRbFlUNGEycnBhUDZZbWJRN3JzYTlENjJ5U3piT0dC0gHqAUFVX3lxTFA0YktNdDJrNlNITlNlckhRTmh6T2tQaDVfMTFzLUxBZ1ZFSmpxd2tiSjV3SUV5QjRqdkNrQ2ZySGFsRkZFa2k5S0NzdXdYMEZqbXVtUGh6R3E2WE1VUjk5ZlV4VXpwSF95RlF5cDhKUG5HN21xcS1ZS2c5Q2haUlZieFd4NVFYdTRjMGNUVnNtZUlfcmRFNzNjM0gzNHBqLWllT3YxRFA1UHktaHhsLWdpS3RZc01yUFZieWtXTjJ4V28ybEhNcXl3X2oyT2pLTWwzOW44QnBsMEdKclBpT1BZekxqTWJMRUlwQQ?oc=5"
-        },
-        {
-          "outlet": "The Statesman",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczV4SkhIYU9naDlIMklxaHZndlQ3aGdEVkFzRW9LZHdlYU1Xem8wZVduZjlQMFlIR1NMUXF0Z00ybE81N3ozbHF4S0dTUDFQOHNpWFRMYmxSYmM4bjlLZnZIVTVMQmJWeWtMTm1NVDVxUU5LV1V2M0FMQjBDMnhQZjFQLXZsYVdsZzFmMVRIZFNQdEFRSXBWSEx2MUlsOHZsTWZoYkk4UjRaczV2cjVENGswODJaYThGZGfSAb8BQVVfeXFMTnZwTHg0MHFNcXZrNzBTcVBNRFpfX0JKeEl0aDBLQmxXSFo5YVYzSlR5aUc2MU8xeVIzUElFYVFjYXNQX2pRODBRMkppQU9ONEk1MTd1c0dWbVU1SFBRODRfQzhDb09zRl9ZWlNEYWJqVnlOclN5eGtWRlUtOUtYV1lTNlQ3Nk12UDdiaFFoWklfLTY2ZmdCQnFkZDhlVUhCeUhGeER1WU1TUXpWbTQxNXMzT3BsbkhFclRjeXhaTmM?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2026-12-31 15:11 IST",
-      "brief": "PM Modi, Shah likely to attend Guru Gobind Singh’s annivesary fest in Patna on January 8. Covered by 3 outlets, including The Tribune and The New Indian Express.",
-      "image": "images/pm-modi-shah-likely-to-attend-guru-gobind-singh-s-annivesary.jpg",
       "image_kind": "photo"
     },
     {
@@ -492,11 +507,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uME1neWxXZ2kwTzlpWTM2MzdwbFJpelZCcmdzeWdDVFN2ZngtXzg0V0RBaV9KRVYza3l1Y0xmLU0xRFFTMk1uNktLT0dEZDVnYXoxdS1qUXppRm5RLTR3SUN4ZXFueGI4NVE?oc=5"
         },
         {
-          "outlet": "AglaSem News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZzBLT0NNZXRUcnMzMThiNTF4RjBsd1JwLW1qTXlNM1NfMmJtckdLZVd0SkFYcG5vUEhmOUJDSEhPazVDVUx2UHFJZVdmNU1XUDNRM21jVUtSLVZiQllaRC1uUElXaTNrbEE?oc=5"
-        },
-        {
           "outlet": "Adda247",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYW9MOXEwXzFmU3pZUWxtYUlKeGZSOF9rSmpPNnlCa25adGQzMUVkZWt1WC1uOXpmQWRmVWZ1bk11eHR0MzVoZzV3b2ZsV2FhWGdXbVRMelZYVFhZcWNZVDBRSVJVWlhhNDRYUENrZWliWHFCWWlCajkwU1hmOFFQVXlpR1Y?oc=5"
@@ -515,6 +525,11 @@
           "outlet": "PW",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPUnFQNE9heWp0Y2lncEwtTVl4UHVNSnhGYV8xN2lRdXhaaGh5T3VXa3UxdV90WFhPWTUzMmlUdjRYTGxMRjdPNWphTUlCSldqLUItNGJ3anU3bE5f?oc=5"
+        },
+        {
+          "outlet": "AglaSem News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZzBLT0NNZXRUcnMzMThiNTF4RjBsd1JwLW1qTXlNM1NfMmJtckdLZVd0SkFYcG5vUEhmOUJDSEhPazVDVUx2UHFJZVdmNU1XUDNRM21jVUtSLVZiQllaRC1uUElXaTNrbEE?oc=5"
         },
         {
           "outlet": "Jagran Josh",
@@ -556,34 +571,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-man-stabs-wife-to-death-injures-mother-in-law-in-knife",
-      "headline": "Bihar man stabs wife to death, injures mother-in-law in knife attack - Deccan Herald",
-      "summary": "",
-      "date": "2026-12-31",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWGdzVVF3WlhxdVdaX0FMVmdaUzM1X0paMDA1anE0bzBwN3FkaUxDWEJJYmdEckVkdmFwYmUzMGl3dndFQ09ESkVhRnRjQ195T0ROWFV0VFNyXzRBcGJHbEFRWGJLLWJfMlRxNndod09KZlhVb0NuQW9pOExtS0VfZ0FBZG9lRDNGUTY2WVVuUUdVb2xLeFRob1BZYTdWbV9ybDNNT1lOcmpfNWFFdndHQmRyNjRVdkdqaEowWEw5XzdXbG1mYW5ledIBzgFBVV95cUxQOG1UUHk5TTZlZXUwV0VzdXNBLVByYkppZ1hlbVhTcEFnVzFOLVhjTEFmbWFNbm1XVzlJM19PdXBackVETjZGb3FXSXNocXQwdk52aHI4SnM2YWV4Q3VyR21UbTdaZzNxT2hTRlZFWWUxQWFlS0pBQ2Fzc1JMVXFTX0pBTGVBZnZMVGFpU082emd0VXRZTERhczlfY19kMml4SzlZYnRXaWhneGQwNk5LZk1QWXNBNlNoNVdLdlBESy0yNXZFMktvbUx6X1VPQQ?oc=5"
-        },
-        {
-          "outlet": "Deccan Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZyd3hraV9pOThJajVDYkVHLU5mX2g5Rkxhd2NwaGxJTk5Pa0UtTmNFc0hHc0xGNjJMYXp3Q3hCd3A0OFpSUkF2eWFtWE8zUUF5ZndET2ZlVW9JakJrcUtkODVVRlVTQy1faFJ3UU8yZVlYc2JWRUFPMUt2WWIxYXBNeXlpM0p0MjlOTUN2X0hlM0RRVmk4cXNDeEY5bnAzM0VwamtoMnlIcHViR2I0?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 13:07 IST",
-      "brief": "Bihar man stabs wife to death, injures mother-in-law in knife attack. Covered by The Times of India and Deccan Herald.",
-      "image": "images/bihar-man-stabs-wife-to-death-injures-mother-in-law-in-knife.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "rjd-accuses-samrat-choudhary-govt-of-abolishing-women-reserv",
       "headline": "RJD accuses Samrat Choudhary govt of abolishing women reservation in Bihar - The New Indian Express",
       "summary": "",
@@ -612,31 +599,74 @@
       "image_kind": "photo"
     },
     {
-      "id": "samrat-choudhary-nitin-nabin-inaugurate-bihar-s-first-waste-",
-      "headline": "Samrat Choudhary, Nitin Nabin inaugurate Bihar's first 'waste to wonder' park in Patna - Press Trust of India",
+      "id": "weather-today-december-31-dense-fog-and-cold-wave-alert-in-d",
+      "headline": "Weather Today, December 31: Dense fog and cold wave alert in Delhi, UP, Bihar; rain, snowfall likely in hi - The Economic Times",
       "summary": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "topics": [
-        "crime"
+        "weather"
       ],
       "sources": [
         {
-          "outlet": "Press Trust of India",
+          "outlet": "The Economic Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2tzazh2RkZwNDM4Z2JtZjdUaHhoOS1DdGxpY1Q4ZGthM3NKZl9XdllYU3JBd25nX1V6YXVFNTVCdGJtMDdvZ2w0N2ItOUFQWkI2M1ROenFRQU1Gb0dMWG1KbkI4WDFDM29WSVc5eEVDTHY1bFB6d0hSazFTUUZaQmZRaUQ5ME9KeGJ4UnB4UHkyaHVyMF80UF9MdEVlZmlVQkdWSmlIU0EyMUR1SXdJMURHX2RnQWxhS01hOEFIY2M1T0FFSzVkZ3Vn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQNHd1RUFJdHQ3dkdHaEUtMlRoaGdCQjN3bk1CRjcxbXJUNVF1N2hFU05CYnJtbTdIMnpaUHFNQXpaTFBxM1JOZnp1LVFha0ZLTHRaOVVWUVpDOWFXTzhaWFlWblFCQ1hXdllWdDIyR3FhQkNsLWRUczBvYTRFT2F4Ty03NTExZWVCcUFFQ3N3c2VEUkNoU3hWWGFuWHc0STBTbnBrN1lFcEptek03MG03Y3FlOTh2VkhubVFBR0llZ3A3TlJSZVJGNVhRMWxHTWR6M2tJRVpNOW9QOXVZdWpBRFNHeGJKRDRBX3haeGYwaXZTek03Q3lISllhQk5PbXlZVGxjcTZLY3VZdkdyQnlhaXZYNWtaaTJfNjFLQXNPQ1RZT1h0Z2dV0gGsAkFVX3lxTE9mMUh0Y0JoeE9qelRkRE50WWZLaXEtN1I2TjhjeEhZajdwejMtbHVuTzNuS1d5Rlc5LWl1RFRfaS1rZWlkLVBSMU5IYzU0SVI2NHJVVTZFSV9FaG1sTzFMLXo5SGlqcHQ2M1RmUUE0SERLUE9sMTFWXy1kSzM3RDhzbDBXMnlyMmdzM0Vwc25WckxwU25MVTBncDJXRUZvcmRZZ3R4NVZXMk11bW5uX25IVjl4XzgyYWhzOGR4WFJhYnR3QWE1cjlxNEVieXNNLUl0NjlEY09yUzAwcHhNbFRYVFpmM0Z4Mmd4eFlCN0xaM1VLWnJ1UHRrZ3NNWHV6OEM5cWpvNk1BZ0dDUHJvaWdDLWZNeGZmSEpmWTNvb2xxWFkzYkkwTUtXc3ZsNA?oc=5"
         },
         {
-          "outlet": "The Times of India",
+          "outlet": "Patna Press",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcTZlcEE1MTNtYzRzRklUQWswODVZRENkVjFENDVGXzVMRElvMGhlNGJ2eFNhUEVZMGQxZUtkdC1DRTl3ZGJVV0FPMWI5RlMwSXh3N0ZuRFgwdzhzQTBjVXNuMFZKS1k5bS04LW5oZnF6T21jN0VtZnBCQnV5Nk9qZ3FHczNzVjFtcTVMMmlBRHc4SVVZbk51bWMyLVhWWGw3WC1jTGlCbXdHTGpMUVBQTjBEWDZvalZfY2d6STFUNTRpamtH0gHKAUFVX3lxTE1sTUQ4c1RDSDlVN0xrQkFFVXJXVVRIM3N3Y1kwSW9GWjYzN3pQck5WeFN6ckR3UEVmeXBZQzRGXzJfeHlJQlJZbEZiYmNROEpfT2R0MGZ3SHJRamlIcU5hYnN6NE5EMHZSdEd1ZGluc1drVFZIZ3lwRXdqMHJ1ZUwwX1V4eUhtRlo0cFo1NjI1ZW9Odm9ZSEg4d0dUSkNxQUlhdWFXcHludGlORFUxQks1U1ZEY21UcmlzX3haZVZ2SjRwMllkV1NvTEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90aEowTGJOSnplbWotWlIxZExaVzh5SE92V2dIemNleDFlaTJMbkdZRkFnREoxcFlFZVBEWU1fbmZYazNaY24xNzNlRDRZNWRYUEJRVUxZdkV0SmdrTDczOWRwZUdlUGlLaUVySg?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-30 21:04 IST",
-      "brief": "Samrat Choudhary, Nitin Nabin inaugurate Bihar's first 'waste to wonder' park in Patna. A crime-related story. Covered by Press Trust of India and The Times of India.",
-      "image": "images/samrat-choudhary-nitin-nabin-inaugurate-bihar-s-first-waste-.jpg",
+      "latest_published_ist": "2026-12-31 07:40 IST",
+      "brief": "Weather Today, December 31: Dense fog and cold wave alert in Delhi, UP, Bihar; rain, snowfall likely in hi. A weather-related story. Covered by The Economic Times and Patna Press.",
+      "image": "images/weather-today-december-31-dense-fog-and-cold-wave-alert-in-d.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-weather-today-december-28-yellow-alert-for-rain-and-li",
+      "headline": "Bihar Weather Today (December 28): Yellow Alert For Rain And Lightning In Five Districts, Orange Fog Alert For December 31 - Patna Press",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "weather"
+      ],
+      "sources": [
+        {
+          "outlet": "Patna Press",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GY2hvWlRlWXFIV1B2TkZEUHJCYnRmd2JqZGYzbVlRbTdpSENtTW14YzdDRDFNeERUeU1hbVF5Q2VSWUZqcHNwZ2JaVGVqR05OUWxPLWUzVzZkYWFBelRlZkluc2lqU3VhRzNvSA?oc=5"
+        },
+        {
+          "outlet": "Udaipur Kiran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm9mc1QyNE1HRTVVQ3lsTVBOekhNTXh1d3BCejRsRGdQb0s3WXMtUUZOZFgtLTFUM3ZzdkNFekVET1Y5VlVaUGFCdEJ0NFFVVWdRaUN0TW9oZ0Vxa3BYWFFBTm5vODVfaUdjaEZzc2c5M3NIUV9lU09weHgyOFhKRXNfbk82NlhIRzFYdVdZTUJlV2dsN1VGUk9FQ3c?oc=5"
+        },
+        {
+          "outlet": "Udaipur Kiran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWNfM2pxcEZKSGJMRkZMM0JFVE1iN2hIM3ZoMlg5WXRXazJwQjUyaHZ6TTFncE4weThwWVRqcGNKUF9jWHgzWTFPQ0NJM2tqN0Q5Z0lrNDVOQmxSQnJFSkxiNzJxZkFsNHpQLVVvVkVwWEZ5T0xyVGhxUGJ0WTdXSE5ILWdLaTJ5WHV4bTZEX1ZWSERndndr?oc=5"
+        },
+        {
+          "outlet": "Udaipur Kiran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNWpDM3NGTXJZalRPRVZmRjBNN0ExbUFYeS1HaG1GZEc0Sm4yU28yUVdBemNraFhadFg4QW8yc2ZTWEp4R2xKMGp1NHVoLUd2Qk5YQ0szQ3hrdlNGUEJlejlJdGthSEFlc1BtMEhVdW1GM3RSUW9EdXBDZnVTTkYtTXJ4cVc?oc=5"
+        },
+        {
+          "outlet": "Udaipur Kiran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX1RUTTUwSEU0Sl9JNXFoSEI4bEx5ZC02UDFPTXJ1S2ktQl94RHNLSHVVRmtLWDhsMmhUaGxKQWwwak5IMDVWcTgtTFlQSnJfVE5rRjg1ZXpLangzZnF0N043RGpDMk5ZeUNEc3Y5a2h4MTROa0ExX3R2RHEwZWl4LXhiY1NCUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 10:03 IST",
+      "brief": "Bihar Weather Today (December 28): Yellow Alert For Rain And Lightning In Five Districts, Orange Fog Alert For December 31. A weather-related story. Covered by Patna Press and Udaipur Kiran.",
+      "image": "images/bihar-weather-today-december-28-yellow-alert-for-rain-and-li.jpg",
       "image_kind": "photo"
     },
     {
