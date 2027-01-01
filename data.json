@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 18:46 UTC",
-  "generated_at_ist": "02 Jan 2027, 12:16 AM IST",
-  "story_count": 58,
+  "generated_at": "2027-01-01 19:16 UTC",
+  "generated_at_ist": "02 Jan 2027, 12:46 AM IST",
+  "story_count": 60,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -66,8 +66,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "2027-dainik-bhaskar",
-      "headline": "प्रकाश पर्व के लिए रेलवे चलाएगा आठ जोड़ी स्पेशल ट्रेनें: जनवरी 2027 में अमृतसर, जम्मूतवी, दिल्ली समेत कई शह... - Dainik Bhaskar",
+      "id": "5-22-dainik-bhaskar",
+      "headline": "अमृतसर से पटना साहिब के लिए 5 से चलेगी स्पेशल-ट्रेन: प्रकाश पर्व पर श्रद्धालुओं को सीधी रेल सुविधा, 22 स्टे... - Dainik Bhaskar",
       "summary": "",
       "date": "2027-01-01",
       "topics": [
@@ -75,9 +75,14 @@
       ],
       "sources": [
         {
-          "outlet": "Jagran",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZmlrT1JQZzdtejJNWm5vRk9vTVVFX2NSVzZxVi1sRHlSQVRhWmpxZEtHWmNCRkN1STFmVzl4Q2IyZkdRemhBR3hNR1RuSHFZeDZzbmlCczM0RnBlWVd5UVhTR3Nyd0Q4S0F3a001SGExYlg2czVGWUhsNGxOcDJyZVUtcjVWTXgzZnBfWHN5cmhhaXhQYUk2VzhmdHhwM1RneXk1b092Szc4dWtHQXo4X054ZHJ3YU0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWxHSG82OHI4OGFZeXdkdjhQU2E0dDZBa19KSnJHbE8zaXBCYzFVNk44N1VaY1dOazNaUndfS25wZHc5Rmx3cDJidTJMZGFtcTBJYUFTSDZmTE5fVzZ2LUNxTER0aXhYSkd2TEwweU9XU2Njdjk3TVEySjBCV3AwR0o3QVlVb3Zpa0VXVkdGbDdXUmRJ0gGaAUFVX3lxTE9wU3ViT0tWYmNELXB0RFJjNEdVQlJSX3RFeDdqVExjUHpHbVFIOGVtcjBWb1dlTGUxTnF6cS03cHF1aEx0cTNXWndrUEhHNDZPV213TTB6NFFXRE5RWnp1NlJwYXdmRHpqaEJJanVzdThCN3VBVGJZUmxRQnZRd01wemdDVXVjSEdSM19GMGdYWTZlb2hUbnh5OEE?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFBDNHdVU1B2aVI1ZldNMVdUU2paNnRwUVMzaTg3X2xHalhiT0JNNV8wcnRBVmwyTUdKTVVFZlRTTWxhWThYWDNwWlFtZEYtLTVFTnljMDk5VHBpMjB0bmlzZU5Xa19PNEY4ZkRXM0otdGxYc1VxanVGWnkxNzlBaGZTZEhqN1ZqaGZWbTlobUlwQm1YTF9IdnE0dVZ4ZUxOdGJnMWNqM3BNUHBaa2t3ZXBQUG41YTU2aDFMQVdCMlgwaUhocTBaTlRXY9IB0AFBVV95cUxPUHV2MEtKMjZZSHllVFY1MlhvLThBN0o1T3BESDBjeE9ES3lKNG56Q0RfYlVZaHJKNDQ3V2tRSkJRTG1wMkRMd19DUmJENnNvdHZQNHJxOE56S09Hb0hxMWNlMXdKWDZyemxTQ1RHaVozbEZLSGlJMTFmQ3IzTkxoU1Y1bkt0MGtfa0xlSUJQTjcxRG9PWU9hcGxfTGpmaktmQWRjNmhaUmtfWGtFZENmdGV6Rk1tLU5halJMN2ZwbFloZHJzWWpJQ0tPaDd2WXNk?oc=5"
         },
         {
           "outlet": "Dainik Bhaskar",
@@ -105,19 +110,9 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkVkbUdiSm9wcU02SmNvSmJBMnluM3ZBLVh3c21naEY0VzRPd1lzVUFpdHdyUkVYM19OMmVybWtGWHhYTnp5N1NKTmhPaXF6dk92Y29Tb29PS3ozeHdFWG9QRlpoRDNWdmhjRjBCcFBRV2N5VU5DOEc5RThmMl94aDJQVU1HUnU3UG1J0gGQAUFVX3lxTE9yWmNqYjFkcUU0SkVqaHVIVGNrVG5VaGxYUTdGQ241Y18yVkhGWGt6c0dmOHZWem9ZM3gyMnpqOEdINVJyTVQyMXA4eDIzYnNlcVNJNDZwclRPUUI0SEVxd2x0cWJjN1FRU3ZaM0p0R01VRjlnMDBWaC0zbTZBbVhVNzYtanQ5Q2ViSVJ1MDlzTA?oc=5"
         },
         {
-          "outlet": "Prabhat Khabar",
+          "outlet": "Jagran",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWxHSG82OHI4OGFZeXdkdjhQU2E0dDZBa19KSnJHbE8zaXBCYzFVNk44N1VaY1dOazNaUndfS25wZHc5Rmx3cDJidTJMZGFtcTBJYUFTSDZmTE5fVzZ2LUNxTER0aXhYSkd2TEwweU9XU2Njdjk3TVEySjBCV3AwR0o3QVlVb3Zpa0VXVkdGbDdXUmRJ0gGaAUFVX3lxTE9wU3ViT0tWYmNELXB0RFJjNEdVQlJSX3RFeDdqVExjUHpHbVFIOGVtcjBWb1dlTGUxTnF6cS03cHF1aEx0cTNXWndrUEhHNDZPV213TTB6NFFXRE5RWnp1NlJwYXdmRHpqaEJJanVzdThCN3VBVGJZUmxRQnZRd01wemdDVXVjSEdSM19GMGdYWTZlb2hUbnh5OEE?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcGhOZWhBbWN0TkZxc3RmTV8xTzBLMnNCVHI1VlJfTGJZYjNFd00xTGozZlhiVUFTV01xanJDd1N2WU83YW1VQUhfeFJuV2E0R0owVGRxQW96cW1mT1FrbXR5MTRKU1NfcG82c2sxYXdtWExJOTFWUW1tZnlkem9mTDdWYklBQlpYZElZZ3hZLUZxRlc3SXVPOW8wQWpyRUdwUEN5bWRwY0VOektXV2ZkY1FWY0FxUjdiYWp6NDI5dFpXbWowT0tGdFFOSTB6UU92QjNF0gHYAUFVX3lxTE0ydE5MTk1YNV9yUEJMRXpZbDVwdDF4TVVBRGhUMXRuTURJVWJ3Nm1JM01Ld3dfZURHVUd3cHlibTBqbU9RTUVLbDl2LUFxdnpvQmlnSzJ3Z0dDUE9SV21YbVZfNDdaZmxRRmprSjhqeS03TFFpcjVyaDRKYnk3TlFRNmNLYXlIRlRfZTlUaVpGQjZ1MTlsT0hGSUJoczdVUlhEcVBkbTF5NjRGcjBOU0JYdmVDS3IxX3QwbGxybWZfMDlzeWxuRHFINW9TR19BX0o0SXpGSXJLbw?oc=5"
-        },
-        {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFBDNHdVU1B2aVI1ZldNMVdUU2paNnRwUVMzaTg3X2xHalhiT0JNNV8wcnRBVmwyTUdKTVVFZlRTTWxhWThYWDNwWlFtZEYtLTVFTnljMDk5VHBpMjB0bmlzZU5Xa19PNEY4ZkRXM0otdGxYc1VxanVGWnkxNzlBaGZTZEhqN1ZqaGZWbTlobUlwQm1YTF9IdnE0dVZ4ZUxOdGJnMWNqM3BNUHBaa2t3ZXBQUG41YTU2aDFMQVdCMlgwaUhocTBaTlRXY9IB0AFBVV95cUxPUHV2MEtKMjZZSHllVFY1MlhvLThBN0o1T3BESDBjeE9ES3lKNG56Q0RfYlVZaHJKNDQ3V2tRSkJRTG1wMkRMd19DUmJENnNvdHZQNHJxOE56S09Hb0hxMWNlMXdKWDZyemxTQ1RHaVozbEZLSGlJMTFmQ3IzTkxoU1Y1bkt0MGtfa0xlSUJQTjcxRG9PWU9hcGxfTGpmaktmQWRjNmhaUmtfWGtFZENmdGV6Rk1tLU5halJMN2ZwbFloZHJzWWpJQ0tPaDd2WXNk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZmlrT1JQZzdtejJNWm5vRk9vTVVFX2NSVzZxVi1sRHlSQVRhWmpxZEtHWmNCRkN1STFmVzl4Q2IyZkdRemhBR3hNR1RuSHFZeDZzbmlCczM0RnBlWVd5UVhTR3Nyd0Q4S0F3a001SGExYlg2czVGWUhsNGxOcDJyZVUtcjVWTXgzZnBfWHN5cmhhaXhQYUk2VzhmdHhwM1RneXk1b092Szc4dWtHQXo4X054ZHJ3YU0?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
@@ -194,8 +189,8 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-01 20:49 IST",
-      "brief": "प्रकाश पर्व के लिए रेलवे चलाएगा आठ जोड़ी स्पेशल ट्रेनें: जनवरी 2027 में अमृतसर, जम्मूतवी, दिल्ली समेत कई शह... इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और Dainik Bhaskar शामिल हैं।",
-      "image": "images/2027-dainik-bhaskar.jpg",
+      "brief": "अमृतसर से पटना साहिब के लिए 5 से चलेगी स्पेशल-ट्रेन: प्रकाश पर्व पर श्रद्धालुओं को सीधी रेल सुविधा, 22 स्टे... इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Dainik Bhaskar शामिल हैं।",
+      "image": "images/5-22-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
     {
@@ -272,7 +267,7 @@
       "image_kind": "photo"
     },
     {
-      "id": "amar-ujala",
+      "id": "amar-ujala-917546",
       "headline": "यूपी चुनाव: सम्राट चौधरी का अखिलेश पर तंज, बोले- यूपी को 'साढ़े तीन नंबर' का मुख्यमंत्री चाहिए या मजबूत नेता? - Amar Ujala",
       "summary": "",
       "date": "2027-01-01",
@@ -296,7 +291,8 @@
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2027-01-01 20:21 IST",
       "brief": "यूपी चुनाव: सम्राट चौधरी का अखिलेश पर तंज, बोले- यूपी को 'साढ़े तीन नंबर' का मुख्यमंत्री चाहिए या मजबूत नेता? इसे Amar Ujala और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/amar-ujala.jpg",
+      "image_credit": "Prabhat Khabar",
+      "image": "images/amar-ujala-917546.jpg",
       "image_kind": "photo"
     },
     {
@@ -308,11 +304,6 @@
         "general"
       ],
       "sources": [
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaDVScUdWQlp1Q3ctRjdSQjZYZkQ1MVlLSFpaT2FGS1dYaXRzLUw0TWd4bUY0MFpoc3RpaE5iUDZxY3FMMlZrdmZoYzZLQ000RWI4Mm1lbnR0aU1HWjJsRUo1RG1ocjJ3Z1lkclVMR0V4VlV5U29KWEFJUzV3b3lLS2pBRWwzMGZDTTlnNEtaMkt1OEV0VWFTVFJTSHY4Tlg5dFJV0gGoAUFVX3lxTE40MUw4LW9PNlg3eTREMXhESTlpM3JQLWltSi1fTHhHd0lvTHZRMWRTc1JRNWMwRWo1MUg2ZFdSSU1ydXFXNEdZamxJOHNhdUo5cGg3V3M5dDNLZnFWWTBxVTZtd1VCb1ZCUzd6QTlJSjE5aDA3RVRFNUpCUzlSelp2TVZNRjh2RmJUMFNIZFhKWWlaU0xsZTFMT2MzMEMyZWJ6WTRlLVNPaA?oc=5"
-        },
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
@@ -330,7 +321,7 @@
       "latest_published_ist": "2027-01-01 20:01 IST",
       "brief": "बलिया से बिहार आना होगा आसान; गंगा किनारे बनेगा नया रास्ता, 29 शर्तों के साथ मिली पहली मंजूरी। इसे Prabhat Khabar और Jagran ने रिपोर्ट किया है।",
       "image": "images/29-jagran.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo"
     },
     {
       "id": "bihar-to-introduce-vande-mataram-textbooks-for-students-from",
@@ -494,6 +485,39 @@
       "image_kind": "photo"
     },
     {
+      "id": "amar-ujala",
+      "headline": "बिहार में नववर्ष का जश्न: मंदिरों से पर्यटन स्थलों तक उमड़ी भीड़, पटना से राजगीर तक दिखा उत्साह - Amar Ujala",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZjJUS0F0UkVGVVowbnNMWXh4Q2hMdGt3bXo5b21NUFZYLXVpbVVJTmR6ZHFBUi00cURVOWYtV0tMNU80b0l0ZkNPdG1HUXpiWjdDSk0zWUEwZDV5TXRoTXEwSXVWdXdZZ2MtLVhmVldtcGpQYk1uZWtCQ1BlREZsdUZmMGRPV0U5Y1AxMDE2OUdVcGFjTko1WHV2MHZnQVI0TEl2b3FzSEc0ZUJ1VHYtZFpHZ1lodFdERmMtb2lXYXlEMFdXeS0xa1RQYTZKaUhQZkhianNFeFRQMXJyaVlUQ21yd0FYVVUtYVJ0MHBJbmRKV1hYUWtpY1hOWklaNVRBWVZlTUU2bm4xWnBsZDJ1SdIBlgJBVV95cUxQY1A2SXMyaktVWE5WeEtwaUozVGstdFpKRlJFZXk0b2lRaDF1R19HblZOb3A5VkhKcEV3bk5ROEd6ajMwSnFKaFJVNUFkczQyZjRrS1dPMkVpSlB1endqR1piVXEzWTBTRS1EWFROMUxkOGRWRWtGX0VqOWxCaG5Gbm5kMVU5eHQyUS1PcG10UFczUGFkZERxSGNob2FfYWJQY2FoeUg5eGdpOHFvN1VvTmhJZWRCakY4UkFUeXc4Qllub3R3TFhIX0RHZkZrZ1lia3NXMmptZ2hJOGNjRnl3RHJHZENnR3RHUFlMWFFLWmI2WGRaVTZhU2RIV1hWc01IY3laUmJNSTFKcmVtNHJ6LUFNTU1WZw?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/patna/bihar-welcomes-new-year-2027-with-festive-spirit-temples-and-tourist-destinations-witness-huge-crowds-patna-news-c-1-1-noi1579-5093862-2027-01-01"
+        },
+        {
+          "outlet": "ThePrint Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb1BSRjZUYXl0aVMwMmZNWVVaenhJcTRnMmJ6b3AtRmhDczd6TF9RX2pEVXVrTEdPdGxBa0x4eG1HU3NHcWpBN01KU3JFSTBSb0NDS1BRbTNIUjg1Q2pRQjJtZ2hUZzB4a2VzcXNmRGx0VUdadGVaNUlnamRmbWNrYk1zOE1xX19INFJqQ1JjYUdtQmgxSDY1OU9RbUxlNjE2N2VTaDZ30gGrAUFVX3lxTE53ck5rUGx6Wm1ydmpKWFNXS0h3MGMteHlDR2x3S0I1b2Q0MGpPWFotakYwdUdLTy0wQjB3SDhvMVJWaEg0ZnhvZ0ZfN0lNUldJZGJyamZUTFMwV1ZlcXNtSjE3ZXYtUEhEVm5wR1ctQ2VZY2g3TWZQdGozUTJYMGpTcXUzSG5GQWlUYVZRT2E4UHlvMnB1SGZnNm9QNDVoQThITk5tOEVOS2tCUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 17:35 IST",
+      "brief": "बिहार में नववर्ष का जश्न: मंदिरों से पर्यटन स्थलों तक उमड़ी भीड़, पटना से राजगीर तक दिखा उत्साह। इसे Amar Ujala और ThePrint Hindi ने रिपोर्ट किया है।",
+      "image": "images/amar-ujala.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "bjp-navbharat-times",
       "headline": "प्रशांत किशोर पर BJP का पोस्टर वार: पटना में लगे 'नयका विधायक लापता' के पोस्टर, बांकीपुर की जनता के ढूंढने का दावा - Navbharat Times",
       "summary": "",
@@ -643,8 +667,36 @@
       "image_kind": "photo"
     },
     {
-      "id": "cabinet-nod-to-setting-up-of-lichchavi-university-in-vaishal",
-      "headline": "Cabinet nod to setting up of Lichchavi University in Vaishali - The Times of India",
+      "id": "abp-news",
+      "headline": "निशांत कुमार का भविष्य पार्टी ने सेट कर दिया, संजय झा ने बताया पूरा प्लान - ABP News",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzBfRjdRQ3VfRjFYZ1dUWncxWlpiNnFKVnJvSEtadFlUWmtSdVJLWWtraVQzV1dRcTVQbmM1VWYzV2ZFRUtIRHcweXZVT1lnZWtCR3BEWU53VFlNUk9OcmJ5OFNoWmotVWtKWU1uZGNLNTRPUnc2dkdfMGFPUG80TTNCY2xMS1ZIbTM1MjJMQXBSdXFqaDJOOXJoNXk5R2M4Y19lRDFlemhzWUpRb2JZY0ZBdGFRd9IBuwFBVV95cUxQdVVDR3A1NF9QdzI0VVdwMktYQjdlbl9Yd1BFX0VvZmp4cmNIcmJtQ0MzX1RBOGlNdkVrYUVNMk5oUWtKWGhEUzBicFZEWG4wbWo4ZUpicXprNDl2LUF6MFdBRXJKeFhGUm9ueXJiVTFTcVRuYzhKUHNRbHk2aFhCQ29wM3NXNnNmbjFSWnk3dy1wWXc3ek9FTEl3TjJuNHVEX0NIYmJ4X3RiVC0zc0tTN1BOeko4MWNrTWZB?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/jdu-sanjay-jha-reveals-the-full-plan-for-nishant-kumar-future-in-party-3234384"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 11:13 IST",
+      "brief": "निशांत कुमार का भविष्य पार्टी ने सेट कर दिया, संजय झा ने बताया पूरा प्लान। इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/abp-news.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "bihar-cabinet-gives-nod-for-setting-up-lichchavi-university-",
+      "headline": "Bihar cabinet gives nod for setting up ‘Lichchavi University’ in Vaishali - DD News",
       "summary": "",
       "date": "2027-01-01",
       "topics": [
@@ -662,17 +714,22 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFjS0RxdDltdTFzTURzTF9RVU54b1c4RDJlbURkVUFCWGlUeVZyb1VyT0tNQTF5TWdqNFlLYjhFZ2I2SElaZU5mZmZwTy1kWTBEUzNvUzRhWEJBd2pSVmlBSWlzU19vVWI0VlhidU1FMmdnRW45OU9oenpTdTkyV2Ixc0Y3QWxTTnh5M3lJcnJQSzVGVndqT1l1dlAwTE1aV1VxMjBTTlpIdFd4QUt4V9IBvgFBVV95cUxPcnpHYVJRRGJfSzV0NU8xaVZGT0x6dkhSTVR6cXBTdjRhUUdxbVVwRk9kTm9YY2RwemVvLVV0S1JvX2t1UUlvdWJRdUY0TW1aTHpRM1JhZHNSanlGeFNncG10by1aTUlFSnRQaXYyeUQ2VzFlZXVOYzY3QkZNR3QxaWZ1SU9PLWEwT0pLM01nQngyRGlBcTRtcWhHM0JxSkxvUTBEalp2ZnpnNklEMGJLTVc2WUs2bHktMm1JMndn?oc=5"
         },
         {
+          "outlet": "DD News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcnQ4NlJRTWNaQkU2WklZYVJyb3RpSlhqdF9lYVVRVlFnNUVPX0poM2poRDFXRjRhOXZlenU0R0lzblpEZHhEaWFoVFQ5QWVVLXBNRnpaRjBJMm0yMjBsYTQ5SWIwYUFQU0U1aVU0cnNFUkdTUnh5cDFOeWs4TExyeTVKWGZ3MWttY3pxVzFFN0dJNWdrR1BlTlU4OHpndw?oc=5"
+        },
+        {
           "outlet": "BW Education",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEZhYVkxV1hCS3pfdWZOZFB2SkdVVHZsT0QwY0lSbjdZVU5GRVpYTFBUY3RRalZHOFRGMVJnSzdzN19PTnZDWHpWbFN5VGZjYkl0RUNaY3RwSlNoN2xET1JZS0pNWnFSalNaOG5IZExibXpEcE1oVmpGYTBWZHB1UDI5bUoxRTltbnphRmdRM09FdVM4?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-01 10:56 IST",
-      "brief": "Cabinet nod to setting up of Lichchavi University in Vaishali. An education-related story. Covered by 3 outlets, including The Times of India and The New Indian Express.",
-      "image": "images/cabinet-nod-to-setting-up-of-lichchavi-university-in-vaishal.jpg",
+      "brief": "Bihar cabinet gives nod for setting up ‘Lichchavi University’ in Vaishali. An education-related story. Covered by 4 outlets, including The Times of India and The New Indian Express.",
+      "image": "images/bihar-cabinet-gives-nod-for-setting-up-lichchavi-university-.jpg",
       "image_kind": "photo"
     },
     {
@@ -927,7 +984,7 @@
         {
           "outlet": "Education Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeTdKYnRfOXU1WS03MVI2X1dfOFBHUmpfcjV4OUlGQzdCSzlaenpOSjlSanBpNjltQU5RMFhqeW1IU1l5TTlaaE9RWkViZFB0MGk0cGhubno5Q1d1N0d4MEFxUS1FUDlvbGpEdmVmWmROS0xXaVZkMXUwUkZPYnZuZTk1VUZUTUxFNHRWaUxVeko3STBiVHpwS2hGaDNjc3k5WmY2WVJ4aTRESWZhOXdUMWJlR2pNX2hRRmc4cmlEbW05LVlPdVp2TEEyYVZxakdSYzBUODJuMEZfM3ZOUGpPVUpzazTSAeoBQVVfeXFMTlNSeDJMS1BLRjJ2dENvbVUyUXFWNmViTDFjSXlIc2hQM1VNWEloZF9QeU5uVnNyWGRBc19BS3ZjWkxVZ0tISlI0T2l6TURDSjlVQTJHODJBeTY3N1hWV1dETkJtYUg3UGhKdEI2MklSQTZFenBma1hXQ1NhQ2wydEZfVG8tcFBKNXpFeW9vZkVGd3F4LVhsNFNyQ2xMalhJdWZyelF4WDdiMzh4dUR3Q0lvemhwaURUWE5iZnQwVVhDVF9WZkNtU1Q0eTZmRnd6RHM4czVpNTZXNjE3aV9KdEtMR2RsSTh3MndR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPalZlTFVkekZYeXoteXc2djA3YWlOMVRHM2tqZnlwQ0xqWW85eFdVTjMzM00weDJGSTV5QzMxV21kV3doZGlMZVJDa1BNSzB2S3ItSS1RbDRINjFtZ1FaLTBVVlhjZFU0c2s5LURxYnNqUEhSVlJyMmFKMlVGYjdicVpUU0RJN25vY1dpOVFScGNZd0YwODFtT25KZngwRzhXZXRkV2xSLVNhamVHTzlOZWlRZE0tREItVXlDX3Izb2JKT0Y5a3h1UmtxOUk5dzNPSDk4NmVycGhMUzZNVTJSZHRvTkvSAeoBQVVfeXFMTlNSeDJMS1BLRjJ2dENvbVUyUXFWNmViTDFjSXlIc2hQM1VNWEloZF9QeU5uVnNyWGRBc19BS3ZjWkxVZ0tISlI0T2l6TURDSjlVQTJHODJBeTY3N1hWV1dETkJtYUg3UGhKdEI2MklSQTZFenBma1hXQ1NhQ2wydEZfVG8tcFBKNXpFeW9vZkVGd3F4LVhsNFNyQ2xMalhJdWZyelF4WDdiMzh4dUR3Q0lvemhwaURUWE5iZnQwVVhDVF9WZkNtU1Q0eTZmRnd6RHM4czVpNTZXNjE3aV9KdEtMR2RsSTh3MndR?oc=5"
         }
       ],
       "source_count": 10,
