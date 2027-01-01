@@ -1,9 +1,64 @@
 {
-  "generated_at": "2027-01-01 14:10 UTC",
-  "generated_at_ist": "01 Jan 2027, 07:40 PM IST",
-  "story_count": 49,
+  "generated_at": "2027-01-01 14:46 UTC",
+  "generated_at_ist": "01 Jan 2027, 08:16 PM IST",
+  "story_count": 52,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor",
+      "headline": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms - Daily Excelsior",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "politics",
+        "crime",
+        "economy"
+      ],
+      "sources": [
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjdfRk9zLV84SWxuR0F2WHZTUzFGWlFwWnZvZ3Y3QnhYckFHN2hkV3JTaDFDZmFQMDBiZ0cyckdmNEx0dk8wU2JabUE1ZDhJV0lhWEVqWnN1SEtNSk8taDJXNDBFVVJtdWNNTFhmSVdHSXRHMVZmZnVTX2stWmxvWTVWYmEyckh5MHFuaXF2Q0R5WEtrQTY1OTZBaUJMT0FzdFdNdjNaYmNHemttaVJRdDhyeEFJUlhvTlHSAbwBQVVfeXFMTmtQdWVrdndxNUI3ZjZmSkh0cHpvSDNGdHh3SkExd21VRlVXMW9IMUczbjFnUFBqeDlfTlZTSUtidERsdW9OOHdER2VEcGdaejNXVHAwdDFwNzVaRHpPV3ZGR3JJRlZrelNRTGZDRHJqMzNjUlRKVVpmakxTaWtrVWE2bHpXNTRseW82ZW5fcEtDLXhhMmhRczI2bndjRTN1YkdBU2R5Y1htQUNSN3ZreU5BSmhpLWxvb05ZdHo?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa204Wl9qNk9MdUlnVF9GcGJwLVpZNmNMUTJjZEdmaE1yTVEwRHFHaFd3Q2ZoZmd4YVRFX2YzY3VTT2NyTjlTS0p4eXFKc2lUdG0yMTV6TFlVaWpmUEhCaEZSZUhDZXluemE2a3ZSVVY5YVN3RGRXX2FUVFl2MFliNVgwaHJlWW5VQVlwNVh5RWkyQWw5djNESzRxTTlJbTRoNnlrRnIyVy1OeDViTV83LXhoVlhXOXZEcWl5dTczSWZRNmvSAcgBQVVfeXFMTW1meWdJdzdCTUJmUk5DTGVOZ05mRzFoZDNKWXFZZ0F3SXBPbHVuX29KaU5idUJZRmJ2aVZDYXNjd1VrNFVPS0pEeU01TUx5LWFvVk13LTk4c1NlYk5vdE9paWMzUEVZemVybU1MVElkeEdwU3N6UE85emdHeGltMmVhSTVOWmFWRkRQeWp6SXljNkdRZUcydGZhQVVBYWEwVVFBRWhkM3VER0RMV2VzdUJXUWc5UF9PNGRoTnFmNjI3U3MxejVwOGk?oc=5"
+        },
+        {
+          "outlet": "Daily Excelsior",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1EtR1FkV1FJZEFCNFExdWY4cUU0Q1pnTUh1TWxsTFRWMUlfYXJrQ2RwR2VmamZ4WWJ3eWtsRDJicXY2T2dZUzBWTU9la1VYNEl6Y3ZQSWd5cVc4SW8xNWFVdl9UakQ5cnJTQ1ludWRscnRYcHdUbnBQVHI4V2xWWEwya1lleTdBVk1kbEJQVG5QSWxlS2EtR1hxNGJPd1BXYUNmYUpyRlFVSUtZNjZlVGpOQTFPOEx5SkhYT2hvNNIBwwFBVV95cUxNc1YxZlZFY1poUmlwTHBpU2ZEVlMtWEN1VG5yYVlwenpkdlJwQmdQaU41NTNMQ3NyemVzZ3lEQUtIQmFzQk1LZTYxZlRrdmY4RXZLSXBuVm1UWFNHczVLOVFxTm1udUxUN2c5cXFoaEV2dkNIZGhZdm9NcFh2VTdUS05IWjFZb251V1BoUlcxaG5HUG92SVhCNEVtSzdHTFhNOWNBVV9Qa3M3UXVVbEh4LWE4Zk5hM3RaRXViWmNjeWtMVkk?oc=5"
+        },
+        {
+          "outlet": "The Week",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR1pnMTVhTlZ2WWlLdkROSV9MWDktWVp5QUFzV2N3VjcybEFEWDV2UGxwYlJ1ZnhZV1JDVlNKRGJEalNoSFhaZy1USzRncm90UEZDWmdVamlUeUFhbnhZdWRndENkZWRhU3p1WF9GbUc2Qzlha2NaSUFHbENvMnJoa3B0SWpxUmlWOXNtTzVXM3hfbk1sclJtZUFoSU03aWVSRlNza2hWZ0ZEVHJSYWptZ1pTaG1SVDUySEduOXg0akdOYllSMUlrYnc4eTBkcWQ2a2VBRXFmVUZ0SW40TUlRb2ZrZV9yZ9IB6wFBVV95cUxOaEtfU3pIX0pFYmMtTWh1cGFsU1NpTXpRSzdDdFNxU1g5T3liYTlnNmhrZDM2RVVJQUVaMXV1VE1FcWxqRkRzN1Z3dmdnbTRsRG9BSmJsRV93amR3VDRVRGIxUThvYUFpUFFQWEZsVWlzUThlenJSRDEzTXpKZFNqMVpOTlI0bUVnSnc2YVpEOW44QjV6MmN2SjF0OXBHaWRNT0w3R1hnSjNZeC1yY3hBWW9fQ2RCM0szQ2hYcG5WZ3I1a0V2TWdUX2hPaU01ZTJwQmZ5Rzl5b2xCcEx2VzJWblQ0VEI3MXNRMDRj?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWlwdmM2SWhXZXZLQ0pIQlhmOV9CSGZCZnFqZWZXcGFzdlI2YjhnM1dBSk5RUllxclVGZDlMN3ZQRzcwcmYxNXU1QXhUQldraWlmLU9pS3JuQ3RiQVFlZDE2eU1FOTJmdlN0R1piQjBXWTFtcGhlYWE1OW16eE9zRWJhZng5VjQwX1FhdG5ZMk9tZEMyaG5HQWwyelowZE9TZTgxdkZjWTB2YjFHVlBwLTdsQVVnNVZiYWFQWHhKUWFfcFZTanFV0gHMAUFVX3lxTFBpX0wwU2RlaTBxWG5WQ2ljZW1rb1g0a0lXVHJMYUEyWXZNS3ZHWFBpaVJhNnFhbmRJS0NlRjROcUtJRGNMLW9DTW8xQ2JzaGs5eHNhOUFLdWRXSUtrMXNjY3JyakU4TFRRR1dDeUllRzRzWHIwSmRZdHE2VDI0a3dReGR0eXc3MDNuWG9mSUlWcWNGQlNyNk5TSGNMNy1HT2tCX3A2N19sTVFWZ2NWcjNodGJZSUtqZF9pSGJoR2J0Q0lndnVsNG0wMnFMMA?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMU5IQjk2LU9PdG9VYkVEQWhtaGI4SXRBQnYyYTZWRzdxYU1LVFdVOFZ4TFJkMnNkZGkxcE5PLUp1MzdRMTZrQ1lUampLN1RqZmdpWGZ6bHdza0o1ZnpBeU5sRGlEQ1dMTDZJdnhZRzZ4c0tIMWNJZHJJQVcweE1RVjV0OW1jc2drVDhMR3J1UHN3M29BZG5EbDdYOHXSAaIBQVVfeXFMTkt2Y0dGbTVkRnJ0LThzWklrekxnQlA3aVpybU5kaTQwbjRzcjNvdUdScC1mMURuRy1xWnFSVDFiUTBOeElWaktNQnJhMjk0S2V5TnNyZWVXOVh6VVd3LV9JWUppYWdYUXdMb0dIUV8wX2ZjWkltUDlwX1V2VDBCWk9jYzlYb3lqT1RGYThCazFmdlFjUmE5Zk13T0dQSndjNXJn?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmxkaFlYNGh1bzR3Z3pOaFJtdzEzQWNHQ1N5RjZxaHN6bzF0cGxmdzUwVlh3SEp0SzJJTHRjb1I2OXJRbnY0QXJtcnhhdTFqVWxtbm4xUHlhSjMxQXFvM2ZpaXhtdUhmWHhuajdMeHRwRGVrZ2lEMjROTGpoMmpCMC1ydWQ5TS1BMmlxWWNfZGF5elZYd0J6RWpLZmFUSVFPbHZFMkxLRVNBM2tIN3dwbzJzRmU0TFJ5d0tzSGw0RlRQUWszMzgxYkhsYWkyNnNaQnZvZGpjTW95UQ?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2027-01-01 19:16 IST",
+      "brief": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms. A politics-related story. Covered by 4 outlets, including Rediff.com and ThePrint.",
+      "image": "images/bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "bihar-to-introduce-vande-mataram-textbooks-for-students-from",
       "headline": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness | India News - Hindustan Times",
@@ -22,6 +77,11 @@
           "outlet": "Inshorts",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSnF3dkRBSVJJWjNmM1BqNV9BanROQy1GR2h1QTVPdVNSWHNrZVFiQWFMWmdMVE5fbkdxTllGMWk5bGpibk9kYUF4MW1BMjRlT0hjR0F5d3pVTWRLWjIzX2RjZGdjbndWeDV5UkdmMEFUOTZfSDZEdFdsbmJJYUJtTlRSZ3N3YWhyZkhsS2hRWnoxSHU4NGt2VnQ3Y0tQMjR3Ny1MYTZOd9IBrAFBVV95cUxORE9VbVB5N1ByRENlU19uSWxCbUFzajhpT242dVdhVlV4WmJseGNweGZCT3BRUkJaWWVYdnFOc2lHWkxIdTBPN2tEUHVPM1hadF9KdmxTX3dHUkFlMVc3YlA4ZFpkdGxKZGt4aDktUEN6WDN6T2MwS19BdWM2YnlhcXh1b2cxOTJuaXJIN1FWOVhOQ0hsR1JfLWx1WDVTYjBpT0hOZ3pwME9iaXhE?oc=5"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUUgwT1E0bThSNTIwT0Q3NFNEXzBteVc4NzVRMEVvdkhaNUpjRkduWGFoQ1JvYnI5b01MMzZVQlVENy1rTERsRnpkUzNQbWY0NkcwbTI2MTBoTWV3TDB3aF9YNkpkbldqY3BmOGpzU1h6WEFpMmJNdGFBRmZqeVNTQWxFSUJDbVlKR01rU19LcjVCZ2tQYjdwUEFxTUNIeG1aNWMzMEt2TzJ5RmItdzRZMHZ2OWx6TGhGVm1hZUhYSDhwX0p4UXRkSFFOOFVPY3UwR0lSWmpmUTN0U0dmUVNn?oc=5"
         },
         {
           "outlet": "Moneycontrol.com",
@@ -44,6 +104,11 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2lOSnN3Tk8xNW5LSVZwb1FGMDFpS0s0bXF4NDZwTVE1MXhZUjZlUTI4dHdROXFRdjlWMjVXQVlldEZDQmNRTHBNVmltenUyNlR4SHlLdGlSNXNsUWNQdllJRkdLSXhkbWdHRjE5dFUyN1dHZlNBZV9FQTRaLTZ5SG1lZlZ0bjBHcGtZVHBwZHlsT0VGSXBIMTVfU2Nfb2Q1Q21BWTV3SjhCVkZS?oc=5"
         },
         {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOU51S2ZmT0pDcFJmWV9LRTZRUUtEV19oUlAyUHVYU2xTQXQwWG1aaW5NckF4ajZWcG5pb3NsdG1HcTBIS29lSUN4VVpIYmFIY1lsSXl4cFY1QmdGUXdkODlRcWpvcnVvM2lubXl2WHBIZGMzNlZ2WEk5dURGc1gyTzVkTDBLSHVOdUlOcU5RS0Q?oc=5"
+        },
+        {
           "outlet": "ThePrint",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlhwUzlJaFJ2dldRT0hSUFZaMEVBZ1d0dFlfbUMxcHV3TEJMaXg5ekc2VUxSeE1qd3FLWURsaGI1b1JYSHB3bGpvc1VCdW8tQ0lTdklBNjMtdlhsb0FvVHJSMDRucVZ2b2tGZUJZVjgzSWJJVmJBMmw5OHdKX0FudDEtak9CR3FsSzJDQzVPSGJBaE45R3pSUDBSNngtdDRocms4OU1ITFgxak9qQlhMa1JmaExfd1FvT1dlMkJ2NlRUaGpjRTV5NVIwT1TSAdIBQVVfeXFMTkUwLXpSczlhVlJWaENRbVFSQS1waWV5TmMxb2hFWnpwY0psVHg4RTlzS1NZdDBleDRzZi1zaHdNZlBVQ2p6TjdzM2taVjVnR2NxLTlSbXFHVmxReWNWUGhCWmxRQi02c3hRdmVDTkVtY2wwaUJ3a1puOFoyRHduSnhvc1FCallmVHctZXo5cGNhbXlxUFM4NlFqdU9RNGp0dm5Dbmc4ZUY5S0kzQWNJcVhzQzBKaVpCMjBpTFJhNUMzUjZLUHlsNHB6UDluZ041TFRn?oc=5"
@@ -54,11 +119,11 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IbVhSNllzOHJmSnUtS3AwbkV6d2k4Sm05WTJRc1FQWXVuV3BKUjFEeVFJUl9DNlVwcXJod0l5c0xkZFY5Z3hZTkJISHpyblRILVVvSF9kZ2hscUVSUXRkYmpFaUZzLWdjTW84YzFsc1ZUZFZJSW1z0gF8QVVfeXFMUHZ6cjMwM1BwS1VEMGNvUkw2RzRORGdRN2F1cGNMOUdwVWZuVjRzZWdQNnB6TGZiaUlobmhLb2NPQkl5UEU0RXBLSy1EX0NESTh2aTR2elVXYWd2b2ZFUGhpM01RQlRHdjdqUDBkSC1xYnRhcENiZl83T3E1eQ?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-01 18:00 IST",
-      "brief": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness. An education-related story. Covered by 8 outlets, including The Week and Inshorts.",
+      "brief": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness. An education-related story. Covered by 10 outlets, including The Week and Inshorts.",
       "image": "images/bihar-to-introduce-vande-mataram-textbooks-for-students-from.jpg",
       "image_kind": "photo"
     },
@@ -119,49 +184,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "amar-ujala",
-      "headline": "बिहार में कांपी धरती: जमुई समेत कई जिलो में भूकंप के झटकों से दहशत, लोगों में मची अफरा-तफरी - Amar Ujala",
-      "summary": "",
-      "date": "2027-01-01",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWw1T0xZaUVIajdmRGNyZG95NEs1aHhJTktxVlpOWHctZVZXRUd6NUZuLTl3QXBTcmk5dTJvYnZVMFlFek5seGt1UVl0dHh3a0FLN1h4QWJ2R2Iwc0V6cDJtUW52YmpfYjk4cXVyQlFNamdORXFFRGpIamRzd0h3WUJBYkc1RzhFN2pJalNzbjU4TGtqc1F0TmZKZWltZnlPdkRlUGxYdFlSNjgyNFE?oc=5"
-        },
-        {
-          "outlet": "ABP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1hWQkNfd0NQLW01MGstdC1JaWtMM3BJZEF3eXlUdlFzeEVIZkVVSEkwOFV2S0F6WkpzOHJvMVpVWnpvWXRJaHlFT2hQU1BRUzVBLW5JRUVXRFRicmw3TnNDb25haG44VWJwS0h0ZTB2b3VmR0VIeTlUNDhMa0lTM0EwckhQSEtvM21hcHdrYUE0OFhnc0libTIxeUdKVnI0enUwRDF3eW9hMjRVZDFheExqRVdOZ9IBuwFBVV95cUxQbXlSdXhGNGtzN3FqaVFUaEQ2RUZZVVdvd0UwZGdTUGRGa3E3cjJtbUFpa3VQYTRmQndSbnNjM1RQRlg2cGdwcW9SWTNwWk5RUzVhcEF6TDFVajN4WlJFLVJ3S0FqR0VUVzF5R1d1a0JvdS1YaEFJY2wxbEQ0VXAwTWpVZ0NiXzJiN2lPSVlTSklFYWJZdFRrM0ZDMHItbjFFSXFJN2xkS1pTTmluN01NUFVOSWpLVmY2TWZZ?oc=5"
-        },
-        {
-          "outlet": "NDTV India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVZyakNrWEZfZDZMSWxES0J1dXFiRXlnZy00enNlTGRLTW1BTWUtd1RxZ09FY2dhZ19qTFZGZExnTXlMcjI2ekJUbGFJdUV2elpOSDBqQTRiUkN0YjFPQkI1akJMdnUyZGcxVVd4LVlBQk5aWkFkWXRZcktBejZlbTh4ZVl5a21NMzRYRVA1WnpaVVRXN1Y5MS1jMXFQaHdKUTRHM213d09Fd0hxR2pj?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaF9GUEZiaEtidmptUHNMRGV3cVotckYyNkRfSVJ5RE8yS3ZGTWc4OVdFSVR3NjlsVkpyZXRHcGtXcW04VzF3UzZKaWd4cDlybzNYS01YVi1yVm5IMElXTjBfRDBfNk1rcExiLWZrUGpYdHJzdFdTcmRjOWdEOUx0RWJfMEVHZjlURkx5eXlyTFE2amVWZGZBZVFEM0RlME8yQXIwUkFzTnlVWHhWNXFDTF9fT01tSzN1YWxwWE56aEhHNlA2X3c3NjNkVFZIWk1NSG9RQ0xROFdWWF9KOFZhZU5TMUJ4dU9PeUxZYzNxR0kyWGJTUXBHcmo2R19JM1pHR3c?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/munger/bihar-news-earthquake-tremors-panic-people-rush-outside-shiv-charcha-women-in-jamui-news-munger-news-c-1-1-noi1245-5093903-2027-01-01"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2027-01-01 16:02 IST",
-      "brief": "बिहार में कांपी धरती: जमुई समेत कई जिलो में भूकंप के झटकों से दहशत, लोगों में मची अफरा-तफरी। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और ABP News शामिल हैं।",
-      "image": "images/amar-ujala.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "2-41-dainik-bhaskar",
       "headline": "बिहार के कई जिलों में भूकंप के झटके: जमुई, मुंगेर-लखीसराय में दोपहर 2:41 बजे महसूस हुआ कंपन; घरों से निकले ... - Dainik Bhaskar",
       "summary": "",
@@ -181,6 +203,11 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1pTaDFrSzNWT25INlBOX09GWHNib3lwMnBZckRmb0dFM2xVeldjUWdBNGxWWF95UlpELXNIdlY3X1lXRUdmVHBpMTZiZFRLemlFbks2WE8teG5rSmZ5dWsyWVR4TUdWMXV5eEJGSEMxaWw4Z1JrTGVVcTM2YUpVNXBzSkVIQzZ2SWd5MUQ0c1dncE9vdV81WGRRWF9KdTlZODBXRmZ4YVd3NlRmdlFjeVZScndRR3NnY0HSAb8BQVVfeXFMTkYzbGZUbmt0MlNQTWZYLVdVU0xlRkF0SXI0NXY5SkFWSXU5dmpvX0h0ZHc3U0VHZUpveUw0bjVOT1ZkUktreVlVUVpSTVN3S08tYmNEUUdoU2dqQ0NMQk1PTnRwQlVaZmd6N3A4b1ZaQjA2Zm84d0JNak9IcU1JQ0NBU2liRzI3TWpnQXlqNHdidmowdjJJc3lWc1k0NmJZSkJZU1VlRVM3VEh1VVRvYnhCb0NwMVdFMjJmelNDS0E?oc=5"
         },
         {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjBVa0RoUmQtSkN6eklVUGVwWXRYMjRVeHc2ajlsRHpzUEtaLWdsWWFERURiRXVnLW1SSW9XX283TlYwNFJIYTZKd1dMNlV3T1VzOFVFU3d3b0h2VGE2dWFrNzREM3pnVUZ4WHBCai03Tl92Q0lnYjBJa0o1M0MxYjZuRVpaZ2JVcFZmTGViTzByVGlocUdhZTFsS2lQTk5yLVdmaEZvOThaX19jUEhPQ1puNHXSAboBQVVfeXFMTldweGhZaVBHamtFenpzMDZCYWJrUEN0ai1zbUVSOFhJMDNQVVM2MzFlXzE3dFlIaU5pS09qa3E0cDRJOVJqSHlXYmxtSzlaa2p5MG5NTG5QNkQxLWdCRFZ2dHppT3dkaXpFTkVPMG85YnhZa2FyMlozTjdaSnRuTmhGc1d3b0FZQ0FTTmtfT2RWczlxVzRya3o1S2ZEZXpoU2dkbEFvZW95OGgtUHRSVUstRFg3UDZBZmRB?oc=5"
+        },
+        {
           "outlet": "Hindustan",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNEdXWHMtY19TOTNRWHNtSjFlcWFBLW9Wc3ZDWWxpaGhwb19na3ZXYUVZVUlaYlVDVjRmR29EVV9yZXZyM3EybE9Bdl9ScTlhZzN6LWtUTzBIbVNHTTFyUk05djVIcjl3dzFGeU9rdXljSTlMcVBZcGFxRU1KcEdYU0pIcEphblZLdDFtMzlmT3NvYkZNMF9ZQjFLaV9ZNkYxUHdjdUF6ajc4ZEo3aGIyUGYzT0R5SjdiamNhR2Y1ZFR2QU84Rk5EMndmOWVCZ1ZQQ3dqeE55ZUNtYXNQTWZZ0gHkAUFVX3lxTE9pbjJ5b1Jxb0hBRUQ3dWEzYnE0TkJjQ0l5TWlKeGFiVDdZNTdzQXBkYmppelRWVkhPblpnWkdrM1pJV05FX2tUSUNmYml1V3daWWRXYUppekhXWXdfR3NpM0h3UXJ5RnB1MlRUTGkwLVotLS1IOTFkNDV3SDdiZ09PNndjYjVPVFRUenJiT2UtNnBvLTZ0aWR6TUFNMnlRdVdoOEV3eHV6dTlNa0FKajMyUUduWTYwR1FsWHh3N0pKVDQ5R2tMbmxnVEFQMGdkYU5FbndEUEVvTzI3LUhLVy1WWUs5TA?oc=5"
@@ -189,13 +216,38 @@
           "outlet": "News18 Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZk5MYWU4aWxGalRTQ0psQ09hWTN6S08wMlJoSnltRXd4MFF2dnliNmpJdGhZekwxS0Q1YW5sM3FFajV2Zl9kQmM5cVVWTGZQeXJUb2l2OWJoejNIVVE5RTZ4Z2JlLUhaX3hsaUs5OGhGR3hVQ0hyZFhhS2RzcmQ1b1RNUXlGdldDam12Z01OelVCWEJnTUtOazllbXpfVDVVOUtuRmRTaDhyWDFsWjlISlo2Q1hET2pEWHB1SDJvYnphR2JtM3UxemxuamE1Q0xlQVHSAdcBQVVfeXFMT01qNFhQMEpIVWhtS1cxeVQ0SEFwbWdMVlhSN1NqXzI2RUNYVjVsMEhxOXA2SXdPY3Q3UXVBUlV2LUx5akppeTdmNFFUbzBXX0ItLWhDVTRfM2lSWUozOC1ldjl5QUh3SDQzQnktZG5FX1VjUjJrS2lSSUtoU3ltcGQ0OEZuXzN6ZjIyME9FZVBFWXpOUUNGT2RFRFJkaHNuZWRDSzd3c1lBWGVIUTM2bm9NcVhwblhoN1JuSEUyQkU3OVVUbzFndGdxbi1iU0JHY0NTWDNuSUU?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWw1T0xZaUVIajdmRGNyZG95NEs1aHhJTktxVlpOWHctZVZXRUd6NUZuLTl3QXBTcmk5dTJvYnZVMFlFek5seGt1UVl0dHh3a0FLN1h4QWJ2R2Iwc0V6cDJtUW52YmpfYjk4cXVyQlFNamdORXFFRGpIamRzd0h3WUJBYkc1RzhFN2pJalNzbjU4TGtqc1F0TmZKZWltZnlPdkRlUGxYdFlSNjgyNFE?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1hWQkNfd0NQLW01MGstdC1JaWtMM3BJZEF3eXlUdlFzeEVIZkVVSEkwOFV2S0F6WkpzOHJvMVpVWnpvWXRJaHlFT2hQU1BRUzVBLW5JRUVXRFRicmw3TnNDb25haG44VWJwS0h0ZTB2b3VmR0VIeTlUNDhMa0lTM0EwckhQSEtvM21hcHdrYUE0OFhnc0libTIxeUdKVnI0enUwRDF3eW9hMjRVZDFheExqRVdOZ9IBuwFBVV95cUxQbXlSdXhGNGtzN3FqaVFUaEQ2RUZZVVdvd0UwZGdTUGRGa3E3cjJtbUFpa3VQYTRmQndSbnNjM1RQRlg2cGdwcW9SWTNwWk5RUzVhcEF6TDFVajN4WlJFLVJ3S0FqR0VUVzF5R1d1a0JvdS1YaEFJY2wxbEQ0VXAwTWpVZ0NiXzJiN2lPSVlTSklFYWJZdFRrM0ZDMHItbjFFSXFJN2xkS1pTTmluN01NUFVOSWpLVmY2TWZZ?oc=5"
+        },
+        {
+          "outlet": "NDTV India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVZyakNrWEZfZDZMSWxES0J1dXFiRXlnZy00enNlTGRLTW1BTWUtd1RxZ09FY2dhZ19qTFZGZExnTXlMcjI2ekJUbGFJdUV2elpOSDBqQTRiUkN0YjFPQkI1akJMdnUyZGcxVVd4LVlBQk5aWkFkWXRZcktBejZlbTh4ZVl5a21NMzRYRVA1WnpaVVRXN1Y5MS1jMXFQaHdKUTRHM213d09Fd0hxR2pj?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaF9GUEZiaEtidmptUHNMRGV3cVotckYyNkRfSVJ5RE8yS3ZGTWc4OVdFSVR3NjlsVkpyZXRHcGtXcW04VzF3UzZKaWd4cDlybzNYS01YVi1yVm5IMElXTjBfRDBfNk1rcExiLWZrUGpYdHJzdFdTcmRjOWdEOUx0RWJfMEVHZjlURkx5eXlyTFE2amVWZGZBZVFEM0RlME8yQXIwUkFzTnlVWHhWNXFDTF9fT01tSzN1YWxwWE56aEhHNlA2X3c3NjNkVFZIWk1NSG9RQ0xROFdWWF9KOFZhZU5TMUJ4dU9PeUxZYzNxR0kyWGJTUXBHcmo2R19JM1pHR3fSAYcCQVVfeXFMTXNqR19vaVgzeUJLS2gwSTB0STRBT3NmVkM1S2Q4ME1sb3NaMG1FNnNqSFFUNTdBODlDdnJHRWE4eENOUnlGdzRCQnJIQkE1akQwa1VqcWRVWG05aEFHRktKVjkxV2NuN1hkSWxlQzhNNGtHOFR2ajRLOU1lb2IxcXk1ZWNlWHZVeUFGYXFPNWdRR09SNlQ0dl9GX1lkcnFWN05Oc0NqblVfQVpkNDNjeHFROXloczVFRFZFU2VMa1Q1UDhhY1MwNTN0SnFpcGd4cEZOdEJfZnpsZHFxbWJUaFoxbW1qNE1JdVI3UlAxRzE4dmpmRzE5ckM4RUZMSVY0bWNnYmN1MEU?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://www.amarujala.com/bihar/munger/bihar-news-earthquake-tremors-panic-people-rush-outside-shiv-charcha-women-in-jamui-news-munger-news-c-1-1-noi1245-5093903-2027-01-01"
         }
       ],
-      "source_count": 4,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2027-01-01 15:18 IST",
-      "brief": "बिहार के कई जिलों में भूकंप के झटके: जमुई, मुंगेर-लखीसराय में दोपहर 2:41 बजे महसूस हुआ कंपन; घरों से निकले ... इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें ETV Bharat और Dainik Bhaskar शामिल हैं।",
+      "latest_published_ist": "2027-01-01 16:02 IST",
+      "brief": "बिहार के कई जिलों में भूकंप के झटके: जमुई, मुंगेर-लखीसराय में दोपहर 2:41 बजे महसूस हुआ कंपन; घरों से निकले ... इसे 8 मीडिया संस्थानों ने कवर किया है, जिनमें ETV Bharat और Dainik Bhaskar शामिल हैं।",
       "image": "images/2-41-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
@@ -265,6 +317,34 @@
       "latest_published_ist": "2027-01-01 12:06 IST",
       "brief": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha. A politics-related story. Covered by 3 outlets, including The New Indian Express and The Hindu.",
       "image": "images/nishant-kumar-doing-well-as-bihar-health-minister-will-lead-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "cabinet-nod-to-setting-up-of-lichchavi-university-in-vaishal",
+      "headline": "Cabinet nod to setting up of Lichchavi University in Vaishali - The Times of India",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEdOM0pCbklKUVVaV1ZDYmcwSm5HRy1DSzJlZDdSLXM2a2JuX0g3Rnh5UzhzbjcwTDMtYmhVdWJBUUVSWjFMR1k0bFNDSmg0MDRHMW5oa2JVUVBMUjdsR0RkaVExNVNNT2NnWVZ1ODBlZy1BOGpzY2RrdUdoY1dyb0hXN0F3WjZKSFBLNS1NY1EzZnJjRExNVkpERlBzZmt0T0JiNGlpQzlWMmdFLWRsM1lWano5dWdkUHRIQ1U1YzN5VHJDb09VY0FyYnN0QUHSAdQBQVVfeXFMTWRzUFhoLXFNenZNaXlCLUxTcng2ekFRTWJ3aUsyd0Z3Ulp5TVpWSjRmYTdZQW81Z0JfbnBlZnNRYk41eXF4U0c2dWlKYVRoUG45Y1hhOTlMYnNPR2VFeGQxcnkyNFZxUFZNaEY0YU41SW9MWHhLajF0OFVoNk40VXFGeGZmeGgzV21vLWpzcHBUMzBCXzBZaThublRlRnBYUzZFYkNFNjNsR2xfQzFJVjdTMzFldjZ1VzhCZXYtWER6X3hvYkp3Q3pvZTNSQlBqQUtpZUY?oc=5"
+        },
+        {
+          "outlet": "BW Education",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEZhYVkxV1hCS3pfdWZOZFB2SkdVVHZsT0QwY0lSbjdZVU5GRVpYTFBUY3RRalZHOFRGMVJnSzdzN19PTnZDWHpWbFN5VGZjYkl0RUNaY3RwSlNoN2xET1JZS0pNWnFSalNaOG5IZExibXpEcE1oVmpGYTBWZHB1UDI5bUoxRTltbnphRmdRM09FdVM4?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 10:56 IST",
+      "brief": "Cabinet nod to setting up of Lichchavi University in Vaishali. An education-related story. Covered by The Times of India and BW Education.",
+      "image": "images/cabinet-nod-to-setting-up-of-lichchavi-university-in-vaishal.jpg",
       "image_kind": "photo"
     },
     {
@@ -349,56 +429,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor",
-      "headline": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms - Daily Excelsior",
-      "summary": "",
-      "date": "2027-01-01",
-      "topics": [
-        "politics",
-        "crime",
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjdfRk9zLV84SWxuR0F2WHZTUzFGWlFwWnZvZ3Y3QnhYckFHN2hkV3JTaDFDZmFQMDBiZ0cyckdmNEx0dk8wU2JabUE1ZDhJV0lhWEVqWnN1SEtNSk8taDJXNDBFVVJtdWNNTFhmSVdHSXRHMVZmZnVTX2stWmxvWTVWYmEyckh5MHFuaXF2Q0R5WEtrQTY1OTZBaUJMT0FzdFdNdjNaYmNHemttaVJRdDhyeEFJUlhvTlHSAbwBQVVfeXFMTmtQdWVrdndxNUI3ZjZmSkh0cHpvSDNGdHh3SkExd21VRlVXMW9IMUczbjFnUFBqeDlfTlZTSUtidERsdW9OOHdER2VEcGdaejNXVHAwdDFwNzVaRHpPV3ZGR3JJRlZrelNRTGZDRHJqMzNjUlRKVVpmakxTaWtrVWE2bHpXNTRseW82ZW5fcEtDLXhhMmhRczI2bndjRTN1YkdBU2R5Y1htQUNSN3ZreU5BSmhpLWxvb05ZdHo?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa204Wl9qNk9MdUlnVF9GcGJwLVpZNmNMUTJjZEdmaE1yTVEwRHFHaFd3Q2ZoZmd4YVRFX2YzY3VTT2NyTjlTS0p4eXFKc2lUdG0yMTV6TFlVaWpmUEhCaEZSZUhDZXluemE2a3ZSVVY5YVN3RGRXX2FUVFl2MFliNVgwaHJlWW5VQVlwNVh5RWkyQWw5djNESzRxTTlJbTRoNnlrRnIyVy1OeDViTV83LXhoVlhXOXZEcWl5dTczSWZRNmvSAcgBQVVfeXFMTW1meWdJdzdCTUJmUk5DTGVOZ05mRzFoZDNKWXFZZ0F3SXBPbHVuX29KaU5idUJZRmJ2aVZDYXNjd1VrNFVPS0pEeU01TUx5LWFvVk13LTk4c1NlYk5vdE9paWMzUEVZemVybU1MVElkeEdwU3N6UE85emdHeGltMmVhSTVOWmFWRkRQeWp6SXljNkdRZUcydGZhQVVBYWEwVVFBRWhkM3VER0RMV2VzdUJXUWc5UF9PNGRoTnFmNjI3U3MxejVwOGk?oc=5"
-        },
-        {
-          "outlet": "Daily Excelsior",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1EtR1FkV1FJZEFCNFExdWY4cUU0Q1pnTUh1TWxsTFRWMUlfYXJrQ2RwR2VmamZ4WWJ3eWtsRDJicXY2T2dZUzBWTU9la1VYNEl6Y3ZQSWd5cVc4SW8xNWFVdl9UakQ5cnJTQ1ludWRscnRYcHdUbnBQVHI4V2xWWEwya1lleTdBVk1kbEJQVG5QSWxlS2EtR1hxNGJPd1BXYUNmYUpyRlFVSUtZNjZlVGpOQTFPOEx5SkhYT2hvNNIBwwFBVV95cUxNc1YxZlZFY1poUmlwTHBpU2ZEVlMtWEN1VG5yYVlwenpkdlJwQmdQaU41NTNMQ3NyemVzZ3lEQUtIQmFzQk1LZTYxZlRrdmY4RXZLSXBuVm1UWFNHczVLOVFxTm1udUxUN2c5cXFoaEV2dkNIZGhZdm9NcFh2VTdUS05IWjFZb251V1BoUlcxaG5HUG92SVhCNEVtSzdHTFhNOWNBVV9Qa3M3UXVVbEh4LWE4Zk5hM3RaRXViWmNjeWtMVkk?oc=5"
-        },
-        {
-          "outlet": "The Week",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR1pnMTVhTlZ2WWlLdkROSV9MWDktWVp5QUFzV2N3VjcybEFEWDV2UGxwYlJ1ZnhZV1JDVlNKRGJEalNoSFhaZy1USzRncm90UEZDWmdVamlUeUFhbnhZdWRndENkZWRhU3p1WF9GbUc2Qzlha2NaSUFHbENvMnJoa3B0SWpxUmlWOXNtTzVXM3hfbk1sclJtZUFoSU03aWVSRlNza2hWZ0ZEVHJSYWptZ1pTaG1SVDUySEduOXg0akdOYllSMUlrYnc4eTBkcWQ2a2VBRXFmVUZ0SW40TUlRb2ZrZV9yZ9IB6wFBVV95cUxOaEtfU3pIX0pFYmMtTWh1cGFsU1NpTXpRSzdDdFNxU1g5T3liYTlnNmhrZDM2RVVJQUVaMXV1VE1FcWxqRkRzN1Z3dmdnbTRsRG9BSmJsRV93amR3VDRVRGIxUThvYUFpUFFQWEZsVWlzUThlenJSRDEzTXpKZFNqMVpOTlI0bUVnSnc2YVpEOW44QjV6MmN2SjF0OXBHaWRNT0w3R1hnSjNZeC1yY3hBWW9fQ2RCM0szQ2hYcG5WZ3I1a0V2TWdUX2hPaU01ZTJwQmZ5Rzl5b2xCcEx2VzJWblQ0VEI3MXNRMDRj?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMU5IQjk2LU9PdG9VYkVEQWhtaGI4SXRBQnYyYTZWRzdxYU1LVFdVOFZ4TFJkMnNkZGkxcE5PLUp1MzdRMTZrQ1lUampLN1RqZmdpWGZ6bHdza0o1ZnpBeU5sRGlEQ1dMTDZJdnhZRzZ4c0tIMWNJZHJJQVcweE1RVjV0OW1jc2drVDhMR3J1UHN3M29BZG5EbDdYOHXSAaIBQVVfeXFMTkt2Y0dGbTVkRnJ0LThzWklrekxnQlA3aVpybU5kaTQwbjRzcjNvdUdScC1mMURuRy1xWnFSVDFiUTBOeElWaktNQnJhMjk0S2V5TnNyZWVXOVh6VVd3LV9JWUppYWdYUXdMb0dIUV8wX2ZjWkltUDlwX1V2VDBCWk9jYzlYb3lqT1RGYThCazFmdlFjUmE5Zk13T0dQSndjNXJn?oc=5"
-        },
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmxkaFlYNGh1bzR3Z3pOaFJtdzEzQWNHQ1N5RjZxaHN6bzF0cGxmdzUwVlh3SEp0SzJJTHRjb1I2OXJRbnY0QXJtcnhhdTFqVWxtbm4xUHlhSjMxQXFvM2ZpaXhtdUhmWHhuajdMeHRwRGVrZ2lEMjROTGpoMmpCMC1ydWQ5TS1BMmlxWWNfZGF5elZYd0J6RWpLZmFUSVFPbHZFMkxLRVNBM2tIN3dwbzJzRmU0TFJ5d0tzSGw0RlRQUWszMzgxYkhsYWkyNnNaQnZvZGpjTW95UQ?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2027-01-01 08:22 IST",
-      "brief": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms. A politics-related story. Covered by 4 outlets, including Rediff.com and ThePrint.",
-      "image": "images/bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "former-army-jawan-shot-dead-over-suspected-land-dispute-in-b",
       "headline": "Former Army jawan shot dead over suspected land dispute in Bihar: Police | India News - Hindustan Times",
       "summary": "",
@@ -427,6 +457,34 @@
       "image_kind": "photo"
     },
     {
+      "id": "iit-patna-graduate-earns-10-times-more-than-her-railway-empl",
+      "headline": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy - Education Times",
+      "summary": "",
+      "date": "2026-12-31",
+      "topics": [
+        "civic"
+      ],
+      "sources": [
+        {
+          "outlet": "Moneycontrol.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYktKZ29oX0E5djFHZTNmYkZ3YTZsaHFIZDY1d3R0U1hzUGJjR2ZzWlp6NXFJenBkeVI3bV82YUMzbjhrLXNEVnY0VXRsal83RUpFaU9PZTVMQlRmWHNlQWxQMWJnY0U3aFhTOXBhNllHM3d5SnVnMTJXc3pJNEN0VWtLdk55RTY0NW9YVGxqcS1MZ1hScmVLTnRBOXNRdDlaNlRvNFFsTGFzZzlwdVNZQjdfZ2l3ZGFhZ29BLTQtNTVSbmh3aUIxdWJHUmVYbjYxY3Q2UEFUYzFadTlrZ1d2NWpsWno4d0ozWkHSAe8BQVVfeXFMTlF4NGZjOW1OSWkwTHpBbDFvbXJ3MGZCS0hBY3ZRbHZzc2dXNTcxZFdNamNvc211VGM1d2pac3JhQ0t1VGtubE1jMzJuMUNHLWRGRzhMYzlvMjRGbm9oSE8zMmQ3dGs3VWJJQXcxQXg5czJiNFNpTm5rRXpoQjFFRlBweHBRNWZ3RzNJS281UkhqZWl2OHhfQ3IxRndwNWJZSnk3SF9BRlZyZjhaTnM1dkF6ekdFZHJIMVhEcDUyS0FoaXhtaGZVNUJXZlBybHJNbkpITm1tV1dYVUxkR01ac0NONU9nZ3lrQXZ4ZDRlam8?oc=5"
+        },
+        {
+          "outlet": "Education Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVmhFTjVoMkE5TUN0bDItRlBBdnRVT2dCYW1nV2tHOE0wOWcxQWFic3FQZHNoY1J3WW53bU16RWhoR041NGM2NTlESXNGOXJMSnFOaFhuaElobjVnQ18yYXh5VFRaUHJzVlVfZDIyY29fVVp1S0lrWm5QaHZLNDNHSzQwT0VnQWgxQkMwM3A5a0RrSDViZnU2Wk5ReFNjTVlhVDNhd0w2cnQtWk9xSWQya2Y4WFZYWEdfOVN5anU5NjczdUlTNG5fSXlQQUlCZG94TGhVNE5UWE1DNXBCVnFoYXB3UEhxb1FXUTdZYldqWVF3dkV3NHJDT0ctc255cE9KaDdRLWFPMmp0emEzWndqQ2xBZ3YzRUMwOUhIVjJ6SW1kTk5obzlVQ3QzRzItTWNC0gG2AkFVX3lxTFBfM0QxSUJKQ3dXVk9NVEUtY2JyWmFWQzNjdGtiQ0VJTzJPaTJRNWpYTFBlSHZtaGV4VG9JQ3N1UGpmcF9maUF6el9IX0NYNEpjcmJZcTM1TjZnOWJ0djdRUWN5R1pUd0owYVhOMkplUEhOT2RxWWRucTNsTlVyNzBGNlQ3dXh0SDYwYUczQmp3azJDRHJ0WXlQZEJxWmROT25QX09zY1EyZUZ2RTdLMjJxcktkZXlRMU1JWDNsRnR0VHF0Nk1oeEk4Q2hmczNzNE9sbDI5UU14SkJYLWhQcHNtY3hsTlE5bEpJYU5TZmNoejFQOGNQU2Vrb2dTTXhCVlQ0b1lFMER6OGVGYlZzQVhhdXViSjhGaG5pU3ZsYnk3a01kX2lNZF9vbGpOTUhYa05vYm1LblE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-31 17:09 IST",
+      "brief": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy. Covered by Moneycontrol.com and Education Times.",
+      "image": "images/iit-patna-graduate-earns-10-times-more-than-her-railway-empl.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "allegations-against-jailed-mokama-mla-anant-singh-under-prob",
       "headline": "Allegations against jailed Mokama MLA Anant Singh under probe, action soon: Bihar Speaker | India News - Hindustan Times",
       "summary": "",
@@ -452,6 +510,44 @@
       "latest_published_ist": "2026-12-31 16:11 IST",
       "brief": "Allegations against jailed Mokama MLA Anant Singh under probe, action soon: Bihar Speaker. A politics-related story. Covered by Hindustan Times and The Week.",
       "image": "images/allegations-against-jailed-mokama-mla-anant-singh-under-prob.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "pm-modi-shah-likely-to-attend-guru-gobind-singh-s-annivesary",
+      "headline": "PM Modi, Shah likely to attend Guru Gobind Singh’s annivesary fest in Patna on January 8 - The New Indian Express",
+      "summary": "",
+      "date": "2026-12-31",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "The Tribune",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGl6eldUdHY4Y0t4ZFNuaS14aEdWUk9nNEd4Y1ZfeHNrOVdSZ1VBUk1OMGJwZmUxTXQyVjEzU3BIWlJMRDllQkJjamQ0UWtuQkFlc3AxbGJBOXZGT0hsMjR2bG1EZFMzME1qWndpa2t4VXQ0U0ctcUY4Q3ZPUmhSd2xKeGNIV0pHaGgzVk5obEswRVBTS0JPR21NYVVwT2dQekRNWi1nWl81enFfQjRvWHFEY19KTWhJ0gG8AUFVX3lxTE52M3U0cVRTNmFMSEVrbEFqRU53eE9UVF96YUtTZmRBZzZyaVpMc0k3RTVMeWlqNXhjVUFWWk1tTXVpWFlwUzdJNXNnVHBWS3V6Sy1pdFRWeFhoazMtWUVTZjVZam1RTzB2LVNDVEVsUndiSHlYaGdkMGFuMTIwV3hEbEZQSHE5b2VJX3AwSUhKR3ZRZkxSWHFCZmFidXJmeFNjNmFtRDNydDJCb0tMQUg1TDhEOGZmai1VUkhS?oc=5"
+        },
+        {
+          "outlet": "The Tribune",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjRpR29hZmNiY0Z2dDlEcm1qS1U4ZzJRN0Q5ZEhEX3M3U2g4aHFkZXBLbUEzNUlaREdwOFpNRW5GcE5zTFZtZkVsZjRFM0hyWW4yVFFKOG5CR3JpWWFQS19JVEd5b005ZGlKcUxxQTVZckY1aXdGSGdiWXlPLUNMR1R1RWhIMzc0RlVMNS15TXkycUdnMTh0VHdDQ09xNVo2Mk1JU1JoUU5fYWgyYUpIbzNJazHSAbgBQVVfeXFMTXE5Y3RIdkNGdHY5NE1vSk5YeU82VDF1R2JHRjFpQ0MzbG1yMTlKNHFiY3Fac0ZOUWZKUTdyWDdHRzFnUnN6ek5KeG1wclYyYUp1bExCOTFHMmZjNlFOdkpqQTBiMmRJbUtVeERIWDlWMExBUXBuVXc0UERVRU5KazBFSWtfTm1UVHVPR0ZHZU5YenotSVdIT3JIZU5IWW5vczNrckdfOUxVQWZPay0yWkVlZmFMTkluZQ?oc=5"
+        },
+        {
+          "outlet": "The New Indian Express",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVG10TXJzYWcyZ3hRUFZGREh5bVpfRWFDZEVOeEZCS0JnOXdxNzFnTktuSkFFZFYwc0k1cTNEd1RaSzctYW5YZW5ZQXl4ZE5QRllZc1BjUjNUWnhjUjAydzVmMmFTNGlFa3NDNlJ0MFhpUkRVNGtFMVVJYlFaWUR5OU5CV3JkMXRnLUxONXN1UlhjUTR2Y3FwV1VVRHBhUlBuVzhpSFR0ZGJHUmdGUU1SbXo4OEFWVVAxUU1GVXFRbFlUNGEycnBhUDZZbWJRN3JzYTlENjJ5U3piT0dC0gHqAUFVX3lxTFA0YktNdDJrNlNITlNlckhRTmh6T2tQaDVfMTFzLUxBZ1ZFSmpxd2tiSjV3SUV5QjRqdkNrQ2ZySGFsRkZFa2k5S0NzdXdYMEZqbXVtUGh6R3E2WE1VUjk5ZlV4VXpwSF95RlF5cDhKUG5HN21xcS1ZS2c5Q2haUlZieFd4NVFYdTRjMGNUVnNtZUlfcmRFNzNjM0gzNHBqLWllT3YxRFA1UHktaHhsLWdpS3RZc01yUFZieWtXTjJ4V28ybEhNcXl3X2oyT2pLTWwzOW44QnBsMEdKclBpT1BZekxqTWJMRUlwQQ?oc=5"
+        },
+        {
+          "outlet": "The Statesman",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczV4SkhIYU9naDlIMklxaHZndlQ3aGdEVkFzRW9LZHdlYU1Xem8wZVduZjlQMFlIR1NMUXF0Z00ybE81N3ozbHF4S0dTUDFQOHNpWFRMYmxSYmM4bjlLZnZIVTVMQmJWeWtMTm1NVDVxUU5LV1V2M0FMQjBDMnhQZjFQLXZsYVdsZzFmMVRIZFNQdEFRSXBWSEx2MUlsOHZsTWZoYkk4UjRaczV2cjVENGswODJaYThGZGfSAb8BQVVfeXFMTnZwTHg0MHFNcXZrNzBTcVBNRFpfX0JKeEl0aDBLQmxXSFo5YVYzSlR5aUc2MU8xeVIzUElFYVFjYXNQX2pRODBRMkppQU9ONEk1MTd1c0dWbVU1SFBRODRfQzhDb09zRl9ZWlNEYWJqVnlOclN5eGtWRlUtOUtYV1lTNlQ3Nk12UDdiaFFoWklfLTY2ZmdCQnFkZDhlVUhCeUhGeER1WU1TUXpWbTQxNXMzT3BsbkhFclRjeXhaTmM?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-31 15:11 IST",
+      "brief": "PM Modi, Shah likely to attend Guru Gobind Singh’s annivesary fest in Patna on January 8. Covered by 3 outlets, including The Tribune and The New Indian Express.",
+      "image": "images/pm-modi-shah-likely-to-attend-guru-gobind-singh-s-annivesary.jpg",
       "image_kind": "photo"
     },
     {
@@ -507,6 +603,11 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uME1neWxXZ2kwTzlpWTM2MzdwbFJpelZCcmdzeWdDVFN2ZngtXzg0V0RBaV9KRVYza3l1Y0xmLU0xRFFTMk1uNktLT0dEZDVnYXoxdS1qUXppRm5RLTR3SUN4ZXFueGI4NVE?oc=5"
         },
         {
+          "outlet": "AglaSem News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZzBLT0NNZXRUcnMzMThiNTF4RjBsd1JwLW1qTXlNM1NfMmJtckdLZVd0SkFYcG5vUEhmOUJDSEhPazVDVUx2UHFJZVdmNU1XUDNRM21jVUtSLVZiQllaRC1uUElXaTNrbEE?oc=5"
+        },
+        {
           "outlet": "Adda247",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYW9MOXEwXzFmU3pZUWxtYUlKeGZSOF9rSmpPNnlCa25adGQzMUVkZWt1WC1uOXpmQWRmVWZ1bk11eHR0MzVoZzV3b2ZsV2FhWGdXbVRMelZYVFhZcWNZVDBRSVJVWlhhNDRYUENrZWliWHFCWWlCajkwU1hmOFFQVXlpR1Y?oc=5"
@@ -525,11 +626,6 @@
           "outlet": "PW",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPUnFQNE9heWp0Y2lncEwtTVl4UHVNSnhGYV8xN2lRdXhaaGh5T3VXa3UxdV90WFhPWTUzMmlUdjRYTGxMRjdPNWphTUlCSldqLUItNGJ3anU3bE5f?oc=5"
-        },
-        {
-          "outlet": "AglaSem News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZzBLT0NNZXRUcnMzMThiNTF4RjBsd1JwLW1qTXlNM1NfMmJtckdLZVd0SkFYcG5vUEhmOUJDSEhPazVDVUx2UHFJZVdmNU1XUDNRM21jVUtSLVZiQllaRC1uUElXaTNrbEE?oc=5"
         },
         {
           "outlet": "Jagran Josh",
@@ -624,6 +720,34 @@
       "latest_published_ist": "2026-12-31 07:40 IST",
       "brief": "Weather Today, December 31: Dense fog and cold wave alert in Delhi, UP, Bihar; rain, snowfall likely in hi. A weather-related story. Covered by The Economic Times and Patna Press.",
       "image": "images/weather-today-december-31-dense-fog-and-cold-wave-alert-in-d.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "samrat-choudhary-nitin-nabin-inaugurate-bihar-s-first-waste-",
+      "headline": "Samrat Choudhary, Nitin Nabin inaugurate Bihar's first 'waste to wonder' park in Patna - Press Trust of India",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "crime"
+      ],
+      "sources": [
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2tzazh2RkZwNDM4Z2JtZjdUaHhoOS1DdGxpY1Q4ZGthM3NKZl9XdllYU3JBd25nX1V6YXVFNTVCdGJtMDdvZ2w0N2ItOUFQWkI2M1ROenFRQU1Gb0dMWG1KbkI4WDFDM29WSVc5eEVDTHY1bFB6d0hSazFTUUZaQmZRaUQ5ME9KeGJ4UnB4UHkyaHVyMF80UF9MdEVlZmlVQkdWSmlIU0EyMUR1SXdJMURHX2RnQWxhS01hOEFIY2M1T0FFSzVkZ3Vn?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcTZlcEE1MTNtYzRzRklUQWswODVZRENkVjFENDVGXzVMRElvMGhlNGJ2eFNhUEVZMGQxZUtkdC1DRTl3ZGJVV0FPMWI5RlMwSXh3N0ZuRFgwdzhzQTBjVXNuMFZKS1k5bS04LW5oZnF6T21jN0VtZnBCQnV5Nk9qZ3FHczNzVjFtcTVMMmlBRHc4SVVZbk51bWMyLVhWWGw3WC1jTGlCbXdHTGpMUVBQTjBEWDZvalZfY2d6STFUNTRpamtH0gHKAUFVX3lxTE1sTUQ4c1RDSDlVN0xrQkFFVXJXVVRIM3N3Y1kwSW9GWjYzN3pQck5WeFN6ckR3UEVmeXBZQzRGXzJfeHlJQlJZbEZiYmNROEpfT2R0MGZ3SHJRamlIcU5hYnN6NE5EMHZSdEd1ZGluc1drVFZIZ3lwRXdqMHJ1ZUwwX1V4eUhtRlo0cFo1NjI1ZW9Odm9ZSEg4d0dUSkNxQUlhdWFXcHludGlORFUxQks1U1ZEY21UcmlzX3haZVZ2SjRwMllkV1NvTEE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 21:04 IST",
+      "brief": "Samrat Choudhary, Nitin Nabin inaugurate Bihar's first 'waste to wonder' park in Patna. A crime-related story. Covered by Press Trust of India and The Times of India.",
+      "image": "images/samrat-choudhary-nitin-nabin-inaugurate-bihar-s-first-waste-.jpg",
       "image_kind": "photo"
     },
     {
