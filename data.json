@@ -1,9 +1,49 @@
 {
-  "generated_at": "2027-01-01 02:29 UTC",
-  "generated_at_ist": "01 Jan 2027, 07:59 AM IST",
-  "story_count": 54,
+  "generated_at": "2027-01-01 02:59 UTC",
+  "generated_at_ist": "01 Jan 2027, 08:29 AM IST",
+  "story_count": 53,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
+    {
+      "id": "bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor",
+      "headline": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms - ThePrint",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "politics",
+        "crime",
+        "economy"
+      ],
+      "sources": [
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjdfRk9zLV84SWxuR0F2WHZTUzFGWlFwWnZvZ3Y3QnhYckFHN2hkV3JTaDFDZmFQMDBiZ0cyckdmNEx0dk8wU2JabUE1ZDhJV0lhWEVqWnN1SEtNSk8taDJXNDBFVVJtdWNNTFhmSVdHSXRHMVZmZnVTX2stWmxvWTVWYmEyckh5MHFuaXF2Q0R5WEtrQTY1OTZBaUJMT0FzdFdNdjNaYmNHemttaVJRdDhyeEFJUlhvTlHSAbwBQVVfeXFMTmtQdWVrdndxNUI3ZjZmSkh0cHpvSDNGdHh3SkExd21VRlVXMW9IMUczbjFnUFBqeDlfTlZTSUtidERsdW9OOHdER2VEcGdaejNXVHAwdDFwNzVaRHpPV3ZGR3JJRlZrelNRTGZDRHJqMzNjUlRKVVpmakxTaWtrVWE2bHpXNTRseW82ZW5fcEtDLXhhMmhRczI2bndjRTN1YkdBU2R5Y1htQUNSN3ZreU5BSmhpLWxvb05ZdHo?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa204Wl9qNk9MdUlnVF9GcGJwLVpZNmNMUTJjZEdmaE1yTVEwRHFHaFd3Q2ZoZmd4YVRFX2YzY3VTT2NyTjlTS0p4eXFKc2lUdG0yMTV6TFlVaWpmUEhCaEZSZUhDZXluemE2a3ZSVVY5YVN3RGRXX2FUVFl2MFliNVgwaHJlWW5VQVlwNVh5RWkyQWw5djNESzRxTTlJbTRoNnlrRnIyVy1OeDViTV83LXhoVlhXOXZEcWl5dTczSWZRNmvSAcgBQVVfeXFMTW1meWdJdzdCTUJmUk5DTGVOZ05mRzFoZDNKWXFZZ0F3SXBPbHVuX29KaU5idUJZRmJ2aVZDYXNjd1VrNFVPS0pEeU01TUx5LWFvVk13LTk4c1NlYk5vdE9paWMzUEVZemVybU1MVElkeEdwU3N6UE85emdHeGltMmVhSTVOWmFWRkRQeWp6SXljNkdRZUcydGZhQVVBYWEwVVFBRWhkM3VER0RMV2VzdUJXUWc5UF9PNGRoTnFmNjI3U3MxejVwOGk?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMU5IQjk2LU9PdG9VYkVEQWhtaGI4SXRBQnYyYTZWRzdxYU1LVFdVOFZ4TFJkMnNkZGkxcE5PLUp1MzdRMTZrQ1lUampLN1RqZmdpWGZ6bHdza0o1ZnpBeU5sRGlEQ1dMTDZJdnhZRzZ4c0tIMWNJZHJJQVcweE1RVjV0OW1jc2drVDhMR3J1UHN3M29BZG5EbDdYOHXSAaIBQVVfeXFMTkt2Y0dGbTVkRnJ0LThzWklrekxnQlA3aVpybU5kaTQwbjRzcjNvdUdScC1mMURuRy1xWnFSVDFiUTBOeElWaktNQnJhMjk0S2V5TnNyZWVXOVh6VVd3LV9JWUppYWdYUXdMb0dIUV8wX2ZjWkltUDlwX1V2VDBCWk9jYzlYb3lqT1RGYThCazFmdlFjUmE5Zk13T0dQSndjNXJn?oc=5"
+        },
+        {
+          "outlet": "Rediff.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmxkaFlYNGh1bzR3Z3pOaFJtdzEzQWNHQ1N5RjZxaHN6bzF0cGxmdzUwVlh3SEp0SzJJTHRjb1I2OXJRbnY0QXJtcnhhdTFqVWxtbm4xUHlhSjMxQXFvM2ZpaXhtdUhmWHhuajdMeHRwRGVrZ2lEMjROTGpoMmpCMC1ydWQ5TS1BMmlxWWNfZGF5elZYd0J6RWpLZmFUSVFPbHZFMkxLRVNBM2tIN3dwbzJzRmU0TFJ5d0tzSGw0RlRQUWszMzgxYkhsYWkyNnNaQnZvZGpjTW95UQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 08:22 IST",
+      "brief": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms. A politics-related story. Covered by Rediff.com and ThePrint.",
+      "image": "images/bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "12-28-29-dainik-bhaskar",
       "headline": "बिहार के 12 जिलों में कुहासा, गोपालगंज में छाए बादल: 28-29 दिसंबर को बारिश के आसार, जनवरी में और बढ़ेगी ठंड... - Dainik Bhaskar",
@@ -37,11 +77,6 @@
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOemhxWXd1VkQ4cmFHUlNpeDBzaE9vXzZoeUhlZDhsY3RvRFRUb241Y0NSTmxxTWxidzdnX2FwV3VzdjlLazloaW02RVhwQUZJekJiZVRCdmRQSzFSb18xMk4zQkhzUG5iQVBvVjZFd3c1dkdlVC11RDRrTnp1RTJwb2pOTWFzcml1aUxfZnU5VU00MGVjWGVYQUl3cjVCN2NtZGVFdzdsR3ktMlpKbGFBbWxBT1Jnc2IxLWpZckN3enZxTjU4YUpaSjdxUQ?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMlBSTzJ0UTVIMktIM2pHRjRTLTVGV3VHSlRyTDFXWkw2RTdYU3hvaVQ1c0pmbS0xeUxFYWtUMVBCRXhMNHRjXzB4QWxKQWFJcHZxREJaZGJhMUF4Q2ZLbDdiRkplSHdFUTNNU3oySDVYaXBReEJpMGlwN2ZWYWpXbk1laC1fR1FMTTRsemxZTzJ0QW9QSnd2azVMUHZVRkZhTmsyVVo3ajJUVVdqbEJSV2NFaHdtS0FnRUNXT3Z6eXhPUHFUbnZkMEk1QUhQWEFoZWfSAdcBQVVfeXFMT0F1UF9UNlYzdU9rSEFrM0FqeWdsSURxbE5UZVQ5UWltU2ZVX1dJendSYWdaSVF5anhYX1dhcnRaWkk1aVRnN3dvbHUxT28zekwyX0xQR0N2VmpXNU1VNEVXclljQ3Iyby01NWlKREdPUHAteG9JelJUOFcySXNJcl9wcnRXbl95ZGxVNjRsaW8zal8zSWRZR2dNQU8zNE0yWEN6d25EMTlJWWJRUVdESDRMMktfNmwzUWQxM3BPYU5wWDZjZGktQnRXU0NoVVJUVzVKSmJXbkE?oc=5"
         },
         {
           "outlet": "Dainik Bhaskar",
@@ -92,44 +127,9 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmR5RWdiSThPN1FLaTllcmtQMURzTXpQWXptaVE1R3h5RzBGS25oN2FidzVPczRuV2ZTMjB3eFkzUGZHMnpkdmtYM1MyV1JZMVRMVWd1cEhUMVNraE9VQlBGeTROZEJPdGo3MGV1bkJ0R1J6U0RBSVlTS1hHRGxSZEVQbnZBcVJmUzlwZG8zTHdlSlXSAZgBQVVfeXFMTU8zQ3VpLUVIOVBoazdDbGNHdEVnVHpqWHBWVlk1bWUzRWxxaEVSUm5TVlNURnVqTzBuSlQyd0JoNlUtaFNTWVlUTUdtNzZfbWxuTUlhV1ZjNzVyRmVtNkg1ZU8yaU5DX1hfUm9JNXc2ZUZWdl9Yd2J4aHJWWVpQVWpCRUZSUExSVldCLU5VLWRpdnpyZDMxdGY?oc=5"
         },
         {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZG9rMG1peVRqUmdWTUczVGdPY3ZNTGxKbmdQZFdhYmJjcVozUXpDaTllN0RMa2VyWW9ZRkV5ZFJNTFVrYXRhb1Jxb1lZcHdHVE9rVk5INlRNeG5kVHg3YWtwTmZBbUF4blNoaWd4OG1jaGhycHdUcE5uNWE3QkZrR3hXTHdXQTByZjlvdjhNWGh6OVFUck5OYXhGbWZxRG820gGmAUFVX3lxTE9VUEZfWGNlMmhfbDN2N1FwYTFCNV9MMWl0YXN5TW53ZFd4bGdxTGVNbFBZaURGeEdmT05kb24wUlRidnFPZ2NnR294enFpRmxScngtVUNEOU16UmkzMktGNXA0MTZLTFdLWkg4ci1FeE9IemJFN0tUd1A3aTkzanVQcWdQcVg3cVViYnE1MFhVTFFuT3JEREJnMUptSmJMaWw2R1JHQ3c?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1p5UWlhRTdqNG9YRXRaeGZzbGRZUE4taWlIa1NGSE1OaFZwUm5idUxIUzlfTm5mTHlMdWhzdmFsbnl2X2dvMEoxcExEd3hUb0N5cmZKYWk4ZEtPV3RCMV95SWItWG9WamkwQkZ3X0JMakQyRExPaXdoUXh3dzJpUXgyZG9GTV9zaUt0ZF9vblZVY2fSAZgBQVVfeXFMTmxIbU9fMWRaSTMzYTZtQU5yY0pRRFBaTzE5UDVfeVMxSE4wRlF2UHMtYmxmUlN6ZUJvbXNYcU5yaW1EMUdBUXhuTXJxWVZIbEstcno5alNKUDZ1VWYxLXljdm1BNXp0QzVmZXp3ekVZZUZMeFktZ1lvZWs2N242dE1LUEdwMTJDQmlZUzRsQmRVa2tKall6emY?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1dkTU9jdWlyTWlRRVdMMlNVa0FtOEpETFJzeDk5cWdKeko5amRJS0FKRkhaMGFUVEc1LWs3ZkRSeTFCZEpNc0tlSEVTZDNDaXY2eDU3aUtrUmd3d0hOeXc2ME5jQUl4SUYyQTEwS0JBbjExd0ltMzF4RDRITGlKTlhrZk5pZDhmRXJUZzJFVk56eTDSAZgBQVVfeXFMTjBRaEdVZ1ZrOWVCbVlnZmttY2dJR2pJZHFlUDZOeU16c0dpODk2ZDY0QlRNWjRhYm1vdG9yRFVVOWo0akl4a1l3bHpjblVWRnVSUlA5YmpyWHdYZHJTVnJXeUUtREpUWnZ4MEc0YjMzM25BdmRDWU1SUDVxVWhIbHhNTDN1c2ppU1VGamRiZU5GTzdCM1BlUEM?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSEJWS0xYWTk5SUR4NTh5VUdpQlU5SS1rTmQzMkFIRWpHX2FXc0J1TXJkUEU0cDc4SG9qdk5fNUdSaE45c0psQmIzaFVqdE5ybm9McjZZY3FJYm5yT0c1SzRTak5MbXVYU3NmRVkybU8wTDdKM2RSTTN6d2ZRcUZ3aU9SVWVKVkpwZXgyWVVxWUw2NnVDSTFUWG1KY3JDQ1dmOWNkZVI3bkliSENlNDVLOdIBtgFBVV95cUxOX1JZaE00NnNLcDRZLWIxZ1VuanZlTnFjdzdtN3V5YUhUR01DWW5pQk9pbmQ0WURJbmZPT0xQWnI3cnZsN1BBdTdfdVJMYmhnUk5xV01fQ2xVRmFMTmZSMGJHWXNYQ0dMRkZfaHdZR0FFX0YwakM0REkzZUpILTZLS0N2N1ZDN2kzRXV1VXR4QzllWTlOTDBsVjYtemZxVExHTnBmNWxIczlxUHR4ZWhBNEc2QmszQQ?oc=5"
-        },
-        {
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlBKN1Yxc2FhLUk0QWdIeGhKSTRoTExmaHdlTWRWcUc4MlZkQ1pvWFQ2Z0tmYmVxdy1aOUEyZkYxSzhwbkZ5cEwtLVBpdlk4Q2g1eUlJcVp5SUtYdld0My1sV0hXVV9HYk1OTXlCT3ROZ19za0w0Z0pOOHFCelhCN2w4ZVF3bllTSlRBOEM4ejNHWDV6QWhUbzFUdFFKUmRGRWxQS1pqV3FtVDBl?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORzItOUlnWEVOQTZxZEZmX3ZjVGtqYkROWGpZVE40YnNiYjljMUxkbkFETGVEX0F1d2xvQ2lDeXVER0tDWV9EVHcwSFF2Zk1UVk92VXVEalF2eXBKMGVhT3R6eko2a3pCTDRpakFKNmFPYXI2anNIOWdyNU1iYmVoSGhQaUlUUHlQWXdMZTN4dTJRamF3OE1QSlFkNEJzaWZmOUZOam5xY2FDYzNXRDRXZ2F3Q1N0UERZc1BDZWptMXFUNXPSAcgBQVVfeXFMT3V0bzQ2QURGUWZiOHpod3IzQ1RuYXlTUFZTcWtKcmpRX0hLZkhwakI3OTAtZkZ0MEo3Rm0ydHFyekFWYmNCQ0lvQlFvUjFJdTdnT2tyVGROcDlobHIxbGFIVVlqQUJWYkJ3Y1o4NDhSbVpGZlgzdDB0cTI3VElsbXlRRUVoaHhBUFR6U2lYTFdYTV9QSkNNbFVSQmxmUU55ckdMNlpHUFJPXzJXRHpZV05YWnFTbnQtX043WkJjNU1hbGlpejl1ZE4?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNThfNXBjd2JVSDBKTGdnQ1NETzZwTkdLWXJ5X0NyVV9kUTdZVjA0VGhqSC11Qmt5WTF1RnIyOEgzWktwQW96RWwzS2htR015OFpJb241aVJPZUJIWk9DcjZHWXhIOGxsS0NJdHo3eTVwcjNqS0trZldfZjdLd1c5WmVGbDg3aGViMFp2Yk9wRUR0OHhfbUHSAZsBQVVfeXFMTkFlUFVtSVhSZjZPTGN1ZmtWd1NLMkcwR2tPTnVwVVdIY1M4UFp2akVEd0QwMzNBQ3hTNG5vN3JPS00zb29iN0dpSGxZTldiVlJDdUd6QmliRmhYRUE5QS1SLUlfYkV0VmhlcE1mdnlvNGVJY1JhUzA5YWIzLS1pVk9JUFcwR2xwTEpTLUw5aDc1aGtiQ1lwLUstams?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUJVb2s0b3hFM0JFajBrNzhQV1lGZTI2YXJNOXEyS2ZoeFlHTkZnQnRDYjI2ck9XNG44QVB5NGs1ZjFpc0FoRUJ4RmMxLWlhZXh0UkVHd050b05rUjhFcnVCZi1QTmlsaHNtX1dOLTM1MFFiMkYxZzRvcmV1cjZRMmg2SVNWYUNubGJoNXFWakJ0WUFfRGFxb1NOaHZnUDVVX2llQlZiR0Y0a1c3ZjJHOUluX1VyY3Zm0gG-AUFVX3lxTE9oaTJUdHJWb2lOMVRhQW83VF80Y1BOYmREWU8zSXpvRV9VTkFpTXRtWWdUT0dhY1M2bWN1bGc1ZXA0T3NNWUpQYllJSG1hSnRZZ2d3dE5TRjd6NU9PTzlDdlVSS0piR1BYRkYydG4tR1d0aTczOWNyME9md3hwYkJBUkphR3psTWhKRWNEYzgtQzJiWllEbmMxOFhCVjZIQ2IxUHl0VkNnaWhMYmc0WGJDXzhyZUE1WjBBTWpTYUE?oc=5"
         },
         {
           "outlet": "Jagran",
@@ -137,9 +137,9 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdktxLW9CTzkybWIwQ1VxeFc5WVh3SFRkR1ItNWhoNWZ6Uks4MXRjdW5vTkVkMVVwNmhQYzFDcHdFelI5YTlNX2ZxOW1PTEFEdC1VN3l6VWFmNW9YZnN0aEJPTEw2UDlIRDVsNDlnZ19RbUZwQUp0dnNfZ3M4M3hMdE1ZMjZjMFVRVEh5LXN2NEVhNGo2YWVPTExaZk44ZkEtWjVBNzRYaW1IQ2tyVUJteURsUVhBelNvZjBnMFhrNy0?oc=5"
         },
         {
-          "outlet": "Jagran",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU29UZVg0emhaX2x1dHgwYTNZME5UQUc4cjJXQ0E0dkxfYmNmTnlCUnU3emdZRkRJZlpraDFYQlFSbm1xUC00dlo5OC1sLUlQX1k2bHRlSlllYzZKVGpta3QxU1JScGF0VnAyb1ZXOGt3WEJDYzNmb3ZVTk94OHNmRFBjOGprRlhqODI4UXpORWxzaXBuQUdnVFBtUEUzV29zSHJYbWtadFJodw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORzItOUlnWEVOQTZxZEZmX3ZjVGtqYkROWGpZVE40YnNiYjljMUxkbkFETGVEX0F1d2xvQ2lDeXVER0tDWV9EVHcwSFF2Zk1UVk92VXVEalF2eXBKMGVhT3R6eko2a3pCTDRpakFKNmFPYXI2anNIOWdyNU1iYmVoSGhQaUlUUHlQWXdMZTN4dTJRamF3OE1QSlFkNEJzaWZmOUZOam5xY2FDYzNXRDRXZ2F3Q1N0UERZc1BDZWptMXFUNXPSAcgBQVVfeXFMT3V0bzQ2QURGUWZiOHpod3IzQ1RuYXlTUFZTcWtKcmpRX0hLZkhwakI3OTAtZkZ0MEo3Rm0ydHFyekFWYmNCQ0lvQlFvUjFJdTdnT2tyVGROcDlobHIxbGFIVVlqQUJWYkJ3Y1o4NDhSbVpGZlgzdDB0cTI3VElsbXlRRUVoaHhBUFR6U2lYTFdYTV9QSkNNbFVSQmxmUU55ckdMNlpHUFJPXzJXRHpZV05YWnFTbnQtX043WkJjNU1hbGlpejl1ZE4?oc=5"
         },
         {
           "outlet": "ABP News",
@@ -155,6 +155,11 @@
           "outlet": "India TV Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbHhIb25WdHNIelNMemJXNlVNYnpwZi03alFHWlBRR0ROV2huU1NNU3lxbDhWYk54Y2xjTHNsYWUyOFdqSVprR21jTzBvYUpzRnFrbWhmdnAwYWhhWnpxMjdYZ205VDhzSDVFbmU2alpVeEtoSU91RWZ3Z2dyRVhPS3JRbk9fRDBaS1FKdDdrbjZpOHBVRTdxTmc3dTJ0XzItS3l4VUxXLWw2T1FPZ3lQbGxEWjdXdENmNm9HN0FXY3RKNVFUTmUwZmRlY0lDck1LNWpKdkJibEp0bTZhSXRhS3phUTl5eUVyNnpQQmFlSVptZUluWnJvedIB_gFBVV95cUxQSDlJVDNXLWVZUTgtSklsUzVFVU5jYkh5MEE0cWdLY0ExU0hiMGkxc3ZmbnQ4OTVOTGR5dHlLaFFfTjhtc2RoeGZjTzJ6em1abU9Qbl9DcTQwd1dIQmxGLUljQTBWOF9ON0k0ejEtVWpMaFZRU3pYSWY5MlByZzJFUE9DLVh2Q3BBNUJDa3IybGh0VkdDUHphaGNhNXJmd3cydmV6d0ZKMnRzRlpQYnAycDAyR3hPRk9NbW1jekJEbXBIZ3Y1ZDFBckFMQVloLWJ1NExCQXUxRW4zSkxaSkVrQTd4X0RnRFh0bVpQVmdoQkZTcU9jVWpOYkRsSXlTUQ?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU29UZVg0emhaX2x1dHgwYTNZME5UQUc4cjJXQ0E0dkxfYmNmTnlCUnU3emdZRkRJZlpraDFYQlFSbm1xUC00dlo5OC1sLUlQX1k2bHRlSlllYzZKVGpta3QxU1JScGF0VnAyb1ZXOGt3WEJDYzNmb3ZVTk94OHNmRFBjOGprRlhqODI4UXpORWxzaXBuQUdnVFBtUEUzV29zSHJYbWtadFJodw?oc=5"
         }
       ],
       "source_count": 5,
@@ -219,7 +224,7 @@
       "image_kind": "photo"
     },
     {
-      "id": "dainik-bhaskar",
+      "id": "dainik-bhaskar-68711e",
       "headline": "प्रकाश पर्व के लिए आठ जोड़ी स्पेशल ट्रेनें चलेंगी: अमृतसर, दिल्ली, जम्मूतवी समेत कई शहरों से पटना साहिब तक ... - Dainik Bhaskar",
       "summary": "",
       "date": "2027-01-01",
@@ -253,11 +258,6 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWxHSG82OHI4OGFZeXdkdjhQU2E0dDZBa19KSnJHbE8zaXBCYzFVNk44N1VaY1dOazNaUndfS25wZHc5Rmx3cDJidTJMZGFtcTBJYUFTSDZmTE5fVzZ2LUNxTER0aXhYSkd2TEwweU9XU2Njdjk3TVEySjBCV3AwR0o3QVlVb3Zpa0VXVkdGbDdXUmRJ0gGaAUFVX3lxTE9wU3ViT0tWYmNELXB0RFJjNEdVQlJSX3RFeDdqVExjUHpHbVFIOGVtcjBWb1dlTGUxTnF6cS03cHF1aEx0cTNXWndrUEhHNDZPV213TTB6NFFXRE5RWnp1NlJwYXdmRHpqaEJJanVzdThCN3VBVGJZUmxRQnZRd01wemdDVXVjSEdSM19GMGdYWTZlb2hUbnh5OEE?oc=5"
         },
         {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2M3dmNBSjFYWFZETVVnNklNMDcwSEtKQnUxSkdrY0hCZVo5QVRwa2RDZTlTb3ZLUWM5aHpUV2NGSU9fQTVSQVlMSkxuNXdMcFJqb0ltQmZ5TS1BbnF6dURxTzlKTWVpb3c1SzJfYk1peHdQbzd0Z0FXYktXdktlRHozWFM4d3M1TW1qU1lCcTF4cWtKeUhIdGxkb3locktKVjJYU0hQSUEwSHJMTkNQRFYwZ3VMM03SAbwBQVVfeXFMT3lhcmRkMTJUZm5IWnV3YmJCcEt1UGxabHo0anNPcS1rdWppNVpBaVp0NnBpQ01yZG9feFB4RnNlM2FlcVhZbGF2T1dCbmdlMjV4WFJhSVJQOGlxRzdXaHZNaW5YaWNQTDQ0UlE2MUJjQXpWYnlqMC1PUFlWa013MW9PLU1SZTQyNmpBMm9XLXZHOXEyeXZTbHd3ck84UmVLTGtxdlk3ajZBamNJZGxkOHppV1NwNzJHenB0VHU?oc=5"
-        },
-        {
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN0RJWVBiZ3pjTk9BTW9nZDA2NWo0aU5kNnNKV2xfRmdHMTNTb3dHUlY5OWpjZlpUQmxZUHNUd2RGZ3lnQklOTVZSb3VoUndYc2ZBVEtnQ2dHb1V4aEwxTkdLOXczdm0wcTRVU2ZoQldqUUtvbWJCMmJVLUVlZ2o4elJ4UWlIclI1eHhjS1otN0U4RW5QcDZ3ZXU3U2Z0S0ljX2NCYjRWY09DMmVKMXJuWmZvZ2s3MHlQYzNPS0xPd095OVhFRGowU0JTYk5VZVJqZ2VEd2NIQ2JpT2dMYi1J0gHkAUFVX3lxTE1iTW44bzNrTnU2WXZzVlU0M3JTaE9IdWJEU0dhMkN4elFtLXMtNVlJaUZFd3hqRmNKN0xobmEtQTNWMDZna2R4YjlPenExT1VSa1RzcFVCOXhINkpPeE5reUZGZVpLX1RFUnM4ZDREUGtXWDdpVjlTUnpDRVJDaEJJMVpxVEQ1MFpRd0toWXBwSmduakwyM1BlZ0daLUJSdzV2U2tmQlhuRWFKdHBQdWQ1eXl3UjNDRFgzdnY5UWc4anM1UFFiWGMxNUVMZEo4WE9zQ0VjT0hPaUpwczRVa1R6Z0t6Ng?oc=5"
@@ -266,6 +266,11 @@
           "outlet": "Dainik Bhaskar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFBDNHdVU1B2aVI1ZldNMVdUU2paNnRwUVMzaTg3X2xHalhiT0JNNV8wcnRBVmwyTUdKTVVFZlRTTWxhWThYWDNwWlFtZEYtLTVFTnljMDk5VHBpMjB0bmlzZU5Xa19PNEY4ZkRXM0otdGxYc1VxanVGWnkxNzlBaGZTZEhqN1ZqaGZWbTlobUlwQm1YTF9IdnE0dVZ4ZUxOdGJnMWNqM3BNUHBaa2t3ZXBQUG41YTU2aDFMQVdCMlgwaUhocTBaTlRXY9IB0AFBVV95cUxPUHV2MEtKMjZZSHllVFY1MlhvLThBN0o1T3BESDBjeE9ES3lKNG56Q0RfYlVZaHJKNDQ3V2tRSkJRTG1wMkRMd19DUmJENnNvdHZQNHJxOE56S09Hb0hxMWNlMXdKWDZyemxTQ1RHaVozbEZLSGlJMTFmQ3IzTkxoU1Y1bkt0MGtfa0xlSUJQTjcxRG9PWU9hcGxfTGpmaktmQWRjNmhaUmtfWGtFZENmdGV6Rk1tLU5halJMN2ZwbFloZHJzWWpJQ0tPaDd2WXNk?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2M3dmNBSjFYWFZETVVnNklNMDcwSEtKQnUxSkdrY0hCZVo5QVRwa2RDZTlTb3ZLUWM5aHpUV2NGSU9fQTVSQVlMSkxuNXdMcFJqb0ltQmZ5TS1BbnF6dURxTzlKTWVpb3c1SzJfYk1peHdQbzd0Z0FXYktXdktlRHozWFM4d3M1TW1qU1lCcTF4cWtKeUhIdGxkb3locktKVjJYU0hQSUEwSHJMTkNQRFYwZ3VMM03SAbwBQVVfeXFMT3lhcmRkMTJUZm5IWnV3YmJCcEt1UGxabHo0anNPcS1rdWppNVpBaVp0NnBpQ01yZG9feFB4RnNlM2FlcVhZbGF2T1dCbmdlMjV4WFJhSVJQOGlxRzdXaHZNaW5YaWNQTDQ0UlE2MUJjQXpWYnlqMC1PUFlWa013MW9PLU1SZTQyNmpBMm9XLXZHOXEyeXZTbHd3ck84UmVLTGtxdlk3ajZBamNJZGxkOHppV1NwNzJHenB0VHU?oc=5"
         }
       ],
       "source_count": 3,
@@ -273,42 +278,7 @@
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-01 05:31 IST",
       "brief": "प्रकाश पर्व के लिए आठ जोड़ी स्पेशल ट्रेनें चलेंगी: अमृतसर, दिल्ली, जम्मूतवी समेत कई शहरों से पटना साहिब तक ... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और Dainik Bhaskar शामिल हैं।",
-      "image": "images/dainik-bhaskar.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor",
-      "headline": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms - ThePrint",
-      "summary": "",
-      "date": "2026-12-31",
-      "topics": [
-        "politics",
-        "crime",
-        "economy"
-      ],
-      "sources": [
-        {
-          "outlet": "Rediff.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjdfRk9zLV84SWxuR0F2WHZTUzFGWlFwWnZvZ3Y3QnhYckFHN2hkV3JTaDFDZmFQMDBiZ0cyckdmNEx0dk8wU2JabUE1ZDhJV0lhWEVqWnN1SEtNSk8taDJXNDBFVVJtdWNNTFhmSVdHSXRHMVZmZnVTX2stWmxvWTVWYmEyckh5MHFuaXF2Q0R5WEtrQTY1OTZBaUJMT0FzdFdNdjNaYmNHemttaVJRdDhyeEFJUlhvTlHSAbwBQVVfeXFMTmtQdWVrdndxNUI3ZjZmSkh0cHpvSDNGdHh3SkExd21VRlVXMW9IMUczbjFnUFBqeDlfTlZTSUtidERsdW9OOHdER2VEcGdaejNXVHAwdDFwNzVaRHpPV3ZGR3JJRlZrelNRTGZDRHJqMzNjUlRKVVpmakxTaWtrVWE2bHpXNTRseW82ZW5fcEtDLXhhMmhRczI2bndjRTN1YkdBU2R5Y1htQUNSN3ZreU5BSmhpLWxvb05ZdHo?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa204Wl9qNk9MdUlnVF9GcGJwLVpZNmNMUTJjZEdmaE1yTVEwRHFHaFd3Q2ZoZmd4YVRFX2YzY3VTT2NyTjlTS0p4eXFKc2lUdG0yMTV6TFlVaWpmUEhCaEZSZUhDZXluemE2a3ZSVVY5YVN3RGRXX2FUVFl2MFliNVgwaHJlWW5VQVlwNVh5RWkyQWw5djNESzRxTTlJbTRoNnlrRnIyVy1OeDViTV83LXhoVlhXOXZEcWl5dTczSWZRNmvSAcgBQVVfeXFMTW1meWdJdzdCTUJmUk5DTGVOZ05mRzFoZDNKWXFZZ0F3SXBPbHVuX29KaU5idUJZRmJ2aVZDYXNjd1VrNFVPS0pEeU01TUx5LWFvVk13LTk4c1NlYk5vdE9paWMzUEVZemVybU1MVElkeEdwU3N6UE85emdHeGltMmVhSTVOWmFWRkRQeWp6SXljNkdRZUcydGZhQVVBYWEwVVFBRWhkM3VER0RMV2VzdUJXUWc5UF9PNGRoTnFmNjI3U3MxejVwOGk?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMU5IQjk2LU9PdG9VYkVEQWhtaGI4SXRBQnYyYTZWRzdxYU1LVFdVOFZ4TFJkMnNkZGkxcE5PLUp1MzdRMTZrQ1lUampLN1RqZmdpWGZ6bHdza0o1ZnpBeU5sRGlEQ1dMTDZJdnhZRzZ4c0tIMWNJZHJJQVcweE1RVjV0OW1jc2drVDhMR3J1UHN3M29BZG5EbDdYOHXSAaIBQVVfeXFMTkt2Y0dGbTVkRnJ0LThzWklrekxnQlA3aVpybU5kaTQwbjRzcjNvdUdScC1mMURuRy1xWnFSVDFiUTBOeElWaktNQnJhMjk0S2V5TnNyZWVXOVh6VVd3LV9JWUppYWdYUXdMb0dIUV8wX2ZjWkltUDlwX1V2VDBCWk9jYzlYb3lqT1RGYThCazFmdlFjUmE5Zk13T0dQSndjNXJn?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 21:35 IST",
-      "brief": "Bihar CM Samrat Choudhary declares non-agricultural land worth Rs 4.91 crore, gold, firearms. A politics-related story. Covered by Rediff.com and ThePrint.",
-      "image": "images/bihar-cm-samrat-choudhary-declares-non-agricultural-land-wor.jpg",
+      "image": "images/dainik-bhaskar-68711e.jpg",
       "image_kind": "photo"
     },
     {
@@ -567,19 +537,9 @@
       ],
       "sources": [
         {
-          "outlet": "Jagran Josh",
+          "outlet": "Career Power",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm5KanAzTGJaR2IydTZDc3JUTGdXZkpJNnREZGxWQjFITHNqa09YQW45YVRMUFVXNGlLbms3T1cwTExMSnF6U0ZzWTRXaC1jVmk1RlVMZm9Ua0pWOTBGMTFaeGplc1pvR1NkUGVIaUVOZVBjVUZQREZ2NGhxZk85WVlreXpJUERVZS1HSUFQWTQtdUJoYkFMUTUwZkpfYS13QTZuNTFVMWUyUnZ5ZkRXenQwZjdncHJvNHV4YW5Hc095MUJXRlN4NtIBzwFBVV95cUxQS05RdWkxR2dPUjdwbWZtZy1zNVF6UnhxelFrMkktTGhXWWd2LTRINTA2S0o2SnVPbURYNUZGOS1fUzV6eW9oalBjYmtJaWQ1MG9jeENKMmVYNDhiU2pxcnBVQW45ampFdTNTRU1wTWUwSlAtQU5rZEpucFJiNmxpdmlGX3JmdzdWeDN1enBySGNhT3dSYW1BeG94WVZ4MjlRa2F0Q2dFUHo3S09hQmo3UGtqT3RXS3FOUnBNZFZ5dUJrS1VhMElOS1RvR2UyZ1U?oc=5"
-        },
-        {
-          "outlet": "College Mentor",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FZ1dVVmQtUU9MSlQtRjdDc0RTRkxUUXBHQ0VTc2Z2MW03R1Z3SjFCMG5vcFc3SERlMml4NWRDUzlKSlZJZ3B6OFJ4VWZRRnFZZF9fUGlvTFluZG9VQjdCcQ?oc=5"
-        },
-        {
-          "outlet": "The Times of India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPazI5RFVIOUMwZkxyVXRYT0hfYU52WE1TNjFNYy1tOFU3SzFYdUdsSjhjNlpKM1dCZEw4T29iNWNSa2xrbVZiWmFmYW95ell2OFpXTFVIYUNsZ1F4a1g3U0hlS0Q5UGhOV04xZzIyYXd0RzNzS3U0dXdzX3J4UTV5bEJqYXc4djJId2VJNWdBcVdObndwMUdyUmE1cnV2bWJXSHFWcFJ4RW0xVGN6VkRQQzFzdG1kc1RPZzVhbk5qbHNXTzVIeHA4WUs0Nmc2T3lwN0tONk5tNDlpd19nMDFsWnd3WkxQV0stV2ZUNnRtQ2VhU3pnVUI5M9IB_gFBVV95cUxQU2gzQkVZeHBkVjVWUE8yWkVvcFdlNEFfWTJyZ3lqdFp1aDRpWUU1Q0dkLWVzZUIzdUprNEJ1S1Y3YWtBZk1BOVM3ZU9yTGx2TVZIcmFVWE93OXJFTGhNR1h2NmhyX0NvZU45MzIxNDJ4ZWE1cG9yb1RBX2N5eHppa2NHTjUyemItdldQQWFXZWdINHkzd2FJTi1OQUR1aG9BVWhzeHJxNVFjYVFMY3Rmd0hVTmQxSFJvdXNOZlhmWjQycFRVZzZCem5rYktCMkNGZkVSUlJ0ZGpiY0pLUllIS1NtR2Y1ZjkzY0lBSzJwQy1MU18zUDN0bUhoaEx0UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92dnFvQnY0ZEMwSVg5Sy1hUnJfT0Ywb2NGRXpqWkFDcnljRmthTWxoSmh4NXJvWER2bTZaOXdBSzVOcGplM0Q2TklJS2xzVUhFSFNta0x6cFJwSHc0d1g1RXFGM1BtYmRheXdSMWZpTFA?oc=5"
         },
         {
           "outlet": "PW",
@@ -587,9 +547,19 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LdnBXaE0ycTBZVFlIeGJDOWRVQTJKR2l5blkzOFpyR0dEbnMwZlluUFVEXzk2cURwM2VaeS1faW1fS0w2QlBIZHlONVNvSnltMFBTRlZnTmR0VHpnN001dHlzQkUzWlNSV0RJ?oc=5"
         },
         {
+          "outlet": "Career Power",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uME1neWxXZ2kwTzlpWTM2MzdwbFJpelZCcmdzeWdDVFN2ZngtXzg0V0RBaV9KRVYza3l1Y0xmLU0xRFFTMk1uNktLT0dEZDVnYXoxdS1qUXppRm5RLTR3SUN4ZXFueGI4NVE?oc=5"
+        },
+        {
           "outlet": "AglaSem News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZzBLT0NNZXRUcnMzMThiNTF4RjBsd1JwLW1qTXlNM1NfMmJtckdLZVd0SkFYcG5vUEhmOUJDSEhPazVDVUx2UHFJZVdmNU1XUDNRM21jVUtSLVZiQllaRC1uUElXaTNrbEE?oc=5"
+        },
+        {
+          "outlet": "Adda247",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYW9MOXEwXzFmU3pZUWxtYUlKeGZSOF9rSmpPNnlCa25adGQzMUVkZWt1WC1uOXpmQWRmVWZ1bk11eHR0MzVoZzV3b2ZsV2FhWGdXbVRMelZYVFhZcWNZVDBRSVJVWlhhNDRYUENrZWliWHFCWWlCajkwU1hmOFFQVXlpR1Y?oc=5"
         },
         {
           "outlet": "PW",
@@ -607,9 +577,24 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6WWVpdV95OFVXY3NPbmtXaURqTkduOTRnd1NGLVEyMVNEVU15blB1X3lsN0k5ZEp0OV9uX2YzRnQ4OGljdHJuXzlZQktxOGh5MjFwWFExUm0tSl9PYUQ3blIzZE0tbkZvV0ZQWGFCRQ?oc=5"
         },
         {
+          "outlet": "Jagran Josh",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm5KanAzTGJaR2IydTZDc3JUTGdXZkpJNnREZGxWQjFITHNqa09YQW45YVRMUFVXNGlLbms3T1cwTExMSnF6U0ZzWTRXaC1jVmk1RlVMZm9Ua0pWOTBGMTFaeGplc1pvR1NkUGVIaUVOZVBjVUZQREZ2NGhxZk85WVlreXpJUERVZS1HSUFQWTQtdUJoYkFMUTUwZkpfYS13QTZuNTFVMWUyUnZ5ZkRXenQwZjdncHJvNHV4YW5Hc095MUJXRlN4NtIBzwFBVV95cUxQS05RdWkxR2dPUjdwbWZtZy1zNVF6UnhxelFrMkktTGhXWWd2LTRINTA2S0o2SnVPbURYNUZGOS1fUzV6eW9oalBjYmtJaWQ1MG9jeENKMmVYNDhiU2pxcnBVQW45ampFdTNTRU1wTWUwSlAtQU5rZEpucFJiNmxpdmlGX3JmdzdWeDN1enBySGNhT3dSYW1BeG94WVZ4MjlRa2F0Q2dFUHo3S09hQmo3UGtqT3RXS3FOUnBNZFZ5dUJrS1VhMElOS1RvR2UyZ1U?oc=5"
+        },
+        {
           "outlet": "The Indian Express",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdHJacEdrNk80dnl6S05DQkZ6NHI5Wk1oeVgwQU0yM0ZiUl9KMEExNU9mR2d5SzVmd3B0TjRDTGxRb1JjYzdNaldUdEZwLW1vWmg0VE5ydDkzeExsdUEyRHMyWWx6UUo3bkpyR24zMVBNSXdHWm93RnNVYjJZNjMzY3YwUnJydE5zOUFjVXdLTVJSajhzdjVKdmgzZ3BOcDVmZjZMUnA2LVBKM3dDOXVHakJYNGtmcE41cll5UE14SU9lTGdqWUs0emtfd2stT1hJWF8yS3RIb2d4cmvSAeIBQVVfeXFMUG91Yl9sYjZPRHhDWFV6azdWXzc5N3JhVWlKc2lHMUpoUGM1RmRUVmxobXpQMVk3LURQQ2QzUng2RlNjalllOFp5Z1hqbzZmNzBRN1RzUHlaMDVjNVliaHh1eGl0ZmViUGctTFVfcTUyNk16eXBpNEpwZ3pZYVNPQkVtajdOdnRydk01M2lKQ0FjYkN4RmMydzVXVklGN2lBOVZVODZGbk85X2JSUGpBWThndl9fME1WSGttdmlfNkNBemxSUnZjNDlpY2dheDZ2d2hVbTN2WnFZNGF5UW4xVEI4Zw?oc=5"
+        },
+        {
+          "outlet": "College Mentor",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FZ1dVVmQtUU9MSlQtRjdDc0RTRkxUUXBHQ0VTc2Z2MW03R1Z3SjFCMG5vcFc3SERlMml4NWRDUzlKSlZJZ3B6OFJ4VWZRRnFZZF9fUGlvTFluZG9VQjdCcQ?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPazI5RFVIOUMwZkxyVXRYT0hfYU52WE1TNjFNYy1tOFU3SzFYdUdsSjhjNlpKM1dCZEw4T29iNWNSa2xrbVZiWmFmYW95ell2OFpXTFVIYUNsZ1F4a1g3U0hlS0Q5UGhOV04xZzIyYXd0RzNzS3U0dXdzX3J4UTV5bEJqYXc4djJId2VJNWdBcVdObndwMUdyUmE1cnV2bWJXSHFWcFJ4RW0xVGN6VkRQQzFzdG1kc1RPZzVhbk5qbHNXTzVIeHA4WUs0Nmc2T3lwN0tONk5tNDlpd19nMDFsWnd3WkxQV0stV2ZUNnRtQ2VhU3pnVUI5M9IB_gFBVV95cUxQU2gzQkVZeHBkVjVWUE8yWkVvcFdlNEFfWTJyZ3lqdFp1aDRpWUU1Q0dkLWVzZUIzdUprNEJ1S1Y3YWtBZk1BOVM3ZU9yTGx2TVZIcmFVWE93OXJFTGhNR1h2NmhyX0NvZU45MzIxNDJ4ZWE1cG9yb1RBX2N5eHppa2NHTjUyemItdldQQWFXZWdINHkzd2FJTi1OQUR1aG9BVWhzeHJxNVFjYVFMY3Rmd0hVTmQxSFJvdXNOZlhmWjQycFRVZzZCem5rYktCMkNGZkVSUlJ0ZGpiY0pLUllIS1NtR2Y1ZjkzY0lBSzJwQy1MU18zUDN0bUhoaEx0UQ?oc=5"
         },
         {
           "outlet": "India Today",
@@ -617,11 +602,11 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUk1YbkhETUUtY183akNPTEUwZlk4TTVsRkEtVC14N3NZT1d1MnlqZkZGcWpqOGRwc3k2TmNuVFBUMlJ3QVdFMHpycHBDcWliOFk5dWw5ellPTS1HM0d5NHJEUk8zU1BXaUpSVVNjLWxQNzVpWFU2eE5hTjNURFRVQUJOWDYzZ0hldnViTGIzUjVkR011WFdvb0RQWDNjX281cjRqZ1hmNzYyTHFNVHE2d01IZGF4d3duWl840gHAAUFVX3lxTFBFdXdKNjEtWGpIUU04SnF5M1RtUjQ4TzdhUTRnbl9ObC1FWVNQRG1RZ3hYRlRBSk5OMHZ1WHEyYi1uWDlRbmNaSlpUcVNSb0hoX2gtcFdEZjJGeTAza2h5M3JKeDdQb3hXWXkzZ04tWW1jd1IzWWZqUC1MNzBxLTFhQnRkTGxFSDFtREhYWl9VMnBlTmJZeUQzVjBMVENQdWl4TElBaDlvdS1mOUQ5UFNmVVFJSVh2eDNPdDlCRGxySw?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2026-12-31 14:06 IST",
-      "brief": "BPSC exam calendar 2027: TRE 4.0, AEDO examination dates announced; check complete schedule. An education-related story. Covered by 8 outlets, including Jagran Josh and College Mentor.",
+      "brief": "BPSC exam calendar 2027: TRE 4.0, AEDO examination dates announced; check complete schedule. An education-related story. Covered by 10 outlets, including Career Power and PW.",
       "image": "images/bpsc-exam-calendar-2027-tre-4-0-aedo-examination-dates-annou.jpg",
       "image_kind": "photo"
     },
@@ -654,39 +639,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "amar-ujala",
-      "headline": "बिहार: रात में खाया कटहल-चावल, कुछ घंटे बाद मच गई चीख-पुकार; एक ही परिवार के तीन लोगों की मौत; चौथा गंभीर - Amar Ujala",
-      "summary": "",
-      "date": "2026-12-31",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdEtQS3p3bDhZOG1MRzhTWFVLMVoyTVNfY3I5RW0wYXdKdy1ENkNmbXhVVXlrQnNhUlZlLWI3ei1tenpyRmNBS0Z5SHNlUXJra040SU5PZExqMDl2ZjM5dXRmazlYSW05bkVPc1ZoSmNRb0lGTzNjemY0WjE2NXpJMVJoR3hDT3NPSElPR1c2V3NvcWNjWm1NSUFoVWxVNEx3MmpGLUpVNGxaaUNzNmZ4WWtEYkpQM1N2OF9sSVFrTGxBLUZMSVAzOTVkdHptZ3hYRElkcnotSXBob0FVQkZYU1RwV1o3VTJVMDU3cUN2UdIB9AFBVV95cUxOMHdBUDhKMTBmY3BWYl9IN19tbFI1ckhpcExrbDBITFZzYTVyaDY3aFFIaVZ1QzNmZFR0LS1NWjRnUGlxZlJ6dml4TlR2Sk1vS0dWZ1J3cEotMllsdTJfM3Q1VzNnS3h6Rm96aGdiRUF2ay04NElUSkZlUkRHNTlXZlZ5MkN6ZEluRWdkZGxqY1N3NzdLSU1lcUpyV3pMdmtleExnWWJHeXJyX3NRSU5SYkNxUHh3REFGMVhmTDlYaG5vY3FBVTNuZGc3RHlJSk5NaDcyalRuNktoUjc2SWluc0pRWHdldkVpTEdSM2I5LWJldVQ4?oc=5"
-        },
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW0xQ01WWmdtZjVUZGpzZktJb2NJdVUxR2MwQ3NUNEZKTEdRMVRWaDhqazI1eTRSY2dFTXlrYURESkVQQjh6Szd2UXAzWmczdTNUZGdOaU9GSVVPSmJkU24wRHR2NUs1NXAtX25fRF9FN0x3ay1DQ0Eyd2ZhWDJWN0V3RDAzazFlTjJ0TWI0ZHRmaV9ZdndCb0dmYw?oc=5"
-        },
-        {
-          "outlet": "Amar Ujala",
-          "type": "news",
-          "url": "https://www.amarujala.com/bihar/patna/three-family-members-die-following-food-poisoning-in-dehri-rohtas-bihar-news-patna-news-c-1-1-noi1396-5090662-2026-12-31"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 12:56 IST",
-      "brief": "बिहार: रात में खाया कटहल-चावल, कुछ घंटे बाद मच गई चीख-पुकार; एक ही परिवार के तीन लोगों की मौत; चौथा गंभीर। इसे Amar Ujala और Jagran ने रिपोर्ट किया है।",
-      "image": "images/amar-ujala.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "rjd-accuses-samrat-choudhary-govt-of-abolishing-women-reserv",
       "headline": "RJD accuses Samrat Choudhary govt of abolishing women reservation in Bihar - The New Indian Express",
       "summary": "",
@@ -715,8 +667,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "5-1922-10-news18-hindi",
-      "headline": "पटना का ऐतिहासिक सुल्तान पैलेस बनेगा 5 स्टार होटल, 1922 में मशहूर वकील के रहने के लिए बनी थी 10 एकड़ की हवे... - News18 Hindi",
+      "id": "dainik-bhaskar",
+      "headline": "पटना- महिला की हत्या कर लाल सूटकेस में फेंका शव: फुलवारी रेलवे स्टेशन के पास से बरामद; पुलिस बोली- अज्ञात श... - Dainik Bhaskar",
       "summary": "",
       "date": "2026-12-31",
       "topics": [
@@ -724,22 +676,27 @@
       ],
       "sources": [
         {
-          "outlet": "News18 Hindi",
+          "outlet": "Dainik Bhaskar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdThuSmhvR1NWRnZPeEJ4SnRFSzFLenlyOWtLTXRLNW9HdEhmRzA3M0c5SlZ1elQ2WHJCRGpSQ3Y1MU01aC10LVdQY3lIaGpZNHdpQ3RVN0VWWWxXakdJR291bktBcklrUWY5ckQ5aHg4MXl1MXNyRVRaaGlMRmhuLVJPQjR6TGgtT2s1a3g0M3dwRkVsN0tvb0NSZTkxTS1Vb1JCM3A2d09LT01hLXMxSUhzNi1MbUdsMVBJ0gHAAUFVX3lxTE5vN09nUzJESGxoQ09vRnBTbEkxamgtVEUtYjhneTlaZzR6a3Q2bnNhTnc3OTJZdUZteDJTbTQxbFBQU0hiX1FwTnRkNlZCRjVMYk02Q0hHdGE4N3BOZ29raG9jNlZLNjdnaDFQM0dGTFp4VzlsancxOWUxZm9CTlRfaE9aSWVrTDVHUjQtOHQ3NENnZlh3X2hKQ3hDdms3WVdSb0ZROGhJeWx5SlJMaEpBa3VvdnZYSUFKbGZxNWJiQw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUdCM1F1alRlY3k0R0RkQU03c1U1cjEtMmR5VjU3MUNSVktfQ3lZUDU3M2R6SlV4LU1qSEEyZ28tNzVGOWNvWUoxMDdBUTBST2ZYTEQ1Z0IzS0J3WXJ5NEU3T1B5SDJFUU03MElBSWpyRXptODlTUUV2dHUtLXFxMm5oMjd2ZTRZa285WFdBcmZqempjWHRMTV9FVGVpMzJkcHVFeWNzbktUNmdmaDF4b19SUEFjTV93YTlKN2psb2tXZy0tRWfSAcsBQVVfeXFMT0F6TkNNb0xuOU1YTnp1eXBnbE5hd2FNX0paRTgwYk1uYkFpU2kzZS1KZlhiZy05b2xPelBmMUJBRHRNaHlmUzlTSEVZX2F3ckhZcGpVWTI0SFA3eXk0VjRJZkZwblJvNklHdDUwY2NrTU83c21FeS1qUjVUNEpVSTlINHlUaVhIMTBfRkRhaWZFMGpidS0wU3l5RURFcWxfNnFpeXhzam5WQWxENDV6VGIxUWNXRjdBaWJGQV8waWNmc2JLTF80ZGI1YzA?oc=5"
         },
         {
-          "outlet": "Prabhat Khabar",
+          "outlet": "ETV Bharat",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0RHQjdJYVk1QkI3bnBLWXRsdWVLUFZTWUlVQWMyc00wNVh4Smk5TERBRlJfSzBXVUJoWEpSeGpnd1k3UXItZHVtblhBWU5SYTBiTWI0eFc3SlRMSTFRUmlvR0hTLUU4OXJRWnRzV1V1ZnVkTll2N3NhelpON3B1cE94V0liUVZ6b2Q5Wk5WUU1OUUFKVzhUQWhuWFk1V1kxVjJFX2lHZ9IBrAFBVV95cUxNYnB2YWxnck1BcXJ2UkNxRmhkZWIwby16MW9Zc1lZelFGb2pqWlBYalNtcU9DUEhNbHNaYU9MeHJDd1l0c0swUTNOTlFsNWhjNUNoZm9Kak9xMUptelFrdEJVUHVsTjVNY2JZYjNRUEZVLW9JejRkWlUtU3VaM1Q1UXlKTlNZYWZzY3lzbDNWakJKZ2JnUzZuZ2pJVFRjdlQ4V3NTMnBXcVA1SHlr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVRoS0tyalJ6QjlSYzFlNk1zWTJhZTZRV0VGU2haXzJ6Skh3N0Z4aEh0ekd4V3owdklmM3MzUk4tWnBKbkplOFJwQkJnem42dngyUTMtMVJ4RE9YWWYzRWYzQWZDVnpSWHd1RXIwMkJSXzFKd3dRUm5YMUI5SUFMbmxJaDFKSHl3YWFDVjRHeUZnTnl1b0ZRc0xNOWFuejAyeFhodVZB0gGrAUFVX3lxTFBXMVFTeFlVLTdZM1hTLWpkYWw1N2JWSVIzR3drWEMxcDFGaFlYb3ZROVNjSk03R0FPQWgzR29vSFV2ODRNLVphbHFnazgxTGQzWmFlNmNveGhEME9WMFBMZy1iQnZ1ZHM3cFA3RXh0TWFFSFNIZEgtZVNxU2hBd2tYYkF1Q3dDMEN1R09LMDdnRzNDTVluNzgtSnBWRHpnaVhtbVlXNjZ4SEtSYw?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3l3RmFTb0thakMwOGhWVXJjQURaNlhYSmUwRXFIVzQ3cTNQVXMyWEswRThEb3pySHBpU3dPdGhiNDhkSGFVQmFhTk5lRlRnZFdWOFE5QzlLOTVRSDJrY182bFpZeUYwVE5fV0lnMDA4SDl5NVBIcVlqenlQNk1ueVhaSk9YdDNFODd5blFYMkZTNjcxcEQxdG9xakRZWkVEM2tUYkx4aHNXa2oxRFBRaw?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 09:52 IST",
-      "brief": "पटना का ऐतिहासिक सुल्तान पैलेस बनेगा 5 स्टार होटल, 1922 में मशहूर वकील के रहने के लिए बनी थी 10 एकड़ की हवे... - News18 Hindi। इसे News18 Hindi और Prabhat Khabar ने रिपोर्ट किया है।",
-      "image": "images/5-1922-10-news18-hindi.jpg",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2026-12-31 10:07 IST",
+      "brief": "पटना- महिला की हत्या कर लाल सूटकेस में फेंका शव: फुलवारी रेलवे स्टेशन के पास से बरामद; पुलिस बोली- अज्ञात श... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Dainik Bhaskar और ETV Bharat शामिल हैं।",
+      "image": "images/dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
     {
