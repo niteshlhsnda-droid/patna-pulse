@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 21:50 UTC",
-  "generated_at_ist": "02 Jan 2027, 03:20 AM IST",
-  "story_count": 57,
+  "generated_at": "2027-01-01 22:20 UTC",
+  "generated_at_ist": "02 Jan 2027, 03:50 AM IST",
+  "story_count": 59,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
     {
@@ -619,11 +619,6 @@
       ],
       "sources": [
         {
-          "outlet": "AajTak",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3VTSTl6UWhZQ29iRGdjdGdfUUhnYXhmOGpkX2NVQ2NRdkQ1dDZkVUFZUHQ4enU2SzJDS05CcEFIa0V6ZlJ5QzJ5ZDFTcUF3a19PeWxfVDl4VlNack5FblIzcWdFczFNV3p2RGd0anZ5Vmo4NExCR25SSnVkX2tqRUdydVphUmVueUdLZXM5dnNwM3NSbmhRSUFKa3BqUGxmWGZIVkt2d2lfeEE4NTgtNG5YSFhOU0hpczIwOXZzMUhaQUhJZ2ZiVG9iSXlGdktPbkdNNk9TbnBpZjFsRllR0gHkAUFVX3lxTE5FSTBJQ01Yc0czSWpzVWlSbmdiQ095dkRwTkZlanNFN2F3VDF3UHVxQzAwNWJDbnhRSjhNWV9BcG45TXhXVVV6aVBNVUZXNmE3SjV1SXVwSmttRC05Z0duam9Mci15R09OY2dpWDQ3Y0Rtblhtb2pVTzdjNlQ1czZxRXZaamI5VGRVUU1JZ3N5ZkZORC0tUFl3bi1UZzYwdlAyT0V1Z1JhUDdKdzdiZW9xNWlKLXlVR2wxbm9Mc0doemMyaXBETDZOVm9HNC0zcHZpa09ueG45YV83NmtrN3BzeHVfag?oc=5"
-        },
-        {
           "outlet": "ThePrint Hindi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdVhqcVlFNi1EelEzQUpya24tUEg1SmctTHRDQ1lrV0hlOVZtTEF1VXBzRDZvaV84SmkzMkd5ZWJraEFZMEdjRjV3LU9pN3RuT3hHcUVISXkwYkJleVFodTFidFJRbk9RaVh3TWZud3RhenF1YUtPSHBSWU1fem1OZXJYbnNWUHJod1NsYlh1eDhaLWJqWUpGS0NiR0VVUk0zRTlsalFwVmoyMWZCQzhtd3hFVTQwYnl4MW40d2RjTkF1Z3lyRFBYadIBzgFBVV95cUxQSHRwdWlGcmFXeWpzR0hxVDluOVFZcUVnY2YtRVNvbVFxWW1YSlhaTGRZRDdXQ29qeVdmUEZod2t2ZmlqcVcwQXpfX3lvdkdBSnNJUkVybW1YQ24yRWs3eTlhR1c4eDVCWW5MQWR2cFRrWDVEUjFUWmdyd0FBV0JZb3pVbEFZM0RiVWFtcEYzOE9USG1NRXBDTDIzcTNJejVuYzFrTHl5MzY3VTBnZUVJQnV4dFg3TnczZGg2OW5kdUp5QUo1NTd6cm96Yk9QQQ?oc=5"
@@ -632,14 +627,47 @@
           "outlet": "Dainik Bhaskar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ09oVkt5WFdKRC1tR1lYN0YyUXB0alJyRGQzMGJsZkQ1Mmk5T0lGLXNBY1JBYWZ5T29VUGdrVnJmMUREYVZfRFVvT0FyNTBOMmI4SVhSSXNYZkFLTnZISkF4alBWT05fNXFrSjI2eWpBMk5TamlqREV3dnVrcWk4OFlKaFZTVDlhSmZTV0plMl9aMjZLajNxODgtUFNJR0VZQmJsaVdZQlp6V0VVVmJiX3Z2Q0xfOVhPUlV3cjlyYjk5blXSAcgBQVVfeXFMTWpfRWVqdm1xZXFGWWNUOVFISWRwMzV6dHlaYlVLLThXZkVVVWU2Y0xfaEV1V1lTcy04Z0g3X1BXV19Vd2RSRE5sT2c1d1ZWcUhOcWJRNXZwY1FqdmJxQkJoVWR5TlZjVHEtWC1IQXZMekx1WkdDVHV3X3pxVTdubnpTVU5OSnp3MTdlMXJaQ0h5RFk4MzZsSUxLUkJsNThYQ1BtU1hIV2pBTE9ZTjE3SC1kZnF4aFdwVDlRaV9hLVd5R2JVbUdtZTk?oc=5"
+        },
+        {
+          "outlet": "AajTak",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3VTSTl6UWhZQ29iRGdjdGdfUUhnYXhmOGpkX2NVQ2NRdkQ1dDZkVUFZUHQ4enU2SzJDS05CcEFIa0V6ZlJ5QzJ5ZDFTcUF3a19PeWxfVDl4VlNack5FblIzcWdFczFNV3p2RGd0anZ5Vmo4NExCR25SSnVkX2tqRUdydVphUmVueUdLZXM5dnNwM3NSbmhRSUFKa3BqUGxmWGZIVkt2d2lfeEE4NTgtNG5YSFhOU0hpczIwOXZzMUhaQUhJZ2ZiVG9iSXlGdktPbkdNNk9TbnBpZjFsRllR0gHkAUFVX3lxTE5FSTBJQ01Yc0czSWpzVWlSbmdiQ095dkRwTkZlanNFN2F3VDF3UHVxQzAwNWJDbnhRSjhNWV9BcG45TXhXVVV6aVBNVUZXNmE3SjV1SXVwSmttRC05Z0duam9Mci15R09OY2dpWDQ3Y0Rtblhtb2pVTzdjNlQ1czZxRXZaamI5VGRVUU1JZ3N5ZkZORC0tUFl3bi1UZzYwdlAyT0V1Z1JhUDdKdzdiZW9xNWlKLXlVR2wxbm9Mc0doemMyaXBETDZOVm9HNC0zcHZpa09ueG45YV83NmtrN3BzeHVfag?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-01 11:58 IST",
-      "brief": "पटना में बिहार गौरव उद्यान का उद्घाटन: सम्राट चौधरी और नितिन नवीन ने किया शुभारंभ, 10 एकड़ में बना पार्क; क... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ThePrint Hindi शामिल हैं।",
+      "brief": "पटना में बिहार गौरव उद्यान का उद्घाटन: सम्राट चौधरी और नितिन नवीन ने किया शुभारंभ, 10 एकड़ में बना पार्क; क... इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें ThePrint Hindi और Dainik Bhaskar शामिल हैं।",
       "image": "images/10-dainik-bhaskar.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "abp-news",
+      "headline": "निशांत कुमार का भविष्य पार्टी ने सेट कर दिया, संजय झा ने बताया पूरा प्लान - ABP News",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzBfRjdRQ3VfRjFYZ1dUWncxWlpiNnFKVnJvSEtadFlUWmtSdVJLWWtraVQzV1dRcTVQbmM1VWYzV2ZFRUtIRHcweXZVT1lnZWtCR3BEWU53VFlNUk9OcmJ5OFNoWmotVWtKWU1uZGNLNTRPUnc2dkdfMGFPUG80TTNCY2xMS1ZIbTM1MjJMQXBSdXFqaDJOOXJoNXk5R2M4Y19lRDFlemhzWUpRb2JZY0ZBdGFRd9IBuwFBVV95cUxQdVVDR3A1NF9QdzI0VVdwMktYQjdlbl9Yd1BFX0VvZmp4cmNIcmJtQ0MzX1RBOGlNdkVrYUVNMk5oUWtKWGhEUzBicFZEWG4wbWo4ZUpicXprNDl2LUF6MFdBRXJKeFhGUm9ueXJiVTFTcVRuYzhKUHNRbHk2aFhCQ29wM3NXNnNmbjFSWnk3dy1wWXc3ek9FTEl3TjJuNHVEX0NIYmJ4X3RiVC0zc0tTN1BOeko4MWNrTWZB?oc=5"
+        },
+        {
+          "outlet": "ABP Live",
+          "type": "news",
+          "url": "https://www.abplive.com/states/bihar/jdu-sanjay-jha-reveals-the-full-plan-for-nishant-kumar-future-in-party-3234384"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 11:13 IST",
+      "brief": "निशांत कुमार का भविष्य पार्टी ने सेट कर दिया, संजय झा ने बताया पूरा प्लान। इसे ABP News और ABP Live ने रिपोर्ट किया है।",
+      "image": "images/abp-news.jpg",
       "image_kind": "photo"
     },
     {
@@ -676,8 +704,8 @@
       "image_kind": "photo"
     },
     {
-      "id": "3-3-dainik-bhaskar",
-      "headline": "उत्तर बिहार के कई जिलों में घने कोहरे का अलर्ट: 3 दिनों में 3 डिग्री तक गिरेगा तापमान, पटना में भी असर दिखेगा - Dainik Bhaskar",
+      "id": "19-2-dainik-bhaskar",
+      "headline": "पटना में तेज बारिश, बिहार के 19 जिलों में अलर्ट: दिल्ली से पटना आ रही फ्लाइट कोलकाता डायवर्ट; 2 जनवरी तक घन... - Dainik Bhaskar",
       "summary": "",
       "date": "2027-01-01",
       "topics": [
@@ -687,12 +715,17 @@
         {
           "outlet": "Dainik Bhaskar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUZFRUxpWXF2YXNhc0pXT2pESHd0UXBOU3RhNDZCYkl0MUczR1ozNUNPMFF3Rm5EMEoyYm5oSmNDUmlpTXpER2ZJdGdfMlY5Q3U2NzBWSUVUYU1JNUFEYWZEa2ZudGh6Q1RNdXctaGVOYWNnaDJOVzBRVGlxMDAwaER3WVItXzZheW9Dck1OWi14NTRYRDF2R2dOb1FHSmg4M29mbXhRVGZ4czd0WXFTUndOcXrSAboBQVVfeXFMUGh1WmluSDVZN0tfX2ZLWlpDamY3LXRNcUpDTmFnM2F1MEJ6ZlhCWVNWUFVIMEZjY3p6Z1J6VmhnejJXZU5XQWlmcUpIMDlXN3p1QjhEdklZZUVPQlJITTJPa0xHZzVkQjFNcElHaXlNWjg3Qkt5MGRKRGVJZVB1aTVjV2F6b3pkdVR0cG1KS0R1RlBkaDBwNHNINEhFd1d1bjJPSURoRV9TU09CbHROUHRUVlhwaGZFUjJn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0tYeHhmLXFWUXRneDhDZlBJbnA0R3ZRMjM3ZmVGbFF2MFl3aUJob2J0dWZXZGpFZkdGci11RUl4Q0RjdTVqMFdyeGFzbFBjUE1kYjgtTHZPb05QR0h5MUVZa1dBa2pJaVpLYndkQl9RdlZUM0d5ZVNuc3dhekRzTmJpa0NqX0QtSWFkU0Nzc09xbVh3dUIxUzNoRzA2Yk50NjhBdDlsOXFGTllTaG5haHVKX3lHekJuaGxsddIBwgFBVV95cUxPZU5pUFYteVVxd2VrYlJJb1RDX2s3dzVRV1c5ckdvcm4zM25MWnpHQm5zMUhUYWctOG5RQmZ6R0xnSTY0VWJlQWswRzFXSF9NY3JLRTdORmRJZlIwOVBHSk81bk5jdHduS2pDMkVTZW1Jb3YyMmRGMjY0dUVWWmZza2loandKeno2dlk0dGl6aDRlVHdkY3k1cGJORWlIR1FLbGhSbkw4d0d2WTV0am1ZVmczMlZwZl9MYzlNNDJaVlFyZw?oc=5"
         },
         {
           "outlet": "Dainik Bhaskar",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE9Zb01MNEMybzdfaHdGekRfOFdLS1NmOEZBYy1HMzdmbDNyQWltM0JMeGc1alJia25qN1M3b0pkRXU0aFEyamFkalNvWnA2X0liN1VBZGNycWdTMnpLSlJvamFwVGNaOUp1d0NwdFF4YVhCOHRNLURCRndkekZ0aE4zcllfWk1NcEtiUTNlN0tRVWowLW4zZi1hemVjaVBNcXEzQXBSOE05WWhSbUFmdkE3VERzUjZPQjlR0gHAAUFVX3lxTFBTX09xRWpla3VLWHFPUzBGZkh2c3ZjeTllU09iYWdBbHB6N2ZKQUoyaFRGRk02bVVGV1VkdVZjakJCT2oxVjhiQl96ZUJyQUZDTTEwRnNveXpRWGJ5THZ6Rko0dng4VzRKSlM2MUlObkFOX0JoUjhMYUI4MVdpQU5kODIxUGdjbnB2SW5ZT19fd0NfSmJCOGg0Q3kwUFRHa21wcG5iTG9JZTMzRjZmeFhCRlUzbWpKT3dTLUN4Mm1leA?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUZFRUxpWXF2YXNhc0pXT2pESHd0UXBOU3RhNDZCYkl0MUczR1ozNUNPMFF3Rm5EMEoyYm5oSmNDUmlpTXpER2ZJdGdfMlY5Q3U2NzBWSUVUYU1JNUFEYWZEa2ZudGh6Q1RNdXctaGVOYWNnaDJOVzBRVGlxMDAwaER3WVItXzZheW9Dck1OWi14NTRYRDF2R2dOb1FHSmg4M29mbXhRVGZ4czd0WXFTUndOcXrSAboBQVVfeXFMUGh1WmluSDVZN0tfX2ZLWlpDamY3LXRNcUpDTmFnM2F1MEJ6ZlhCWVNWUFVIMEZjY3p6Z1J6VmhnejJXZU5XQWlmcUpIMDlXN3p1QjhEdklZZUVPQlJITTJPa0xHZzVkQjFNcElHaXlNWjg3Qkt5MGRKRGVJZVB1aTVjV2F6b3pkdVR0cG1KS0R1RlBkaDBwNHNINEhFd1d1bjJPSURoRV9TU09CbHROUHRUVlhwaGZFUjJn?oc=5"
         },
         {
           "outlet": "Dainik Bhaskar",
@@ -714,8 +747,8 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2027-01-01 09:34 IST",
-      "brief": "उत्तर बिहार के कई जिलों में घने कोहरे का अलर्ट: 3 दिनों में 3 डिग्री तक गिरेगा तापमान, पटना में भी असर दिखेगा। इसे Dainik Bhaskar और Amar Ujala ने रिपोर्ट किया है।",
-      "image": "images/3-3-dainik-bhaskar.jpg",
+      "brief": "पटना में तेज बारिश, बिहार के 19 जिलों में अलर्ट: दिल्ली से पटना आ रही फ्लाइट कोलकाता डायवर्ट; 2 जनवरी तक घन... इसे Dainik Bhaskar और Amar Ujala ने रिपोर्ट किया है।",
+      "image": "images/19-2-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
     {
@@ -917,7 +950,7 @@
         {
           "outlet": "Education Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeTdKYnRfOXU1WS03MVI2X1dfOFBHUmpfcjV4OUlGQzdCSzlaenpOSjlSanBpNjltQU5RMFhqeW1IU1l5TTlaaE9RWkViZFB0MGk0cGhubno5Q1d1N0d4MEFxUS1FUDlvbGpEdmVmWmROS0xXaVZkMXUwUkZPYnZuZTk1VUZUTUxFNHRWaUxVeko3STBiVHpwS2hGaDNjc3k5WmY2WVJ4aTRESWZhOXdUMWJlR2pNX2hRRmc4cmlEbW05LVlPdVp2TEEyYVZxakdSYzBUODJuMEZfM3ZOUGpPVUpzazTSAeoBQVVfeXFMTlNSeDJMS1BLRjJ2dENvbVUyUXFWNmViTDFjSXlIc2hQM1VNWEloZF9QeU5uVnNyWGRBc19BS3ZjWkxVZ0tISlI0T2l6TURDSjlVQTJHODJBeTY3N1hWV1dETkJtYUg3UGhKdEI2MklSQTZFenBma1hXQ1NhQ2wydEZfVG8tcFBKNXpFeW9vZkVGd3F4LVhsNFNyQ2xMalhJdWZyelF4WDdiMzh4dUR3Q0lvemhwaURUWE5iZnQwVVhDVF9WZkNtU1Q0eTZmRnd6RHM4czVpNTZXNjE3aV9KdEtMR2RsSTh3MndR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPalZlTFVkekZYeXoteXc2djA3YWlOMVRHM2tqZnlwQ0xqWW85eFdVTjMzM00weDJGSTV5QzMxV21kV3doZGlMZVJDa1BNSzB2S3ItSS1RbDRINjFtZ1FaLTBVVlhjZFU0c2s5LURxYnNqUEhSVlJyMmFKMlVGYjdicVpUU0RJN25vY1dpOVFScGNZd0YwODFtT25KZngwRzhXZXRkV2xSLVNhamVHTzlOZWlRZE0tREItVXlDX3Izb2JKT0Y5a3h1UmtxOUk5dzNPSDk4NmVycGhMUzZNVTJSZHRvTkvSAeoBQVVfeXFMTlNSeDJMS1BLRjJ2dENvbVUyUXFWNmViTDFjSXlIc2hQM1VNWEloZF9QeU5uVnNyWGRBc19BS3ZjWkxVZ0tISlI0T2l6TURDSjlVQTJHODJBeTY3N1hWV1dETkJtYUg3UGhKdEI2MklSQTZFenBma1hXQ1NhQ2wydEZfVG8tcFBKNXpFeW9vZkVGd3F4LVhsNFNyQ2xMalhJdWZyelF4WDdiMzh4dUR3Q0lvemhwaURUWE5iZnQwVVhDVF9WZkNtU1Q0eTZmRnd6RHM4czVpNTZXNjE3aV9KdEtMR2RsSTh3MndR?oc=5"
         }
       ],
       "source_count": 10,
@@ -1010,6 +1043,34 @@
       "latest_published_ist": "2026-12-30 21:30 IST",
       "brief": "Child marriage most prevalent in West Bengal, Bihar, Tripura; least in Kerala, Lakshadweep. Covered by Deccan Herald and ThePrint.",
       "image": "images/child-marriage-most-prevalent-in-west-bengal-bihar-tripura-l.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "samrat-choudhary-nitin-nabin-inaugurate-bihar-s-first-waste-",
+      "headline": "Samrat Choudhary, Nitin Nabin inaugurate Bihar's first 'waste to wonder' park in Patna - Press Trust of India",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "crime"
+      ],
+      "sources": [
+        {
+          "outlet": "Press Trust of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2tzazh2RkZwNDM4Z2JtZjdUaHhoOS1DdGxpY1Q4ZGthM3NKZl9XdllYU3JBd25nX1V6YXVFNTVCdGJtMDdvZ2w0N2ItOUFQWkI2M1ROenFRQU1Gb0dMWG1KbkI4WDFDM29WSVc5eEVDTHY1bFB6d0hSazFTUUZaQmZRaUQ5ME9KeGJ4UnB4UHkyaHVyMF80UF9MdEVlZmlVQkdWSmlIU0EyMUR1SXdJMURHX2RnQWxhS01hOEFIY2M1T0FFSzVkZ3Vn?oc=5"
+        },
+        {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcTZlcEE1MTNtYzRzRklUQWswODVZRENkVjFENDVGXzVMRElvMGhlNGJ2eFNhUEVZMGQxZUtkdC1DRTl3ZGJVV0FPMWI5RlMwSXh3N0ZuRFgwdzhzQTBjVXNuMFZKS1k5bS04LW5oZnF6T21jN0VtZnBCQnV5Nk9qZ3FHczNzVjFtcTVMMmlBRHc4SVVZbk51bWMyLVhWWGw3WC1jTGlCbXdHTGpMUVBQTjBEWDZvalZfY2d6STFUNTRpamtH0gHKAUFVX3lxTE1sTUQ4c1RDSDlVN0xrQkFFVXJXVVRIM3N3Y1kwSW9GWjYzN3pQck5WeFN6ckR3UEVmeXBZQzRGXzJfeHlJQlJZbEZiYmNROEpfT2R0MGZ3SHJRamlIcU5hYnN6NE5EMHZSdEd1ZGluc1drVFZIZ3lwRXdqMHJ1ZUwwX1V4eUhtRlo0cFo1NjI1ZW9Odm9ZSEg4d0dUSkNxQUlhdWFXcHludGlORFUxQks1U1ZEY21UcmlzX3haZVZ2SjRwMllkV1NvTEE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 21:04 IST",
+      "brief": "Samrat Choudhary, Nitin Nabin inaugurate Bihar's first 'waste to wonder' park in Patna. A crime-related story. Covered by Press Trust of India and The Times of India.",
+      "image": "images/samrat-choudhary-nitin-nabin-inaugurate-bihar-s-first-waste-.jpg",
       "image_kind": "photo"
     },
     {
