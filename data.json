@@ -1,37 +1,9 @@
 {
-  "generated_at": "2027-01-02 07:29 UTC",
-  "generated_at_ist": "02 Jan 2027, 12:59 PM IST",
+  "generated_at": "2027-01-02 07:59 UTC",
+  "generated_at_ist": "02 Jan 2027, 01:29 PM IST",
   "story_count": 59,
   "method": "RSS (Google News + Amar Ujala/ABP/Prabhat Khabar direct) + hand-verified web/social collection; genuineness = count of independent outlets per story",
   "stories": [
-    {
-      "id": "43-ips-news18-hindi",
-      "headline": "बिहार: 43 IPS ट्रांसफर में गजब का संयोग, पटना से 'कार्तिकेय' गए, पर 'कार्तिकेयन' आए; दिलचस्प है कार्तिकेयन ... - News18 Hindi",
-      "summary": "",
-      "date": "2027-01-02",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEtEc1gzVFpiZ0pseXVjWXNaeF9qT2xfamZ2TlVndUNNcnhNWmN5anlzemtSaEFwa2o5Z0Q0SFNiVUNJMGdiWWg2U1JJNW9PZzN6VHJOLUx1X3VfX3M4MnZLeXRYNVVUUjJwWkhsVmVzUDFCYWNqYkZzWWZFQUkzUXRFbndVR1RSc2pvQThYaGNqOXJfb3FUdjh6elgyXzRIUEF5eDNwaTQ?oc=5"
-        },
-        {
-          "outlet": "News18 Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdnZTZVd5UmJmR0hjdDdlaUZKUWdOXzVfM0pUYXpxV1FnWi1vTDJVczlEc0E5cDNWMWd4Vy05d3lGUm9YM2RLV0xpUWN3c3NuWkZTTHMzbzBRUjRlNGFkY2R1QzJKdDNYUXo2bVdVVmhxaWFtTTN0eXd4UHBkZzNrbmw4NnZ3WWVvV3k1ZUIzVkEzeC16M2VVOHV2elVId1hKOW13WEtFSDl3R0dyS3BKNDRTZ2ZXaTJOQWI5V2RpbzBYRVNvUmx2Tmh2VTF1blZuWXpCX2J3bW50MGVPaHM00gHkAUFVX3lxTFBaN0VreFVyWkhZTGNlUEprZjVkOENoeWdUOTQ0MFhGSVpISXpfNkpRdmxrNnJ0SWNndktMWmNmcmJudWFlcl9ONlhWOGdxYmc0QXhJVDI0a2c0V1E5TnFOVVNTNU13OGxaNGpkSnNDSEZkY3BXRFhqTGlyTWVpQkd6Q0sxa3YzM3V6d19mU21IQUF3bDA2ZW1zV1NGSlFvdVdWRDBqbGNLNERQS2FMVkFEblQ0VVNNZi1FazJEN1R3aVV4c2NSamJuR1hJRmluenhLQVFRQVhJTVdqT2EzMDBTUUI5Sg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2027-01-02 12:38 IST",
-      "brief": "बिहार: 43 IPS ट्रांसफर में गजब का संयोग, पटना से 'कार्तिकेय' गए, पर 'कार्तिकेयन' आए; दिलचस्प है कार्तिकेयन ... - News18 Hindi। इसे Jagran और News18 Hindi ने रिपोर्ट किया है।",
-      "image": "images/43-ips-news18-hindi.jpg",
-      "image_kind": "placeholder"
-    },
     {
       "id": "amar-ujala",
       "headline": "पटना में धमाका: नृत्य कला मंदिर परिसर में जोरदार आवाज, तीन लोग गंभीर रूप से झुलसे; तीसरी मंजिल के शीशे टूटे - Amar Ujala",
@@ -42,19 +14,79 @@
       ],
       "sources": [
         {
-          "outlet": "Amar Ujala",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXBCRTNtUVplRVFNMDQxam55NGRGTGFMM2xPbEdobWN5U3UzMWlTM1ZBWG9MY2ZZSjBBUnhUeUJGNHRmR2lGSXhodkZrUGcxNGgwWkkwR29XS3Y3MmlpOU9DdDEyOWJDX0puOW1XZTRDNE1hVUJOOEVQeVVHTDRXb21QcHlkMFFhUmZFNW9qajNLa2lsNDRsOWVfclJ2OFBTRUZrbk4xUlBGYmo1S1Naa1RSTdIBuAFBVV95cUxOUkV1dW9ieVNOOUk4V2xGTkNGck96czlvS0pWRmdoUXlUOXp1N0dqZmt1Z1hnUUI2SzloektiQ3NkaEljbzZUZWUyeGVVeENzeUlhdE5xUkE2ckF6WEhGVkxJYnZ5RG5xSGxRVExsbFg4OGJqNjhZNFNvZjJTN3ZyLXlER2hKZ0VfTnFBQUo3WW1hVjdBN3hsaE1zWldXaWZzY2htSTlLQkNQR01lY0pIbVA5T0wxdWQ1?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbjUtNUFyNWVSd2J6cHRPaE03bTc2WHdXS1R6aWNHUGhnT1Y4UVlBWDZiRmRLNURQSUkzWlAxOFp1YzNPbEFEcFg4aTBuQWtYYi1PczZVODRiR3ljSWdGallJQ2RyLUowWm1raUJHM3ptZE5zSGVlRDJRdWQtNUV5OVl4R2ZYYVdQc2laY1FOR0dyT1pyQUVmSFJMcTRkLW1neDFxa09lU05vQ3fSAbABQVVfeXFMTnlnV09yeUpQb1NHc3hOYUxINFAydDQ5R2tVa0dfZUNMcDhhNldBVXA3Z2hrd09oM3RtR0xpakdFeUJJM3o5N01aOWR1UEtaSUxqLXZlTHBzZzNzclgzS0lyUFRnUW9Fc1o5YWgtNzAwT0FfZVBTTTY1clUwVnVCek9iSDhRbk5vMWM2MlFFYXkxb0t0MEc0cEhZa04wME5HXzhRY3Y4XzA5T3hDUDB2RFU?oc=5"
         },
         {
           "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1QxeUptbmIzbzFtcGJoM0ZqVjlka0R5WEhnaHFpTzdGU1VoblBwUWM2b2ZodnlMTndBdHZBQnFpNGowRFRpMU5ONmZERkZCUHdyc2RHbzFiOGNqOFlpSjdwck82dGkwcnVhdzQtbmpsdUR5X1VsUFhlS2Z3T3NvcU5xNnE4bzlMcnJzbXFfOW1uV0JpS1p3OXdQOXlUWDk4dXd6cW1KajRKQldRYjlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkVkbUdiSm9wcU02SmNvSmJBMnluM3ZBLVh3c21naEY0VzRPd1lzVUFpdHdyUkVYM19OMmVybWtGWHhYTnp5N1NKTmhPaXF6dk92Y29Tb29PS3ozeHdFWG9QRlpoRDNWdmhjRjBCcFBRV2N5VU5DOEc5RThmMl94aDJQVU1HUnU3UG1J0gGQAUFVX3lxTE9yWmNqYjFkcUU0SkVqaHVIVGNrVG5VaGxYUTdGQ241Y18yVkhGWGt6c0dmOHZWem9ZM3gyMnpqOEdINVJyTVQyMXA4eDIzYnNlcVNJNDZwclRPUUI0SEVxd2x0cWJjN1FRU3ZaM0p0R01VRjlnMDBWaC0zbTZBbVhVNzYtanQ5Q2ViSVJ1MDlzTA?oc=5"
         },
         {
-          "outlet": "Navbharat Times",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMm16eTBmNG1DTWdRRTNJRmpnYUNvcTNMWjRpbjN5dnVjR3ZSbFo0aTBwSzBRWnc2cWJ5WWpUanpZRU1DZGMxbzU3dkZUYkRXR28yUU9tNWlqRWE2d1gtZDFOYVkyRk1UeS1sMklrem4xa1A4dFV3NjdTQmtCTlhGWEFLY2Vkb1V4Znc0M0dEUlNaTFZiOWNKYm96LWVEZmpneFBMa2FEb2VLcnlCWGFjRk5TUVBUNWRfRFB6R3VPOHc5MU5GcEhFUnFaVUNpcW9hWUM5dHdvVk9LcG54SmNYQkdqS29hTzFQM0dsLWxXeFpWTDNUMTZNSg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWxHSG82OHI4OGFZeXdkdjhQU2E0dDZBa19KSnJHbE8zaXBCYzFVNk44N1VaY1dOazNaUndfS25wZHc5Rmx3cDJidTJMZGFtcTBJYUFTSDZmTE5fVzZ2LUNxTER0aXhYSkd2TEwweU9XU2Njdjk3TVEySjBCV3AwR0o3QVlVb3Zpa0VXVkdGbDdXUmRJ0gGaAUFVX3lxTE9wU3ViT0tWYmNELXB0RFJjNEdVQlJSX3RFeDdqVExjUHpHbVFIOGVtcjBWb1dlTGUxTnF6cS03cHF1aEx0cTNXWndrUEhHNDZPV213TTB6NFFXRE5RWnp1NlJwYXdmRHpqaEJJanVzdThCN3VBVGJZUmxRQnZRd01wemdDVXVjSEdSM19GMGdYWTZlb2hUbnh5OEE?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWtnNWhMU0JGVlZWWlBMNEVZSnRPdmhnQnVQRE9ld01SSnVucmZrMElJTXVySU9KX3lpVEZZRGdYeGJZeHU0SldyOURHaXFKMU02QnlyUGIxcW1GblQzTi1WMDJBRTZBdm1jUWlmLUtkdEhHNlpWRXlsWlVCcDR5STh1ek1nNWh20gGOAUFVX3lxTE0yNkRUTENBbVZUcVFjeW50TWh3bEJOSUhkN1JZeHlab19zbV9paDZMb2VXdEZQTHAwU19kOUFuc2ZyckxveGVQTHdvWUFHa3U0SnlxTHZPRTRoV1p0cXVjNXRTQkNUeXo2TmR4RFdKaGZSdks0Sy02QjQ3UEgwcWVEQ292TUxHTUhpdUg2eFE?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdDTjV0SU16NjhJZUhjMDI4Ry1WU3l2M19qYWxiUEVkZmh2dVpaZ3hLckJiVGRBdm9HNUNqWE9wUjFfV3M1dkxPdlZOa1owM21MWE80TWwtbHVPeExSWVE3RXAyeEc0ZUQ4RTludFJLSWRDXzE1Nm5BaWp1N1pWNGpGZ213dk3SAYwBQVVfeXFMT3FrRUJwWndWazE0cU9ybENFVGUxaU5XbTFCYU4wbHlLSDA1d3huME5pTXZjWlBRQVpfRDJ4Vmo3M2p3SFlsOS1nR0xrY0pXaVhtRnZLVE1naUo2Q1pUd1RTdExUWHdEYlFIc01Ya0ZqdE9QeTJEVEwxNVVjRGRsVU1LbkFDMThWZE5ZcWo?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDdYYVlOQlFEcU15ai16bGhkREw1X1pnZ0NJTUgyRzVicmw5ME9zM0J1VWpUaWVrYU9MemhwZTVzUHI0MFE2NVRydmlYSFNTVlR0b0JjbHUyMTdQTzJCUU5xemZybFY2T01ZU2VsSlc1anJTNEJIMzN2SHd6Y3NrS0wxa2xYU2VtV2VkVEpRRUhNcmRWNnBOdU9HN3RUTjlqcmxvN0Fn0gGrAUFVX3lxTE5UMWxZU1owUDctZi1RRm5NeFZWRXRhOTRHeWMwdlZMYk1tcVVIUTZyOGNxNFd1dEJGZVgzZXRfVTZVZ2l3aUVvc1h5Yjk1UGhnc2NIaEpCdkxzVE5HQlZ2ZERTSjJ5RnpUb19QdEJRNjV6Z2JwTXo1VzhTYlBKdjl1R3hoQ2xud0xOMWV4dmZGcnVIVnJhTmwydmdfNThNWXZiOUp2aXdPUGdMWQ?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1QxeUptbmIzbzFtcGJoM0ZqVjlka0R5WEhnaHFpTzdGU1VoblBwUWM2b2ZodnlMTndBdHZBQnFpNGowRFRpMU5ONmZERkZCUHdyc2RHbzFiOGNqOFlpSjdwck82dGkwcnVhdzQtbmpsdUR5X1VsUFhlS2Z3T3NvcU5xNnE4bzlMcnJzbXFfOW1uV0JpS1p3OXdQOXlUWDk4dXd6cW1KajRKQldRYjlR0gG0AUFVX3lxTE83ODdWQmV0MW9Ya2VvU1lNLWhCM0RwbXhkaFRnRVRzd3o4ZE1jOTdJX01XZHc5TzlmeGFFRm4tTkhKRndjcjZuaDFPRDlQWk5fSlVTTEQ0Mm1vVmYySlZwTlloSWU5VXNGWGxqR09ydVhaWHBYRjlCOXRyVUdoSWJocE5kTTBNZVJUSUwtelVER19nMGEwMWxJTDNHb2gzRTJYZktOTHFQOVBaUjdqbVRSYzZRSw?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWdyY01yZXltTTJuUE1uRVduS0ZnWmdvN21wdHhrNVdLcURYeXVOYjdkVXJFMVZDWS1HNmZDT3FDNUtTLW5xZHJHd3hoLTRSamZpWUNDelNUZUVrUWFVUVlzUGpXRVdDNVVsYjFZb3F1dnVaRHJqdU5nczQwLUdJWEJYSTFweWw2YUt5ZUpCUGcydWFOUUpnWGt6OWc5bG5laHBwSUxjRDQ3dHdYbF9oS2FJZ9IBuAFBVV95cUxQYVBYYWdWY2pSWFY3c2VxSHUtUWV6LXpqT0FXYU9HSnBSNXNaZmxOWnViMVk2Ym9UeVUxSGJ2ZEsxamxnU3VNbVVGcEZwalAxUmlEQ0JBN3B1V3ludkYyREFmYnZ6MGdqWVdLWThLbTRSdjRGYkxobFFpbGQtcEEzMTJyaTRlMHh4MlRmekV5Nm5kN193eGxCV2ZETHNKaFhTNTlSVjMzQ2V0czJBWGM5SU1jXzlpWDZF?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjRXUG11T3RGblZjb3Bhc3lxN1g0OTZsUEYyd0lPeHE2SHFvYkwtWXRXZVRyS2dLamxOT01LSUtQbWdBbUo1T2YzelRYakxQTlJrSTJfOW5meS15MGFfeEprR2J4eFpaMl84SWVRR0luZF9xUDl4V0VoTjdGakZaVU54ZnZ1dHpEMTNtQk9wYWxVeUdld1HSAZsBQVVfeXFMTmt3VG1Gb1ZZUk5TZkRsLTh5VjVVcHVyMVZGaWdKcUdJWEp1el9RakpJVkVYLUJKX2hmV0F5dlY5NXdseWNZQlhXWEFtNV9Xck1kZnNfV2tvQmt0c0xyNDF2NE1UTkliVGNGTnB3aE8zV3YtT0xUUWx5S1FsMjU0LXpCMURxRTNkVDFTVk9XVVpWbXNvWWZJQ1h2UE0?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQTJnZFJlTWJ3NEsyUU1hajJFNDhDeHRHRXNjMmswbjRpVHJaN3AwV09IandzVW9CT1NOcmZMRTY5S09XYmxIYnNBdjVaWXB3LWw5bFJ5XzR4WnREM0plQkxuNDhrLXN4blg4OFMxNV80a2E1NXluTkxPNDY3aENYVmRtY2xpejZIVS1pR2p1QWvSAZYBQVVfeXFMTUR4cmVXWXVpOUxaenRtZHNkTDQzSXRUZWRxQU5IV2NHSFRxdGtkSW1ubkZSTUVFemctMGd3SkNtZmxqY0xJOHN4WlVPZ3hyNERDVDl3ai1NcUEzdXN2MHUxd2QzX3pVeGdrMkhyS3JzSUQxWExtVWt1RGtyLWR5UVd6N3RKU0hoeWNRT21VS1FCa2NDQWdR?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0ZuVVJHNWgzdGhwazRjcFVFaTRuX0ZUZmFOdGRxMHF1ZGlZUG9iamRyMlNGSUpGMUpweVNkSWhvOW5UUzY3ZVdkVXRhYTRTTng2ODktbzZBczBxaDd1VWc5MVQ0UllrTHBydzRUMEhTWUdfYmk3WVU2ZXhPUU5BT1drRlJpdVprWGhaaHZNSmU1NlNuWThqRkFn0gGfAUFVX3lxTE84cXo0UkxTdDhqbFZyam9VZkFlQ2ZVZHRSc1VIbDYtb1ZTZmtlWjZoYTZkUXlVNWhiQi01Z1ZXOUY2SlRKYUwtZGdkQkkwSGtub0x5WHYyb2w4VVdKSWs3d1paOWE0S25HNzdtenRfbi1xU2swUjVGTTF2OWlfSUxSSjI5NEo4eTJBMFBEZTltT1Q3ZGlETnRyU1Ezdmk1QQ?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjNsYU5feUR0VHg3M2ZHV19yLXI4bC1CMVB6TVlLOTVyaTBBMk1uX3NVZmpkVmtqcHRKYkFSZ2hGOTlOR0dsSDk0a1FIeEd1NkpyOTBieUF3d2RVMm1CaU1Jc1dLN1JHVG9zeEJxOXJYUlQtNzM5OEZBUWlQMFRURzVsb1IxT0tVYVc0Uy1TX0NLV1hFMFdLUW9BWFBPT01ueGx5MW9yQ1VHOEc0dno4cXdZWDNPQXUwVFhLb0VJaDJSYTlkRjNFZFVycknSAdIBQVVfeXFMTWd5Sm1GTmdVMTAtc2RsUlIyRGhBOS1BSW9FX0R2RXUyendyZjdtai1RekVwS21pQmdYRTlpLW5WSWNaUDFHNDdTc2tuSTNPTzl5el85aVF2d0dTdjdRTDZ0SWdIUkdHakZIYTFaaU83SHFKc1BjR3JUWjRidXgya1RDSDRPTlBkVDRhbEQ1X05LTUJxOU5YMUtqdEladVRpUWp0VEFwMWk2S01mTHQ0UXkzN29RMk5rbUdRZ2ZuX09KXy1ROE9TVEI0RVJsR2FMbjZn?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmtHdkN1Q1pfelFIVkI4TUJobmpQSldLUnFEVGE0dlU0cG4zbWswQXEtdFRRME5RNTZsWFBJaVBPbzhLUDJtQ3BfWUVnYUFFMS1HWGZCVjhUUWlWdW5fNGpCR3lwNnMzMU1zSGhCZ1QycEtpeDl0YmprWDJPY0xkMVl2aWRmcXl0N1hhbFZ4ZkZoU0paTG9kSdIBngFBVV95cUxNMzJOamFoTnhhV3hLWUc0NlYyRjBJa3o4TUpQc2dxSm8tRGlSZDRpSW1WSTF0TjhnTnRYenNGNXlaR2pISklPRjJWT2RUNHAxOXpEOUpqZVYzZXI4NVl2SG5jc1hNQWNFZTRZcFNrMzg4QUZjVlEwZjB6MDI0bFcwdWo2TFdGLVM5NUt2aXYwV0lWeFBlYVpiTGZieU1VUQ?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1dkTU9jdWlyTWlRRVdMMlNVa0FtOEpETFJzeDk5cWdKeko5amRJS0FKRkhaMGFUVEc1LWs3ZkRSeTFCZEpNc0tlSEVTZDNDaXY2eDU3aUtrUmd3d0hOeXc2ME5jQUl4SUYyQTEwS0JBbjExd0ltMzF4RDRITGlKTlhrZk5pZDhmRXJUZzJFVk56eTDSAZgBQVVfeXFMTjBRaEdVZ1ZrOWVCbVlnZmttY2dJR2pJZHFlUDZOeU16c0dpODk2ZDY0QlRNWjRhYm1vdG9yRFVVOWo0akl4a1l3bHpjblVWRnVSUlA5YmpyWHdYZHJTVnJXeUUtREpUWnZ4MEc0YjMzM25BdmRDWU1SUDVxVWhIbHhNTDN1c2ppU1VGamRiZU5GTzdCM1BlUEM?oc=5"
+        },
+        {
+          "outlet": "NDTV India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmFiTjVKdDBqLTBEcHVwVDF4YXdXRG80ZzFGdi1ITmlRQU81SmRWY0ludDcwNWxKekJRVjhLUTk5cjNha05PUHlleDRZWFY4OFRjWmFxNk96ZjRnNTJCbXpXWFoyQ1JhZXNFZVN1VDUwMUloQlkyZ1g1cXFScGs2MzlVc1dBVmpQbTBld2wxZHEwa2pENDVQNGYwVFFsaXR3NWc5S2xUVk5UQWs0b2NJMUpJZ0IyZWtEUTFEYUhUdFhMSUNt?oc=5"
         },
         {
           "outlet": "Amar Ujala",
@@ -62,17 +94,55 @@
           "url": "https://www.amarujala.com/bihar/patna/explosion-in-patna-loud-blast-at-the-nritya-kala-mandir-premises-2027-01-02"
         },
         {
-          "outlet": "NDTV India",
+          "outlet": "Prabhat Khabar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmFiTjVKdDBqLTBEcHVwVDF4YXdXRG80ZzFGdi1ITmlRQU81SmRWY0ludDcwNWxKekJRVjhLUTk5cjNha05PUHlleDRZWFY4OFRjWmFxNk96ZjRnNTJCbXpXWFoyQ1JhZXNFZVN1VDUwMUloQlkyZ1g1cXFScGs2MzlVc1dBVmpQbTBld2wxZHEwa2pENDVQNGYwVFFsaXR3NWc5S2xUVk5UQWs0b2NJMUpJZ0IyZWtEUTFEYUhUdFhMSUNt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1J0Skx1ckFibE9xN2JfM19LNDNhMl8tbnNuM0thVWVqdjBoM1dmZkI0UkxOc1BfV2FMR0ZmcUJhV3gzMElRaWRNa2lPUlhEb0FiVTVCYXE0czJWZHN4bHVkUXNKMWdIZ0taZlFmODBGcWpDbEE5V3dVZkRpbWVoaWs2ajVkcVcyZUZlRmdSb9IBlAFBVV95cUxPZVBJVnhLTFVwR19DTHY5LWlFZFNiX2V0djdBS2NZWjJLdHVnN3RuYXk0Wmt4cXpZRzdUX0VmRHdnUU9adkVaZmpCOFpNYnZ1LVJ0dmtlOG0xRXlhRkRqb3RmLW9INUJYUkcyQS1WajAydlZPUFhNTXlNZjJZY0RGTVYtY2ZybW9OOXp4cmtXUWNPb3Fo?oc=5"
+        },
+        {
+          "outlet": "Amar Ujala",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXBCRTNtUVplRVFNMDQxam55NGRGTGFMM2xPbEdobWN5U3UzMWlTM1ZBWG9MY2ZZSjBBUnhUeUJGNHRmR2lGSXhodkZrUGcxNGgwWkkwR29XS3Y3MmlpOU9DdDEyOWJDX0puOW1XZTRDNE1hVUJOOEVQeVVHTDRXb21QcHlkMFFhUmZFNW9qajNLa2lsNDRsOWVfclJ2OFBTRUZrbk4xUlBGYmo1S1Naa1RSTdIBuAFBVV95cUxOUkV1dW9ieVNOOUk4V2xGTkNGck96czlvS0pWRmdoUXlUOXp1N0dqZmt1Z1hnUUI2SzloektiQ3NkaEljbzZUZWUyeGVVeENzeUlhdE5xUkE2ckF6WEhGVkxJYnZ5RG5xSGxRVExsbFg4OGJqNjhZNFNvZjJTN3ZyLXlER2hKZ0VfTnFBQUo3WW1hVjdBN3hsaE1zWldXaWZzY2htSTlLQkNQR01lY0pIbVA5T0wxdWQ1?oc=5"
+        },
+        {
+          "outlet": "Navbharat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMm16eTBmNG1DTWdRRTNJRmpnYUNvcTNMWjRpbjN5dnVjR3ZSbFo0aTBwSzBRWnc2cWJ5WWpUanpZRU1DZGMxbzU3dkZUYkRXR28yUU9tNWlqRWE2d1gtZDFOYVkyRk1UeS1sMklrem4xa1A4dFV3NjdTQmtCTlhGWEFLY2Vkb1V4Znc0M0dEUlNaTFZiOWNKYm96LWVEZmpneFBMa2FEb2VLcnlCWGFjRk5TUVBUNWRfRFB6R3VPOHc5MU5GcEhFUnFaVUNpcW9hWUM5dHdvVk9LcG54SmNYQkdqS29hTzFQM0dsLWxXeFpWTDNUMTZNSg?oc=5"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "latest_published_ist": "2027-01-02 12:34 IST",
-      "brief": "पटना में धमाका: नृत्य कला मंदिर परिसर में जोरदार आवाज, तीन लोग गंभीर रूप से झुलसे; तीसरी मंजिल के शीशे टूटे। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Amar Ujala और Prabhat Khabar शामिल हैं।",
+      "latest_published_ist": "2027-01-02 13:00 IST",
+      "brief": "पटना में धमाका: नृत्य कला मंदिर परिसर में जोरदार आवाज, तीन लोग गंभीर रूप से झुलसे; तीसरी मंजिल के शीशे टूटे। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Prabhat Khabar और NDTV India शामिल हैं।",
       "image": "images/amar-ujala.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "43-ips-news18-hindi",
+      "headline": "बिहार: 43 IPS ट्रांसफर में गजब का संयोग, पटना से 'कार्तिकेय' गए, पर 'कार्तिकेयन' आए; दिलचस्प है कार्तिकेयन ... - News18 Hindi",
+      "summary": "",
+      "date": "2027-01-02",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdnZTZVd5UmJmR0hjdDdlaUZKUWdOXzVfM0pUYXpxV1FnWi1vTDJVczlEc0E5cDNWMWd4Vy05d3lGUm9YM2RLV0xpUWN3c3NuWkZTTHMzbzBRUjRlNGFkY2R1QzJKdDNYUXo2bVdVVmhxaWFtTTN0eXd4UHBkZzNrbmw4NnZ3WWVvV3k1ZUIzVkEzeC16M2VVOHV2elVId1hKOW13WEtFSDl3R0dyS3BKNDRTZ2ZXaTJOQWI5V2RpbzBYRVNvUmx2Tmh2VTF1blZuWXpCX2J3bW50MGVPaHM00gHkAUFVX3lxTFBaN0VreFVyWkhZTGNlUEprZjVkOENoeWdUOTQ0MFhGSVpISXpfNkpRdmxrNnJ0SWNndktMWmNmcmJudWFlcl9ONlhWOGdxYmc0QXhJVDI0a2c0V1E5TnFOVVNTNU13OGxaNGpkSnNDSEZkY3BXRFhqTGlyTWVpQkd6Q0sxa3YzM3V6d19mU21IQUF3bDA2ZW1zV1NGSlFvdVdWRDBqbGNLNERQS2FMVkFEblQ0VVNNZi1FazJEN1R3aVV4c2NSamJuR1hJRmluenhLQVFRQVhJTVdqT2EzMDBTUUI5Sg?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEtEc1gzVFpiZ0pseXVjWXNaeF9qT2xfamZ2TlVndUNNcnhNWmN5anlzemtSaEFwa2o5Z0Q0SFNiVUNJMGdiWWg2U1JJNW9PZzN6VHJOLUx1X3VfX3M4MnZLeXRYNVVUUjJwWkhsVmVzUDFCYWNqYkZzWWZFQUkzUXRFbndVR1RSc2pvQThYaGNqOXJfb3FUdjh6elgyXzRIUEF5eDNwaTQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-02 12:38 IST",
+      "brief": "बिहार: 43 IPS ट्रांसफर में गजब का संयोग, पटना से 'कार्तिकेय' गए, पर 'कार्तिकेयन' आए; दिलचस्प है कार्तिकेयन ... - News18 Hindi। इसे News18 Hindi और Jagran ने रिपोर्ट किया है।",
+      "image": "images/43-ips-news18-hindi.jpg",
       "image_kind": "photo"
     },
     {
@@ -87,7 +157,7 @@
         {
           "outlet": "Education Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdU0xdG9BZG1JSERCV3ZyaVhHcHI3WXBIa0FYcWNHQnlrMHh5NzVBZHpUWFZmdk9VRi1nVG1OOTJfMVlVV1hhTlMxQUIwd3ItZVRCM2dhY2dUdDA4Z0w4akZTcmhjckh0S2F3dGZGNXAxYWM1UzF6UmxsLW5jMmRVS0YybVNjNVkyOTNkVzIya1FvcWNkLUJFS2JvS2cxb2N0M19nc2pVcmM0SGdsN05wRDRlR2IzLW9YYV9kZDR6UnNkaTU2c3VoRnZYSV9IXzVlanZ1UkQyanFPa1N3UnpKUUp3SEdiMTVQY3g2cXJZZ9IB9AFBVV95cUxOc2xWeEdsa0JqY0k0UF9Nd190OEEwYllKQTJuM1ZFSUQ1azdQcU1NSDlvY2lBdU51S2hpQm1CN0k5VWlmWVlXUTJySEh2alJQV09ONENROU5TOEZQcmd1SUI5T1JMLUc2c3BudWd3Sl9xbWdJQnlselR4RWVCZTFnRDVGc1psN3J4aXBNMlhkN2RET08yejVpWm9nMzlOUHhWWTlrT1BnZ0hRd1lhRmNxa2NsR2hmWXY3c2w3M1FEakZYTmhXaDdjdXNzT0ZocjlLZVZ4WEJVcm01M2pBenBqVXFHTmR1cElyU3N6ekhjaS02M3p4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0NMd2tlRjV6WE0xR2djNUhEM1g2ZTVDbXlwSjZKX0RoNGtib2RsWk5IN2FPOEFQVlpWS0hUYU80bHQ5TE5jNVFSRmd2dEdzSkx1MHNWNUFDZEdCXy1KTHlRS0VvQ2FmTmItanVGcEFjVm1ReC1mWjlxNzVveDU4N1lzd2xSRm9SVk0wZXRObXZyZDRWQWxza3B4WllnNWhwVU5aT1FtSi1nYXRyS0owaE9GR2tuOFRDMC1RcGpZb0hzUWVnVjUzdElsbDYzaTBQb3dBZkxIQnE5R2s2UVotckw5dXJfRnFCVExEaG9xQdIB9AFBVV95cUxOc2xWeEdsa0JqY0k0UF9Nd190OEEwYllKQTJuM1ZFSUQ1azdQcU1NSDlvY2lBdU51S2hpQm1CN0k5VWlmWVlXUTJySEh2alJQV09ONENROU5TOEZQcmd1SUI5T1JMLUc2c3BudWd3Sl9xbWdJQnlselR4RWVCZTFnRDVGc1psN3J4aXBNMlhkN2RET08yejVpWm9nMzlOUHhWWTlrT1BnZ0hRd1lhRmNxa2NsR2hmWXY3c2w3M1FEakZYTmhXaDdjdXNzT0ZocjlLZVZ4WEJVcm01M2pBenBqVXFHTmR1cElyU3N6ekhjaS02M3p4?oc=5"
         },
         {
           "outlet": "The Indian Express",
@@ -132,7 +202,7 @@
         {
           "outlet": "Education Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPalZlTFVkekZYeXoteXc2djA3YWlOMVRHM2tqZnlwQ0xqWW85eFdVTjMzM00weDJGSTV5QzMxV21kV3doZGlMZVJDa1BNSzB2S3ItSS1RbDRINjFtZ1FaLTBVVlhjZFU0c2s5LURxYnNqUEhSVlJyMmFKMlVGYjdicVpUU0RJN25vY1dpOVFScGNZd0YwODFtT25KZngwRzhXZXRkV2xSLVNhamVHTzlOZWlRZE0tREItVXlDX3Izb2JKT0Y5a3h1UmtxOUk5dzNPSDk4NmVycGhMUzZNVTJSZHRvTkvSAeoBQVVfeXFMTlNSeDJMS1BLRjJ2dENvbVUyUXFWNmViTDFjSXlIc2hQM1VNWEloZF9QeU5uVnNyWGRBc19BS3ZjWkxVZ0tISlI0T2l6TURDSjlVQTJHODJBeTY3N1hWV1dETkJtYUg3UGhKdEI2MklSQTZFenBma1hXQ1NhQ2wydEZfVG8tcFBKNXpFeW9vZkVGd3F4LVhsNFNyQ2xMalhJdWZyelF4WDdiMzh4dUR3Q0lvemhwaURUWE5iZnQwVVhDVF9WZkNtU1Q0eTZmRnd6RHM4czVpNTZXNjE3aV9KdEtMR2RsSTh3MndR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeTdKYnRfOXU1WS03MVI2X1dfOFBHUmpfcjV4OUlGQzdCSzlaenpOSjlSanBpNjltQU5RMFhqeW1IU1l5TTlaaE9RWkViZFB0MGk0cGhubno5Q1d1N0d4MEFxUS1FUDlvbGpEdmVmWmROS0xXaVZkMXUwUkZPYnZuZTk1VUZUTUxFNHRWaUxVeko3STBiVHpwS2hGaDNjc3k5WmY2WVJ4aTRESWZhOXdUMWJlR2pNX2hRRmc4cmlEbW05LVlPdVp2TEEyYVZxakdSYzBUODJuMEZfM3ZOUGpPVUpzazTSAeoBQVVfeXFMTlNSeDJMS1BLRjJ2dENvbVUyUXFWNmViTDFjSXlIc2hQM1VNWEloZF9QeU5uVnNyWGRBc19BS3ZjWkxVZ0tISlI0T2l6TURDSjlVQTJHODJBeTY3N1hWV1dETkJtYUg3UGhKdEI2MklSQTZFenBma1hXQ1NhQ2wydEZfVG8tcFBKNXpFeW9vZkVGd3F4LVhsNFNyQ2xMalhJdWZyelF4WDdiMzh4dUR3Q0lvemhwaURUWE5iZnQwVVhDVF9WZkNtU1Q0eTZmRnd6RHM4czVpNTZXNjE3aV9KdEtMR2RsSTh3MndR?oc=5"
         },
         {
           "outlet": "AglaSem News",
@@ -178,21 +248,21 @@
       ],
       "sources": [
         {
-          "outlet": "Dainik Bhaskar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX2lyNzRfOEJVOFlPcDFaYjVKdzhteExBb3VHREhBcE5kRXFjS29Kc0Rmend5aF9RQjBKbEI0Z0xPV2lCZ1lIYkpaOTE0eXhub1FsUmN0NXhvazk2ZDNzaks0aWdyNzFRT294NF9NQUJ3eFdmRGIzZzZ0Y0hmN0RwazUxMDZraFNYZGVCR2hYTDBsZ2pkVGtOU1RaR08zdG9mZllSaE1wMExRTVI3a1VqZThLcXJjbFMzelVTZ1VyR0V0VFZRWHU0NEd0TTV4ZndXVjM0bUdwNHhtQdIB3wFBVV95cUxQWnBCOENma0FVdS00azdUbS1TNnZHSmVBUUZrcXFKYW9PT3RMN2FhSHZQWG9QODhKaVp6U0pfT2UyQ0tmSmp1ZWVQczhIZF9DQ3hWb2RuYkZuYl9SajhiNDROMGRJRHNHcDBQRXBZWk9udnIxeVhHc0thV2hUdUl3eGRkbHAtMjRmTXZvNTIzcFFMTk43SmZocXE3UUd1UkJiVGpZLWJ1ajNXXzRxY04zeW5PQVRHUE5mclZqa3pzOTFJM29KdzBMOEdVbkQ0cjhGUFFacUo0SFBVcFgtOEpJ?oc=5"
-        },
-        {
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGhJX2h4SnBQMjg5MTBKbnZ6VUJyektiTTJWNWFfdDlSTC0zQzZ2Uy1uS1FyempsT3plX0NjRUxGUlNueDZSREVGZjNoMWR5aWFQQ3lzaVBaMU9vT3k2akthTHBFQXNyUGlCbnVWVXMyeE9Ud3g4dXRURmd0bTVkMzczX2JaVVVnQ25nTlVhMUpJeS15UktHTHNfMlBFOW9BdGFkZw?oc=5"
+        },
+        {
+          "outlet": "Dainik Bhaskar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX2lyNzRfOEJVOFlPcDFaYjVKdzhteExBb3VHREhBcE5kRXFjS29Kc0Rmend5aF9RQjBKbEI0Z0xPV2lCZ1lIYkpaOTE0eXhub1FsUmN0NXhvazk2ZDNzaks0aWdyNzFRT294NF9NQUJ3eFdmRGIzZzZ0Y0hmN0RwazUxMDZraFNYZGVCR2hYTDBsZ2pkVGtOU1RaR08zdG9mZllSaE1wMExRTVI3a1VqZThLcXJjbFMzelVTZ1VyR0V0VFZRWHU0NEd0TTV4ZndXVjM0bUdwNHhtQdIB3wFBVV95cUxQWnBCOENma0FVdS00azdUbS1TNnZHSmVBUUZrcXFKYW9PT3RMN2FhSHZQWG9QODhKaVp6U0pfT2UyQ0tmSmp1ZWVQczhIZF9DQ3hWb2RuYkZuYl9SajhiNDROMGRJRHNHcDBQRXBZWk9udnIxeVhHc0thV2hUdUl3eGRkbHAtMjRmTXZvNTIzcFFMTk43SmZocXE3UUd1UkJiVGpZLWJ1ajNXXzRxY04zeW5PQVRHUE5mclZqa3pzOTFJM29KdzBMOEdVbkQ0cjhGUFFacUo0SFBVcFgtOEpJ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2027-01-02 10:45 IST",
-      "brief": "पटना में डायल 112 टीम पर पथराव, महिला आरक्षी घायल: आंख के ऊपर 3 टांके लगे, चार नामजद पर FIR; विवाद सुलझाने ... अपराध से जुड़ी ख़बर। इसे Dainik Bhaskar और Jagran ने रिपोर्ट किया है।",
+      "brief": "पटना में डायल 112 टीम पर पथराव, महिला आरक्षी घायल: आंख के ऊपर 3 टांके लगे, चार नामजद पर FIR; विवाद सुलझाने ... अपराध से जुड़ी ख़बर। इसे Jagran और Dainik Bhaskar ने रिपोर्ट किया है।",
       "image": "images/112-3-fir-dainik-bhaskar.jpg",
       "image_kind": "photo"
     },
@@ -206,21 +276,26 @@
       ],
       "sources": [
         {
+          "outlet": "The Times of India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcHJwalRCbEYxN0pOZ3Q5blhpRUVUZklnVVRSVVlvMko1Mi1DVWs1QUJBbFpON21EeGtFd1BEblJJek13YUM2LUQyYlZOSkFNOUYxY2FHLWw2Y1owZGstM2FKbXA2dmJ2RUFVZzBKaUlpVjhrWXBfdUs1ZHhMQ09JVktIVWU5aTNnWGdCSjJ3bGJvMFU5TzhUazdlcjMzQ0hOcDV5bXBlMnNhTm90XzlKMEhjY1k2OXQwVk5QV240cTZFSFV3NkJjY1FsaHd6UWdSWUExcDdPbV9uMUxZQ2RnTXJjMDhoZTVFNVRYY1pfSEdUQkhWMnlVRE9odWx4d08xcHVreUQ1OEFzN2VVeWktd0tfOFc4UzF5QnhZM0h0dDRSblA5ZGV3Qktma2F6TFdpT2l0bEEyQ0Y4dE9CMUZwQnlTejFGX3QwUXfSAc8CQVVfeXFMUHlTazNvM0lKV0tOSTFyODMwSzlYYjB5eGsyYXg1RW5ObFRkVWVPanNrNGRDMjZHV0l3emw4R3kxaGl6MnBTZUtWMExXMWRxZG5Jc2J0TWNUbHZJLVp2bmItUmMyWEJqOHJxYVRrZHNpbjJobTNGWU5fejJzdzAyUlZBSnNVcWt3dFVrcEFKZ2FWQjhtWWR3VHoxTEdTc1d6RUk2RmhkdVFxTmg2cXVhd0t6WVJvcmRIMVJyWEcza1l5M0JLenpYellERkQxbHhOalZfOXFKUjN3dmRJY3hhWDlfVzZocUlaVWFvZ1RKMHpYcVV1Q1ZKbk9HdExzMmVic1lNU0hOTlRPRmNSWm5DWUd0cVFNdEF3RldDcEhGc2xlM3Nzb0p1MHlhcFJNc1NSRmxpTEhCamhxNl8tS1ZpVThrbzZkazQ2SmVJOXVlanc?oc=5"
+        },
+        {
           "outlet": "News18",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSDh3Q0d1ZFFZUHZPOFlqTzJ1cnNUUUpWTnpTRTVWLS1PLWtlVndPVG0yck9qNHBZbTZFb2M1MjVicHE5VGVZZ3dWMDZUVkF0dG1pZ21kN29hR2JVb01HXzB2VTRlaXpkNVo4dUxrWm83RXhrNDJua3RGT1diaTB4Ty1SN3J0eUNUaFk1WG9GUlpxMmV3MmY3WnMxaEpNU29vMElUa005WmhwbENDSWFVTzY0QVNRSHFBQmlCOElpSXpiMzBZSXhmU2lKb1F6d3dWeEQySHdrMkR3OUdZV1FaR0JtY9IB6AFBVV95cUxNdjlkcDdSRWJVNjIyZzlUd0dDWHZocEVQR0ZiZS16NWdZenQzdWN1Z0ZhdTFGQkNnMmFKalpqQkN6N3lsOHUxM0dLTC1LV25YZDViNDNkcnhVeEJxZVVXakFMS25vMGdWblZIaXF1T0RqWWtJOVVWYnlkeHpxeWJyVi1NSGxydENaMWZOWU5QMWF3cnMyakVFUHFWTDk5R0NrUDhGc1lPcFBVNU1fdnZjbU9sS1h4UU5nc1VVMk1rMVZPZVpCaWdPQjRPSUJSSHhQY2w4Y2tXd2t1U0JqaS1YWnpqZmlzbkox?oc=5"
         },
         {
-          "outlet": "The Times of India",
+          "outlet": "India Today",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcHJwalRCbEYxN0pOZ3Q5blhpRUVUZklnVVRSVVlvMko1Mi1DVWs1QUJBbFpON21EeGtFd1BEblJJek13YUM2LUQyYlZOSkFNOUYxY2FHLWw2Y1owZGstM2FKbXA2dmJ2RUFVZzBKaUlpVjhrWXBfdUs1ZHhMQ09JVktIVWU5aTNnWGdCSjJ3bGJvMFU5TzhUazdlcjMzQ0hOcDV5bXBlMnNhTm90XzlKMEhjY1k2OXQwVk5QV240cTZFSFV3NkJjY1FsaHd6UWdSWUExcDdPbV9uMUxZQ2RnTXJjMDhoZTVFNVRYY1pfSEdUQkhWMnlVRE9odWx4d08xcHVreUQ1OEFzN2VVeWktd0tfOFc4UzF5QnhZM0h0dDRSblA5ZGV3Qktma2F6TFdpT2l0bEEyQ0Y4dE9CMUZwQnlTejFGX3QwUXfSAc8CQVVfeXFMUHlTazNvM0lKV0tOSTFyODMwSzlYYjB5eGsyYXg1RW5ObFRkVWVPanNrNGRDMjZHV0l3emw4R3kxaGl6MnBTZUtWMExXMWRxZG5Jc2J0TWNUbHZJLVp2bmItUmMyWEJqOHJxYVRrZHNpbjJobTNGWU5fejJzdzAyUlZBSnNVcWt3dFVrcEFKZ2FWQjhtWWR3VHoxTEdTc1d6RUk2RmhkdVFxTmg2cXVhd0t6WVJvcmRIMVJyWEcza1l5M0JLenpYellERkQxbHhOalZfOXFKUjN3dmRJY3hhWDlfVzZocUlaVWFvZ1RKMHpYcVV1Q1ZKbk9HdExzMmVic1lNU0hOTlRPRmNSWm5DWUd0cVFNdEF3RldDcEhGc2xlM3Nzb0p1MHlhcFJNc1NSRmxpTEhCamhxNl8tS1ZpVThrbzZkazQ2SmVJOXVlanc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQWtLdC05SVVNVTRGT2JpMnh6TEFDRHA2am40M3BkeUpGeDJDUnBUajFlSy1tS2N2cWtEY1JVVURVYTNRWjFWMGtONThuMWJWWFBlRk5UZjM5RjM5aHBIWWkxNnQ1TEFZa0RtX09Lb0RPNDVBN3FtOWtZU3dHQUpVNHIyZUVTX0loekhaVjM2c2NJM2I1NllSdnowMXRaSlVFVzd1akZzSTZtZEdZeWxZbEFIZHR2ZzlDWUZUR1c5MFlWVWpPa0FzYlRqSDRuQW9QdktYQWVnRFZTenVJQUtfN3JRYnN1b1VTOGdRLTlpSdIB9AFBVV95cUxQd1FzUlJuZDlhYTNJQWpKakMySzhuSlNlenJCeGc5bVhFLXpaTnU1dEp5R0FIRTFuVXVWb0I1THZEcTI5Unh3WHV1RGRJZXZqY19nbEFFWUt5NzRPazQ2YWNwdGg5dzRDNlZLZVVycUNkNGlrd1hnd0p5MjZrYXpxNkNiRVpWV29nSGNmdElHNXQ0ZHJoWTRsOE9YT2pmV3dINDR4SlFJRnlBWUhCNWpJcmdsQ29WNjdrdW5LN0o0UTFYbGNkWFRZSVZDc1JfYjhxUE5EdXhTb2pCaDJ2SWk3ZnhCYklJUTUzRGNQbFRWT3ctbFRL?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-02 10:32 IST",
-      "brief": "Bihar men harass female Turkish ice cream seller at Sonpur Mela, Turkish creators recreate viral videos. Covered by News18 and The Times of India.",
+      "brief": "Bihar men harass female Turkish ice cream seller at Sonpur Mela, Turkish creators recreate viral videos. Covered by 3 outlets, including The Times of India and News18.",
       "image": "images/bihar-men-harass-female-turkish-ice-cream-seller-at-sonpur-m.jpg",
       "image_kind": "photo"
     },
@@ -259,7 +334,6 @@
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-02 09:31 IST",
       "brief": "बिहार: भोजपुर में पुलिस की पिस्टल छीनकर भागने लगा कुख्यात राजा यादव, गोली लगने से घायल। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें AajTak और ETV Bharat शामिल हैं।",
-      "image_credit": "Amar Ujala",
       "image": "images/amar-ujala-dc4cd9.jpg",
       "image_kind": "photo"
     },
@@ -504,21 +578,21 @@
       ],
       "sources": [
         {
-          "outlet": "Jagran",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGlwdDZFakJlYVZhMEY1bUU1N1VpT2NTNlpCdmduc185YUktdEROS0tSYWVTdTRZTURfakNwWDl6TUFRZk5oWnpKRU00a3hSQ1BfcEdLVlZKdDUyTzlxeXNtRmo3cXFWeGpraDgwVjRFSmN6dWRJOURUNUt5SUxwcGVfbHdnOVBSblYxSngwZk1wdzMtYXNSUzBpZzVyVDJ2ZDE2NDRUSlFnZTlQZk1qUW0zYWx0RU1WMjF3MXJ2VQ?oc=5"
-        },
-        {
           "outlet": "AajTak",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSWwybkJXTnJmUy03WUs5RXZ1VGxjQ0hGTThmRGNxUnhfWnJUMWRMUUczWUdYdW52RjVUeFpLVUpfbEt2YnFXRFljS3VmNThubmlwS0lpa3dOZlJtWGZ6Y3pDVHdsMDM1cF9CSEoyUXYyQmN4ak5tQlpfdVRUT3h6NjVxdFNCdExoTmpORnpsZjdZTzJpT0tuaGNraVl1cHJoc1h0TkZBSjdGT3JMNllseGF3TjhTTlI1ZHJwaFowejlua0xKNHBodS1FSkfSAdIBQVVfeXFMTjRBRXg2T3Zlc0FkRlVDNE1rWm8zZjM5UHZ2dWozYXNFRzNGSDJMMTkySmZQbnNrNFpEZVJtdkZnRmo2QnJlelgtaGM3QlphQ1NoTHVUTjhZTjdWZVZ2eVV5V1Q0SndxX3BpRi1JUlpybFdNUUVQcVFLTU50dXFnWm40eFhEbTFtZ0NLbDRUTHFXZWtNT2FOQ0MySFV0ZXRUdjF1MVRXcjVVY2UyX01qUUJJQUlHVWxHZFA3cjZWdEdIU1JmUVRHUGNqZXNPUXNyRE53?oc=5"
+        },
+        {
+          "outlet": "Jagran",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGlwdDZFakJlYVZhMEY1bUU1N1VpT2NTNlpCdmduc185YUktdEROS0tSYWVTdTRZTURfakNwWDl6TUFRZk5oWnpKRU00a3hSQ1BfcEdLVlZKdDUyTzlxeXNtRmo3cXFWeGpraDgwVjRFSmN6dWRJOURUNUt5SUxwcGVfbHdnOVBSblYxSngwZk1wdzMtYXNSUzBpZzVyVDJ2ZDE2NDRUSlFnZTlQZk1qUW0zYWx0RU1WMjF3MXJ2VQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "latest_published_ist": "2027-01-01 21:32 IST",
-      "brief": "1.90 लाख कैश, 4 करोड़ की जमीन और राइफल-रिवॉल्वर... बिहार CM सम्राट चौधरी की संपत्ति का पूरा ब्योरा। इसे Jagran और AajTak ने रिपोर्ट किया है।",
+      "brief": "1.90 लाख कैश, 4 करोड़ की जमीन और राइफल-रिवॉल्वर... बिहार CM सम्राट चौधरी की संपत्ति का पूरा ब्योरा। इसे AajTak और Jagran ने रिपोर्ट किया है।",
       "image": "images/1-90-4-cm-aajtak.jpg",
       "image_kind": "photo"
     },
@@ -552,100 +626,17 @@
           "url": "https://www.amarujala.com/bihar/munger/bihar-news-earthquake-tremors-panic-people-rush-outside-shiv-charcha-women-in-jamui-news-munger-news-c-1-1-noi1245-5093903-2027-01-01"
         },
         {
-          "outlet": "ABP Live",
-          "type": "news",
-          "url": "https://www.abplive.com/states/bihar/earth-quake-in-bihar-on-first-day-of-new-year-munger-lakhisarai-jamui-3234520"
-        },
-        {
-          "outlet": "ABP Live",
-          "type": "news",
-          "url": "https://www.abplive.com/states/bihar/bihar-earthquake-lakhisarai-3-7-magnitude-on-new-year-natural-disaster-3234508"
-        },
-        {
           "outlet": "Amar Ujala",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaF9GUEZiaEtidmptUHNMRGV3cVotckYyNkRfSVJ5RE8yS3ZGTWc4OVdFSVR3NjlsVkpyZXRHcGtXcW04VzF3UzZKaWd4cDlybzNYS01YVi1yVm5IMElXTjBfRDBfNk1rcExiLWZrUGpYdHJzdFdTcmRjOWdEOUx0RWJfMEVHZjlURkx5eXlyTFE2amVWZGZBZVFEM0RlME8yQXIwUkFzTnlVWHhWNXFDTF9fT01tSzN1YWxwWE56aEhHNlA2X3c3NjNkVFZIWk1NSG9RQ0xROFdWWF9KOFZhZU5TMUJ4dU9PeUxZYzNxR0kyWGJTUXBHcmo2R19JM1pHR3fSAYcCQVVfeXFMTXNqR19vaVgzeUJLS2gwSTB0STRBT3NmVkM1S2Q4ME1sb3NaMG1FNnNqSFFUNTdBODlDdnJHRWE4eENOUnlGdzRCQnJIQkE1akQwa1VqcWRVWG05aEFHRktKVjkxV2NuN1hkSWxlQzhNNGtHOFR2ajRLOU1lb2IxcXk1ZWNlWHZVeUFGYXFPNWdRR09SNlQ0dl9GX1lkcnFWN05Oc0NqblVfQVpkNDNjeHFROXloczVFRFZFU2VMa1Q1UDhhY1MwNTN0SnFpcGd4cEZOdEJfZnpsZHFxbWJUaFoxbW1qNE1JdVI3UlAxRzE4dmpmRzE5ckM4RUZMSVY0bWNnYmN1MEU?oc=5"
-        },
-        {
-          "outlet": "ETV Bharat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQjRZM1lqajdwSTdKVm9lRGR5SGFRYzA5QTFXWjBjdHUtS0hnUUpyUExhVWVUY3BpWTFfbjNNY0lMT3loV2RaTU1WZkhkcjFfSUdUakxKQ1NLcGllbkY0cFBfYklMM01Uc1dPWUI5am9xdDk4RXBvN0Q3cWFsbE5ETWplVnFKQUFILWVmeC1FTWZVY2d4RkpsM0JNUUlvaXAydXFV0gGoAUFVX3lxTE4ybVVkTDhPMm5iM0lOXzEwajdfWDlCN1J4QWlWc1hpeW5kSER6VlJiSy10S0xJeTNUTkUxWGtyTzJQVHNrdVBtUy1ZVnZXampNbTVRT0czbmNZUkk4NzQtTFRmVlVZOGRsZ0xIVUlWU3lnMVpWS1JmTEVIY2x1dGhOMk5PdEI0Z2NFX3dCZGZkUGtwNjZsN3BkQkM1aEwxZ1pkTjJfUXBKZg?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-01 20:43 IST",
-      "brief": "बिहार में कांपी धरती: लखीसराय समेत कई जिलों में भूकंप के झटकों से दहशत, लोगों में मची अफरा-तफरी। इसे 5 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और ABP News शामिल हैं।",
+      "brief": "बिहार में कांपी धरती: लखीसराय समेत कई जिलों में भूकंप के झटकों से दहशत, लोगों में मची अफरा-तफरी। इसे 3 मीडिया संस्थानों ने कवर किया है, जिनमें Jagran और ABP News शामिल हैं।",
       "image": "images/amar-ujala-edf2df.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "bihar-to-introduce-vande-mataram-textbooks-for-students-from",
-      "headline": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness | India News - Hindustan Times",
-      "summary": "",
-      "date": "2027-01-01",
-      "topics": [
-        "education"
-      ],
-      "sources": [
-        {
-          "outlet": "Deccan Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUUgwT1E0bThSNTIwT0Q3NFNEXzBteVc4NzVRMEVvdkhaNUpjRkduWGFoQ1JvYnI5b01MMzZVQlVENy1rTERsRnpkUzNQbWY0NkcwbTI2MTBoTWV3TDB3aF9YNkpkbldqY3BmOGpzU1h6WEFpMmJNdGFBRmZqeVNTQWxFSUJDbVlKR01rU19LcjVCZ2tQYjdwUEFxTUNIeG1aNWMzMEt2TzJ5RmItdzRZMHZ2OWx6TGhGVm1hZUhYSDhwX0p4UXRkSFFOOFVPY3UwR0lSWmpmUTN0U0dmUVNn?oc=5"
-        },
-        {
-          "outlet": "Inshorts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSnF3dkRBSVJJWjNmM1BqNV9BanROQy1GR2h1QTVPdVNSWHNrZVFiQWFMWmdMVE5fbkdxTllGMWk5bGpibk9kYUF4MW1BMjRlT0hjR0F5d3pVTWRLWjIzX2RjZGdjbndWeDV5UkdmMEFUOTZfSDZEdFdsbmJJYUJtTlRSZ3N3YWhyZkhsS2hRWnoxSHU4NGt2VnQ3Y0tQMjR3Ny1MYTZOd9IBrAFBVV95cUxORE9VbVB5N1ByRENlU19uSWxCbUFzajhpT242dVdhVlV4WmJseGNweGZCT3BRUkJaWWVYdnFOc2lHWkxIdTBPN2tEUHVPM1hadF9KdmxTX3dHUkFlMVc3YlA4ZFpkdGxKZGt4aDktUEN6WDN6T2MwS19BdWM2YnlhcXh1b2cxOTJuaXJIN1FWOVhOQ0hsR1JfLWx1WDVTYjBpT0hOZ3pwME9iaXhE?oc=5"
-        },
-        {
-          "outlet": "The Week",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ25uM25rS3dFSTdMdGRRVEx2RkdFRXFZcnFZSFpJenRnMDU3bWg5VTIzMDZ2eGtLWXBBY1ZwR2RtQ3VwX0Uyc1E1cld2dXZIT2pkaDVpR2RVYWVSVmF2bmxVYWxVYnlieEFKRVBsYmJIVFhmeWtOR2ZFWFU5SUYxVk5uQzlPVXhkbWlvNi1vOHZkc2ZieTE2LXl3eTI1TjgyTnFyM0t3OE5zRUJvd2hNZjQwazZuQVJRUU80R3JRekFBOUNHVU1VV0RHNWE4VDRzalp3SHVOMVVkUHM2WElxcXIwQVc4MTQtanhsSTlSZ9IB9AFBVV95cUxOTGNETS01VTY4bTg4Qkp0WFJzRU53cnZfRmVBTjZQOFg1UFBLT1Nyczc0ZnNEMy1KOXlMSXNRZTFIUE9qUzlNNmZld0ZWVzc5RkF2R3RRTE1sZTM0WTl2UnhEbU5LWC1HS24wYm5UQ3JIbk80NktpNVQ3U0huRGREd0s5ZmdEUS11NzBaRDkwaTcycGM1Nm9IYzBtM3puRHN1RDlTMTBTSGpuQ0tqR09PcU9hczRBRDNnS2dxUkNxbDdqVldaNmo1Nkpyd3ZtQzlSUTJmalVaZjk0Y0ZvWmpjRUVBMXJrNTg0RmVuM1ozR2NiTVNz?oc=5"
-        },
-        {
-          "outlet": "CNBC TV18",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOWVvbktpSlhTUjk4X2NrTVhlOXlXZ2o2d3kyaHlTNC1USzNJQzlrWmRrckRTVTJmNFg4Z3hIVUZFMFJ3VmV3YW13NHN5NWk2cnF6NU9Qa05HN210LTN6c0k3ZXFKWHZ1ZWNYMGZSZGNTNjJ1YWpHcjFCODlqSU54QXF4VFdFRDFQTi1NTVQtQkZHMVM4eVE2dkotdk5RZWt4cHlxYWxBUUctT0lEdXZQa29JWFV3ZTBDTlFyMWhMMkZDOTYwQVZN0gHMAUFVX3lxTE9hZFZVQ25TcEg2NnRlM3JPd3lUVlh6QUFTZ2g3dTB5ejVielpWbXJib0pVR0JicERrTFpYVHJaVDl2eVBNYkJIU19oVG9OSEVsSmp0ZGJ4TGN2MG1DTDBrOF9FU3V2OFR1clpuUmxfTjYtcHE0eWVaSWhleG4tUlBMSThnVzJnQkhRM2k5WkdIZ3Z1MThPMHY1NnhHeGhlNkdGQ0kySG1GNEJ6QlY0WnpZcWxfeWlwTmRzYjM5R1F6aE9OSHVlNlNIN2pkSA?oc=5"
-        },
-        {
-          "outlet": "The Siasat Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOU51S2ZmT0pDcFJmWV9LRTZRUUtEV19oUlAyUHVYU2xTQXQwWG1aaW5NckF4ajZWcG5pb3NsdG1HcTBIS29lSUN4VVpIYmFIY1lsSXl4cFY1QmdGUXdkODlRcWpvcnVvM2lubXl2WHBIZGMzNlZ2WEk5dURGc1gyTzVkTDBLSHVOdUlOcU5RS0Q?oc=5"
-        },
-        {
-          "outlet": "Moneycontrol.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTHcyVVBmdGFZUk9UUEtpYmtYMWlrUEp0czItQlpCUlY2dFZqSE16dVJBTnJjWGk5SktMYmVyNW5UYmdUWG84Sy1ob2s2ZDRvNklaMWg0b2xLd25JS29mVnFiZXFKSzdHVXlvV1JGTl9ETVROeUZJQ2ptRk9FQlVKRW40RDlZRjcxSlRtaW1WaDFyQUd3NWQyaW83aXg2dGl6V2dVTUpHc095ZEZ4OTBRNXQwbnZwUmxnai1tN0c2Qi1zWW5WWHVPMEw2ckpJWkRra25aQWlza2RxZ3p6aUZwNkdmbnYwUdIB6wFBVV95cUxOUlpCTFFUSkRhWkxIcW5ZT21HS0p0bXB4cUFRN2FxbmhlNVRDTzZxZ0twekpKM1NUNUdlRzdmdWNaWmRsMHdCcnRFM2RxemxUdzNwbV9teHRkTEdnSmpkaHl5NlJOZGtKbTVIWk1OZVI5OXZHR3JYMk1ITFZjYzlqY0w4dFZ2NWZmRUYtcTlqVmZiaTBhZ2dIUEFWZjI5TGhLVlczb3UtM241cV9saFkyMlNQYVZWU0xTNUNwU2MtQVNyZzdQcUNYYVhMUVdNU3A0TVhiSEhJREVieF9pMmJUa1U2M01JT2FrU2JZ?oc=5"
-        },
-        {
-          "outlet": "NewsBytes",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2lOSnN3Tk8xNW5LSVZwb1FGMDFpS0s0bXF4NDZwTVE1MXhZUjZlUTI4dHdROXFRdjlWMjVXQVlldEZDQmNRTHBNVmltenUyNlR4SHlLdGlSNXNsUWNQdllJRkdLSXhkbWdHRjE5dFUyN1dHZlNBZV9FQTRaLTZ5SG1lZlZ0bjBHcGtZVHBwZHlsT0VGSXBIMTVfU2Nfb2Q1Q21BWTV3SjhCVkZS?oc=5"
-        },
-        {
-          "outlet": "Hindustan Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTkNPQnRmVGxIYVpwaUFhUXZUZENHcUlDR2pxX1o0cDNXdGtJZ3NvaE83alpWOFZBUnBycjZIZEl1VDVuYUNyWGc3dTJFN0d5d3ozaVJoVEV4ZUI4THZYSFVRLVZJUGpSQTdNbGJ0OTBwY3Ryalo2Tm00NDlzUW5xek53b2NHQnVmVzdRZlpYRmhXU0FhdkoyZ2d4SEZYRjBvNDg3eDUzLXd2djdFRFkxQkxPU2RpNzRjWnJNbWs1S0tNRzBDaDJ3T2VudzdQeUZFWkZCMU81VW90ajBqNmdGbUxxczZsNWFMSGNiQ3M3N0lCZ9IB9wFBVV95cUxPWmk1Q3NKT1BncDAwdFJETkNNVFhRSXZoUzdnZ0U4cm5LeDh3bk96LXJlUFlQVGlKRHloWXFBMmQ3YnN5eTFmVm1nQ3labWI4VFFvSVVqSXhRZ3puVEt2OFg0NlhQNjFuMGNSTFRRVEVkV25YWmVhU0tGZXo0RXU5Uy16alVuamtrZjk5c1VSLVMtZmFPYjQ1SVl4Wi1kSnJwdGROVDVibnhlLV9GcnNQUTBfaFVJeEJxQXd4NEdZeGJkZXczNWtXYnhCbFNOR1d4RndacV9haXdaSG50bGx1aWZnZDlVSGZiVy1IWVlyejQzbXBteUJJ?oc=5"
-        },
-        {
-          "outlet": "The Hans India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRTJHaXFLa1AzOVM2SUVhVzdhZ2hQSXZpRDJTaERuRU5KQlZWSExidDdaS1Y0dVhoQUk4Z1FWb0NJZGdSbm5JUnAyNU5rSFFpd3VHZjc3SnRGMzhSOElxaVpHU0pGRzMxSC1MV1pSMUJHSThZYXp2U3hmaEVkcXB1WllMVml6SVYzVkFpRm8zSUwtLWVaVWRleUYwNVNVbzBqWUt1Ql9zdGhhZ2p3UkZBd1dINDNxTnVsM0M3R0ZRTXVCc05acXc5aWdkZXJfZTQ1OHRZRERPM1NUNDVlckF4T1hR0gHnAUFVX3lxTE9WcHlHWmkwTTBzMUpTWjZQaFBPU3YtS2l2SXYyNUlkb3BfcEJfSll3Ym9MbmV1Q3NBWmFIaUZRVjdYQzVCdXBPMmhLMmZJUVNkUkpPMGZEWE40YUVEamVtS09VX1hNYms4Zk84WkdwUHZzTklUc05sRWZWM2xrNjV5X3loRThZM05UMFgwUXJKMldMNXNPYnQ1VHhwRlFMVTFUeVNHbm4xTHFqWHBvQ1B2eUxkaTdORWo3TTJTOHUwYThnb1J2cWlCYzBTYmkzM0t1a0c4VjN3ZDNsZEo2ejh2THdUTE1RRQ?oc=5"
-        },
-        {
-          "outlet": "Muslim Mirror",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3JYdG8wWF8ta0h0X2pHRGtjWnoybzlmWC1acG13UE4zZWVxeW1uZXNYUXdrdkVhQVRpSkhOOHd5U3JBVjFndzNGU0dYbWRxT1dzWEFreXFXWm9SUWhVdFJQNWFaUk1hZGk3WXpLMy1PODBlNUM4ZE5ndEEyX285N3ZDOW9zbUgzRjNwOXduNGlZMkQ0WW9kTmZSQlJDZWR2?oc=5"
-        }
-      ],
-      "source_count": 10,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2027-01-01 19:39 IST",
-      "brief": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness. An education-related story. Covered by 10 outlets, including Deccan Herald and Inshorts.",
-      "image": "images/bihar-to-introduce-vande-mataram-textbooks-for-students-from.jpg",
       "image_kind": "photo"
     },
     {
@@ -704,39 +695,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "earthquake-with-magnitude-of-3-7-hits-bihar-no-casualties-re",
-      "headline": "Earthquake with magnitude of 3.7 hits Bihar, no casualties reported - BusinessLine",
-      "summary": "",
-      "date": "2027-01-01",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "DT Next",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlppNE01Wm9wQTFvdzVIZkZ6em91TnFiWm13aGlBelpadnJhTjlxc3NJT21GQTMzM19TNnRSNTlOcGRZRG85TUtTZ1NDbl8xa3NxeWNMTURjT0ptWURfQURIYklHRlIyYlM5UW1vNk9BWVYtNXlkZmxxWWtESkNLS2ppZFpPY2ZUaHBwY0xyZjUtZVY2SWhtUDE1Uk9xSUpiczU0?oc=5"
-        },
-        {
-          "outlet": "BusinessLine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnN0Rjh1TkRXc0diNTh1UlRuRDRmMXFYanNfdlFoZE5tcW52RFhJVGRMbEl3YmxWWXI4UzNLbHIzNm9NVEt1cGtpMVBpQng1MHpYS013Ujdhc2FZQUl2YWtNWl9OOFNZUkJJUHVOaG91VFhQbWlsUElTUzlkc2FYLXVVZXp2OTU1Tkh1ZlZ0VWgtQkVVRmxrb0dhREdiYWFZakJuT0ZVWkRWZDhyNVU1cFpTMVRwUkQwcmFNYnBRaER5QWN3cVHSAcwBQVVfeXFMT0hhSTNoQ2E5UWU5TDBFQWxTbmZGeHYxQWk0NmNSazZkMlRLMGFrT0JfVU9kOEI4R2JUWVpKUV9ibjJZeW9UV3Rvd1dLMlRURGhNSy1CcDFfd3B0VFN4ZmctMlZraDJieXZVRGpRcXFMcFA5STVCVEZVNmd1Q2NpTDFIaDRVOW1XZnpUSW9XSDRUVnAyZld5VTUxbk1Fa3Q2LWE4QkxsTzB3R0tBMDltMzdTbkxITXFPc2VFYnlqMW1taVdoNWs1MENwbFFw?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzA1ZU1fTDItdVo2bXNVZGhkazlDQW4tOVBLOFdZVHBTTG92YnJYUGJOTGVrV0xyUGVOTEJoOTZpbDBLcGVKUWtZRHpUMWNjOWQzQ0cwQXpVN2wwVHdEd0tTZ2xOYmRzRzFxZ21KTERTMWh6dXVCWHVMSVNNTUVwcTJyZXZCekVaRGdSMDdzSXg0a1IwbnZtUy12UzRUYU5xYzc40gGoAUFVX3lxTFAweDQzMzdIWDJxRUQ0c004X0wxMGJaX1ZaSFRQSk9ocUFxU1Z1YWNSanJrRUhuaWhOUlpEaC1hNFdGTDlROWpDby10RUpjVzlrMjlhZVJ0RjlpdG5Od0hxTG9GeGhOenRfLU1LTGZLWnNXTnBoZy1tWmNqNnoxaVlwa0tLdnZKeHoxZUs5ZjN3Sk8yM1lIVU9zdnJsakhwR1E0THZ5MmJabA?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "latest_published_ist": "2027-01-01 19:15 IST",
-      "brief": "Earthquake with magnitude of 3.7 hits Bihar, no casualties reported. Covered by 3 outlets, including DT Next and BusinessLine.",
-      "image": "images/earthquake-with-magnitude-of-3-7-hits-bihar-no-casualties-re.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "8-news18-hindi",
       "headline": "प्रकाश पर्व पर पटना आना हुआ आसान; अमृतसर, जम्मू, दिल्ली, पुरी, रांची से 8 जोड़ी स्पेशल ट्रेनों की घोषणा - News18 Hindi",
       "summary": "",
@@ -762,6 +720,34 @@
       "latest_published_ist": "2027-01-01 16:58 IST",
       "brief": "प्रकाश पर्व पर पटना आना हुआ आसान; अमृतसर, जम्मू, दिल्ली, पुरी, रांची से 8 जोड़ी स्पेशल ट्रेनों की घोषणा - News18 Hindi। इसे Jagran और News18 Hindi ने रिपोर्ट किया है।",
       "image": "images/8-news18-hindi.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "earthquake-with-magnitude-of-3-7-hits-bihar-no-casualties-re",
+      "headline": "Earthquake with magnitude of 3.7 hits Bihar, no casualties reported - BusinessLine",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "BusinessLine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnN0Rjh1TkRXc0diNTh1UlRuRDRmMXFYanNfdlFoZE5tcW52RFhJVGRMbEl3YmxWWXI4UzNLbHIzNm9NVEt1cGtpMVBpQng1MHpYS013Ujdhc2FZQUl2YWtNWl9OOFNZUkJJUHVOaG91VFhQbWlsUElTUzlkc2FYLXVVZXp2OTU1Tkh1ZlZ0VWgtQkVVRmxrb0dhREdiYWFZakJuT0ZVWkRWZDhyNVU1cFpTMVRwUkQwcmFNYnBRaER5QWN3cVHSAcwBQVVfeXFMT0hhSTNoQ2E5UWU5TDBFQWxTbmZGeHYxQWk0NmNSazZkMlRLMGFrT0JfVU9kOEI4R2JUWVpKUV9ibjJZeW9UV3Rvd1dLMlRURGhNSy1CcDFfd3B0VFN4ZmctMlZraDJieXZVRGpRcXFMcFA5STVCVEZVNmd1Q2NpTDFIaDRVOW1XZnpUSW9XSDRUVnAyZld5VTUxbk1Fa3Q2LWE4QkxsTzB3R0tBMDltMzdTbkxITXFPc2VFYnlqMW1taVdoNWs1MENwbFFw?oc=5"
+        },
+        {
+          "outlet": "ThePrint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzA1ZU1fTDItdVo2bXNVZGhkazlDQW4tOVBLOFdZVHBTTG92YnJYUGJOTGVrV0xyUGVOTEJoOTZpbDBLcGVKUWtZRHpUMWNjOWQzQ0cwQXpVN2wwVHdEd0tTZ2xOYmRzRzFxZ21KTERTMWh6dXVCWHVMSVNNTUVwcTJyZXZCekVaRGdSMDdzSXg0a1IwbnZtUy12UzRUYU5xYzc40gGoAUFVX3lxTFAweDQzMzdIWDJxRUQ0c004X0wxMGJaX1ZaSFRQSk9ocUFxU1Z1YWNSanJrRUhuaWhOUlpEaC1hNFdGTDlROWpDby10RUpjVzlrMjlhZVJ0RjlpdG5Od0hxTG9GeGhOenRfLU1LTGZLWnNXTnBoZy1tWmNqNnoxaVlwa0tLdnZKeHoxZUs5ZjN3Sk8yM1lIVU9zdnJsakhwR1E0THZ5MmJabA?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2027-01-01 16:18 IST",
+      "brief": "Earthquake with magnitude of 3.7 hits Bihar, no casualties reported. Covered by BusinessLine and ThePrint.",
+      "image": "images/earthquake-with-magnitude-of-3-7-hits-bihar-no-casualties-re.jpg",
       "image_kind": "photo"
     },
     {
@@ -793,6 +779,69 @@
       "image_kind": "photo"
     },
     {
+      "id": "bihar-to-introduce-vande-mataram-textbooks-for-students-from",
+      "headline": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness | India News - Hindustan Times",
+      "summary": "",
+      "date": "2027-01-01",
+      "topics": [
+        "education"
+      ],
+      "sources": [
+        {
+          "outlet": "Deccan Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUUgwT1E0bThSNTIwT0Q3NFNEXzBteVc4NzVRMEVvdkhaNUpjRkduWGFoQ1JvYnI5b01MMzZVQlVENy1rTERsRnpkUzNQbWY0NkcwbTI2MTBoTWV3TDB3aF9YNkpkbldqY3BmOGpzU1h6WEFpMmJNdGFBRmZqeVNTQWxFSUJDbVlKR01rU19LcjVCZ2tQYjdwUEFxTUNIeG1aNWMzMEt2TzJ5RmItdzRZMHZ2OWx6TGhGVm1hZUhYSDhwX0p4UXRkSFFOOFVPY3UwR0lSWmpmUTN0U0dmUVNn?oc=5"
+        },
+        {
+          "outlet": "Inshorts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSnF3dkRBSVJJWjNmM1BqNV9BanROQy1GR2h1QTVPdVNSWHNrZVFiQWFMWmdMVE5fbkdxTllGMWk5bGpibk9kYUF4MW1BMjRlT0hjR0F5d3pVTWRLWjIzX2RjZGdjbndWeDV5UkdmMEFUOTZfSDZEdFdsbmJJYUJtTlRSZ3N3YWhyZkhsS2hRWnoxSHU4NGt2VnQ3Y0tQMjR3Ny1MYTZOd9IBrAFBVV95cUxORE9VbVB5N1ByRENlU19uSWxCbUFzajhpT242dVdhVlV4WmJseGNweGZCT3BRUkJaWWVYdnFOc2lHWkxIdTBPN2tEUHVPM1hadF9KdmxTX3dHUkFlMVc3YlA4ZFpkdGxKZGt4aDktUEN6WDN6T2MwS19BdWM2YnlhcXh1b2cxOTJuaXJIN1FWOVhOQ0hsR1JfLWx1WDVTYjBpT0hOZ3pwME9iaXhE?oc=5"
+        },
+        {
+          "outlet": "The Week",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ25uM25rS3dFSTdMdGRRVEx2RkdFRXFZcnFZSFpJenRnMDU3bWg5VTIzMDZ2eGtLWXBBY1ZwR2RtQ3VwX0Uyc1E1cld2dXZIT2pkaDVpR2RVYWVSVmF2bmxVYWxVYnlieEFKRVBsYmJIVFhmeWtOR2ZFWFU5SUYxVk5uQzlPVXhkbWlvNi1vOHZkc2ZieTE2LXl3eTI1TjgyTnFyM0t3OE5zRUJvd2hNZjQwazZuQVJRUU80R3JRekFBOUNHVU1VV0RHNWE4VDRzalp3SHVOMVVkUHM2WElxcXIwQVc4MTQtanhsSTlSZ9IB9AFBVV95cUxOTGNETS01VTY4bTg4Qkp0WFJzRU53cnZfRmVBTjZQOFg1UFBLT1Nyczc0ZnNEMy1KOXlMSXNRZTFIUE9qUzlNNmZld0ZWVzc5RkF2R3RRTE1sZTM0WTl2UnhEbU5LWC1HS24wYm5UQ3JIbk80NktpNVQ3U0huRGREd0s5ZmdEUS11NzBaRDkwaTcycGM1Nm9IYzBtM3puRHN1RDlTMTBTSGpuQ0tqR09PcU9hczRBRDNnS2dxUkNxbDdqVldaNmo1Nkpyd3ZtQzlSUTJmalVaZjk0Y0ZvWmpjRUVBMXJrNTg0RmVuM1ozR2NiTVNz?oc=5"
+        },
+        {
+          "outlet": "CNBC TV18",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOWVvbktpSlhTUjk4X2NrTVhlOXlXZ2o2d3kyaHlTNC1USzNJQzlrWmRrckRTVTJmNFg4Z3hIVUZFMFJ3VmV3YW13NHN5NWk2cnF6NU9Qa05HN210LTN6c0k3ZXFKWHZ1ZWNYMGZSZGNTNjJ1YWpHcjFCODlqSU54QXF4VFdFRDFQTi1NTVQtQkZHMVM4eVE2dkotdk5RZWt4cHlxYWxBUUctT0lEdXZQa29JWFV3ZTBDTlFyMWhMMkZDOTYwQVZN0gHMAUFVX3lxTE9hZFZVQ25TcEg2NnRlM3JPd3lUVlh6QUFTZ2g3dTB5ejVielpWbXJib0pVR0JicERrTFpYVHJaVDl2eVBNYkJIU19oVG9OSEVsSmp0ZGJ4TGN2MG1DTDBrOF9FU3V2OFR1clpuUmxfTjYtcHE0eWVaSWhleG4tUlBMSThnVzJnQkhRM2k5WkdIZ3Z1MThPMHY1NnhHeGhlNkdGQ0kySG1GNEJ6QlY0WnpZcWxfeWlwTmRzYjM5R1F6aE9OSHVlNlNIN2pkSA?oc=5"
+        },
+        {
+          "outlet": "The Siasat Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOU51S2ZmT0pDcFJmWV9LRTZRUUtEV19oUlAyUHVYU2xTQXQwWG1aaW5NckF4ajZWcG5pb3NsdG1HcTBIS29lSUN4VVpIYmFIY1lsSXl4cFY1QmdGUXdkODlRcWpvcnVvM2lubXl2WHBIZGMzNlZ2WEk5dURGc1gyTzVkTDBLSHVOdUlOcU5RS0Q?oc=5"
+        },
+        {
+          "outlet": "Moneycontrol.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTHcyVVBmdGFZUk9UUEtpYmtYMWlrUEp0czItQlpCUlY2dFZqSE16dVJBTnJjWGk5SktMYmVyNW5UYmdUWG84Sy1ob2s2ZDRvNklaMWg0b2xLd25JS29mVnFiZXFKSzdHVXlvV1JGTl9ETVROeUZJQ2ptRk9FQlVKRW40RDlZRjcxSlRtaW1WaDFyQUd3NWQyaW83aXg2dGl6V2dVTUpHc095ZEZ4OTBRNXQwbnZwUmxnai1tN0c2Qi1zWW5WWHVPMEw2ckpJWkRra25aQWlza2RxZ3p6aUZwNkdmbnYwUdIB6wFBVV95cUxOUlpCTFFUSkRhWkxIcW5ZT21HS0p0bXB4cUFRN2FxbmhlNVRDTzZxZ0twekpKM1NUNUdlRzdmdWNaWmRsMHdCcnRFM2RxemxUdzNwbV9teHRkTEdnSmpkaHl5NlJOZGtKbTVIWk1OZVI5OXZHR3JYMk1ITFZjYzlqY0w4dFZ2NWZmRUYtcTlqVmZiaTBhZ2dIUEFWZjI5TGhLVlczb3UtM241cV9saFkyMlNQYVZWU0xTNUNwU2MtQVNyZzdQcUNYYVhMUVdNU3A0TVhiSEhJREVieF9pMmJUa1U2M01JT2FrU2JZ?oc=5"
+        },
+        {
+          "outlet": "NewsBytes",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2lOSnN3Tk8xNW5LSVZwb1FGMDFpS0s0bXF4NDZwTVE1MXhZUjZlUTI4dHdROXFRdjlWMjVXQVlldEZDQmNRTHBNVmltenUyNlR4SHlLdGlSNXNsUWNQdllJRkdLSXhkbWdHRjE5dFUyN1dHZlNBZV9FQTRaLTZ5SG1lZlZ0bjBHcGtZVHBwZHlsT0VGSXBIMTVfU2Nfb2Q1Q21BWTV3SjhCVkZS?oc=5"
+        },
+        {
+          "outlet": "Hindustan Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTkNPQnRmVGxIYVpwaUFhUXZUZENHcUlDR2pxX1o0cDNXdGtJZ3NvaE83alpWOFZBUnBycjZIZEl1VDVuYUNyWGc3dTJFN0d5d3ozaVJoVEV4ZUI4THZYSFVRLVZJUGpSQTdNbGJ0OTBwY3Ryalo2Tm00NDlzUW5xek53b2NHQnVmVzdRZlpYRmhXU0FhdkoyZ2d4SEZYRjBvNDg3eDUzLXd2djdFRFkxQkxPU2RpNzRjWnJNbWs1S0tNRzBDaDJ3T2VudzdQeUZFWkZCMU81VW90ajBqNmdGbUxxczZsNWFMSGNiQ3M3N0lCZ9IB9wFBVV95cUxPWmk1Q3NKT1BncDAwdFJETkNNVFhRSXZoUzdnZ0U4cm5LeDh3bk96LXJlUFlQVGlKRHloWXFBMmQ3YnN5eTFmVm1nQ3labWI4VFFvSVVqSXhRZ3puVEt2OFg0NlhQNjFuMGNSTFRRVEVkV25YWmVhU0tGZXo0RXU5Uy16alVuamtrZjk5c1VSLVMtZmFPYjQ1SVl4Wi1kSnJwdGROVDVibnhlLV9GcnNQUTBfaFVJeEJxQXd4NEdZeGJkZXczNWtXYnhCbFNOR1d4RndacV9haXdaSG50bGx1aWZnZDlVSGZiVy1IWVlyejQzbXBteUJJ?oc=5"
+        },
+        {
+          "outlet": "The Hans India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRTJHaXFLa1AzOVM2SUVhVzdhZ2hQSXZpRDJTaERuRU5KQlZWSExidDdaS1Y0dVhoQUk4Z1FWb0NJZGdSbm5JUnAyNU5rSFFpd3VHZjc3SnRGMzhSOElxaVpHU0pGRzMxSC1MV1pSMUJHSThZYXp2U3hmaEVkcXB1WllMVml6SVYzVkFpRm8zSUwtLWVaVWRleUYwNVNVbzBqWUt1Ql9zdGhhZ2p3UkZBd1dINDNxTnVsM0M3R0ZRTXVCc05acXc5aWdkZXJfZTQ1OHRZRERPM1NUNDVlckF4T1hR0gHnAUFVX3lxTE9WcHlHWmkwTTBzMUpTWjZQaFBPU3YtS2l2SXYyNUlkb3BfcEJfSll3Ym9MbmV1Q3NBWmFIaUZRVjdYQzVCdXBPMmhLMmZJUVNkUkpPMGZEWE40YUVEamVtS09VX1hNYms4Zk84WkdwUHZzTklUc05sRWZWM2xrNjV5X3loRThZM05UMFgwUXJKMldMNXNPYnQ1VHhwRlFMVTFUeVNHbm4xTHFqWHBvQ1B2eUxkaTdORWo3TTJTOHUwYThnb1J2cWlCYzBTYmkzM0t1a0c4VjN3ZDNsZEo2ejh2THdUTE1RRQ?oc=5"
+        }
+      ],
+      "source_count": 9,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "latest_published_ist": "2027-01-01 15:20 IST",
+      "brief": "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness. An education-related story. Covered by 9 outlets, including Deccan Herald and Inshorts.",
+      "image": "images/bihar-to-introduce-vande-mataram-textbooks-for-students-from.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "bjp-patrika-news",
       "headline": "पटना में प्रशांत किशोर के लापता होने के पोस्टर, BJP नेता ने खोजने वाले के लिए किया बंपर इनाम का ऐलान - Patrika News",
       "summary": "",
@@ -802,6 +851,16 @@
       ],
       "sources": [
         {
+          "outlet": "News18 Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUJYSUhDdHBJUTFzaktObm02cTVBWnRpeWNwZzNSUmV1c1N0SWF6ekFJNHR2aGdpM0c2c3lFOXoxR25KOW9qc1ZSaHAxNlIzeUI0ci15RFFmOXY2ZU1RaGZaWVFwQmNTWmpUb1E2VWk4UmNlaW1WandDYmYxQkhVX3c2a0JPQm5BQXR5WEZHeFJ3SVlORk9nemg3SS15bUV0SEtoaTJoeWtvYndfeGFqbHBSSldvUG9BcmfSAb8BQVVfeXFMUGw2eDVva1owSk8xdWZUQ3JmbFVGbkVyTFZkS1E2ZG1JdHZNVDBFdGY3Q0dYNjJnWWpxdmZ4TEtkQVFMU05wbF9NT0FxWmVWLTZTTXcwUk5KNWhlbjg2VzZkSEEwaGM2eEhiNE93UjNDbFZ3SUcwWlhCeUJMSmlJQWhGLTZRdWlqWWdMZHdIVkVENjJVSUliVm15YjNMcjIzM21GVDhhaXd3QUFNNGNUZmhPLW45eWNlZDBnME85a2M?oc=5"
+        },
+        {
+          "outlet": "Prabhat Khabar",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFRHczZtUVRMLU5KQUxZN0xXZTRtcjZFc1Jsak5Tc1MyQ0ktenNoeFFpNjBGSURXN215bEtaR1Y1Q3pEb0NrQnRTRk9LRWV0MV9Sbjl0YTVNb3RUcHBMMG4wTXhpYkNmVXFoVkFjd0Rpc3FPVDBMQkI2UklyenlqMWRqUXBQV3dDUU5GM3JFbnFVQU5qMjlzQVBldWs5U2M4NGd1bE9ZdUVOUHJuRF8xS9IBtgFBVV95cUxPeEFfZXpwNTBLa0gyMTk1QXQ5NFp4T1FkYlVFTWJDVDQ2Tm1WWU1FN2UwNGR4Zk80UkszMXdGc0tuYUY2a09QZ0JnMHlRV2pDVGM5WWtFNnhKUzItWDVjdWYxdXRTdXFmd3lZUzVHN2NHenFzZVYtZnNNQjRoNldqeHpFbFF1ekptb1BYdldwOVEySEwyb2x4M2ZyNTVBUWRCZlV5NVhUOGlTdDYzalROcmpYMS1sdw?oc=5"
+        },
+        {
           "outlet": "Patrika News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTRYS3RLMG5XOHdseDhWMHNRdGQ2czBIV0FqeFF0TkFEMXVjZS05cGU5YjlKMExMa3FLOVdFQUFLTEJxd2s4ZTBXdG5TaWNMVHRlM0dvMmtmczJoaFlpQWpWMEVIRzRUSVhYOGRld1lieWFPc1Y3aGVOQkV0OEgxcU4wR0h3WjZJbkpaZDhDdEJYNV9HWG1NYXV3R2NBa1pRamx4b2MwdmlPQmVqbWJkR2x6SmtPQdIBuwFBVV95cUxPOXNndjF3SDREZktaZ1RINVhrMDVkMUhMWDVvVFhQVl9zdlBCYTA0QTEzRVdCMXBadE1VUmM4T3FScF9RS0dmVTQwNFpERFNJdjhCX3dlRUJZaHl3cHlJX29QVjBSSFNrb21VYW1ZN2dpSmlVWEp3T1BYMDRyb1ZmSmFkQlB3VDJQa3hGUG9IenpfanRiSkFqUVhnSUppS1VWcWNhSHVOVEZxby1IU0x5WUhaX1kwRHo5SVZV?oc=5"
@@ -810,23 +869,13 @@
           "outlet": "Jagran",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVpycF90TVlmbGdqRk9qbUo5eXpITUZPOHlPQ1EtMW5BcTluN3dad05fRTV5Uk84RHJ3SkF1MlR2aU5EZEctS0RVWm11eHpiNGltTGpDSHppMURJWGpfR0ozVy0xeVlsNmRoM0xQcTRfcWlFVndyTHJrdVRSVHhwUFFVdU0yVHJTSFQ2VUw3RFNqcGRscy1wRTdVMWp0dmt2d3lJWTlYQjdGQQ?oc=5"
-        },
-        {
-          "outlet": "Prabhat Khabar",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFRHczZtUVRMLU5KQUxZN0xXZTRtcjZFc1Jsak5Tc1MyQ0ktenNoeFFpNjBGSURXN215bEtaR1Y1Q3pEb0NrQnRTRk9LRWV0MV9Sbjl0YTVNb3RUcHBMMG4wTXhpYkNmVXFoVkFjd0Rpc3FPVDBMQkI2UklyenlqMWRqUXBQV3dDUU5GM3JFbnFVQU5qMjlzQVBldWs5U2M4NGd1bE9ZdUVOUHJuRF8xS9IBtgFBVV95cUxPeEFfZXpwNTBLa0gyMTk1QXQ5NFp4T1FkYlVFTWJDVDQ2Tm1WWU1FN2UwNGR4Zk80UkszMXdGc0tuYUY2a09QZ0JnMHlRV2pDVGM5WWtFNnhKUzItWDVjdWYxdXRTdXFmd3lZUzVHN2NHenFzZVYtZnNNQjRoNldqeHpFbFF1ekptb1BYdldwOVEySEwyb2x4M2ZyNTVBUWRCZlV5NVhUOGlTdDYzalROcmpYMS1sdw?oc=5"
-        },
-        {
-          "outlet": "News18 Hindi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUJYSUhDdHBJUTFzaktObm02cTVBWnRpeWNwZzNSUmV1c1N0SWF6ekFJNHR2aGdpM0c2c3lFOXoxR25KOW9qc1ZSaHAxNlIzeUI0ci15RFFmOXY2ZU1RaGZaWVFwQmNTWmpUb1E2VWk4UmNlaW1WandDYmYxQkhVX3c2a0JPQm5BQXR5WEZHeFJ3SVlORk9nemg3SS15bUV0SEtoaTJoeWtvYndfeGFqbHBSSldvUG9BcmfSAb8BQVVfeXFMUGw2eDVva1owSk8xdWZUQ3JmbFVGbkVyTFZkS1E2ZG1JdHZNVDBFdGY3Q0dYNjJnWWpxdmZ4TEtkQVFMU05wbF9NT0FxWmVWLTZTTXcwUk5KNWhlbjg2VzZkSEEwaGM2eEhiNE93UjNDbFZ3SUcwWlhCeUJMSmlJQWhGLTZRdWlqWWdMZHdIVkVENjJVSUliVm15YjNMcjIzM21GVDhhaXd3QUFNNGNUZmhPLW45eWNlZDBnME85a2M?oc=5"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "latest_published_ist": "2027-01-01 12:59 IST",
-      "brief": "पटना में प्रशांत किशोर के लापता होने के पोस्टर, BJP नेता ने खोजने वाले के लिए किया बंपर इनाम का ऐलान। राजनीति से जुड़ी ख़बर। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें Patrika News और Jagran शामिल हैं।",
+      "brief": "पटना में प्रशांत किशोर के लापता होने के पोस्टर, BJP नेता ने खोजने वाले के लिए किया बंपर इनाम का ऐलान। राजनीति से जुड़ी ख़बर। इसे 4 मीडिया संस्थानों ने कवर किया है, जिनमें News18 Hindi और Prabhat Khabar शामिल हैं।",
       "image": "images/bjp-patrika-news.jpg",
       "image_kind": "photo"
     },
@@ -931,34 +980,6 @@
       "image_kind": "photo"
     },
     {
-      "id": "bihar-nitin-nabin-pays-tribute-to-father-on-death-anniversar",
-      "headline": "Bihar: Nitin Nabin pays tribute to father on death anniversary, recalls his legacy of public service - ThePrint",
-      "summary": "",
-      "date": "2026-12-31",
-      "topics": [
-        "general"
-      ],
-      "sources": [
-        {
-          "outlet": "The Avenue Mail",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORW9OSzA0dFk4T1c1eDBfS2Z3SDJ2SFBtajlCV0FLZWV4TU9SblV2ajBxV2d1XzAwUnlyQm9DbjViQWx4bjVYZWxWOXZRUmJpOTlhenpZSGtpOElmQndTSWtIX2xNSmRkUjV5QmhKUzZvcFhIdFMtcjF5LTQtR21LdWdyQkTSAYoBQVVfeXFMTjRRWkgydTI5WE5HTVZrVmlvb0NTcW9JaEJpQWY4WDg2U0pCY3JieVloLU5nN0hNVkdjNHUwQnA1enpnaE5PQjRCT1JrSmwtVUZJVHZHU3FLSTlGd1J5RU5kMF9PUlJGRVFxX2ZmQmNKc1ZhSDJuRlEwdnFyMjhCUFVuMTk4WWhZLWh3?oc=5"
-        },
-        {
-          "outlet": "ThePrint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVIzOTJCMjZvWVE4X1lBcWFJRWFySHVKWmdSbzBDaFRKWjBpc3ZCWHZWX1RsNjgzWmY3RDJFQnhKTjl6cXNsU1pFLXF4eENvUExjVHRQWFQxVWduS051alc0N04xaWtvV0hDMWM3NTVfRDdDb0szV0ZubXhyb0NpMExKSVl5aUdNSWhCaDExUXNseUxaUWZfZmdSX0l4QS0xekE5S3lNaDczZmZDY2dKTENwSlliTEVONHhqQnJja2hMN0pFWk1kYlFyY1Q0QdIB0wFBVV95cUxPSGVIczNWN2UzLUg3WDE0WHpxZHRqM1d1Zmo0ZnYxZGdFSXJ3VUdzWl96dFMycXNXdTVsak0xT1phWDN1QlZsM2F3Mk9kaE1sWXd0dG5ENm9iX19mZUN3WklNNkQ0NndpMFpObTRpbzBPRktSTC1WMjgwd3NKLXRhUDF3ZlZoaVFVY1U3eFVWN0lsRTNSTW9HdFF5MXVCWGVFWlY4THJqWU1MeU1ZS0JfX3NaT2Z4WDhZc0sxWUE2M1Y3RVpUZDU5SE53MWhJN3VXSWFn?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "latest_published_ist": "2026-12-31 14:47 IST",
-      "brief": "Bihar: Nitin Nabin pays tribute to father on death anniversary, recalls his legacy of public service. Covered by The Avenue Mail and ThePrint.",
-      "image": "images/bihar-nitin-nabin-pays-tribute-to-father-on-death-anniversar.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "rjd-accuses-samrat-choudhary-govt-of-abolishing-women-reserv",
       "headline": "RJD accuses Samrat Choudhary govt of abolishing women reservation in Bihar - The New Indian Express",
       "summary": "",
@@ -1022,6 +1043,34 @@
       "latest_published_ist": "2026-12-30 10:03 IST",
       "brief": "Bihar Weather Today (December 28): Yellow Alert For Rain And Lightning In Five Districts, Orange Fog Alert For December 31. A weather-related story. Covered by Patna Press and Udaipur Kiran.",
       "image": "images/bihar-weather-today-december-28-yellow-alert-for-rain-and-li.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "43-ips-ssp-india-tv-hindi",
+      "headline": "बिहार में 43 IPS अधिकारियों का ट्रांसफर, कांतेश मिश्रा बने पटना SSP; लिपि सिंह को बक्सर की कमान - India TV Hindi",
+      "summary": "",
+      "date": "2026-12-30",
+      "topics": [
+        "general"
+      ],
+      "sources": [
+        {
+          "outlet": "India TV Hindi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbHhIb25WdHNIelNMemJXNlVNYnpwZi03alFHWlBRR0ROV2huU1NNU3lxbDhWYk54Y2xjTHNsYWUyOFdqSVprR21jTzBvYUpzRnFrbWhmdnAwYWhhWnpxMjdYZ205VDhzSDVFbmU2alpVeEtoSU91RWZ3Z2dyRVhPS3JRbk9fRDBaS1FKdDdrbjZpOHBVRTdxTmc3dTJ0XzItS3l4VUxXLWw2T1FPZ3lQbGxEWjdXdENmNm9HN0FXY3RKNVFUTmUwZmRlY0lDck1LNWpKdkJibEp0bTZhSXRhS3phUTl5eUVyNnpQQmFlSVptZUluWnJvedIB_gFBVV95cUxQSDlJVDNXLWVZUTgtSklsUzVFVU5jYkh5MEE0cWdLY0ExU0hiMGkxc3ZmbnQ4OTVOTGR5dHlLaFFfTjhtc2RoeGZjTzJ6em1abU9Qbl9DcTQwd1dIQmxGLUljQTBWOF9ON0k0ejEtVWpMaFZRU3pYSWY5MlByZzJFUE9DLVh2Q3BBNUJDa3IybGh0VkdDUHphaGNhNXJmd3cydmV6d0ZKMnRzRlpQYnAycDAyR3hPRk9NbW1jekJEbXBIZ3Y1ZDFBckFMQVloLWJ1NExCQXUxRW4zSkxaSkVrQTd4X0RnRFh0bVpQVmdoQkZTcU9jVWpOYkRsSXlTUQ?oc=5"
+        },
+        {
+          "outlet": "ABP News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0tPUHRPNDUtWmZpc0ZjTTN5UXRFdHVmS1E4S0JvQ0xnYVFHejdkN2VDV01kVW9OeDRrLVZIQ04zTkFSN3JzVkJ0amlzN1JFZVRjOUhudlFZRm56ZlhQSnNMa0tZQTlJYWl3a09tQWVBQ0FDTHdzaUZrdUN4bldxMDRhQ09Ib2dmVjBzVkVmQlBlRzZFSG92ckNKcmxfeTBjQUhwUUkyY0JoVFMwb19zckNnUWgzZWhvVHhZSlllOGNFbjjSAcgBQVVfeXFMTVdzSXJiZHhsSWhtVGpjWHBBU2JnZU4wUHY1NFgtMi1LenJPTGJXWlRXeEVkUHkzU3h0bjZxcDFmNkg3b2JwRll4U3hhSnZtRkdUTHRNMVh6RDE1VUJTMnRUdEE5YUpnbk1Jc0cyTnlUbzV2LWpHNmFLcVg3RFBiVHEyWUVHUEFmcnRQVC1QNE13STNNUmpJQ1h2aWh5Nk1iTlZBZ29QOEM0VWx6SG9SRS0yU0FMR3FGZFY0ZGs1TjAxSVR3bDZjaDQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "latest_published_ist": "2026-12-30 07:14 IST",
+      "brief": "बिहार में 43 IPS अधिकारियों का ट्रांसफर, कांतेश मिश्रा बने पटना SSP; लिपि सिंह को बक्सर की कमान। इसे India TV Hindi और ABP News ने रिपोर्ट किया है।",
+      "image": "images/43-ips-ssp-india-tv-hindi.jpg",
       "image_kind": "photo"
     },
     {
